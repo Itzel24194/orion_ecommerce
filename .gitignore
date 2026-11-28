@@ -42,3 +42,7 @@ desktop.ini
 app/static/debug_impi/
 .history/
 app/static/uploads/
+terraform/
+lab-devops-jenkins/
+clientes_mercared.csv
+backup_pedidos_*.json

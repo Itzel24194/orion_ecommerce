@@ -9,7 +9,7 @@ from pymongo import MongoClient
 from flask_apscheduler import APScheduler
 from flask_babel import Babel, gettext
 from datetime import datetime, timedelta
-from bson import ObjectId 
+from bson import ObjectId
 
 # ================================================================
 # CARGAR .env DESDE LA RAÍZ DEL PROYECTO
@@ -391,6 +391,24 @@ def create_app():
         return cuenta_controller.api_subir_foto()
 
     print(" Rutas de API de la cuenta registradas (incluyendo subida de foto)")
+
+    # ============================================================
+    #  SWAGGER UI — Documentación interactiva de la API en /docs
+    #  (especificación en app/static/openapi.yaml)
+    # ============================================================
+    try:
+        from flask_swagger_ui import get_swaggerui_blueprint
+        SWAGGER_URL = '/docs'
+        API_URL = '/static/openapi.yaml'
+        swaggerui_blueprint = get_swaggerui_blueprint(
+            SWAGGER_URL,
+            API_URL,
+            config={'app_name': 'ORION API'}
+        )
+        app.register_blueprint(swaggerui_blueprint, url_prefix=SWAGGER_URL)
+        print("📚 Swagger UI disponible en /docs")
+    except ImportError:
+        print("⚠️  flask-swagger-ui no instalado: /docs no disponible (pip install flask-swagger-ui)")
 
     # ========== SCHEDULER ==========
     def actualizar_productos_por_temporada():

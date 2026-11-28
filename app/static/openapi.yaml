@@ -1,0 +1,659 @@
+openapi: 3.0.3
+info:
+  title: ORION API
+  description: |
+    API de la tienda ORION (Flask + MongoDB).
+
+    La documentación interactiva vive en `/docs`. Los endpoints que
+    cambian datos usan la sesión del navegador (cookie `session`):
+    hay que iniciar sesión en la tienda primero y luego probar desde
+    aquí. Los endpoints de admin requieren sesión de administrador.
+  version: 1.0.0
+servers:
+  - url: http://localhost:5000
+    description: Desarrollo local
+  - url: http://69.6.203.72
+    description: VPS de producción
+tags:
+  - name: Productos
+    description: Búsqueda y autocompletado del catálogo
+  - name: Carrito
+    description: Carrito de compras (sesión)
+  - name: Cupones
+    description: Cupones del cliente
+  - name: Cuenta
+    description: Cuenta del cliente (foto de perfil)
+  - name: Admin
+    description: Administración (cupones y segmentos)
+  - name: Diagnóstico
+    description: Rutas de diagnóstico del servidor
+paths:
+  /api/productos/autocompletar:
+    get:
+      tags: [Productos]
+      summary: Autocompletar productos
+      description: |
+        Busca productos activos por nombre o descripción (mínimo 2
+        caracteres, máximo 8 resultados). El nombre y el precio vienen
+        traducidos y convertidos según el idioma y la moneda de la sesión.
+      parameters:
+        - name: q
+          in: query
+          required: true
+          schema:
+            type: string
+            minLength: 2
+            maxLength: 100
+          example: tenis
+      responses:
+        '200':
+          description: Resultados encontrados
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    example: true
+                  query:
+                    type: string
+                    example: tenis
+                  total:
+                    type: integer
+                    example: 3
+                  moneda:
+                    type: string
+                    example: BRL
+                  simbolo:
+                    type: string
+                    example: R$
+                  decimales:
+                    type: integer
+                    example: 2
+                  resultados:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/ProductoAutocompletado'
+        '500':
+          description: Error al buscar
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /api/v1/carrito:
+    get:
+      tags: [Carrito]
+      summary: Ver el carrito
+      description: Devuelve los items del carrito de la sesión, el total y el cupón o promoción aplicados.
+      responses:
+        '200':
+          description: Carrito actual
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  carrito:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/ItemCarrito'
+                  total:
+                    type: number
+                    example: 549.87
+                  items:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/ItemCarrito'
+                  cupon_aplicado:
+                    type: object
+                    nullable: true
+                  promocion_aplicada:
+                    type: object
+                    nullable: true
+    post:
+      tags: [Carrito]
+      summary: Agregar un producto al carrito
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                id:
+                  type: string
+                  description: ID del producto
+                cantidad:
+                  type: integer
+                  example: 1
+                atributos:
+                  type: object
+                  description: 'Color y talla, por ejemplo {"color": "Negro", "tamano": "26"}'
+      responses:
+        '200':
+          description: Producto agregado
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/RespuestaOK'
+    delete:
+      tags: [Carrito]
+      summary: Vaciar el carrito
+      responses:
+        '200':
+          description: Carrito vaciado
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/RespuestaOK'
+  /api/cupon/aplicar:
+    post:
+      tags: [Cupones]
+      summary: Aplicar un cupón al carrito
+      description: Solo se puede tener un cupón aplicado a la vez. Requiere sesión iniciada y carrito no vacío.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [codigo]
+              properties:
+                codigo:
+                  type: string
+                  example: AUTO-VIP-XXXX
+      responses:
+        '200':
+          description: Cupón aplicado
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/RespuestaOK'
+        '400':
+          description: Cupón vacío, carrito vacío o ya hay otro cupón aplicado
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '401':
+          description: No hay sesión iniciada
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /api/cupon/quitar:
+    post:
+      tags: [Cupones]
+      summary: Quitar el cupón aplicado
+      description: 'Con cabecera Accept: application/json devuelve JSON; sin ella redirige al carrito.'
+      responses:
+        '200':
+          description: Cupón eliminado
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    example: true
+                  message:
+                    type: string
+                    example: Cupón eliminado
+  /api/cupon/mis-cupones:
+    get:
+      tags: [Cupones]
+      summary: Mis cupones disponibles
+      description: Cupones del cliente (generales y personalizados de lealtad) con su estado de uso y mínimo de compra.
+      responses:
+        '200':
+          description: Lista de cupones
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    example: true
+                  cupones:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Cupon'
+        '401':
+          description: No hay sesión iniciada
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /api/cupon/validar:
+    get:
+      tags: [Cupones]
+      summary: Validar un cupón
+      parameters:
+        - name: codigo
+          in: query
+          required: true
+          schema:
+            type: string
+          example: AUTO-VIP-XXXX
+      responses:
+        '200':
+          description: Resultado de la validación
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/cupon/info:
+    get:
+      tags: [Cupones]
+      summary: Información de un cupón
+      parameters:
+        - name: codigo
+          in: query
+          required: true
+          schema:
+            type: string
+          example: AUTO-VIP-XXXX
+      responses:
+        '200':
+          description: Datos del cupón
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/cupon/diagnostico:
+    get:
+      tags: [Cupones]
+      summary: Diagnóstico de cupones
+      description: Revisa por qué un cupón no aplica (vigencia, usos, mínimo, segmento).
+      responses:
+        '200':
+          description: Diagnóstico
+          content:
+            application/json:
+              schema:
+                type: object
+        '401':
+          description: No hay sesión iniciada
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /api/v1/cuenta/foto:
+    post:
+      tags: [Cuenta]
+      summary: Subir foto de perfil
+      description: Recibe la imagen en base64 (data URL) en JSON. Tamaño máximo 5 MB.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [foto_base64]
+              properties:
+                foto_base64:
+                  type: string
+                  description: Imagen en base64, por ejemplo "data:image/jpeg;base64,/9j/..."
+      responses:
+        '200':
+          description: Foto guardada
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/RespuestaOK'
+        '400':
+          description: Formato inválido o imagen corrupta
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '401':
+          description: No hay sesión iniciada
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '413':
+          description: La imagen supera los 5 MB
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /api/v1/admin/cupones/generar-automatico:
+    post:
+      tags: [Admin]
+      summary: Generar cupones automáticos por segmento
+      description: |
+        Genera un cupón por segmento (VIP, Frecuente, Ocasional,
+        Inactivo). Sin `segmentos` genera para todos. Requiere admin.
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                segmentos:
+                  type: array
+                  items:
+                    type: string
+                  example: ["vip", "frecuente"]
+      responses:
+        '200':
+          description: Cupones generados
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok:
+                    type: boolean
+                    example: true
+                  data:
+                    type: object
+        '500':
+          description: Error al generar
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok:
+                    type: boolean
+                    example: false
+                  error:
+                    type: string
+  /api/v1/admin/cupones-generados:
+    get:
+      tags: [Admin]
+      summary: Listar cupones generados automáticamente
+      responses:
+        '200':
+          description: Cupones automáticos
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/admin/cupones:
+    get:
+      tags: [Admin]
+      summary: Listar cupones (admin)
+      responses:
+        '200':
+          description: Lista de cupones
+          content:
+            application/json:
+              schema:
+                type: object
+    post:
+      tags: [Admin]
+      summary: Crear un cupón (admin)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Cupon'
+      responses:
+        '200':
+          description: Cupón creado
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/admin/cupones/{cupon_id}:
+    get:
+      tags: [Admin]
+      summary: Ver un cupón (admin)
+      parameters:
+        - $ref: '#/components/parameters/CuponId'
+      responses:
+        '200':
+          description: Datos del cupón
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Cupon'
+    put:
+      tags: [Admin]
+      summary: Editar un cupón (admin)
+      parameters:
+        - $ref: '#/components/parameters/CuponId'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Cupon'
+      responses:
+        '200':
+          description: Cupón actualizado
+          content:
+            application/json:
+              schema:
+                type: object
+    delete:
+      tags: [Admin]
+      summary: Eliminar un cupón (admin)
+      parameters:
+        - $ref: '#/components/parameters/CuponId'
+      responses:
+        '200':
+          description: Cupón eliminado
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/admin/cupones/{cupon_id}/toggle:
+    post:
+      tags: [Admin]
+      summary: Activar o desactivar un cupón (admin)
+      parameters:
+        - $ref: '#/components/parameters/CuponId'
+      responses:
+        '200':
+          description: Estado cambiado
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/admin/segmentos:
+    get:
+      tags: [Admin]
+      summary: Listar segmentos de clientes (admin)
+      responses:
+        '200':
+          description: Segmentos
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/admin/segmentos/{segmento_id}/preview:
+    post:
+      tags: [Admin]
+      summary: Vista previa de un segmento (admin)
+      parameters:
+        - name: segmento_id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Vista previa
+          content:
+            application/json:
+              schema:
+                type: object
+  /test-i18n:
+    get:
+      tags: [Diagnóstico]
+      summary: Diagnóstico de traducciones
+      responses:
+        '200':
+          description: Estado de Babel y del .mo en inglés
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  session_idioma:
+                    type: string
+                    example: pt-BR
+                  locale_detectado:
+                    type: string
+                    example: pt
+                  traduccion_MiPerfil:
+                    type: string
+                    example: Meu Perfil
+                  mo_existe:
+                    type: boolean
+                    example: true
+  /test-db:
+    get:
+      tags: [Diagnóstico]
+      summary: Diagnóstico de MongoDB
+      responses:
+        '200':
+          description: Ping y colecciones de la base `orioon`
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  MONGO_OK:
+                    type: boolean
+                    example: true
+                  ping:
+                    type: string
+                    example: OK
+                  colecciones:
+                    type: array
+                    items:
+                      type: string
+  /test-sandbox:
+    get:
+      tags: [Diagnóstico]
+      summary: Diagnóstico del modo sandbox
+      responses:
+        '200':
+          description: Pasarela y plazos MSI activos
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  sandbox_mode:
+                    type: boolean
+                    example: true
+                  payment_gateway:
+                    type: string
+                    example: sandbox
+                  msi_plazos:
+                    type: array
+                    items:
+                      type: integer
+                    example: [3, 6, 9, 12, 18, 24]
+components:
+  parameters:
+    CuponId:
+      name: cupon_id
+      in: path
+      required: true
+      schema:
+        type: string
+  schemas:
+    ProductoAutocompletado:
+      type: object
+      properties:
+        id:
+          type: string
+        nombre:
+          type: string
+          example: Suéter de estambre
+        precio:
+          type: number
+          example: 56.36
+        marca:
+          type: string
+          example: Calvin Klain
+        categoria:
+          type: string
+          example: Calzado
+        vendedor:
+          type: string
+        vendedor_badge:
+          type: string
+        es_marketplace:
+          type: boolean
+        foto:
+          type: string
+        url:
+          type: string
+          example: /producto/64f1a2b3c4d5e6f7890abcd
+    ItemCarrito:
+      type: object
+      properties:
+        id:
+          type: string
+        nombre:
+          type: string
+        precio:
+          type: number
+        cantidad:
+          type: integer
+        subtotal:
+          type: number
+        imagen:
+          type: string
+        atributos:
+          type: object
+    Cupon:
+      type: object
+      properties:
+        codigo:
+          type: string
+          example: AUTO-VIP-XXXX
+        nombre:
+          type: string
+        descripcion:
+          type: string
+        tipo:
+          type: string
+          description: porcentaje o monto fijo
+        valor:
+          type: number
+        segmentos:
+          type: array
+          items:
+            type: string
+        minimo_compra:
+          type: number
+        uso_maximo:
+          type: integer
+        fecha_fin:
+          type: string
+          format: date-time
+        activo:
+          type: boolean
+    RespuestaOK:
+      type: object
+      properties:
+        success:
+          type: boolean
+          example: true
+        message:
+          type: string
+    Error:
+      type: object
+      properties:
+        success:
+          type: boolean
+          example: false
+        message:
+          type: string
+        error:
+          type: string
