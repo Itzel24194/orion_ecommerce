@@ -1,6 +1,6 @@
 # ORION - Probar y desplegar al VPS
 # Repo: https://github.com/Itzel24194/orion_ecommerce
-# Cada vez que subes código a main:
+# Cada vez que subes código a despliegue:
 #   1. Prueba: instala dependencias y revisa la sintaxis de todo el Python.
 #   2. Despliega: si la prueba pasa, copia el código al VPS y reinicia el servicio.
 # El despliegue usa 4 secretos del repo (Settings > Secrets and variables > Actions):
@@ -14,9 +14,9 @@ name: ORION - Probar y desplegar al VPS
 
 on:
   push:
-    branches: [backend]
+    branches: [despliegue]
   pull_request:
-    branches: [backend]
+    branches: [despliegue]
 
 jobs:
   probar:
