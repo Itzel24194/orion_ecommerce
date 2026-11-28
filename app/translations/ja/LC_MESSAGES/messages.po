@@ -1,0 +1,7064 @@
+
+msgid ""
+msgstr ""
+"Project-Id-Version:  ORION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-11-27 20:38-0600\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: ja\n"
+"Language-Team: ja <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: app/__init__.py:472 app/templates/tienda/lealtad_cliente.html:123
+#: app/templates/tienda/monedero.html:197 app/templates/tienda/perfil.html:119
+msgid "Mi Perfil"
+msgstr "マイプロフィール"
+
+#: app/__init__.py:473 app/templates/tienda/lealtad_cliente.html:126
+#: app/templates/tienda/monedero.html:198 app/templates/tienda/perfil.html:120
+msgid "Seguridad"
+msgstr "セキュリティ"
+
+#: app/templates/tienda/ayuda.html:9 app/templates/tienda/ayuda.html:234
+#: app/templates/tienda/ayuda.html:251 app/templates/tienda/ayuda.html:274
+#: app/templates/tienda/ayuda.html:626 app/templates/tienda/checkout.html:235
+#: app/templates/tienda/lealtad_cliente.html:21
+#: app/templates/tienda/marketplace/index.html:225
+#: app/templates/tienda/mesa_regalos/crear.html:152
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:116
+#: app/templates/tienda/mis_cupones.html:543
+#: app/templates/tienda/mis_devoluciones.html:516
+#: app/templates/tienda/mis_pedidos_clientes.html:1029
+#: app/templates/tienda/mis_promociones.html:401
+#: app/templates/tienda/monedero.html:112 app/templates/tienda/pagina.html:1166
+#: app/templates/tienda/perfil.html:21 app/templates/tienda/perfil.html:531
+#: app/templates/tienda/probador_virtual.html:522
+#: app/templates/tienda/probador_virtual.html:767
+#: app/templates/tienda/rastrear_pedido.html:179
+msgid "Ayuda"
+msgstr "ヘルプ"
+
+#: app/templates/tienda/ayuda.html:227
+msgid "Saltar al contenido"
+msgstr "コンテンツへスキップ"
+
+#: app/templates/tienda/ayuda.html:232 app/templates/tienda/checkout.html:233
+#: app/templates/tienda/lealtad_cliente.html:19
+#: app/templates/tienda/mesa_regalos/crear.html:150
+#: app/templates/tienda/mis_cupones.html:541
+#: app/templates/tienda/mis_devoluciones.html:514
+#: app/templates/tienda/mis_pedidos_clientes.html:1027
+#: app/templates/tienda/monedero.html:110 app/templates/tienda/pagina.html:1164
+#: app/templates/tienda/perfil.html:19
+#: app/templates/tienda/rastrear_pedido.html:177
+#: app/templates/tienda/servicios.html:1029
+#: app/templates/tienda/servicios.html:1404
+msgid "Encuentra tu tienda"
+msgstr "ストアを探す"
+
+#: app/templates/tienda/ayuda.html:233 app/templates/tienda/checkout.html:234
+#: app/templates/tienda/lealtad_cliente.html:20
+#: app/templates/tienda/marketplace/index.html:224
+#: app/templates/tienda/mesa_regalos/crear.html:151
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:115
+#: app/templates/tienda/mis_cupones.html:542
+#: app/templates/tienda/mis_devoluciones.html:515
+#: app/templates/tienda/mis_pedidos_clientes.html:1028
+#: app/templates/tienda/monedero.html:111 app/templates/tienda/pagina.html:1165
+#: app/templates/tienda/perfil.html:20
+#: app/templates/tienda/rastrear_pedido.html:178
+#: app/templates/tienda/servicios.html:1391
+msgid "Servicios"
+msgstr "サービス"
+
+#: app/templates/tienda/ayuda.html:235 app/templates/tienda/ayuda.html:627
+#: app/templates/tienda/lealtad_cliente.html:344
+#: app/templates/tienda/pagina.html:1168
+msgid "Mis cupones"
+msgstr "マイクーポン"
+
+#: app/templates/tienda/ayuda.html:236 app/templates/tienda/ayuda.html:328
+#: app/templates/tienda/ayuda.html:512
+#: app/templates/tienda/mesa_regalos/ver.html:161
+#: app/templates/tienda/pagina.html:1171 app/templates/tienda/pagina.html:1458
+#: app/templates/tienda/pagina.html:1847
+msgid "Mesa de Regalos"
+msgstr "ギフトレジストリ"
+
+#: app/templates/tienda/ayuda.html:237 app/templates/tienda/ayuda.html:333
+#: app/templates/tienda/ayuda.html:543 app/templates/tienda/ayuda.html:628
+#: app/templates/tienda/marketplace/index.html:7
+#: app/templates/tienda/pagina.html:1174 app/templates/tienda/pagina.html:1848
+msgid "Marketplace"
+msgstr "マーケットプレイス"
+
+#: app/templates/tienda/ayuda.html:245 app/templates/tienda/monedero.html:121
+msgid "Abrir menú"
+msgstr "メニューを開く"
+
+#: app/templates/tienda/ayuda.html:250 app/templates/tienda/ayuda.html:625
+#: app/templates/tienda/catalogo.html:7 app/templates/tienda/catalogo.html:550
+#: app/templates/tienda/marketplace/vendedor_tienda.html:482
+#: app/templates/tienda/rastrear_pedido.html:201
+#: app/templates/tienda/servicios.html:1383
+msgid "Catálogo"
+msgstr "カタログ"
+
+#: app/templates/tienda/ayuda.html:254 app/templates/tienda/pagina.html:1259
+msgid "HOLA,"
+msgstr "こんにちは、"
+
+#: app/templates/tienda/ayuda.html:256 app/templates/tienda/checkout.html:273
+#: app/templates/tienda/lealtad_cliente.html:72
+#: app/templates/tienda/mis_devoluciones.html:546
+#: app/templates/tienda/mis_pedidos_clientes.html:1089
+#: app/templates/tienda/monedero.html:161 app/templates/tienda/pagina.html:1262
+#: app/templates/tienda/perfil.html:72
+msgid "INICIAR SESIÓN"
+msgstr "ログイン"
+
+#: app/templates/tienda/ayuda.html:260
+msgid "Carrito"
+msgstr "カート"
+
+#: app/templates/tienda/ayuda.html:271
+msgid "breadcrumb"
+msgstr "breadcrumb"
+
+#: app/templates/tienda/ayuda.html:273 app/templates/tienda/catalogo.html:549
+#: app/templates/tienda/detalle_producto.html:493
+#: app/templates/tienda/marketplace/vendedor_tienda.html:481
+#: app/templates/tienda/mis_promociones.html:453
+#: app/templates/tienda/rastrear_pedido.html:196
+msgid "Inicio"
+msgstr "ホーム"
+
+#: app/templates/tienda/ayuda.html:284
+msgid "Centro de Ayuda"
+msgstr "ヘルプセンター"
+
+#: app/templates/tienda/ayuda.html:285
+msgid ""
+"Encuentra respuestas rápidas a tus dudas. Escribe una palabra (ej. envío,"
+" devolución, pago) y te llevamos a la respuesta."
+msgstr "疑問への回答をすばやく見つけましょう。単語を入力してください（例：配送、返品、支払い）。回答へご案内します。"
+
+#: app/templates/tienda/ayuda.html:289
+msgid "Buscar en el centro de ayuda"
+msgstr "ヘルプセンターを検索"
+
+#: app/templates/tienda/ayuda.html:297 app/templates/tienda/monedero.html:147
+msgid "Buscar"
+msgstr "検索"
+
+#: app/templates/tienda/ayuda.html:308 app/templates/tienda/ayuda.html:340
+msgid "Envíos y entregas"
+msgstr "配送とお届け"
+
+#: app/templates/tienda/ayuda.html:309
+msgid "Tiempos, costos y seguimiento de tu pedido."
+msgstr "注文の所要時間、料金、追跡。"
+
+#: app/templates/tienda/ayuda.html:313 app/templates/tienda/ayuda.html:383
+#: app/templates/tienda/pagina.html:1856
+msgid "Devoluciones"
+msgstr "返品"
+
+#: app/templates/tienda/ayuda.html:314
+msgid "Cómo devolver un producto y plazos."
+msgstr "商品の返品方法と期限。"
+
+#: app/templates/tienda/ayuda.html:318 app/templates/tienda/ayuda.html:426
+msgid "Pagos"
+msgstr "お支払い"
+
+#: app/templates/tienda/ayuda.html:319
+msgid "Métodos aceptados, facturación y seguridad."
+msgstr "利用可能な方法、請求とセキュリティ。"
+
+#: app/templates/tienda/ayuda.html:323 app/templates/tienda/ayuda.html:469
+#: app/templates/tienda/mis_promociones.html:402
+#: app/templates/tienda/probador_virtual.html:523
+msgid "Mi cuenta"
+msgstr "マイアカウント"
+
+#: app/templates/tienda/ayuda.html:324
+msgid "Registro, contraseña y perfil."
+msgstr "登録、パスワード、プロフィール。"
+
+#: app/templates/tienda/ayuda.html:329
+msgid "Crea tu mesa, comparte y recibe bonificación."
+msgstr "レジストリを作成して共有し、ボーナスを受け取りましょう。"
+
+#: app/templates/tienda/ayuda.html:334
+msgid "Compra en tiendas de emprendedores y vende en ORION."
+msgstr "起業家のショップで買い物をして、ORIONで販売しましょう。"
+
+#: app/templates/tienda/ayuda.html:345
+msgid "¿Cuánto tarda mi pedido en llegar?"
+msgstr "注文が届くまでどのくらいかかりますか？"
+
+#: app/templates/tienda/ayuda.html:350
+msgid ""
+"Los pedidos se procesan en 1–2 días hábiles. El envío estándar tarda 3–5 "
+"días hábiles. Si tu pedido supera los 50 artículos, se considera envío "
+"prioritario con entrega en 1 día hábil."
+msgstr "注文は1～2営業日で処理されます。標準配送は3～5営業日かかります。50点を超える注文は優先配送となり、1営業日でお届けします。"
+
+#: app/templates/tienda/ayuda.html:357
+msgid "¿Hacen envíos a todo México?"
+msgstr "メキシコ全土に配送していますか？"
+
+#: app/templates/tienda/ayuda.html:362
+msgid ""
+"Sí, enviamos a todo el territorio nacional. El costo de envío se calcula "
+"al finalizar la compra según tu dirección."
+msgstr "はい、全国へ発送しています。送料はご住所に基づいてチェックアウト時に計算されます。"
+
+#: app/templates/tienda/ayuda.html:369
+msgid "¿Cómo rastreo mi pedido?"
+msgstr "注文を追跡するにはどうすればいいですか？"
+
+#: app/templates/tienda/ayuda.html:374 app/templates/tienda/ayuda.html:503
+#: app/templates/tienda/ayuda.html:534
+msgid "Ve a"
+msgstr "移動"
+
+#: app/templates/tienda/ayuda.html:374
+msgid "Mi cuenta → Mis pedidos"
+msgstr "マイアカウント → 注文履歴"
+
+#: app/templates/tienda/ayuda.html:374
+msgid ""
+"Ahí verás el estado de cada pedido y la guía de rastreo cuando esté "
+"disponible."
+msgstr "そこで各注文のステータスと、利用可能な場合は追跡ガイドを確認できます。"
+
+#: app/templates/tienda/ayuda.html:388
+msgid "¿Cuánto tiempo tengo para devolver un producto?"
+msgstr "商品を返品できる期間はどのくらいですか？"
+
+#: app/templates/tienda/ayuda.html:393
+msgid ""
+"Tienes 30 días naturales desde la entrega para solicitar una devolución, "
+"siempre que el producto esté en su empaque original y sin uso."
+msgstr "商品到着から30日以内であれば返品を申請できます。ただし、商品が未使用で元のパッケージに入っている場合に限ります。"
+
+#: app/templates/tienda/ayuda.html:400
+msgid "¿Cómo solicito una devolución?"
+msgstr "返品を申請するにはどうすればいいですか？"
+
+#: app/templates/tienda/ayuda.html:405
+msgid "Escríbenos a"
+msgstr "こちらまでご連絡ください"
+
+#: app/templates/tienda/ayuda.html:405
+msgid ""
+"con tu número de pedido y el motivo. Te enviaremos una guía de devolución"
+" sin costo."
+msgstr "注文番号と理由をご連絡ください。無料の返品ガイドをお送りします。"
+
+#: app/templates/tienda/ayuda.html:412
+msgid "¿Cuándo recibo mi reembolso?"
+msgstr "返金はいつ届きますか？"
+
+#: app/templates/tienda/ayuda.html:417
+msgid ""
+"Una vez que recibimos y verificamos el producto, el reembolso se procesa "
+"en 5–7 días hábiles al mismo método de pago."
+msgstr "商品の受け取りと確認が完了次第、同じお支払い方法へ5〜7営業日以内に返金されます。"
+
+#: app/templates/tienda/ayuda.html:431
+msgid "¿Qué métodos de pago aceptan?"
+msgstr "どのようなお支払い方法が使えますか？"
+
+#: app/templates/tienda/ayuda.html:436
+msgid ""
+"Aceptamos tarjeta de crédito/débito, PayPal, OXXO y transferencia "
+"bancaria. El método se elige al finalizar la compra."
+msgstr "クレジット/デビットカード、PayPal、OXXO、銀行振込をご利用いただけます。お支払い方法は購入完了時に選択できます。"
+
+#: app/templates/tienda/ayuda.html:443
+msgid "¿Puedo pagar en OXXO?"
+msgstr "OXXOで支払えますか？"
+
+#: app/templates/tienda/ayuda.html:448
+msgid ""
+"Sí. Al elegir OXXO, recibirás una referencia de pago y un voucher "
+"descargable. Tienes 3 días para pagar en tienda."
+msgstr "はい。OXXOを選択すると、お支払い用の参照番号とダウンロード可能なバウチャーが届きます。店頭でのお支払い期限は3日間です。"
+
+#: app/templates/tienda/ayuda.html:455
+msgid "¿Es seguro comprar en ORION?"
+msgstr "ORIONでのお買い物は安全ですか？"
+
+#: app/templates/tienda/ayuda.html:460
+msgid ""
+"Sí. Usamos conexión cifrada (SSL) y no almacenamos datos de tarjeta en "
+"nuestros servidores. Todos los pagos se procesan con pasarelas "
+"certificadas."
+msgstr "はい。暗号化接続（SSL）を使用し、カード情報をサーバーに保存しません。すべてのお支払いは認定ゲートウェイで処理されます。"
+
+#: app/templates/tienda/ayuda.html:474
+msgid "¿Cómo creo una cuenta?"
+msgstr "アカウントを作成するにはどうすればいいですか？"
+
+#: app/templates/tienda/ayuda.html:479
+msgid "Haz clic en"
+msgstr "クリックしてください"
+
+#: app/templates/tienda/ayuda.html:479
+msgid "Iniciar sesión → Crear cuenta"
+msgstr "ログイン → アカウントを作成"
+
+#: app/templates/tienda/ayuda.html:479
+msgid "llena el formulario con tu correo y contraseña, y confirma tu correo."
+msgstr "メールアドレスとパスワードをフォームに入力し、メールを確認してください。"
+
+#: app/templates/tienda/ayuda.html:486
+msgid "¿Olvidé mi contraseña, qué hago?"
+msgstr "パスワードを忘れた場合、どうすればいいですか？"
+
+#: app/templates/tienda/ayuda.html:491
+msgid "En la pantalla de login, haz clic en"
+msgstr "ログイン画面で、をクリックしてください"
+
+#: app/templates/tienda/ayuda.html:491
+msgid "¿Olvidaste tu contraseña?"
+msgstr "パスワードをお忘れですか？"
+
+#: app/templates/tienda/ayuda.html:491
+msgid "y te enviaremos un enlace para restablecerla."
+msgstr "パスワードをリセットするためのリンクをお送りします。"
+
+#: app/templates/tienda/ayuda.html:498
+msgid "¿Cómo actualizo mis datos personales?"
+msgstr "個人データを更新するにはどうすればいいですか？"
+
+#: app/templates/tienda/ayuda.html:503
+msgid "Mi cuenta → Perfil"
+msgstr "マイアカウント → プロフィール"
+
+#: app/templates/tienda/ayuda.html:503
+msgid "Ahí puedes actualizar tu nombre, teléfono, dirección y foto de perfil."
+msgstr "そこで名前、電話番号、住所、プロフィール写真を更新できます。"
+
+#: app/templates/tienda/ayuda.html:517
+msgid "¿Qué es la Mesa de Regalos?"
+msgstr "ギフトテーブルとは何ですか？"
+
+#: app/templates/tienda/ayuda.html:522
+msgid ""
+"Es una lista de regalos para bodas, baby showers, XV años y más. Tus "
+"invitados compran de tu lista y tú recibes una"
+msgstr "結婚式、ベビーシャワー、キンセアニェーラなどのギフトリストです。ゲストがリストから購入し、あなたは"
+
+#: app/templates/tienda/ayuda.html:522
+msgid "bonificación del 10%"
+msgstr "10%ボーナス"
+
+#: app/templates/tienda/ayuda.html:522 app/templates/tienda/pagina.html:1459
+msgid "en tu monedero."
+msgstr "ウォレットで。"
+
+#: app/templates/tienda/ayuda.html:529
+msgid "¿Cómo creo mi mesa?"
+msgstr "テーブルを作成するにはどうすればいいですか？"
+
+#: app/templates/tienda/ayuda.html:534
+msgid "Mesa de Regalos → Crear mi mesa"
+msgstr "ギフトレジストリ → マイレジストリを作成"
+
+#: app/templates/tienda/ayuda.html:534
+msgid "elige la ocasión, agrega productos y comparte el enlace con tus invitados."
+msgstr "機会を選び、商品を追加して、リンクをゲストと共有しましょう。"
+
+#: app/templates/tienda/ayuda.html:548
+msgid "¿Qué es el Marketplace de ORION?"
+msgstr "ORIONマーケットプレイスとは何ですか？"
+
+#: app/templates/tienda/ayuda.html:553
+msgid ""
+"Es un espacio donde emprendedores y pequeñas marcas venden sus productos "
+"dentro de ORION. Todos los vendedores pasan por un proceso de "
+"verificación."
+msgstr "起業家や小規模ブランドがORION内で商品を販売する場所です。すべての販売者は認証プロセスを経ています。"
+
+#: app/templates/tienda/ayuda.html:560
+msgid "¿Cómo vendo en ORION?"
+msgstr "ORIONで販売するにはどうすればいいですか？"
+
+#: app/templates/tienda/ayuda.html:565
+msgid "Regístrate en"
+msgstr "登録する:"
+
+#: app/templates/tienda/ayuda.html:565
+msgid "Marketplace → Vender en ORION"
+msgstr "マーケットプレイス → ORIONで販売"
+
+#: app/templates/tienda/ayuda.html:565
+msgid "sube tu documentación y una vez aprobado podrás publicar tus productos."
+msgstr "書類をアップロードしてください。承認されれば商品を掲載できます。"
+
+#: app/templates/tienda/ayuda.html:576
+msgid "Correo"
+msgstr "メール"
+
+#: app/templates/tienda/ayuda.html:577
+msgid "Respondemos en menos de 24 h."
+msgstr "24時間以内に返信します。"
+
+#: app/templates/tienda/ayuda.html:583 app/templates/tienda/ayuda.html:589
+msgid "Lun a Vie"
+msgstr "月～金"
+
+#: app/templates/tienda/ayuda.html:588 app/templates/tienda/mis_datos.html:531
+#: app/templates/tienda/perfil.html:179 app/templates/tienda/perfil.html:229
+msgid "Teléfono"
+msgstr "電話番号"
+
+#: app/templates/tienda/ayuda.html:594
+msgid "Chat en vivo"
+msgstr "ライブチャット"
+
+#: app/templates/tienda/ayuda.html:595
+msgid "Disponible en la página principal."
+msgstr "トップページで利用できます。"
+
+#: app/templates/tienda/ayuda.html:596
+msgid "Ir al chat"
+msgstr "チャットへ"
+
+#: app/templates/tienda/ayuda.html:602
+msgid "¿No encontraste lo que buscabas?"
+msgstr "お探しのものが見つかりませんでしたか？"
+
+#: app/templates/tienda/ayuda.html:603
+msgid "Escríbenos y te ayudamos personalmente. Elige el canal que prefieras."
+msgstr "お問い合わせいただければ、個別に対応いたします。お好みの連絡方法をお選びください。"
+
+#: app/templates/tienda/ayuda.html:607
+msgid "Enviar correo"
+msgstr "メールを送信"
+
+#: app/templates/tienda/ayuda.html:629
+#: app/templates/tienda/marketplace/vendedor_tienda.html:672
+#: app/templates/tienda/pagina.html:1854
+#: app/templates/tienda/probador_virtual.html:768
+msgid "Contacto"
+msgstr "お問い合わせ"
+
+#: app/templates/tienda/ayuda.html:631 app/templates/tienda/pagina.html:1880
+msgid "ORION System - Todos los derechos reservados"
+msgstr "ORION System - All rights reserved"
+
+#: app/templates/tienda/ayuda.html:635 app/templates/tienda/pagina.html:1919
+msgid "Volver arriba"
+msgstr "トップに戻る"
+
+#: app/templates/tienda/ayuda.html:684
+msgid "Escribe al menos una palabra (ej. \"envío\", \"devolución\", \"OXXO\")."
+msgstr "少なくとも1つの単語を入力してください（例：「配送」「返品」「OXXO」）。"
+
+#: app/templates/tienda/ayuda.html:694
+msgid "No encontramos resultados para \""
+msgstr "次の結果が見つかりませんでした: \""
+
+#: app/templates/tienda/ayuda.html:694
+msgid "\". Prueba con otra palabra o usa los botones de abajo para contactarnos."
+msgstr "\"。別の言葉で試すか、下のボタンからお問い合わせください。"
+
+#: app/templates/tienda/ayuda.html:698
+msgid "Encontramos una respuesta. Te llevamos a ella…"
+msgstr "回答が見つかりました。そちらへ移動します…"
+
+#: app/templates/tienda/ayuda.html:727
+msgid "volver arriba"
+msgstr "トップに戻る"
+
+#: app/templates/tienda/catalogo.html:483
+msgid "Catálogo General"
+msgstr "総合カタログ"
+
+#: app/templates/tienda/catalogo.html:496
+#: app/templates/tienda/checkout.html:264
+#: app/templates/tienda/detalle_producto.html:468
+#: app/templates/tienda/lealtad_cliente.html:56
+#: app/templates/tienda/marketplace/vendedor_tienda.html:456
+#: app/templates/tienda/mis_cupones.html:579
+#: app/templates/tienda/mis_devoluciones.html:529
+#: app/templates/tienda/mis_pedidos_clientes.html:1069
+#: app/templates/tienda/mis_promociones.html:415
+#: app/templates/tienda/monedero.html:146 app/templates/tienda/pagina.html:1237
+#: app/templates/tienda/perfil.html:56
+#: app/templates/tienda/probador_virtual.html:541
+msgid "Buscar productos..."
+msgstr "商品を検索..."
+
+#: app/templates/tienda/catalogo.html:507 app/templates/tienda/pagina.html:1242
+msgid "Buscando..."
+msgstr "検索中..."
+
+#: app/templates/tienda/catalogo.html:511 app/templates/tienda/pagina.html:1245
+msgid "Ver todos los resultados"
+msgstr "すべての結果を見る"
+
+#: app/templates/tienda/catalogo.html:514 app/templates/tienda/pagina.html:1247
+msgid "No encontramos productos"
+msgstr "商品が見つかりませんでした"
+
+#: app/templates/tienda/catalogo.html:527
+#: app/templates/tienda/checkout.html:270
+#: app/templates/tienda/detalle_producto.html:480
+#: app/templates/tienda/lealtad_cliente.html:69
+#: app/templates/tienda/marketplace/vendedor_tienda.html:464
+#: app/templates/tienda/mesa_regalos/crear.html:167
+#: app/templates/tienda/mis_cupones.html:592
+#: app/templates/tienda/mis_devoluciones.html:541
+#: app/templates/tienda/mis_pedidos_clientes.html:1084
+#: app/templates/tienda/mis_promociones.html:427
+#: app/templates/tienda/monedero.html:158
+#: app/templates/tienda/probador_virtual.html:553
+#: app/templates/tienda/servicios.html:1086
+msgid "Hola,"
+msgstr "こんにちは、"
+
+#: app/templates/tienda/catalogo.html:531
+#: app/templates/tienda/detalle_producto.html:483
+#: app/templates/tienda/detalle_producto.html:1339
+#: app/templates/tienda/marketplace/vendedor_tienda.html:468
+#: app/templates/tienda/servicios.html:1089
+msgid "Iniciar sesión"
+msgstr "ログイン"
+
+#: app/templates/tienda/catalogo.html:572
+#: app/templates/tienda/catalogo.html:587
+#: app/templates/tienda/catalogo.html:1407
+msgid "Filtros"
+msgstr "フィルター"
+
+#: app/templates/tienda/catalogo.html:581
+#: app/templates/tienda/detalle_producto.html:670
+msgid "Categoría"
+msgstr "カテゴリー"
+
+#: app/templates/tienda/catalogo.html:588
+#: app/templates/tienda/probador_virtual.html:642
+msgid "Limpiar"
+msgstr "クリア"
+
+#: app/templates/tienda/catalogo.html:594
+msgid "Disponibilidad"
+msgstr "在庫状況"
+
+#: app/templates/tienda/catalogo.html:600
+#: app/templates/tienda/catalogo.html:1295
+#: app/templates/tienda/detalle_producto.html:1109
+msgid "En stock"
+msgstr "在庫あり"
+
+#: app/templates/tienda/catalogo.html:605
+#: app/templates/tienda/catalogo.html:919
+#: app/templates/tienda/catalogo.html:1296
+#: app/templates/tienda/detalle_producto.html:1110
+#: app/templates/tienda/pagina.html:1732
+msgid "Agotado"
+msgstr "売り切れ"
+
+#: app/templates/tienda/catalogo.html:614
+msgid "Nivel de stock"
+msgstr "在庫レベル"
+
+#: app/templates/tienda/catalogo.html:618
+msgid "10 o más unidades"
+msgstr "10個以上"
+
+#: app/templates/tienda/catalogo.html:619
+msgid "5 a 9 unidades"
+msgstr "5〜9個"
+
+#: app/templates/tienda/catalogo.html:620
+msgid "1 a 4 unidades"
+msgstr "1〜4個"
+
+#: app/templates/tienda/catalogo.html:627
+#: app/templates/tienda/detalle_producto.html:1306
+#: app/templates/tienda/pagina.html:1644
+msgid "Calificación"
+msgstr "評価"
+
+#: app/templates/tienda/catalogo.html:634
+#: app/templates/tienda/catalogo.html:640
+#: app/templates/tienda/catalogo.html:646
+msgid "o más"
+msgstr "以上"
+
+#: app/templates/tienda/catalogo.html:655
+#: app/templates/tienda/servicios.html:1386
+msgid "Marcas"
+msgstr "ブランド"
+
+#: app/templates/tienda/catalogo.html:660
+#: app/templates/tienda/catalogo.html:673
+#: app/templates/tienda/catalogo.html:686
+#: app/templates/tienda/catalogo.html:699
+#: app/templates/tienda/catalogo.html:712
+#: app/templates/tienda/catalogo.html:1054
+msgid "Ver más"
+msgstr "もっと見る"
+
+#: app/templates/tienda/catalogo.html:668
+#: app/templates/tienda/catalogo.html:1290
+msgid "Talla"
+msgstr "サイズ"
+
+#: app/templates/tienda/catalogo.html:681
+#: app/templates/tienda/catalogo.html:1290
+msgid "Color"
+msgstr "カラー"
+
+#: app/templates/tienda/catalogo.html:694
+#: app/templates/tienda/catalogo.html:1291
+msgid "Material"
+msgstr "素材"
+
+#: app/templates/tienda/catalogo.html:707
+#: app/templates/tienda/catalogo.html:898
+#: app/templates/tienda/detalle_producto.html:525
+#: app/templates/tienda/detalle_producto.html:532
+#: app/templates/tienda/detalle_producto.html:673
+msgid "Vendido por"
+msgstr "販売者："
+
+#: app/templates/tienda/catalogo.html:720
+msgid "Precios"
+msgstr "価格"
+
+#: app/templates/tienda/catalogo.html:724
+msgid "Menos de $500"
+msgstr "$500未満"
+
+#: app/templates/tienda/catalogo.html:729
+msgid "Más de $10000"
+msgstr "$10000以上"
+
+#: app/templates/tienda/catalogo.html:732
+msgid "Mín"
+msgstr "最小"
+
+#: app/templates/tienda/catalogo.html:734
+msgid "Máx"
+msgstr "最大"
+
+#: app/templates/tienda/catalogo.html:735 app/templates/tienda/pagina.html:1557
+#: app/templates/tienda/pagina.html:1989 app/templates/tienda/pagina.html:1993
+msgid "Aplicar"
+msgstr "適用"
+
+#: app/templates/tienda/catalogo.html:751 app/templates/tienda/perfil.html:662
+#: app/templates/tienda/perfil.html:1865
+msgid "productos"
+msgstr "商品"
+
+#: app/templates/tienda/catalogo.html:759
+msgid "Relevancia"
+msgstr "関連性"
+
+#: app/templates/tienda/catalogo.html:760
+msgid "Precio: menor a mayor"
+msgstr "価格: 安い順"
+
+#: app/templates/tienda/catalogo.html:761
+msgid "Precio: mayor a menor"
+msgstr "価格: 高い順"
+
+#: app/templates/tienda/catalogo.html:762
+msgid "Más stock"
+msgstr "在庫を増やす"
+
+#: app/templates/tienda/catalogo.html:769
+msgid "Filtros activos:"
+msgstr "適用中のフィルター："
+
+#: app/templates/tienda/catalogo.html:771
+msgid "Limpiar todo"
+msgstr "すべてクリア"
+
+#: app/templates/tienda/catalogo.html:905
+#: app/templates/tienda/detalle_producto.html:631
+#: app/templates/tienda/detalle_producto.html:1016
+#: app/templates/tienda/perfil.html:687
+msgid "Quitar de favoritos"
+msgstr "お気に入りから削除"
+
+#: app/templates/tienda/catalogo.html:905
+#: app/templates/tienda/detalle_producto.html:631
+#: app/templates/tienda/detalle_producto.html:1016
+msgid "Agregar a favoritos"
+msgstr "お気に入りに追加"
+
+#: app/templates/tienda/catalogo.html:917
+#: app/templates/tienda/mis_promociones.html:525
+#: app/templates/tienda/pagina.html:1732
+#: app/templates/tienda/servicios.html:1157
+msgid "Disponible"
+msgstr "在庫あり"
+
+#: app/templates/tienda/catalogo.html:925
+#: app/templates/tienda/detalle_producto.html:654
+msgid "Probar con mi foto"
+msgstr "自分の写真で試す"
+
+#: app/templates/tienda/catalogo.html:969
+msgid "Listo"
+msgstr "完了"
+
+#: app/templates/tienda/catalogo.html:1023
+msgid "Agregado a favoritos"
+msgstr "お気に入りに追加しました"
+
+#: app/templates/tienda/catalogo.html:1023
+msgid "Quitado de favoritos"
+msgstr "お気に入りから削除しました"
+
+#: app/templates/tienda/catalogo.html:1025
+#: app/templates/tienda/detalle_producto.html:1031
+msgid "No se pudo actualizar"
+msgstr "更新できませんでした"
+
+#: app/templates/tienda/catalogo.html:1029
+#: app/templates/tienda/detalle_producto.html:1041
+#: app/templates/tienda/mesa_regalos/crear.html:508
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:243
+#: app/templates/tienda/mesa_regalos/ver.html:354
+#: app/templates/tienda/mesa_regalos/ver.html:389
+#: app/templates/tienda/mis_devoluciones.html:972
+#: app/templates/tienda/mis_pedidos_clientes.html:1811
+#: app/templates/tienda/monedero.html:447 app/templates/tienda/perfil.html:1784
+#: app/templates/tienda/perfil.html:1886 app/templates/tienda/perfil.html:1956
+#: app/templates/tienda/perfil.html:2003 app/templates/tienda/perfil.html:2085
+#: app/templates/tienda/perfil.html:2128 app/templates/tienda/perfil.html:2199
+#: app/templates/tienda/perfil.html:2343 app/templates/tienda/perfil.html:2637
+#: app/templates/tienda/perfil.html:2668 app/templates/tienda/perfil.html:2912
+#: app/templates/tienda/perfil.html:2945 app/templates/tienda/perfil.html:3006
+#: app/templates/tienda/perfil.html:3286 app/templates/tienda/perfil.html:3526
+#: app/templates/tienda/perfil.html:3554 app/templates/tienda/perfil.html:3674
+#: app/templates/tienda/perfil.html:3693
+msgid "Error de conexión"
+msgstr "接続エラー"
+
+#: app/templates/tienda/catalogo.html:1054
+msgid "Ver menos"
+msgstr "少なく表示"
+
+#: app/templates/tienda/catalogo.html:1289
+msgid "Disp."
+msgstr "在庫あり"
+
+#: app/templates/tienda/catalogo.html:1289
+msgid "Stock"
+msgstr "在庫"
+
+#: app/templates/tienda/catalogo.html:1289
+msgid "Estrellas"
+msgstr "星"
+
+#: app/templates/tienda/catalogo.html:1290
+msgid "Marca"
+msgstr "ブランド"
+
+#: app/templates/tienda/catalogo.html:1291
+msgid "Vendido"
+msgstr "販売済み"
+
+#: app/templates/tienda/catalogo.html:1291
+#: app/templates/tienda/detalle_producto.html:555
+msgid "Precio"
+msgstr "価格"
+
+#: app/templates/tienda/catalogo.html:1297
+msgid "10+ unidades"
+msgstr "10個以上"
+
+#: app/templates/tienda/catalogo.html:1298
+msgid "5-9 unidades"
+msgstr "5〜9個"
+
+#: app/templates/tienda/catalogo.html:1299
+msgid "1-4 unidades"
+msgstr "1〜4個"
+
+#: app/templates/tienda/catalogo.html:1312
+msgid "★ o más"
+msgstr "★ 以上"
+
+#: app/templates/tienda/catalogo.html:1326
+msgid "Precio:"
+msgstr "価格:"
+
+#: app/templates/tienda/catalogo.html:1406
+#: app/templates/tienda/detalle_producto.html:403
+#: app/templates/tienda/detalle_producto.html:905
+#: app/templates/tienda/detalle_producto.html:1362
+#: app/templates/tienda/detalle_producto.html:1433
+#: app/templates/tienda/monedero.html:314
+msgid "Cerrar"
+msgstr "閉じる"
+
+#: app/templates/tienda/checkout.html:7
+msgid "Checkout"
+msgstr "チェックアウト"
+
+#: app/templates/tienda/checkout.html:247
+#: app/templates/tienda/lealtad_cliente.html:35
+#: app/templates/tienda/marketplace/vendedor_tienda.html:555
+#: app/templates/tienda/mis_cupones.html:555
+#: app/templates/tienda/mis_pedidos_clientes.html:1044
+#: app/templates/tienda/monedero.html:126 app/templates/tienda/pagina.html:1198
+#: app/templates/tienda/pagina.html:1846 app/templates/tienda/perfil.html:35
+#: app/templates/tienda/servicios.html:1050
+msgid "Categorías"
+msgstr "カテゴリ"
+
+#: app/templates/tienda/checkout.html:289
+msgid "Finalizar compra"
+msgstr "購入を完了する"
+
+#: app/templates/tienda/checkout.html:291
+msgid "Volver al carrito"
+msgstr "カートに戻る"
+
+#: app/templates/tienda/checkout.html:298
+msgid "Datos de envío"
+msgstr "配送情報"
+
+#: app/templates/tienda/checkout.html:301
+msgid "Tipo de entrega"
+msgstr "配送方法"
+
+#: app/templates/tienda/checkout.html:306
+#: app/templates/tienda/detalle_producto.html:637
+msgid "Envío a domicilio"
+msgstr "自宅配送"
+
+#: app/templates/tienda/checkout.html:322
+#: app/templates/tienda/marketplace/registro.html:298
+#: app/templates/tienda/perfil.html:614 app/templates/tienda/perfil.html:1346
+msgid "Calle"
+msgstr "番地"
+
+#: app/templates/tienda/checkout.html:326
+#: app/templates/tienda/marketplace/registro.html:303
+msgid "Número"
+msgstr "番号"
+
+#: app/templates/tienda/checkout.html:330
+msgid "Código Postal"
+msgstr "郵便番号"
+
+#: app/templates/tienda/checkout.html:334
+#: app/templates/tienda/marketplace/registro.html:308
+#: app/templates/tienda/perfil.html:626 app/templates/tienda/perfil.html:1358
+msgid "Colonia"
+msgstr "地区"
+
+#: app/templates/tienda/checkout.html:338
+#: app/templates/tienda/marketplace/registro.html:319
+#: app/templates/tienda/perfil.html:630 app/templates/tienda/perfil.html:1362
+msgid "Ciudad"
+msgstr "市区町村"
+
+#: app/templates/tienda/checkout.html:342
+#: app/templates/tienda/marketplace/registro.html:324
+#: app/templates/tienda/mis_datos.html:604
+#: app/templates/tienda/mis_pedidos_clientes.html:1515
+#: app/templates/tienda/perfil.html:634 app/templates/tienda/perfil.html:1366
+#: app/templates/tienda/rastrear_pedido.html:256
+msgid "Estado"
+msgstr "州"
+
+#: app/templates/tienda/checkout.html:346
+msgid "País"
+msgstr "国"
+
+#: app/templates/tienda/checkout.html:350
+msgid "Referencias (opcional)"
+msgstr "参考情報（任意）"
+
+#: app/templates/tienda/checkout.html:360
+msgid "Selecciona tu tienda"
+msgstr "ストアを選択"
+
+#: app/templates/tienda/checkout.html:362
+msgid "Seleccionar..."
+msgstr "選択..."
+
+#: app/templates/tienda/checkout.html:374
+msgid "Recibirás un código para recoger tu pedido en la tienda seleccionada"
+msgstr "選択した店舗で注文を受け取るためのコードが届きます"
+
+#: app/templates/tienda/checkout.html:382
+#: app/templates/tienda/mis_pedidos_clientes.html:1275
+msgid "Método de pago"
+msgstr "お支払い方法"
+
+#: app/templates/tienda/checkout.html:390
+msgid "Tarjeta de crédito/débito"
+msgstr "クレジット／デビットカード"
+
+#: app/templates/tienda/checkout.html:408
+msgid "Notas adicionales"
+msgstr "追加メモ"
+
+#: app/templates/tienda/checkout.html:409
+msgid "Algún comentario sobre tu pedido..."
+msgstr "ご注文についてのコメント..."
+
+#: app/templates/tienda/checkout.html:413
+msgid "Realizar pedido"
+msgstr "注文する"
+
+#: app/templates/tienda/checkout.html:421
+msgid "Resumen del pedido"
+msgstr "注文概要"
+
+#: app/templates/tienda/checkout.html:429
+#: app/templates/tienda/detalle_producto.html:613
+#: app/templates/tienda/mis_devoluciones.html:693
+#: app/templates/tienda/mis_pedidos_clientes.html:1362
+#: app/templates/tienda/mis_pedidos_clientes.html:1750
+msgid "Cantidad:"
+msgstr "数量："
+
+#: app/templates/tienda/checkout.html:432
+#: app/templates/tienda/detalle_producto.html:578
+msgid "Color:"
+msgstr "カラー："
+
+#: app/templates/tienda/checkout.html:433
+#: app/templates/tienda/detalle_producto.html:595
+msgid "Tamaño:"
+msgstr "サイズ："
+
+#: app/templates/tienda/checkout.html:447
+msgid "Descuento por volumen"
+msgstr "まとめ買い割引"
+
+#: app/templates/tienda/checkout.html:453
+#: app/templates/tienda/mis_pedidos_clientes.html:1385
+msgid "Subtotal"
+msgstr "小計"
+
+#: app/templates/tienda/checkout.html:459
+msgid "Descuento"
+msgstr "割引"
+
+#: app/templates/tienda/checkout.html:465
+#: app/templates/tienda/mis_pedidos_clientes.html:1389
+msgid "IVA (16%)"
+msgstr "VAT (16%)"
+
+#: app/templates/tienda/checkout.html:470
+#: app/templates/tienda/checkout.html:525
+#: app/templates/tienda/checkout.html:531
+#: app/templates/tienda/checkout.html:533
+#: app/templates/tienda/mis_pedidos_clientes.html:1400
+msgid "Envío"
+msgstr "配送"
+
+#: app/templates/tienda/checkout.html:473
+#: app/templates/tienda/checkout.html:525
+#: app/templates/tienda/mis_pedidos_clientes.html:1405
+msgid "Gratis"
+msgstr "無料"
+
+#: app/templates/tienda/checkout.html:476
+#: app/templates/tienda/checkout.html:494
+#: app/templates/tienda/checkout.html:531
+msgid "Envío prioritario"
+msgstr "優先配送"
+
+#: app/templates/tienda/checkout.html:486
+#: app/templates/tienda/mis_datos.html:606
+#: app/templates/tienda/mis_pedidos_clientes.html:1410
+#: app/templates/tienda/perfil.html:522
+#: app/templates/tienda/rastrear_pedido.html:272
+msgid "Total"
+msgstr "合計"
+
+#: app/templates/tienda/checkout.html:495
+msgid "Entrega estimada en 1 día hábil"
+msgstr "お届け予定：1営業日"
+
+#: app/templates/tienda/checkout.html:503
+msgid "Pedido mayorista"
+msgstr "卸売注文"
+
+#: app/templates/tienda/confirmacion_pendiente.html:7
+msgid "Verificación"
+msgstr "確認"
+
+#: app/templates/tienda/confirmacion_pendiente.html:43
+msgid "¡CASI LISTO!"
+msgstr "もうすぐ完了！"
+
+#: app/templates/tienda/confirmacion_pendiente.html:44
+msgid "Hemos enviado un enlace de activación a:"
+msgstr "アクティベーションリンクを送信しました:"
+
+#: app/templates/tienda/confirmacion_pendiente.html:47
+msgid "Por favor, revisa tu bandeja de entrada para confirmar tu cuenta."
+msgstr "アカウントを確認するため、受信トレイをご確認ください。"
+
+#: app/templates/tienda/confirmacion_pendiente.html:51
+msgid "¿No recibiste el correo? Reenviar confirmación"
+msgstr "メールが届きませんでしたか？確認メールを再送"
+
+#: app/templates/tienda/confirmacion_pendiente.html:54
+msgid "VOLVER AL LOGIN"
+msgstr "ログインに戻る"
+
+#: app/templates/tienda/detalle_producto.html:523
+msgid "Ver tienda del vendedor"
+msgstr "販売者のストアを見る"
+
+#: app/templates/tienda/detalle_producto.html:526
+msgid "· Marketplace"
+msgstr "· マーケットプレイス"
+
+#: app/templates/tienda/detalle_producto.html:550
+msgid "opiniones"
+msgstr "レビュー"
+
+#: app/templates/tienda/detalle_producto.html:551
+msgid "Sin opiniones — ¡sé el primero!"
+msgstr "レビューなし — 最初のレビューを書こう！"
+
+#: app/templates/tienda/detalle_producto.html:565
+msgid "Págalo a plazos"
+msgstr "分割で支払う"
+
+#: app/templates/tienda/detalle_producto.html:567
+#: app/templates/tienda/detalle_producto.html:1528
+msgid "Hasta"
+msgstr "最大"
+
+#: app/templates/tienda/detalle_producto.html:567
+#: app/templates/tienda/detalle_producto.html:1528
+msgid "sin interés"
+msgstr "無利息"
+
+#: app/templates/tienda/detalle_producto.html:567
+#: app/templates/tienda/detalle_producto.html:1528
+msgid "Ver opciones"
+msgstr "オプションを見る"
+
+#: app/templates/tienda/detalle_producto.html:606
+msgid "¿Cuál es mi talla?"
+msgstr "私のサイズは？"
+
+#: app/templates/tienda/detalle_producto.html:607
+#: app/templates/tienda/detalle_producto.html:1746
+msgid "Agrega tus medidas y te recomendamos la talla ideal."
+msgstr "サイズを入力すると、最適なサイズをおすすめします。"
+
+#: app/templates/tienda/detalle_producto.html:609
+#: app/templates/tienda/detalle_producto.html:1747
+msgid "Agregar mis medidas"
+msgstr "自分のサイズを追加"
+
+#: app/templates/tienda/detalle_producto.html:622
+msgid "Por favor selecciona color y talla antes de continuar."
+msgstr "続ける前に色とサイズを選択してください。"
+
+#: app/templates/tienda/detalle_producto.html:626
+msgid "AGREGAR A LA BOLSA"
+msgstr "バッグに追加"
+
+#: app/templates/tienda/detalle_producto.html:638
+msgid "Devolución gratis 30 días"
+msgstr "30日間返品無料"
+
+#: app/templates/tienda/detalle_producto.html:639
+#, python-format
+msgid "Pago 100% seguro"
+msgstr "100%安全なお支払い"
+
+#: app/templates/tienda/detalle_producto.html:649
+msgid "¿Quieres ver cómo se te vería?"
+msgstr "着てみた感じを確認しませんか？"
+
+#: app/templates/tienda/detalle_producto.html:650
+msgid "Sube una fotografía y prueba esta prenda virtualmente."
+msgstr "写真をアップロードして、このアイテムをバーチャルで試着しましょう。"
+
+#: app/templates/tienda/detalle_producto.html:663
+msgid "Descripción"
+msgstr "説明"
+
+#: app/templates/tienda/detalle_producto.html:664
+msgid "Detalles del producto"
+msgstr "商品詳細"
+
+#: app/templates/tienda/detalle_producto.html:667
+msgid "Sin descripción disponible."
+msgstr "説明はありません。"
+
+#: app/templates/tienda/detalle_producto.html:671
+#: app/templates/tienda/mis_datos.html:539 app/templates/tienda/perfil.html:187
+msgid "Género"
+msgstr "性別"
+
+#: app/templates/tienda/detalle_producto.html:681
+#: app/templates/tienda/detalle_producto.html:697
+msgid "Más productos de"
+msgstr "その他の商品"
+
+#: app/templates/tienda/detalle_producto.html:689
+msgid "Ver todos los productos de este vendedor"
+msgstr "この販売者のすべての商品を見る"
+
+#: app/templates/tienda/detalle_producto.html:703
+msgid "Ver todos los productos de"
+msgstr "次の方のすべての商品を見る："
+
+#: app/templates/tienda/detalle_producto.html:709
+msgid "Artículos relacionados"
+msgstr "関連商品"
+
+#: app/templates/tienda/detalle_producto.html:720
+msgid "Complementa con"
+msgstr "合わせておすすめ"
+
+#: app/templates/tienda/detalle_producto.html:732
+msgid "Opiniones de clientes"
+msgstr "お客様のレビュー"
+
+#: app/templates/tienda/detalle_producto.html:734
+#: app/templates/tienda/detalle_producto.html:831
+msgid "Escribe tu opinión"
+msgstr "レビューを書く"
+
+#: app/templates/tienda/detalle_producto.html:749
+msgid "valoraciones"
+msgstr "評価"
+
+#: app/templates/tienda/detalle_producto.html:768
+msgid "Usuario ORION"
+msgstr "ORIONユーザー"
+
+#: app/templates/tienda/detalle_producto.html:769
+msgid "Compra verificada"
+msgstr "購入済み"
+
+#: app/templates/tienda/detalle_producto.html:787
+msgid "¿Te fue útil?"
+msgstr "役に立ちましたか？"
+
+#: app/templates/tienda/detalle_producto.html:789
+msgid "Marcar como inapropiado"
+msgstr "不適切として報告"
+
+#: app/templates/tienda/detalle_producto.html:791
+#: app/templates/tienda/perfil.html:572
+msgid "Editar"
+msgstr "編集"
+
+#: app/templates/tienda/detalle_producto.html:792
+#: app/templates/tienda/detalle_producto.html:1350
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:196
+#: app/templates/tienda/perfil.html:586
+msgid "Eliminar"
+msgstr "削除"
+
+#: app/templates/tienda/detalle_producto.html:806
+msgid "Fotos actuales (marca para eliminar):"
+msgstr "現在の写真（削除するものにチェック）:"
+
+#: app/templates/tienda/detalle_producto.html:816
+msgid "Agregar más fotos"
+msgstr "写真をさらに追加"
+
+#: app/templates/tienda/detalle_producto.html:818
+#: app/templates/tienda/perfil.html:876 app/templates/tienda/perfil.html:1383
+msgid "Guardar cambios"
+msgstr "変更を保存"
+
+#: app/templates/tienda/detalle_producto.html:819
+#: app/templates/tienda/detalle_producto.html:1339
+#: app/templates/tienda/detalle_producto.html:1352
+#: app/templates/tienda/detalle_producto.html:1417
+#: app/templates/tienda/mesa_regalos/ver.html:288
+#: app/templates/tienda/mesa_regalos/ver.html:309
+#: app/templates/tienda/mis_pedidos_clientes.html:1616
+#: app/templates/tienda/perfil.html:314 app/templates/tienda/perfil.html:426
+#: app/templates/tienda/perfil.html:528 app/templates/tienda/perfil.html:649
+#: app/templates/tienda/perfil.html:1382 app/templates/tienda/perfil.html:1413
+#: app/templates/tienda/perfil.html:1444 app/templates/tienda/perfil.html:1531
+#: app/templates/tienda/perfil.html:1592 app/templates/tienda/perfil.html:1779
+#: app/templates/tienda/perfil.html:1785
+msgid "Cancelar"
+msgstr "キャンセル"
+
+#: app/templates/tienda/detalle_producto.html:828
+msgid "¡Sé el primero en opinar!"
+msgstr "最初のレビューを書こう！"
+
+#: app/templates/tienda/detalle_producto.html:829
+msgid "Aún no hay opiniones sobre este producto."
+msgstr "この商品のレビューはまだありません。"
+
+#: app/templates/tienda/detalle_producto.html:829
+msgid "Comparte tu experiencia y ayuda a otros compradores."
+msgstr "あなたの体験を共有して、他の購入者の参考にしてください。"
+
+#: app/templates/tienda/detalle_producto.html:839
+msgid "Los más vendidos"
+msgstr "売れ筋"
+
+#: app/templates/tienda/detalle_producto.html:849
+msgid "Vistos recientemente"
+msgstr "最近見たもの"
+
+#: app/templates/tienda/detalle_producto.html:956
+msgid "Sin variantes configuradas"
+msgstr "バリエーションが設定されていません"
+
+#: app/templates/tienda/detalle_producto.html:1023
+msgid "Agregado a tus favoritos"
+msgstr "お気に入りに追加しました"
+
+#: app/templates/tienda/detalle_producto.html:1023
+msgid "Quitado de tus favoritos"
+msgstr "お気に入りから削除しました"
+
+#: app/templates/tienda/detalle_producto.html:1109
+#: app/templates/tienda/mis_cupones.html:621
+msgid "disponibles"
+msgstr "在庫あり"
+
+#: app/templates/tienda/detalle_producto.html:1113
+msgid "Combinación no disponible"
+msgstr "この組み合わせは利用できません"
+
+#: app/templates/tienda/detalle_producto.html:1128
+msgid "Esta combinación no tiene stock disponible"
+msgstr "この組み合わせには在庫がありません"
+
+#: app/templates/tienda/detalle_producto.html:1161
+msgid "Lo sentimos, esta combinación no tiene stock disponible"
+msgstr "申し訳ありません、この組み合わせは在庫がありません"
+
+#: app/templates/tienda/detalle_producto.html:1163
+msgid "Solo hay"
+msgstr "残りわずか"
+
+#: app/templates/tienda/detalle_producto.html:1163
+msgid "unidades disponibles"
+msgstr "在庫のある点数"
+
+#: app/templates/tienda/detalle_producto.html:1167
+#: app/templates/tienda/detalle_producto.html:1730
+msgid "Error:"
+msgstr "エラー："
+
+#: app/templates/tienda/detalle_producto.html:1167
+msgid "No se pudo agregar"
+msgstr "追加できませんでした"
+
+#: app/templates/tienda/detalle_producto.html:1168
+msgid "Error al agregar al carrito"
+msgstr "カートへの追加中にエラーが発生しました"
+
+#: app/templates/tienda/detalle_producto.html:1212
+msgid "¡Gracias!"
+msgstr "ありがとうございます！"
+
+#: app/templates/tienda/detalle_producto.html:1298
+msgid "Enviar opinión"
+msgstr "レビューを送信"
+
+#: app/templates/tienda/detalle_producto.html:1303
+msgid "Comparte tu opinión con otros compradores."
+msgstr "他の購入者と感想を共有しましょう。"
+
+#: app/templates/tienda/detalle_producto.html:1316
+msgid "Título"
+msgstr "タイトル"
+
+#: app/templates/tienda/detalle_producto.html:1317
+msgid "Resume tu experiencia"
+msgstr "体験を要約してください"
+
+#: app/templates/tienda/detalle_producto.html:1319
+msgid "Comentario"
+msgstr "コメント"
+
+#: app/templates/tienda/detalle_producto.html:1320
+msgid "Cuéntanos qué te pareció el producto"
+msgstr "商品の感想を教えてください"
+
+#: app/templates/tienda/detalle_producto.html:1322
+msgid "Fotos (opcional)"
+msgstr "写真（任意）"
+
+#: app/templates/tienda/detalle_producto.html:1324
+msgid "Agregar fotos"
+msgstr "写真を追加"
+
+#: app/templates/tienda/detalle_producto.html:1326
+msgid "Publicar opinión"
+msgstr "レビューを投稿"
+
+#: app/templates/tienda/detalle_producto.html:1337
+msgid "Inicia sesión para continuar"
+msgstr "続けるにはログインしてください"
+
+#: app/templates/tienda/detalle_producto.html:1338
+msgid "Necesitas una cuenta para escribir opiniones, votar o reportar."
+msgstr "レビューの投稿、投票、報告にはアカウントが必要です。"
+
+#: app/templates/tienda/detalle_producto.html:1344
+msgid "¿Eliminar esta opinión?"
+msgstr "このレビューを削除しますか？"
+
+#: app/templates/tienda/detalle_producto.html:1345
+msgid "Esta acción no se puede deshacer."
+msgstr "この操作は元に戻せません。"
+
+#: app/templates/tienda/detalle_producto.html:1361
+msgid "Mis medidas"
+msgstr "マイサイズ"
+
+#: app/templates/tienda/detalle_producto.html:1369
+msgid "Hombros"
+msgstr "肩"
+
+#: app/templates/tienda/detalle_producto.html:1370
+msgid "Brazos"
+msgstr "腕"
+
+#: app/templates/tienda/detalle_producto.html:1371
+msgid "Cintura"
+msgstr "ウエスト"
+
+#: app/templates/tienda/detalle_producto.html:1372
+msgid "Ancho"
+msgstr "幅"
+
+#: app/templates/tienda/detalle_producto.html:1373
+msgid "Caderas"
+msgstr "ヒップ"
+
+#: app/templates/tienda/detalle_producto.html:1374
+msgid "Muslo sup."
+msgstr "太もも上部"
+
+#: app/templates/tienda/detalle_producto.html:1375
+msgid "Pantorrilla"
+msgstr "ふくらはぎ"
+
+#: app/templates/tienda/detalle_producto.html:1381
+msgid "Completa tus datos para ver tu silueta personalizada 👆"
+msgstr "データを入力してパーソナライズされたシルエットを表示 👆"
+
+#: app/templates/tienda/detalle_producto.html:1387
+#: app/templates/tienda/perfil.html:775
+msgid "Altura (cm)"
+msgstr "身長 (cm)"
+
+#: app/templates/tienda/detalle_producto.html:1391
+#: app/templates/tienda/perfil.html:782
+msgid "Peso (kg)"
+msgstr "体重 (kg)"
+
+#: app/templates/tienda/detalle_producto.html:1395
+#: app/templates/tienda/perfil.html:789
+msgid "Complexión"
+msgstr "体型"
+
+#: app/templates/tienda/detalle_producto.html:1397
+msgid "Delgada"
+msgstr "スリム"
+
+#: app/templates/tienda/detalle_producto.html:1398
+msgid "Media"
+msgstr "中"
+
+#: app/templates/tienda/detalle_producto.html:1399
+msgid "Robusta"
+msgstr "丈夫"
+
+#: app/templates/tienda/detalle_producto.html:1403
+msgid "Talla camisa"
+msgstr "シャツのサイズ"
+
+#: app/templates/tienda/detalle_producto.html:1407
+#: app/templates/tienda/mis_datos.html:813
+msgid "Talla pantalón"
+msgstr "パンツのサイズ"
+
+#: app/templates/tienda/detalle_producto.html:1411
+#: app/templates/tienda/mis_datos.html:819
+msgid "Talla calzado"
+msgstr "靴のサイズ"
+
+#: app/templates/tienda/detalle_producto.html:1416
+msgid "Guardar mis medidas"
+msgstr "マイサイズを保存"
+
+#: app/templates/tienda/detalle_producto.html:1419
+msgid "Tus medidas son opcionales y solo se usan para recomendarte tallas."
+msgstr "サイズは任意で、サイズのおすすめにのみ使用されます。"
+
+#: app/templates/tienda/detalle_producto.html:1432
+msgid "Meses Sin Intereses"
+msgstr "金利なし分割払い"
+
+#: app/templates/tienda/detalle_producto.html:1437
+msgid "Precio del producto"
+msgstr "商品価格"
+
+#: app/templates/tienda/detalle_producto.html:1461
+msgid "No hay planes MSI disponibles para este monto."
+msgstr "この金額で利用可能な金利なしプランはありません。"
+
+#: app/templates/tienda/detalle_producto.html:1461
+msgid "El monto mínimo para 3 MSI es"
+msgstr "3回無金利分割払いの最低金額は"
+
+#: app/templates/tienda/detalle_producto.html:1464
+msgid "Opciones disponibles:"
+msgstr "利用可能なオプション:"
+
+#: app/templates/tienda/detalle_producto.html:1467
+msgid "SIN INTERÉS"
+msgstr "無利息"
+
+#: app/templates/tienda/detalle_producto.html:1467
+msgid "CON INTERÉS"
+msgstr "利息あり"
+
+#: app/templates/tienda/detalle_producto.html:1469
+msgid "Total a pagar:"
+msgstr "お支払い合計："
+
+#: app/templates/tienda/detalle_producto.html:1469
+msgid "por mes"
+msgstr "月額"
+
+#: app/templates/tienda/detalle_producto.html:1506
+msgid "Error al cargar las opciones MSI."
+msgstr "無金利分割払いオプションの読み込み中にエラーが発生しました。"
+
+#: app/templates/tienda/detalle_producto.html:1528
+#: app/templates/tienda/mis_devoluciones.html:754
+#: app/templates/tienda/mis_devoluciones.html:865
+msgid "de"
+msgstr "の"
+
+#: app/templates/tienda/detalle_producto.html:1724
+msgid "Por favor completa al menos altura, peso y complexión."
+msgstr "身長、体重、体型のうち少なくとも1つを入力してください。"
+
+#: app/templates/tienda/detalle_producto.html:1729
+msgid "Medidas guardadas correctamente"
+msgstr "サイズを保存しました"
+
+#: app/templates/tienda/detalle_producto.html:1730
+msgid "No se pudieron guardar las medidas"
+msgstr "サイズを保存できませんでした"
+
+#: app/templates/tienda/detalle_producto.html:1731
+msgid "Error de conexión al guardar medidas"
+msgstr "サイズの保存中に接続エラーが発生しました"
+
+#: app/templates/tienda/detalle_producto.html:1741
+msgid "Basado en tus medidas, tu talla recomendada es:"
+msgstr "あなたのサイズから、おすすめのサイズは："
+
+#: app/templates/tienda/detalle_producto.html:1742
+msgid "Editar mis medidas"
+msgstr "自分のサイズを編集"
+
+#: app/templates/tienda/lealtad_cliente.html:7
+#: app/templates/tienda/lealtad_cliente.html:138
+#: app/templates/tienda/monedero.html:202 app/templates/tienda/pagina.html:1925
+#: app/templates/tienda/perfil.html:127 app/templates/tienda/perfil.html:723
+#: app/templates/tienda/widget_lealtad.html:19
+msgid "Cliente Consentido"
+msgstr "Cliente Consentido"
+
+#: app/templates/tienda/lealtad_cliente.html:7
+#: app/templates/tienda/mis_pedidos_clientes.html:7
+#: app/templates/tienda/monedero.html:7
+msgid "| ORION"
+msgstr "| ORION"
+
+#: app/templates/tienda/lealtad_cliente.html:49
+#: app/templates/tienda/monedero.html:140 app/templates/tienda/perfil.html:49
+msgid "No hay categorías disponibles"
+msgstr "利用可能なカテゴリがありません"
+
+#: app/templates/tienda/lealtad_cliente.html:96
+#: app/templates/tienda/lealtad_cliente.html:98
+#: app/templates/tienda/monedero.html:183
+#: app/templates/tienda/monedero.html:185 app/templates/tienda/pagina.html:1255
+#: app/templates/tienda/perfil.html:65 app/templates/tienda/perfil.html:92
+#: app/templates/tienda/perfil.html:94
+#: app/templates/tienda/rastrear_pedido.html:216
+#: app/templates/tienda/rastrear_pedido.html:219
+msgid "Perfil"
+msgstr "プロフィール"
+
+#: app/templates/tienda/lealtad_cliente.html:107
+msgid "Compras"
+msgstr "購入"
+
+#: app/templates/tienda/lealtad_cliente.html:111
+#: app/templates/tienda/servicios.html:1309
+#: app/templates/tienda/widget_lealtad.html:29
+msgid "Puntos"
+msgstr "ポイント"
+
+#: app/templates/tienda/lealtad_cliente.html:115
+#: app/templates/tienda/widget_lealtad.html:37
+msgid "Cupones"
+msgstr "クーポン"
+
+#: app/templates/tienda/lealtad_cliente.html:129
+#: app/templates/tienda/monedero.html:199 app/templates/tienda/perfil.html:121
+#: app/templates/tienda/perfil.html:457
+msgid "Mis Pedidos"
+msgstr "私の注文"
+
+#: app/templates/tienda/lealtad_cliente.html:132
+#: app/templates/tienda/mis_datos.html:504
+#: app/templates/tienda/mis_datos.html:552
+#: app/templates/tienda/monedero.html:192
+#: app/templates/tienda/monedero.html:200 app/templates/tienda/perfil.html:108
+#: app/templates/tienda/perfil.html:122
+msgid "Direcciones"
+msgstr "住所"
+
+#: app/templates/tienda/lealtad_cliente.html:135
+#: app/templates/tienda/mis_datos.html:508
+#: app/templates/tienda/monedero.html:193
+#: app/templates/tienda/monedero.html:201 app/templates/tienda/perfil.html:112
+#: app/templates/tienda/perfil.html:123
+msgid "Favoritos"
+msgstr "お気に入り"
+
+#: app/templates/tienda/lealtad_cliente.html:141
+#: app/templates/tienda/monedero.html:7 app/templates/tienda/monedero.html:203
+#: app/templates/tienda/perfil.html:132 app/templates/tienda/perfil.html:736
+msgid "Mi cartera"
+msgstr "マイウォレット"
+
+#: app/templates/tienda/lealtad_cliente.html:144
+#: app/templates/tienda/monedero.html:204 app/templates/tienda/perfil.html:135
+msgid "Mi Complexión"
+msgstr "私の体型"
+
+#: app/templates/tienda/lealtad_cliente.html:147
+#: app/templates/tienda/monedero.html:205 app/templates/tienda/perfil.html:136
+msgid "Intereses"
+msgstr "興味"
+
+#: app/templates/tienda/lealtad_cliente.html:150
+#: app/templates/tienda/monedero.html:206 app/templates/tienda/perfil.html:137
+msgid "Comunicaciones"
+msgstr "連絡設定"
+
+#: app/templates/tienda/lealtad_cliente.html:153
+#: app/templates/tienda/mis_datos.html:734
+#: app/templates/tienda/monedero.html:207 app/templates/tienda/perfil.html:138
+#: app/templates/tienda/probador_virtual.html:769
+msgid "Privacidad"
+msgstr "プライバシー"
+
+#: app/templates/tienda/lealtad_cliente.html:156
+#: app/templates/tienda/monedero.html:208 app/templates/tienda/perfil.html:139
+#: app/templates/tienda/perfil.html:1100
+msgid "Facturación"
+msgstr "請求"
+
+#: app/templates/tienda/lealtad_cliente.html:159
+#: app/templates/tienda/mis_datos.html:637
+#: app/templates/tienda/monedero.html:209 app/templates/tienda/perfil.html:140
+#: app/templates/tienda/perfil.html:1206
+msgid "Métodos de Pago"
+msgstr "お支払い方法"
+
+#: app/templates/tienda/lealtad_cliente.html:162
+#: app/templates/tienda/monedero.html:210 app/templates/tienda/perfil.html:141
+msgid "Idioma"
+msgstr "言語"
+
+#: app/templates/tienda/lealtad_cliente.html:168
+#: app/templates/tienda/monedero.html:213 app/templates/tienda/perfil.html:146
+msgid "Cerrar Sesión"
+msgstr "ログアウト"
+
+#: app/templates/tienda/lealtad_cliente.html:200
+#: app/templates/tienda/pagina.html:1657
+msgid "¡Hola,"
+msgstr "こんにちは、"
+
+#: app/templates/tienda/lealtad_cliente.html:210
+msgid "Nivel actual:"
+msgstr "現在のレベル:"
+
+#: app/templates/tienda/lealtad_cliente.html:213
+msgid "Disfruta de tus beneficios exclusivos de Cliente Consentido"
+msgstr "Cliente Consentidoの限定特典をお楽しみください"
+
+#: app/templates/tienda/lealtad_cliente.html:227
+msgid "Progreso hacia"
+msgstr "への進捗"
+
+#: app/templates/tienda/lealtad_cliente.html:229
+msgid "¡Estás en el nivel máximo!"
+msgstr "最高レベルに到達しました！"
+
+#: app/templates/tienda/lealtad_cliente.html:236
+msgid "Gasto:"
+msgstr "支出:"
+
+#: app/templates/tienda/lealtad_cliente.html:238
+msgid "Meta:"
+msgstr "目標:"
+
+#: app/templates/tienda/lealtad_cliente.html:240
+msgid "Nivel máximo 🏆"
+msgstr "最大レベル 🏆"
+
+#: app/templates/tienda/lealtad_cliente.html:245
+msgid "Te faltan"
+msgstr "あと"
+
+#: app/templates/tienda/lealtad_cliente.html:245
+msgid "para subir de nivel"
+msgstr "レベルアップするには"
+
+#: app/templates/tienda/lealtad_cliente.html:263
+msgid "Puntos disponibles"
+msgstr "利用可能なポイント"
+
+#: app/templates/tienda/lealtad_cliente.html:275
+msgid "Valor en pesos"
+msgstr "ペソでの金額"
+
+#: app/templates/tienda/lealtad_cliente.html:287
+msgid "Compras realizadas"
+msgstr "購入履歴"
+
+#: app/templates/tienda/lealtad_cliente.html:299
+msgid "Gasto acumulado"
+msgstr "累計支出"
+
+#: app/templates/tienda/lealtad_cliente.html:311
+msgid "Bonificación por Mesas de Regalo"
+msgstr "ギフトレジストリボーナス"
+
+#: app/templates/tienda/lealtad_cliente.html:314
+#, python-format
+msgid "Recibes un 10% de bonificación en tu monedero por tus mesas activas."
+msgstr "アクティブなレジストリでウォレットに10%のボーナスが付きます。"
+
+#: app/templates/tienda/lealtad_cliente.html:322
+msgid "Acumulado"
+msgstr "累計"
+
+#: app/templates/tienda/lealtad_cliente.html:330
+msgid "Tus mesas están generando bonificación"
+msgstr "テーブルがボーナスを生み出しています"
+
+#: app/templates/tienda/lealtad_cliente.html:333
+#: app/templates/tienda/monedero.html:289
+msgid "Ver mis mesas"
+msgstr "テーブルを見る"
+
+#: app/templates/tienda/lealtad_cliente.html:346
+msgid "Cupones personalizados según tu nivel y comportamiento."
+msgstr "レベルと行動に基づくパーソナライズされたクーポン。"
+
+#: app/templates/tienda/lealtad_cliente.html:383
+msgid "Bienvenida"
+msgstr "ようこそ"
+
+#: app/templates/tienda/lealtad_cliente.html:384
+msgid "Nivel"
+msgstr "レベル"
+
+#: app/templates/tienda/lealtad_cliente.html:385
+msgid "Reactivación"
+msgstr "再アクティブ化"
+
+#: app/templates/tienda/lealtad_cliente.html:386
+msgid "Próximo nivel"
+msgstr "次のレベル"
+
+#: app/templates/tienda/lealtad_cliente.html:387
+msgid "Cupón"
+msgstr "クーポン"
+
+#: app/templates/tienda/lealtad_cliente.html:406
+#: app/templates/tienda/mis_promociones.html:485
+#: app/templates/tienda/mis_promociones.html:489
+#: app/templates/tienda/mis_promociones.html:531
+#: app/templates/tienda/mis_promociones.html:535
+#: app/templates/tienda/pagina.html:1544
+msgid "% OFF"
+msgstr "% OFF"
+
+#: app/templates/tienda/lealtad_cliente.html:408
+#: app/templates/tienda/mis_promociones.html:485
+#: app/templates/tienda/mis_promociones.html:531
+msgid "OFF"
+msgstr "OFF"
+
+#: app/templates/tienda/lealtad_cliente.html:416
+#: app/templates/tienda/mesa_regalos/crear.html:192
+#: app/templates/tienda/mis_cupones.html:724
+#: app/templates/tienda/mis_promociones.html:491
+#: app/templates/tienda/mis_promociones.html:537
+#: app/templates/tienda/pagina.html:1332
+msgid "Envío gratis"
+msgstr "送料無料"
+
+#: app/templates/tienda/lealtad_cliente.html:421
+msgid "Regalo"
+msgstr "ギフト"
+
+#: app/templates/tienda/lealtad_cliente.html:442
+#: app/templates/tienda/mis_promociones.html:497
+#: app/templates/tienda/mis_promociones.html:543
+msgid "Válido hasta"
+msgstr "有効期限"
+
+#: app/templates/tienda/lealtad_cliente.html:453
+msgid "Aún no tienes cupones disponibles"
+msgstr "まだ利用できるクーポンはありません"
+
+#: app/templates/tienda/lealtad_cliente.html:454
+msgid "Sigue comprando para desbloquear beneficios exclusivos"
+msgstr "限定特典をアンロックするには買い物を続けましょう"
+
+#: app/templates/tienda/lealtad_cliente.html:463
+msgid "Niveles de Cliente Consentido"
+msgstr "Cliente Consentidoレベル"
+
+#: app/templates/tienda/lealtad_cliente.html:465
+msgid "Acumula compras y sube de nivel para desbloquear más beneficios."
+msgstr "お買い物をためてレベルアップし、さらに特典を解除しましょう。"
+
+#: app/templates/tienda/lealtad_cliente.html:483
+msgid "Desde $0"
+msgstr "$0から"
+
+#: app/templates/tienda/lealtad_cliente.html:485
+msgid "Desde"
+msgstr "から"
+
+#: app/templates/tienda/lealtad_cliente.html:508
+msgid "Nivel actual"
+msgstr "現在のレベル"
+
+#: app/templates/tienda/lealtad_cliente.html:520
+msgid "Historial de puntos"
+msgstr "ポイント履歴"
+
+#: app/templates/tienda/lealtad_cliente.html:522
+msgid "Últimos movimientos de tu cuenta."
+msgstr "アカウントの最新の動き。"
+
+#: app/templates/tienda/lealtad_cliente.html:554
+#: app/templates/tienda/mis_cupones.html:787
+#: app/templates/tienda/mis_devoluciones.html:645
+#: app/templates/tienda/mis_pedidos_clientes.html:1120
+msgid "N/A"
+msgstr "該当なし"
+
+#: app/templates/tienda/lealtad_cliente.html:562
+#: app/templates/tienda/widget_lealtad.html:8
+#: app/templates/tienda/widget_lealtad.html:408
+msgid "pts"
+msgstr "pt"
+
+#: app/templates/tienda/lealtad_cliente.html:570
+msgid "Aún no tienes movimientos de puntos"
+msgstr "ポイントの履歴はまだありません"
+
+#: app/templates/tienda/lealtad_cliente.html:583
+#: app/templates/tienda/mis_cupones.html:864
+#: app/templates/tienda/mis_devoluciones.html:809
+#: app/templates/tienda/monedero.html:302 app/templates/tienda/perfil.html:1325
+msgid "© 2026 ORION SYSTEM. Todos los derechos reservados."
+msgstr "© 2026 ORION SYSTEM. All rights reserved."
+
+#: app/templates/tienda/mis_cupones.html:7
+msgid "Mis Cupones | ORION"
+msgstr "マイ クーポン | ORION"
+
+#: app/templates/tienda/marketplace/registro.html:212
+#: app/templates/tienda/mis_cupones.html:569
+#: app/templates/tienda/mis_pedidos_clientes.html:1059
+msgid "Electrónica"
+msgstr "家電"
+
+#: app/templates/tienda/marketplace/registro.html:212
+#: app/templates/tienda/mis_cupones.html:570
+#: app/templates/tienda/mis_pedidos_clientes.html:1060
+#: app/templates/tienda/pagina.html:1482
+msgid "Moda"
+msgstr "ファッション"
+
+#: app/templates/tienda/marketplace/registro.html:212
+#: app/templates/tienda/mis_cupones.html:571
+#: app/templates/tienda/mis_pedidos_clientes.html:1061
+msgid "Hogar"
+msgstr "ホーム"
+
+#: app/templates/tienda/marketplace/registro.html:212
+#: app/templates/tienda/mis_cupones.html:572
+#: app/templates/tienda/mis_pedidos_clientes.html:1062
+msgid "Deportes"
+msgstr "スポーツ"
+
+#: app/templates/tienda/mis_cupones.html:594
+#: app/templates/tienda/rastrear_pedido.html:224
+msgid "Salir"
+msgstr "ログアウト"
+
+#: app/templates/tienda/mis_cupones.html:596
+#: app/templates/tienda/rastrear_pedido.html:228
+msgid "Iniciar Sesión"
+msgstr "ログイン"
+
+#: app/templates/tienda/mis_cupones.html:597
+#: app/templates/tienda/rastrear_pedido.html:231
+msgid "Registrarse"
+msgstr "登録する"
+
+#: app/templates/tienda/mis_cupones.html:615
+msgid "Mis Cupones"
+msgstr "マイクーポン"
+
+#: app/templates/tienda/mis_cupones.html:616
+msgid "Descuentos y beneficios exclusivos para ti"
+msgstr "あなただけの限定割引と特典"
+
+#: app/templates/tienda/mis_cupones.html:626
+msgid "usados"
+msgstr "中古"
+
+#: app/templates/tienda/mis_cupones.html:631
+msgid "Segmento:"
+msgstr "セグメント:"
+
+#: app/templates/tienda/mis_cupones.html:653
+msgid "Ya tienes un cupón aplicado en tu carrito:"
+msgstr "カートにクーポンがすでに適用されています："
+
+#: app/templates/tienda/mis_cupones.html:657
+msgid "Quitar cupón"
+msgstr "クーポンを削除"
+
+#: app/templates/tienda/mis_cupones.html:665
+msgid "Solo puedes tener"
+msgstr "保有できるのは"
+
+#: app/templates/tienda/mis_cupones.html:665
+msgid "un cupón activo a la vez"
+msgstr "一度に有効なクーポンは1枚のみ"
+
+#: app/templates/tienda/mis_cupones.html:665
+msgid ""
+".\n"
+"                Para usar otro, primero quita el cupón actual con el "
+"botón de arriba."
+msgstr ""
+".\n"
+"                別のものを使うには、まず上のボタンで現在のクーポンを削除してください。"
+
+#: app/templates/tienda/mis_cupones.html:673
+msgid "🔍 Buscar por código o nombre..."
+msgstr "🔍 コードまたは名前で検索..."
+
+#: app/templates/tienda/mis_cupones.html:675
+#: app/templates/tienda/mis_cupones.html:737
+#: app/templates/tienda/perfil.html:464
+#: app/templates/tienda/probador_virtual.html:668
+msgid "Todos"
+msgstr "すべて"
+
+#: app/templates/tienda/mis_cupones.html:676
+msgid "Solo disponibles"
+msgstr "在庫ありのみ"
+
+#: app/templates/tienda/mis_cupones.html:677
+msgid "Solo usados"
+msgstr "中古のみ"
+
+#: app/templates/tienda/mis_cupones.html:695
+msgid "USADO"
+msgstr "中古"
+
+#: app/templates/tienda/mis_cupones.html:700
+msgid "EN USO"
+msgstr "使用中"
+
+#: app/templates/tienda/mis_cupones.html:720
+#: app/templates/tienda/mis_cupones.html:722
+msgid "de descuento"
+msgstr "割引"
+
+#: app/templates/tienda/mis_cupones.html:741
+msgid "Mín. $"
+msgstr "最小 $"
+
+#: app/templates/tienda/mis_cupones.html:750
+msgid "Ya usado ("
+msgstr "使用済み（"
+
+#: app/templates/tienda/mis_cupones.html:755
+msgid "Aplicado al carrito"
+msgstr "カートに適用しました"
+
+#: app/templates/tienda/mis_cupones.html:760
+msgid "Usos:"
+msgstr "使用回数："
+
+#: app/templates/tienda/mis_cupones.html:761
+msgid "· te quedan"
+msgstr "· 残り"
+
+#: app/templates/tienda/mis_cupones.html:766
+msgid "Disponible ("
+msgstr "在庫あり ("
+
+#: app/templates/tienda/mis_cupones.html:766
+msgid "uso"
+msgstr "使用"
+
+#: app/templates/tienda/mis_cupones.html:779
+msgid "Global:"
+msgstr "全体:"
+
+#: app/templates/tienda/mis_cupones.html:779
+msgid "usos"
+msgstr "使用回数"
+
+#: app/templates/tienda/mis_cupones.html:787
+msgid "Válido hasta:"
+msgstr "有効期限："
+
+#: app/templates/tienda/mis_cupones.html:789
+msgid "Sin fecha de expiración"
+msgstr "有効期限なし"
+
+#: app/templates/tienda/mis_cupones.html:797
+msgid "Ya lo usaste"
+msgstr "使用済み"
+
+#: app/templates/tienda/mis_cupones.html:801
+msgid "Quitar del carrito"
+msgstr "カートから削除"
+
+#: app/templates/tienda/mis_cupones.html:805
+#: app/templates/tienda/mis_promociones.html:556
+msgid "Agrega más al carrito"
+msgstr "カートにさらに追加"
+
+#: app/templates/tienda/mis_cupones.html:809
+#: app/templates/tienda/mis_promociones.html:560
+msgid "Faltan $"
+msgstr "あと$"
+
+#: app/templates/tienda/mis_cupones.html:814
+msgid "Quita el cupón actual para poder usar este"
+msgstr "これを使うには現在のクーポンを削除してください"
+
+#: app/templates/tienda/mis_cupones.html:815
+msgid "Quita el cupón actual primero"
+msgstr "まず現在のクーポンを削除してください"
+
+#: app/templates/tienda/mis_cupones.html:821
+msgid "Usar cupón"
+msgstr "クーポンを使う"
+
+#: app/templates/tienda/mis_cupones.html:831
+msgid "¡No tienes cupones disponibles!"
+msgstr "利用可能なクーポンがありません！"
+
+#: app/templates/tienda/mis_cupones.html:833
+msgid "Realiza compras para acumular beneficios y recibir cupones exclusivos."
+msgstr "お買い物をして特典を貯め、限定クーポンを受け取りましょう。"
+
+#: app/templates/tienda/mis_cupones.html:835
+#: app/templates/tienda/mis_promociones.html:576
+msgid "Tu segmento actual:"
+msgstr "現在のセグメント："
+
+#: app/templates/tienda/mis_cupones.html:839
+#: app/templates/tienda/perfil.html:540 app/templates/tienda/perfil.html:1196
+msgid "Ir a la tienda"
+msgstr "ストアへ"
+
+#: app/templates/tienda/mis_cupones.html:846
+msgid "Historial de cupones usados"
+msgstr "使用済みクーポンの履歴"
+
+#: app/templates/tienda/mis_cupones.html:914
+msgid "¿Aplicar el cupón "
+msgstr "クーポンを適用する "
+
+#: app/templates/tienda/mis_cupones.html:914
+msgid " a tu carrito?"
+msgstr " をカートに追加しますか？"
+
+#: app/templates/tienda/mis_cupones.html:919
+msgid "Aplicando..."
+msgstr "適用中..."
+
+#: app/templates/tienda/mis_cupones.html:930
+msgid "Cupón aplicado"
+msgstr "クーポンを適用しました"
+
+#: app/templates/tienda/mis_cupones.html:933
+msgid "Cupón no válido"
+msgstr "無効なクーポン"
+
+#: app/templates/tienda/mis_cupones.html:937
+msgid "Ya tienes el cupón "
+msgstr "クーポンをすでにお持ちです "
+
+#: app/templates/tienda/mis_cupones.html:938
+msgid " aplicado. Quítalo primero para usar otro."
+msgstr " が適用されました。別のものを使うには、まず削除してください。"
+
+#: app/templates/tienda/mis_cupones.html:940
+msgid "Este cupón ya está aplicado a tu carrito."
+msgstr "このクーポンはすでにカートに適用されています。"
+
+#: app/templates/tienda/mis_cupones.html:942
+msgid "No encontramos tu registro de lealtad. Visita /mi-lealtad primero."
+msgstr "ロイヤルティ登録が見つかりませんでした。まず /mi-lealtad をご覧ください。"
+
+#: app/templates/tienda/mis_cupones.html:946
+msgid "Cupón \""
+msgstr "クーポン \""
+
+#: app/templates/tienda/mis_cupones.html:946
+msgid "\" no existe. Tus cupones: "
+msgstr "\" は存在しません。あなたのクーポン： "
+
+#: app/templates/tienda/mis_cupones.html:947
+msgid "No tienes cupones disponibles."
+msgstr "利用可能なクーポンがありません。"
+
+#: app/templates/tienda/mis_cupones.html:949
+msgid "Este cupón ya fue utilizado."
+msgstr "このクーポンはすでに使用されています。"
+
+#: app/templates/tienda/mis_cupones.html:951
+msgid "Este cupón ya expiró."
+msgstr "このクーポンはすでに有効期限が切れています。"
+
+#: app/templates/tienda/mis_cupones.html:953
+msgid "Compra mínima: $"
+msgstr "最低購入金額：$"
+
+#: app/templates/tienda/mis_cupones.html:954
+msgid ". Tu subtotal: $"
+msgstr ". 小計：$"
+
+#: app/templates/tienda/mis_cupones.html:965
+msgid "❌ Error al aplicar el cupón"
+msgstr "❌ クーポンの適用中にエラーが発生しました"
+
+#: app/templates/tienda/mis_cupones.html:975
+msgid "¿Quitar el cupón \""
+msgstr "クーポンを削除する \""
+
+#: app/templates/tienda/mis_cupones.html:975
+msgid "\" de tu carrito?"
+msgstr "\" をカートから削除しますか？"
+
+#: app/templates/tienda/mis_cupones.html:984
+msgid "Error al quitar el cupón"
+msgstr "クーポンの削除中にエラーが発生しました"
+
+#: app/templates/tienda/mis_datos.html:7
+msgid "Mis Datos — ORION"
+msgstr "マイ データ — ORION"
+
+#: app/templates/tienda/mis_datos.html:425
+msgid "Reporte de datos personales"
+msgstr "個人データレポート"
+
+#: app/templates/tienda/mis_datos.html:425
+msgid "· Generado el"
+msgstr "· 生成日"
+
+#: app/templates/tienda/marketplace/registro.html:149
+#: app/templates/tienda/mis_datos.html:429
+#: app/templates/tienda/mis_devoluciones.html:796
+msgid "Volver"
+msgstr "戻る"
+
+#: app/templates/tienda/mis_datos.html:432
+msgid "Guardar como PDF"
+msgstr "PDFとして保存"
+
+#: app/templates/tienda/mis_datos.html:444
+msgid "SYSTEM"
+msgstr "SYSTEM"
+
+#: app/templates/tienda/mis_datos.html:447
+msgid "Reporte de Datos Personales"
+msgstr "個人データレポート"
+
+#: app/templates/tienda/mis_datos.html:450
+msgid "Documento generado automáticamente ·"
+msgstr "自動生成されたドキュメント ·"
+
+#: app/templates/tienda/mis_datos.html:461
+#: app/templates/tienda/mis_datos.html:465
+msgid "Avatar"
+msgstr "アバター"
+
+#: app/templates/tienda/mis_datos.html:478 app/templates/tienda/perfil.html:219
+msgid "Verificado"
+msgstr "確認済み"
+
+#: app/templates/tienda/mis_datos.html:480 app/templates/tienda/perfil.html:221
+msgid "Sin verificar"
+msgstr "未確認"
+
+#: app/templates/tienda/mis_datos.html:483
+msgid "Cuenta activa"
+msgstr "アクティブなアカウント"
+
+#: app/templates/tienda/mis_datos.html:485
+msgid "Inactiva"
+msgstr "非アクティブ"
+
+#: app/templates/tienda/mis_datos.html:489
+msgid "Miembro desde"
+msgstr "登録日"
+
+#: app/templates/tienda/mis_datos.html:500
+#: app/templates/tienda/mis_datos.html:595
+#: app/templates/tienda/monedero.html:191 app/templates/tienda/perfil.html:104
+msgid "Pedidos"
+msgstr "注文"
+
+#: app/templates/tienda/mis_datos.html:512
+msgid "Métodos pago"
+msgstr "お支払い方法"
+
+#: app/templates/tienda/mis_datos.html:519 app/templates/tienda/perfil.html:155
+msgid "Información Personal"
+msgstr "個人情報"
+
+#: app/templates/tienda/mis_datos.html:523
+msgid "Nombre completo"
+msgstr "フルネーム"
+
+#: app/templates/tienda/mis_datos.html:527 app/templates/tienda/perfil.html:195
+msgid "Email"
+msgstr "メール"
+
+#: app/templates/tienda/mis_datos.html:535
+msgid "Fecha de nacimiento"
+msgstr "生年月日"
+
+#: app/templates/tienda/mis_datos.html:543
+msgid "ID interno"
+msgstr "内部ID"
+
+#: app/templates/tienda/mis_datos.html:559 app/templates/tienda/perfil.html:610
+#: app/templates/tienda/perfil.html:1342
+msgid "Nombre"
+msgstr "名前"
+
+#: app/templates/tienda/mis_datos.html:560 app/templates/tienda/perfil.html:558
+msgid "Dirección"
+msgstr "住所"
+
+#: app/templates/tienda/mis_datos.html:561
+msgid "Colonia / CP"
+msgstr "地区 / 郵便番号"
+
+#: app/templates/tienda/mis_datos.html:562
+msgid "Ciudad / Estado"
+msgstr "市区町村 / 都道府県"
+
+#: app/templates/tienda/mis_datos.html:563
+#: app/templates/tienda/mis_datos.html:648
+msgid "Predet."
+msgstr "既定"
+
+#: app/templates/tienda/mis_datos.html:587
+msgid "No tienes direcciones registradas."
+msgstr "登録された住所がありません。"
+
+#: app/templates/tienda/mis_datos.html:602 app/templates/tienda/perfil.html:479
+msgid "Pedido"
+msgstr "注文"
+
+#: app/templates/tienda/mesa_regalos/crear.html:344
+#: app/templates/tienda/mis_datos.html:603
+#: app/templates/tienda/rastrear_pedido.html:266
+msgid "Fecha"
+msgstr "日付"
+
+#: app/templates/tienda/mis_datos.html:605
+msgid "Artículos"
+msgstr "商品"
+
+#: app/templates/tienda/mis_datos.html:616
+#: app/templates/tienda/mis_pedidos_clientes.html:1242
+#: app/templates/tienda/perfil.html:238 app/templates/tienda/perfil.html:494
+#: app/templates/tienda/rastrear_pedido.html:259
+msgid "Pendiente"
+msgstr "保留中"
+
+#: app/templates/tienda/mis_datos.html:620
+msgid "artículo(s)"
+msgstr "点"
+
+#: app/templates/tienda/mis_datos.html:629
+msgid "No tienes pedidos registrados."
+msgstr "登録された注文がありません。"
+
+#: app/templates/tienda/mis_datos.html:644
+msgid "Tipo"
+msgstr "種類"
+
+#: app/templates/tienda/mis_datos.html:645
+msgid "Detalle"
+msgstr "詳細"
+
+#: app/templates/tienda/mis_datos.html:646
+msgid "Titular"
+msgstr "名義人"
+
+#: app/templates/tienda/mis_datos.html:647
+msgid "Vence"
+msgstr "有効期限"
+
+#: app/templates/tienda/mis_datos.html:655
+msgid "💳 Tarjeta"
+msgstr "💳 カード"
+
+#: app/templates/tienda/mis_datos.html:656
+msgid "🅿️ PayPal"
+msgstr "🅿️ PayPal"
+
+#: app/templates/tienda/mis_datos.html:657
+msgid "🏪 OXXO"
+msgstr "🏪 OXXO"
+
+#: app/templates/tienda/mis_datos.html:666
+msgid "Ref:"
+msgstr "参照:"
+
+#: app/templates/tienda/mis_datos.html:685
+msgid "No tienes métodos de pago guardados."
+msgstr "保存されたお支払い方法がありません。"
+
+#: app/templates/tienda/mis_datos.html:693
+msgid "Preferencias"
+msgstr "設定"
+
+#: app/templates/tienda/mis_datos.html:698
+msgid "Comunicación"
+msgstr "コミュニケーション"
+
+#: app/templates/tienda/mis_datos.html:703
+msgid "Email promociones"
+msgstr "プロモーションメール"
+
+#: app/templates/tienda/mis_datos.html:707
+msgid "Email pedidos"
+msgstr "注文メール"
+
+#: app/templates/tienda/mis_datos.html:711
+msgid "Newsletter"
+msgstr "ニュースレター"
+
+#: app/templates/tienda/mis_datos.html:715
+msgid "WhatsApp pedidos"
+msgstr "WhatsApp注文"
+
+#: app/templates/tienda/mis_datos.html:719
+msgid "WhatsApp promo"
+msgstr "WhatsAppプロモ"
+
+#: app/templates/tienda/mis_datos.html:723
+msgid "Push pedidos"
+msgstr "注文プッシュ"
+
+#: app/templates/tienda/mis_datos.html:727
+msgid "Push promo"
+msgstr "プロモプッシュ"
+
+#: app/templates/tienda/mis_datos.html:739
+msgid "Personalización"
+msgstr "カスタマイズ"
+
+#: app/templates/tienda/mis_datos.html:743
+#: app/templates/tienda/perfil.html:1043
+msgid "Analíticas anónimas"
+msgstr "匿名分析"
+
+#: app/templates/tienda/mis_datos.html:747
+#: app/templates/tienda/perfil.html:1052
+msgid "Compartir con socios"
+msgstr "パートナーと共有"
+
+#: app/templates/tienda/mis_datos.html:756
+msgid "Datos Fiscales"
+msgstr "税務情報"
+
+#: app/templates/tienda/marketplace/registro.html:241
+#: app/templates/tienda/marketplace/vendedor_tienda.html:652
+#: app/templates/tienda/mis_datos.html:765
+#: app/templates/tienda/perfil.html:1126
+msgid "Razón social"
+msgstr "会社名"
+
+#: app/templates/tienda/mis_datos.html:769
+#: app/templates/tienda/perfil.html:1131
+msgid "Régimen fiscal"
+msgstr "税制"
+
+#: app/templates/tienda/mis_datos.html:773
+#: app/templates/tienda/perfil.html:1141
+msgid "Uso de CFDI"
+msgstr "CFDIの使用"
+
+#: app/templates/tienda/mis_datos.html:780
+msgid "No has registrado datos fiscales."
+msgstr "税務情報をまだ登録していません。"
+
+#: app/templates/tienda/mis_datos.html:789
+msgid "Complexión y Tallas"
+msgstr "体型とサイズ"
+
+#: app/templates/tienda/mis_datos.html:795
+msgid "Altura"
+msgstr "身長"
+
+#: app/templates/tienda/mis_datos.html:796
+msgid "cm"
+msgstr "cm"
+
+#: app/templates/tienda/mis_datos.html:801
+msgid "Peso"
+msgstr "体重"
+
+#: app/templates/tienda/mis_datos.html:802
+msgid "kg"
+msgstr "kg"
+
+#: app/templates/tienda/mis_datos.html:807
+msgid "Talla camisa/blusa"
+msgstr "シャツ／ブラウスのサイズ"
+
+#: app/templates/tienda/mis_datos.html:825
+msgid "Talla sujetador"
+msgstr "ブラのサイズ"
+
+#: app/templates/tienda/mis_datos.html:834 app/templates/tienda/perfil.html:863
+msgid "Estilos preferidos"
+msgstr "好きなスタイル"
+
+#: app/templates/tienda/mis_datos.html:847 app/templates/tienda/perfil.html:869
+msgid "Colores favoritos"
+msgstr "好きな色"
+
+#: app/templates/tienda/mis_datos.html:864
+msgid "· Documento confidencial"
+msgstr "· 機密文書"
+
+#: app/templates/tienda/mis_datos.html:867
+msgid "Generado:"
+msgstr "生成:"
+
+#: app/templates/tienda/mis_devoluciones.html:7
+msgid "Mis Devoluciones | ORION"
+msgstr "マイ返品 | ORION"
+
+#: app/templates/tienda/mis_devoluciones.html:565
+#: app/templates/tienda/mis_pedidos_clientes.html:1137
+msgid "Volver a Mis Pedidos"
+msgstr "注文履歴に戻る"
+
+#: app/templates/tienda/mis_devoluciones.html:575
+msgid "Mis Devoluciones"
+msgstr "マイ返品"
+
+#: app/templates/tienda/mis_devoluciones.html:579
+msgid ""
+"Aquí puedes ver el estado de tus devoluciones y cancelarlas si aún están "
+"pendientes."
+msgstr "ここで返品のステータスを確認し、まだ保留中の場合はキャンセルできます。"
+
+#: app/templates/tienda/mis_devoluciones.html:585
+#: app/templates/tienda/mis_devoluciones.html:754
+#: app/templates/tienda/mis_devoluciones.html:863
+msgid "devoluciones"
+msgstr "返品"
+
+#: app/templates/tienda/mis_devoluciones.html:590
+msgid "Respuesta en 24-48h"
+msgstr "24〜48時間以内に返信"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:569
+#: app/templates/tienda/mis_devoluciones.html:611
+#: app/templates/tienda/mis_devoluciones.html:763
+msgid "Todas"
+msgstr "すべて"
+
+#: app/templates/tienda/mis_devoluciones.html:612
+msgid "Solicitadas"
+msgstr "申請済み"
+
+#: app/templates/tienda/mis_devoluciones.html:613
+msgid "Aprobadas"
+msgstr "承認済み"
+
+#: app/templates/tienda/mis_devoluciones.html:614
+msgid "En tránsito"
+msgstr "配送中"
+
+#: app/templates/tienda/mis_devoluciones.html:615
+msgid "Recibidas"
+msgstr "受領済み"
+
+#: app/templates/tienda/mis_devoluciones.html:616
+msgid "Reembolsadas"
+msgstr "返金済み"
+
+#: app/templates/tienda/mis_devoluciones.html:617
+msgid "Rechazadas"
+msgstr "却下"
+
+#: app/templates/tienda/mis_devoluciones.html:618
+msgid "Canceladas"
+msgstr "キャンセル済み"
+
+#: app/templates/tienda/mis_devoluciones.html:632
+msgid "Devolución"
+msgstr "返品"
+
+#: app/templates/tienda/mis_devoluciones.html:636
+msgid "Pedido original:"
+msgstr "元の注文:"
+
+#: app/templates/tienda/mis_devoluciones.html:644
+msgid "Solicitada:"
+msgstr "申請済み："
+
+#: app/templates/tienda/mis_devoluciones.html:650
+msgid "Solicitada"
+msgstr "申請済み"
+
+#: app/templates/tienda/marketplace/estado.html:57
+#: app/templates/tienda/mis_devoluciones.html:661
+msgid "Motivo:"
+msgstr "理由:"
+
+#: app/templates/tienda/mis_devoluciones.html:662
+#: app/templates/tienda/mis_pedidos_clientes.html:1276
+msgid "No especificado"
+msgstr "未指定"
+
+#: app/templates/tienda/mis_devoluciones.html:671
+#: app/templates/tienda/mis_pedidos_clientes.html:1586
+msgid "Productos a devolver"
+msgstr "返品する商品"
+
+#: app/templates/tienda/mis_devoluciones.html:695
+msgid "| Color:"
+msgstr "| カラー："
+
+#: app/templates/tienda/mis_devoluciones.html:696
+msgid "| Talla:"
+msgstr "| サイズ："
+
+#: app/templates/tienda/mis_devoluciones.html:707
+msgid "No se pudieron cargar los productos de esta devolución."
+msgstr "この返品の商品を読み込めませんでした。"
+
+#: app/templates/tienda/mis_devoluciones.html:718
+msgid "Resolución:"
+msgstr "解像度:"
+
+#: app/templates/tienda/mis_devoluciones.html:723
+msgid "En revisión por el equipo"
+msgstr "チームによる審査中"
+
+#: app/templates/tienda/mis_devoluciones.html:729
+msgid "Nota del equipo:"
+msgstr "チームからのメモ:"
+
+#: app/templates/tienda/mis_devoluciones.html:736
+msgid "Ver Pedido"
+msgstr "注文を見る"
+
+#: app/templates/tienda/mis_devoluciones.html:743
+msgid "Cancelar Devolución"
+msgstr "返品をキャンセル"
+
+#: app/templates/tienda/mis_devoluciones.html:754
+#: app/templates/tienda/mis_devoluciones.html:863
+#: app/templates/tienda/mis_devoluciones.html:865
+msgid "Mostrando"
+msgstr "表示中"
+
+#: app/templates/tienda/mis_devoluciones.html:758
+msgid "Mostrar:"
+msgstr "表示:"
+
+#: app/templates/tienda/mis_devoluciones.html:775
+msgid "No tienes devoluciones"
+msgstr "返品はありません"
+
+#: app/templates/tienda/mis_devoluciones.html:776
+msgid ""
+"Si necesitas devolver algún producto, puedes hacerlo desde el detalle de "
+"cada pedido."
+msgstr "商品を返品する必要がある場合は、各注文の詳細から行えます。"
+
+#: app/templates/tienda/mis_devoluciones.html:779
+msgid "Ir a Mis Pedidos"
+msgstr "注文履歴へ"
+
+#: app/templates/tienda/mis_devoluciones.html:790
+msgid "¿Cancelar devolución?"
+msgstr "返品をキャンセルしますか？"
+
+#: app/templates/tienda/mis_devoluciones.html:792
+#: app/templates/tienda/mis_devoluciones.html:928
+msgid ""
+"¿Estás seguro de que deseas cancelar esta devolución? Esta acción no se "
+"puede deshacer."
+msgstr "この返品をキャンセルしてもよろしいですか？この操作は元に戻せません。"
+
+#: app/templates/tienda/mis_devoluciones.html:799
+#: app/templates/tienda/mis_devoluciones.html:934
+#: app/templates/tienda/mis_devoluciones.html:967
+#: app/templates/tienda/mis_devoluciones.html:974
+#: app/templates/tienda/mis_pedidos_clientes.html:1565
+#: app/templates/tienda/mis_pedidos_clientes.html:1716
+#: app/templates/tienda/mis_pedidos_clientes.html:1723
+msgid "Sí, cancelar"
+msgstr "はい、キャンセルします"
+
+#: app/templates/tienda/mis_devoluciones.html:861
+msgid "No hay devoluciones con ese estado"
+msgstr "そのステータスの返品はありません"
+
+#: app/templates/tienda/mis_devoluciones.html:863
+msgid "todas"
+msgstr "すべて"
+
+#: app/templates/tienda/mis_devoluciones.html:863
+msgid "las"
+msgstr "その"
+
+#: app/templates/tienda/mis_devoluciones.html:865
+msgid "devolución"
+msgstr "返品"
+
+#: app/templates/tienda/mis_devoluciones.html:917
+msgid "No se pudo identificar la devolución"
+msgstr "返品を特定できませんでした"
+
+#: app/templates/tienda/mis_devoluciones.html:926
+msgid "¿Cancelar la devolución"
+msgstr "返品をキャンセル"
+
+#: app/templates/tienda/mis_devoluciones.html:926
+msgid "? Esta acción no se puede deshacer."
+msgstr "？この操作は元に戻せません。"
+
+#: app/templates/tienda/mis_devoluciones.html:952
+#: app/templates/tienda/mis_pedidos_clientes.html:1699
+msgid "Cancelando..."
+msgstr "キャンセル中..."
+
+#: app/templates/tienda/mis_devoluciones.html:962
+msgid "Devolución cancelada correctamente"
+msgstr "返品をキャンセルしました"
+
+#: app/templates/tienda/mis_devoluciones.html:965
+#: app/templates/tienda/perfil.html:1778
+msgid "Error al cancelar"
+msgstr "キャンセル中にエラーが発生しました"
+
+#: app/templates/tienda/mis_devoluciones.html:980
+#: app/templates/tienda/mis_pedidos_clientes.html:1852
+#: app/templates/tienda/monedero.html:385
+msgid "Escape"
+msgstr "Escape"
+
+#: app/templates/tienda/mis_devoluciones.html:996
+msgid "<i class=\"bi bi-"
+msgstr "<i class=\"bi bi-"
+
+#: app/templates/tienda/mis_devoluciones.html:1000
+#: app/templates/tienda/mis_pedidos_clientes.html:1832
+msgid "slideOut 0.5s ease forwards"
+msgstr "slideOut 0.5s ease forwards"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:7
+msgid "Detalle Pedido Cliente #"
+msgstr "お客様注文詳細 #"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1110
+msgid "Detalle del Pedido"
+msgstr "注文詳細"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1114
+#: app/templates/tienda/mis_pedidos_clientes.html:1238
+msgid "Pedido #"
+msgstr "注文 #"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1166
+msgid "Pedido pendiente de pago"
+msgstr "支払い待ちの注文"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1167
+msgid "Confirma tu pago para que podamos preparar tu pedido."
+msgstr "ご注文の準備のため、お支払いをご確認ください。"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1172
+msgid "¡Tu pago fue confirmado!"
+msgstr "お支払いが確認されました！"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1173
+msgid "Estamos preparando todo para el envío."
+msgstr "発送の準備をしています。"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1178
+msgid "Preparando tu pedido"
+msgstr "注文を準備中"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1179
+msgid "Estamos empacando tus productos."
+msgstr "商品を梱包しています。"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1184
+msgid "Tu pedido está en camino"
+msgstr "注文は配送中です"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1187
+msgid "Llegará aproximadamente el"
+msgstr "到着予定日は"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1189
+msgid "Llegará en la fecha estimada."
+msgstr "予定日に到着します。"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1196
+msgid "Pedido entregado"
+msgstr "注文配達済み"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1197
+msgid "¡Gracias por tu compra!"
+msgstr "ご購入ありがとうございます！"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1202
+msgid "Pedido cancelado"
+msgstr "注文キャンセル済み"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1203
+msgid "Este pedido ya no está activo."
+msgstr "この注文はもう有効ではありません。"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1246
+msgid "Pagado"
+msgstr "支払い済み"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1248
+msgid "Pago pendiente"
+msgstr "支払い待ち"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1252
+msgid "Click & Collect"
+msgstr "クリック＆コレクト"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1262
+msgid "Devolución:"
+msgstr "返品："
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1271
+msgid "Fecha del pedido"
+msgstr "注文日"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1272
+#: app/templates/tienda/rastrear_pedido.html:267
+msgid "No disponible"
+msgstr "利用できません"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1279
+msgid "Tipo de envío"
+msgstr "配送タイプ"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1282
+msgid "Recoger en tienda"
+msgstr "店舗で受け取る"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1284
+msgid "Domicilio"
+msgstr "住所"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1291
+msgid "Total de unidades"
+msgstr "合計ユニット数"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1296
+msgid "Fecha entrega estimada"
+msgstr "お届け予定日"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1304
+msgid "Entregado"
+msgstr "配達済み"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1309
+msgid "Estimado"
+msgstr "推定"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1314
+msgid "Por confirmar"
+msgstr "確認待ち"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1321
+msgid "Fecha de entrega real"
+msgstr "実際の配送日"
+
+#: app/templates/tienda/marketplace/index.html:373
+#: app/templates/tienda/marketplace/vendedor_tienda.html:551
+#: app/templates/tienda/mis_pedidos_clientes.html:1331
+#: app/templates/tienda/pagina.html:1387
+#: app/templates/tienda/rastrear_pedido.html:286
+msgid "Productos"
+msgstr "商品"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1358
+msgid "SKU:"
+msgstr "SKU:"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1368
+msgid "c/u"
+msgstr "個"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1375
+msgid "No hay productos en este pedido"
+msgstr "この注文には商品がありません"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1376
+msgid "El pedido no contiene productos"
+msgstr "この注文には商品が含まれていません"
+
+#: app/templates/tienda/mesa_regalos/crear.html:341
+#: app/templates/tienda/mis_pedidos_clientes.html:1383
+msgid "Resumen"
+msgstr "概要"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1395
+msgid "Descuento ("
+msgstr "割引 ("
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1420
+msgid "Dirección de envío"
+msgstr "配送先住所"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1425
+msgid "CP:"
+msgstr "郵便番号："
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1425
+#: app/templates/tienda/perfil.html:1276
+msgid "México"
+msgstr "メキシコ"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1427
+msgid "Referencias:"
+msgstr "参考情報:"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1436
+msgid "Tienda de recogida"
+msgstr "受け取り店舗"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1441
+#: app/templates/tienda/mis_promociones.html:523
+msgid "Código:"
+msgstr "コード："
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1451
+msgid "Notas"
+msgstr "メモ"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1467
+msgid "Confirmar pago $"
+msgstr "お支払いを確認 $"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1474
+msgid "Descargar factura"
+msgstr "請求書をダウンロード"
+
+#: app/templates/tienda/marketplace/estado.html:46
+#: app/templates/tienda/mis_pedidos_clientes.html:1479
+msgid "Seguir comprando"
+msgstr "買い物を続ける"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1482
+msgid "Ver todos mis pedidos"
+msgstr "すべての注文を見る"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1490
+msgid "Ver devolución ("
+msgstr "返品を見る（"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1495
+#: app/templates/tienda/mis_pedidos_clientes.html:1575
+msgid "Solicitar Devolución"
+msgstr "返品を申請"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1501
+#: app/templates/tienda/mis_pedidos_clientes.html:1505
+msgid "Cancelar pedido"
+msgstr "注文をキャンセル"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1513
+msgid "Devolución en proceso"
+msgstr "返品処理中"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1524
+#: app/templates/tienda/mis_pedidos_clientes.html:1592
+msgid "Motivo"
+msgstr "理由"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1530
+msgid "Monto a reembolsar"
+msgstr "返金金額"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1536
+msgid "Solicitada el"
+msgstr "申請日"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1542
+msgid "Ver todas mis devoluciones"
+msgstr "すべての返品を見る"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1558
+msgid "¿Cancelar pedido?"
+msgstr "注文をキャンセルしますか？"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1559
+msgid ""
+"¿Estás seguro de que deseas cancelar este pedido? Esta acción no se puede"
+" deshacer."
+msgstr "この注文をキャンセルしてもよろしいですか？この操作は元に戻せません。"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1562
+msgid "No, volver"
+msgstr "いいえ、戻る"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1583
+msgid "Cuéntanos qué pasó. Revisaremos tu solicitud en 24-48 hrs."
+msgstr "何があったか教えてください。24〜48時間以内にご申請を確認いたします。"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1588
+#: app/templates/tienda/perfil.html:264 app/templates/tienda/perfil.html:763
+#: app/templates/tienda/perfil.html:3325
+msgid "Cargando..."
+msgstr "読み込み中..."
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1594
+msgid "— Selecciona un motivo —"
+msgstr "— 理由を選択 —"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1600
+msgid "Producto defectuoso"
+msgstr "不良品"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1601
+msgid "No corresponde a lo pedido"
+msgstr "注文内容と一致しません"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1602
+msgid "Talla incorrecta"
+msgstr "サイズが違う"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1603
+msgid "Dañado en transporte"
+msgstr "輸送中に破損"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1604
+msgid "Arrepentimiento de compra"
+msgstr "購入の後悔"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1605
+msgid "Otro motivo"
+msgstr "その他の理由"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1610
+msgid "Comentarios (opcional)"
+msgstr "コメント（任意）"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1619
+#: app/templates/tienda/mis_pedidos_clientes.html:1774
+#: app/templates/tienda/mis_pedidos_clientes.html:1807
+#: app/templates/tienda/mis_pedidos_clientes.html:1813
+msgid "Enviar Solicitud"
+msgstr "申請を送信"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1631
+msgid "© 2026 ORION SYSTEM · Todos los derechos reservados"
+msgstr "© 2026 ORION SYSTEM · 無断転載を禁じます"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1709
+#: app/templates/tienda/perfil.html:1775
+msgid "Pedido cancelado correctamente"
+msgstr "注文が正常にキャンセルされました"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1714
+msgid "Error al cancelar el pedido"
+msgstr "注文のキャンセル中にエラーが発生しました"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1721
+msgid "Error al conectar con el servidor"
+msgstr "サーバーへの接続中にエラーが発生しました"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1760
+msgid "No se pudieron cargar los productos."
+msgstr "商品を読み込めませんでした。"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1783
+msgid "Selecciona un motivo de devolución"
+msgstr "返品理由を選択"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1790
+msgid "Enviando..."
+msgstr "送信中..."
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1801
+msgid "✅ Solicitud enviada. Te contactaremos pronto."
+msgstr "✅ 申請を送信しました。まもなくご連絡します。"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1805
+msgid "Error al enviar"
+msgstr "送信中にエラーが発生しました"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1827
+#, python-brace-format
+msgid "${mensaje}"
+msgstr "${mensaje}"
+
+#: app/templates/tienda/mis_promociones.html:7
+msgid "Mis Promociones | ORION"
+msgstr "マイプロモーション | ORION"
+
+#: app/templates/tienda/mis_promociones.html:400
+#: app/templates/tienda/probador_virtual.html:521
+#: app/templates/tienda/probador_virtual.html:766
+msgid "Tiendas"
+msgstr "ストア"
+
+#: app/templates/tienda/mis_promociones.html:432
+#: app/templates/tienda/probador_virtual.html:558
+msgid "Login"
+msgstr "ログイン"
+
+#: app/templates/tienda/mis_promociones.html:454
+#: app/templates/tienda/mis_promociones.html:461
+msgid "Mis Promociones"
+msgstr "マイプロモーション"
+
+#: app/templates/tienda/mis_promociones.html:473
+msgid "Promociones destacadas"
+msgstr "注目のプロモーション"
+
+#: app/templates/tienda/mis_promociones.html:480
+msgid "Destacada"
+msgstr "注目"
+
+#: app/templates/tienda/mis_promociones.html:489
+#: app/templates/tienda/mis_promociones.html:535
+msgid "Combo"
+msgstr "コンボ"
+
+#: app/templates/tienda/mis_promociones.html:502
+#: app/templates/tienda/mis_promociones.html:552
+msgid "Aplicar promoción"
+msgstr "プロモーションを適用"
+
+#: app/templates/tienda/mis_promociones.html:514
+msgid "Promociones disponibles para ti"
+msgstr "あなたへのプロモーション"
+
+#: app/templates/tienda/mis_promociones.html:546
+msgid "Tu carrito: $"
+msgstr "カート：$"
+
+#: app/templates/tienda/mis_promociones.html:560
+msgid "para aplicar"
+msgstr "適用するには"
+
+#: app/templates/tienda/mis_promociones.html:573
+msgid "No hay promociones disponibles en este momento"
+msgstr "現在利用可能なプロモーションはありません"
+
+#: app/templates/tienda/mis_promociones.html:574
+msgid "Vuelve pronto para descubrir nuevas ofertas."
+msgstr "新しいセールを発見しに、またすぐお越しください。"
+
+#: app/templates/tienda/mis_promociones.html:588
+#: app/templates/tienda/probador_virtual.html:771
+msgid "© 2026 ORION System - Todos los derechos reservados"
+msgstr "© 2026 ORION System - 無断転載を禁じます"
+
+#: app/templates/tienda/mis_promociones.html:590
+#: app/templates/tienda/probador_virtual.html:773
+msgid "México |"
+msgstr "メキシコ |"
+
+#: app/templates/tienda/mis_promociones.html:591
+#: app/templates/tienda/probador_virtual.html:774
+msgid "contacto@orion.com |"
+msgstr "contacto@orion.com |"
+
+#: app/templates/tienda/mis_promociones.html:615
+msgid "Error al aplicar promoción"
+msgstr "プロモーションの適用中にエラーが発生しました"
+
+#: app/templates/tienda/monedero.html:107
+msgid "Volver a Mi Cuenta"
+msgstr "マイアカウントに戻る"
+
+#: app/templates/tienda/monedero.html:146
+msgid "Buscar productos"
+msgstr "商品を検索"
+
+#: app/templates/tienda/monedero.html:154
+msgid "Foto de perfil"
+msgstr "プロフィール写真"
+
+#: app/templates/tienda/monedero.html:163
+msgid "Ver carrito"
+msgstr "カートを見る"
+
+#: app/templates/tienda/monedero.html:189 app/templates/tienda/perfil.html:99
+#: app/templates/tienda/widget_lealtad.html:428
+msgid "Cliente"
+msgstr "お客様"
+
+#: app/templates/tienda/monedero.html:220
+msgid "Mi Cartera"
+msgstr "マイウォレット"
+
+#: app/templates/tienda/monedero.html:221
+msgid "Saldo, tarjeta y recargas de tu monedero digital ORION."
+msgstr "ORIONデジタルウォレットの残高、カード、チャージ。"
+
+#: app/templates/tienda/monedero.html:233
+#: app/templates/tienda/monedero.html:320
+msgid "MONEDERO"
+msgstr "ウォレット"
+
+#: app/templates/tienda/monedero.html:233
+#: app/templates/tienda/monedero.html:320
+msgid "DIGITAL"
+msgstr "デジタル"
+
+#: app/templates/tienda/monedero.html:237
+#: app/templates/tienda/monedero.html:324
+msgid "XXXX XXXX XXXX"
+msgstr "XXXX XXXX XXXX"
+
+#: app/templates/tienda/monedero.html:238
+msgid "CVV •••"
+msgstr "CVV •••"
+
+#: app/templates/tienda/monedero.html:246
+msgid "Saldo monedero digital"
+msgstr "デジタルウォレット残高"
+
+#: app/templates/tienda/monedero.html:252
+msgid "Saldo propio:"
+msgstr "自分の残高:"
+
+#: app/templates/tienda/monedero.html:256
+msgid "Bonificación Mesas:"
+msgstr "ギフトレジストリボーナス："
+
+#: app/templates/tienda/monedero.html:260
+msgid "Total disponible:"
+msgstr "利用可能な合計："
+
+#: app/templates/tienda/monedero.html:268
+msgid "Enter"
+msgstr "Enter"
+
+#: app/templates/tienda/monedero.html:270
+msgid "Recargar mi monedero digital"
+msgstr "デジタルウォレットにチャージ"
+
+#: app/templates/tienda/monedero.html:271
+msgid ""
+"Transfiere saldo desde tu tarjeta al monedero ORION. Úsalo para compras "
+"en línea y pagos en tienda."
+msgstr "カードからORIONウォレットへ残高を移行します。オンライン購入や店頭でのお支払いにご利用いただけます。"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:7
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:141
+#: app/templates/tienda/monedero.html:284
+msgid "Mis Mesas de Regalos"
+msgstr "マイギフトレジストリ"
+
+#: app/templates/tienda/monedero.html:285
+msgid ""
+"Crea y administra tus mesas de regalos, comparte tus eventos y consulta "
+"las aportaciones recibidas."
+msgstr "ギフトレジストリを作成・管理し、イベントを共有して、受け取った寄付を確認しましょう。"
+
+#: app/templates/tienda/monedero.html:313
+msgid "Recargar mi monedero"
+msgstr "ウォレットにチャージ"
+
+#: app/templates/tienda/monedero.html:314
+msgid "&times;"
+msgstr "&times;"
+
+#: app/templates/tienda/monedero.html:317
+msgid "Transfiere saldo desde tu tarjeta al monedero ORION."
+msgstr "カードからORIONウォレットへ残高を移行します。"
+
+#: app/templates/tienda/monedero.html:331
+msgid "Monto a recargar"
+msgstr "チャージ金額"
+
+#: app/templates/tienda/monedero.html:336
+msgid "Últimos 4 dígitos"
+msgstr "下4桁"
+
+#: app/templates/tienda/monedero.html:338
+msgid "Los 4 dígitos al reverso de tu tarjeta"
+msgstr "カード裏面の4桁の数字"
+
+#: app/templates/tienda/monedero.html:338
+msgid "Son los últimos 4 dígitos impresos al reverso de tu tarjeta."
+msgstr "カード裏面に印刷された下4桁です。"
+
+#: app/templates/tienda/monedero.html:338
+msgid "Qué es esto"
+msgstr "これは何ですか"
+
+#: app/templates/tienda/monedero.html:341
+msgid "CVV"
+msgstr "CVV"
+
+#: app/templates/tienda/monedero.html:343
+msgid "Código de seguridad"
+msgstr "セキュリティコード"
+
+#: app/templates/tienda/monedero.html:350
+#: app/templates/tienda/monedero.html:381
+#: app/templates/tienda/monedero.html:450
+msgid "Recargar"
+msgstr "チャージ"
+
+#: app/templates/tienda/monedero.html:415
+msgid "Ingresa un monto válido"
+msgstr "有効な金額を入力してください"
+
+#: app/templates/tienda/monedero.html:416
+msgid "Los últimos 4 dígitos de la tarjeta deben ser 4 números"
+msgstr "カードの下4桁は4つの数字である必要があります"
+
+#: app/templates/tienda/monedero.html:417
+msgid "El CVV debe tener 3 dígitos"
+msgstr "CVVは3桁で入力してください"
+
+#: app/templates/tienda/monedero.html:420
+msgid "Procesando..."
+msgstr "処理中..."
+
+#: app/templates/tienda/monedero.html:431
+msgid "El servidor devolvió una respuesta no válida"
+msgstr "サーバーから無効な応答が返されました"
+
+#: app/templates/tienda/monedero.html:434
+msgid "No fue posible procesar la recarga"
+msgstr "チャージを処理できませんでした"
+
+#: app/templates/tienda/monedero.html:440
+msgid "Recarga exitosa"
+msgstr "チャージ成功"
+
+#: app/templates/tienda/monedero.html:443
+msgid "Error en la recarga"
+msgstr "再読み込み中にエラーが発生しました"
+
+#: app/templates/tienda/pagina.html:7
+msgid "El Puerto del E-commerce"
+msgstr "Eコマースの港"
+
+#: app/templates/tienda/pagina.html:1178
+msgid "Mi tienda"
+msgstr "マイストア"
+
+#: app/templates/tienda/pagina.html:1182
+msgid "Vender en ORION"
+msgstr "ORIONで販売する"
+
+#: app/templates/tienda/pagina.html:1228
+msgid "Sin categorías"
+msgstr "カテゴリーなし"
+
+#: app/templates/tienda/pagina.html:1270
+msgid "Promos"
+msgstr "プロモ"
+
+#: app/templates/tienda/pagina.html:1279
+msgid ""
+"¡ENVÍOS GRATIS A TODO MÉXICO! • OFERTAS ESPECIALES POR TIEMPO LIMITADO • "
+"¡DESCUBRE LO NUEVO DE ORION! • 🎁 CREA TU MESA DE REGALOS Y RECIBE 10% DE "
+"BONIFICACIÓN • 🏪 VENDE EN ORION Y LLEGA A MILES DE CLIENTES"
+msgstr ""
+"メキシコ全土送料無料！• 期間限定スペシャルオファー • ORIONの新着をチェック！• 🎁 ギフトテーブルを作成して10%ボーナスをゲット • "
+"🏪 ORIONで販売して何千人ものお客様に届けよう"
+
+#: app/templates/tienda/pagina.html:1286
+msgid "Código"
+msgstr "コード"
+
+#: app/templates/tienda/pagina.html:1295
+msgid "Slide 1"
+msgstr "スライド 1"
+
+#: app/templates/tienda/pagina.html:1296
+msgid "Slide 2"
+msgstr "スライド 2"
+
+#: app/templates/tienda/pagina.html:1301
+msgid "Nueva colección 2026"
+msgstr "2026年新コレクション"
+
+#: app/templates/tienda/pagina.html:1302
+msgid "Estilo Urbano"
+msgstr "アーバンスタイル"
+
+#: app/templates/tienda/pagina.html:1302
+msgid "que Impacta"
+msgstr "インパクトのある"
+
+#: app/templates/tienda/pagina.html:1303
+msgid "Descubre la nueva colección de ropa y calzado."
+msgstr "新しい衣料品とフットウェアのコレクションをチェック。"
+
+#: app/templates/tienda/pagina.html:1304
+msgid "Comprar Ahora"
+msgstr "今すぐ購入"
+
+#: app/templates/tienda/pagina.html:1306 app/templates/tienda/pagina.html:1403
+msgid "Sneakers 2026"
+msgstr "スニーカー 2026"
+
+#: app/templates/tienda/pagina.html:1306
+msgid "Ver ahora →"
+msgstr "今すぐ見る →"
+
+#: app/templates/tienda/pagina.html:1310
+msgid "Lo más buscado"
+msgstr "よく検索されているもの"
+
+#: app/templates/tienda/pagina.html:1311
+msgid "Pasos con Estilo"
+msgstr "スタイルのあるステップ"
+
+#: app/templates/tienda/pagina.html:1311
+msgid "y Potencia"
+msgstr "とパワー"
+
+#: app/templates/tienda/pagina.html:1312
+msgid "Los sneakers más buscados de la temporada."
+msgstr "今シーズン最も検索されたスニーカー。"
+
+#: app/templates/tienda/pagina.html:1313 app/templates/tienda/pagina.html:1605
+msgid "Ver Colección"
+msgstr "コレクションを見る"
+
+#: app/templates/tienda/mesa_regalos/crear.html:296
+#: app/templates/tienda/mesa_regalos/crear.html:324
+#: app/templates/tienda/mesa_regalos/crear.html:355
+#: app/templates/tienda/pagina.html:1319
+msgid "Anterior"
+msgstr "前へ"
+
+#: app/templates/tienda/pagina.html:1323
+#: app/templates/tienda/servicios.html:1313
+msgid "Siguiente"
+msgstr "次へ"
+
+#: app/templates/tienda/pagina.html:1332
+msgid "A todo México en compras seleccionadas"
+msgstr "対象商品はメキシコ全土へ"
+
+#: app/templates/tienda/pagina.html:1336
+#, python-format
+msgid "Compra 100% segura"
+msgstr "100%安全なお買い物"
+
+#: app/templates/tienda/pagina.html:1336
+msgid "Tus datos y pagos protegidos"
+msgstr "データとお支払いを保護"
+
+#: app/templates/tienda/pagina.html:1340 app/templates/tienda/pagina.html:1621
+msgid "Devolución fácil"
+msgstr "簡単返品"
+
+#: app/templates/tienda/pagina.html:1340
+msgid "Si no te encanta, lo devuelves"
+msgstr "気に入らなければ、返品できます"
+
+#: app/templates/tienda/pagina.html:1344 app/templates/tienda/pagina.html:1622
+msgid "Soporte 24/7"
+msgstr "24時間365日サポート"
+
+#: app/templates/tienda/pagina.html:1344
+msgid "Te ayudamos cuando lo necesites"
+msgstr "必要なときはいつでもお手伝いします"
+
+#: app/templates/tienda/pagina.html:1357
+msgid "Vive la experiencia"
+msgstr "体験を楽しもう"
+
+#: app/templates/tienda/pagina.html:1360
+msgid "Descubre"
+msgstr "見つける"
+
+#: app/templates/tienda/pagina.html:1361
+msgid "tu tienda de confianza."
+msgstr "信頼できるあなたのストア。"
+
+#: app/templates/tienda/pagina.html:1364
+msgid ""
+"Miles de productos, marcas verificadas y envíos a todo México. Compra "
+"fácil, rápido y seguro."
+msgstr "何千もの商品、認証済みブランド、メキシコ全土への配送。簡単・迅速・安全にお買い物。"
+
+#: app/templates/tienda/pagina.html:1364
+msgid "Todo en un solo lugar."
+msgstr "すべてが一か所に。"
+
+#: app/templates/tienda/pagina.html:1368 app/templates/tienda/perfil.html:714
+#: app/templates/tienda/perfil.html:1873
+msgid "Explorar productos"
+msgstr "商品を探す"
+
+#: app/templates/tienda/pagina.html:1371 app/templates/tienda/pagina.html:1626
+#: app/templates/tienda/pagina.html:1821
+msgid "Ver promociones"
+msgstr "プロモーションを見る"
+
+#: app/templates/tienda/pagina.html:1378 app/templates/tienda/pagina.html:1640
+msgid "+50K"
+msgstr "+50K"
+
+#: app/templates/tienda/pagina.html:1379
+msgid "Clientes"
+msgstr "お客様"
+
+#: app/templates/tienda/pagina.html:1383
+msgid "Rating"
+msgstr "評価"
+
+#: app/templates/tienda/pagina.html:1386
+msgid "+10K"
+msgstr "+10K"
+
+#: app/templates/tienda/pagina.html:1396 app/templates/tienda/pagina.html:1764
+msgid "Tendencia"
+msgstr "トレンド"
+
+#: app/templates/tienda/pagina.html:1397 app/templates/tienda/pagina.html:1764
+msgid "Moda Urbana"
+msgstr "アーバンファッション"
+
+#: app/templates/tienda/pagina.html:1402 app/templates/tienda/pagina.html:1761
+msgid "Top"
+msgstr "トップ"
+
+#: app/templates/tienda/pagina.html:1408 app/templates/tienda/pagina.html:1773
+msgid "Elegance"
+msgstr "Elegance"
+
+#: app/templates/tienda/pagina.html:1409 app/templates/tienda/pagina.html:1484
+msgid "Accesorios"
+msgstr "アクセサリー"
+
+#: app/templates/tienda/pagina.html:1414 app/templates/tienda/pagina.html:1767
+msgid "Estilo"
+msgstr "スタイル"
+
+#: app/templates/tienda/pagina.html:1415 app/templates/tienda/pagina.html:1483
+#: app/templates/tienda/pagina.html:1767 app/templates/tienda/perfil.html:845
+msgid "Calzado"
+msgstr "靴"
+
+#: app/templates/tienda/pagina.html:1427
+msgid "Explora"
+msgstr "探す"
+
+#: app/templates/tienda/pagina.html:1428
+msgid "Compra por categoría"
+msgstr "カテゴリーから探す"
+
+#: app/templates/tienda/pagina.html:1430 app/templates/tienda/pagina.html:1757
+msgid "Ver todo el catálogo"
+msgstr "カタログをすべて見る"
+
+#: app/templates/tienda/pagina.html:1442 app/templates/tienda/pagina.html:1591
+#: app/templates/tienda/pagina.html:1692
+msgid "Ver productos"
+msgstr "商品を見る"
+
+#: app/templates/tienda/pagina.html:1459
+msgid "Crea tu lista para bodas, baby showers, XV años y más. Recibe"
+msgstr "結婚式、ベビーシャワー、キンセアニェーラなどのリストを作成しましょう。受け取るのは"
+
+#: app/templates/tienda/mesa_regalos/crear.html:187
+#: app/templates/tienda/pagina.html:1459
+#, python-format
+msgid "% de bonificación"
+msgstr "%ボーナス"
+
+#: app/templates/tienda/mesa_regalos/crear.html:226
+#: app/templates/tienda/pagina.html:1461
+msgid "Boda"
+msgstr "結婚式"
+
+#: app/templates/tienda/mesa_regalos/crear.html:227
+#: app/templates/tienda/pagina.html:1462
+msgid "Baby Shower"
+msgstr "ベビーシャワー"
+
+#: app/templates/tienda/mesa_regalos/crear.html:228
+#: app/templates/tienda/pagina.html:1463
+msgid "XV Años"
+msgstr "キンセアニェーラ"
+
+#: app/templates/tienda/mesa_regalos/crear.html:229
+#: app/templates/tienda/pagina.html:1464
+msgid "Cumpleaños"
+msgstr "誕生日"
+
+#: app/templates/tienda/pagina.html:1468
+msgid "Crear mi mesa"
+msgstr "マイレジストリを作成"
+
+#: app/templates/tienda/pagina.html:1471
+msgid "Mis mesas"
+msgstr "マイレジストリ"
+
+#: app/templates/tienda/pagina.html:1479
+msgid "Marketplace ORION"
+msgstr "ORIONマーケットプレイス"
+
+#: app/templates/tienda/pagina.html:1480
+msgid "Descubre tiendas de emprendedores. ¿Tienes un negocio?"
+msgstr "起業家のショップを発見。ビジネスをお持ちですか？"
+
+#: app/templates/tienda/pagina.html:1480
+msgid "Vende en ORION"
+msgstr "ORIONで販売する"
+
+#: app/templates/tienda/pagina.html:1480
+msgid "y llega a miles de clientes."
+msgstr "何千人ものお客様に届きます。"
+
+#: app/templates/tienda/pagina.html:1485
+msgid "Deportivo"
+msgstr "スポーツ"
+
+#: app/templates/tienda/pagina.html:1489
+msgid "Explorar"
+msgstr "見る"
+
+#: app/templates/tienda/pagina.html:1493
+msgid "Mi panel"
+msgstr "マイパネル"
+
+#: app/templates/tienda/pagina.html:1497
+msgid "Vender"
+msgstr "販売する"
+
+#: app/templates/tienda/pagina.html:1512
+msgid "Oferta relámpago"
+msgstr "フラッシュセール"
+
+#: app/templates/tienda/pagina.html:1513
+msgid "% OFF extra"
+msgstr "さらに % OFF"
+
+#: app/templates/tienda/pagina.html:1513
+msgid "por tiempo limitado"
+msgstr "期間限定"
+
+#: app/templates/tienda/pagina.html:1514
+msgid "Usa el código en tu compra y aprovecha antes de que se acabe el día."
+msgstr "購入時にコードを使って、その日のうちにお得にご利用ください。"
+
+#: app/templates/tienda/pagina.html:1517
+msgid "Horas"
+msgstr "時間"
+
+#: app/templates/tienda/pagina.html:1518
+msgid "Min"
+msgstr "分"
+
+#: app/templates/tienda/pagina.html:1519
+msgid "Seg"
+msgstr "秒"
+
+#: app/templates/tienda/mesa_regalos/crear.html:336
+#: app/templates/tienda/pagina.html:1523 app/templates/tienda/perfil.html:290
+msgid "Copiar"
+msgstr "コピー"
+
+#: app/templates/tienda/pagina.html:1533
+msgid "Promociones Destacadas"
+msgstr "注目のプロモーション"
+
+#: app/templates/tienda/pagina.html:1535 app/templates/tienda/pagina.html:1668
+msgid "Ver todas"
+msgstr "すべて見る"
+
+#: app/templates/tienda/pagina.html:1545
+msgid "🚚 ENVÍO GRATIS"
+msgstr "🚚 送料無料"
+
+#: app/templates/tienda/pagina.html:1546
+msgid "x"
+msgstr "x"
+
+#: app/templates/tienda/pagina.html:1547
+msgid "🔥 COMBO"
+msgstr "🔥 コンボ"
+
+#: app/templates/tienda/pagina.html:1549
+msgid "🎂 CUMPLEAÑOS"
+msgstr "🎂 誕生日"
+
+#: app/templates/tienda/pagina.html:1550
+msgid "🎯 OFERTA"
+msgstr "🎯 オファー"
+
+#: app/templates/tienda/pagina.html:1571
+msgid "MARCAS DESTACADAS"
+msgstr "注目ブランド"
+
+#: app/templates/tienda/pagina.html:1572 app/templates/tienda/pagina.html:1708
+msgid "Ver todo"
+msgstr "すべて見る"
+
+#: app/templates/tienda/pagina.html:1588
+msgid "Marca oficial"
+msgstr "公式ブランド"
+
+#: app/templates/tienda/pagina.html:1590
+msgid "Explorar marca"
+msgstr "ブランドを見る"
+
+#: app/templates/tienda/pagina.html:1600
+msgid "NUEVA COLECCIÓN"
+msgstr "新コレクション"
+
+#: app/templates/tienda/pagina.html:1603
+msgid "Lanzamiento Exclusivo"
+msgstr "限定発売"
+
+#: app/templates/tienda/pagina.html:1604
+msgid "Descubre lo último en ropa y calzado para tu día a día."
+msgstr "毎日の生活にぴったりの最新の衣料品とフットウェアをチェック。"
+
+#: app/templates/tienda/pagina.html:1615
+msgid "Experiencia ORION"
+msgstr "ORIONエクスペリエンス"
+
+#: app/templates/tienda/pagina.html:1616
+msgid "Compra"
+msgstr "購入"
+
+#: app/templates/tienda/pagina.html:1616
+msgid "inteligente"
+msgstr "スマート"
+
+#: app/templates/tienda/pagina.html:1616
+msgid "recibe"
+msgstr "受け取る"
+
+#: app/templates/tienda/pagina.html:1616
+msgid "más"
+msgstr "もっと"
+
+#: app/templates/tienda/pagina.html:1616
+msgid "de lo que esperas."
+msgstr "予想以上に。"
+
+#: app/templates/tienda/pagina.html:1617
+msgid "En ORION unimos"
+msgstr "ORIONでは、"
+
+#: app/templates/tienda/pagina.html:1617
+msgid "tecnología"
+msgstr "テクノロジー"
+
+#: app/templates/tienda/pagina.html:1617
+msgid "envíos rápidos"
+msgstr "迅速な配送"
+
+#: app/templates/tienda/pagina.html:1617
+msgid "y"
+msgstr "と"
+
+#: app/templates/tienda/pagina.html:1617
+msgid "atención personalizada"
+msgstr "パーソナルな対応"
+
+#: app/templates/tienda/pagina.html:1617
+msgid "para darte la mejor experiencia de compra en línea."
+msgstr "最高のオンラインショッピング体験をお届けするために。"
+
+#: app/templates/tienda/pagina.html:1619
+msgid "Envíos gratis"
+msgstr "送料無料"
+
+#: app/templates/tienda/pagina.html:1620
+msgid "Compra segura"
+msgstr "安全なお買い物"
+
+#: app/templates/tienda/pagina.html:1625
+msgid "Empezar a comprar"
+msgstr "買い物を始める"
+
+#: app/templates/tienda/pagina.html:1633 app/templates/tienda/pagina.html:1770
+#: app/templates/tienda/pagina.html:1844
+msgid "Nuevo"
+msgstr "新着"
+
+#: app/templates/tienda/pagina.html:1634
+msgid "Colección Primavera 2026"
+msgstr "2026年春コレクション"
+
+#: app/templates/tienda/pagina.html:1635
+msgid "Descubre lo más nuevo →"
+msgstr "最新アイテムを見る →"
+
+#: app/templates/tienda/pagina.html:1640
+msgid "Clientes felices"
+msgstr "満足したお客様"
+
+#: app/templates/tienda/pagina.html:1658
+msgid ""
+"Este es tu espacio exclusivo. Disfruta de descuentos, recomendaciones "
+"personalizadas y beneficios únicos."
+msgstr "ここはあなただけの特別な空間です。割引、パーソナライズされたおすすめ、特別な特典をお楽しみください。"
+
+#: app/templates/tienda/pagina.html:1661
+msgid "Tu código VIP"
+msgstr "VIPコード"
+
+#: app/templates/tienda/pagina.html:1664
+msgid "Copiar código"
+msgstr "コードをコピー"
+
+#: app/templates/tienda/pagina.html:1668
+msgid "Sugerencias para ti"
+msgstr "あなたへのおすすめ"
+
+#: app/templates/tienda/pagina.html:1685
+msgid "Ver precio"
+msgstr "価格を見る"
+
+#: app/templates/tienda/pagina.html:1692 app/templates/tienda/pagina.html:1743
+#: app/templates/tienda/servicios.html:1384
+msgid "Novedades"
+msgstr "新着情報"
+
+#: app/templates/tienda/pagina.html:1693
+msgid "Mejores precios"
+msgstr "最安値"
+
+#: app/templates/tienda/pagina.html:1693
+msgid "Ver ofertas"
+msgstr "セールを見る"
+
+#: app/templates/tienda/pagina.html:1694
+msgid "Tendencias"
+msgstr "トレンド"
+
+#: app/templates/tienda/pagina.html:1694 app/templates/tienda/pagina.html:1761
+#: app/templates/tienda/pagina.html:1764 app/templates/tienda/pagina.html:1767
+#: app/templates/tienda/pagina.html:1770 app/templates/tienda/pagina.html:1773
+#: app/templates/tienda/pagina.html:1776
+msgid "Ver ahora"
+msgstr "今すぐ見る"
+
+#: app/templates/tienda/pagina.html:1695
+#: app/templates/tienda/servicios.html:1334
+msgid "Promociones"
+msgstr "プロモーション"
+
+#: app/templates/tienda/pagina.html:1695
+msgid "Ver promos"
+msgstr "セールを見る"
+
+#: app/templates/tienda/pagina.html:1707
+msgid "MÁS VENDIDOS"
+msgstr "ベストセラー"
+
+#: app/templates/tienda/pagina.html:1725
+msgid "Top #"
+msgstr "トップ #"
+
+#: app/templates/tienda/pagina.html:1728
+msgid "Más vendido"
+msgstr "ベストセラー"
+
+#: app/templates/tienda/pagina.html:1734 app/templates/tienda/perfil.html:703
+msgid "Ver producto"
+msgstr "商品を見る"
+
+#: app/templates/tienda/pagina.html:1741
+msgid "Top #1"
+msgstr "トップ #1"
+
+#: app/templates/tienda/pagina.html:1741
+msgid "Los favoritos"
+msgstr "お気に入り"
+
+#: app/templates/tienda/pagina.html:1741
+msgid "Lo más vendido de la semana"
+msgstr "今週の売れ筋"
+
+#: app/templates/tienda/pagina.html:1741
+msgid "Descubrir"
+msgstr "探す"
+
+#: app/templates/tienda/pagina.html:1742
+msgid "Top #2"
+msgstr "トップ #2"
+
+#: app/templates/tienda/pagina.html:1742
+msgid "Precios bajos"
+msgstr "低価格"
+
+#: app/templates/tienda/pagina.html:1742
+msgid "Ofertas irresistibles"
+msgstr "見逃せないオファー"
+
+#: app/templates/tienda/pagina.html:1742
+msgid "Ahorra ya"
+msgstr "今すぐ節約"
+
+#: app/templates/tienda/pagina.html:1743
+msgid "Top #3"
+msgstr "トップ #3"
+
+#: app/templates/tienda/pagina.html:1743
+msgid "Recién llegados"
+msgstr "新着商品"
+
+#: app/templates/tienda/pagina.html:1743
+msgid "Ver nuevos"
+msgstr "新着を見る"
+
+#: app/templates/tienda/pagina.html:1754
+msgid "Inspírate"
+msgstr "インスピレーションを得る"
+
+#: app/templates/tienda/pagina.html:1755
+msgid "Arma tu look"
+msgstr "コーディネートを作る"
+
+#: app/templates/tienda/pagina.html:1761
+msgid "Sneakers"
+msgstr "スニーカー"
+
+#: app/templates/tienda/pagina.html:1770
+msgid "Nueva Colección"
+msgstr "新コレクション"
+
+#: app/templates/tienda/pagina.html:1773
+#: app/templates/tienda/probador_virtual.html:669
+msgid "Vestidos"
+msgstr "ドレス"
+
+#: app/templates/tienda/pagina.html:1776
+msgid "Look"
+msgstr "ルック"
+
+#: app/templates/tienda/pagina.html:1776
+msgid "Streetwear"
+msgstr "ストリートウェア"
+
+#: app/templates/tienda/pagina.html:1787
+msgid "Descarga nuestra App"
+msgstr "アプリをダウンロード"
+
+#: app/templates/tienda/pagina.html:1788
+msgid "Compra desde tu móvil y obtén beneficios exclusivos."
+msgstr "スマホから購入して限定特典をゲットしましょう。"
+
+#: app/templates/tienda/pagina.html:1790 app/templates/tienda/pagina.html:1791
+msgid "Próximamente"
+msgstr "近日公開"
+
+#: app/templates/tienda/pagina.html:1790
+msgid "App Store"
+msgstr "App Store"
+
+#: app/templates/tienda/pagina.html:1791
+msgid "Google Play"
+msgstr "Google Play"
+
+#: app/templates/tienda/pagina.html:1799
+msgid "Suscríbete"
+msgstr "登録"
+
+#: app/templates/tienda/pagina.html:1800 app/templates/tienda/pagina.html:1862
+msgid "Recibe ofertas exclusivas y novedades."
+msgstr "限定オファーと新着情報を受け取る。"
+
+#: app/templates/tienda/pagina.html:1802 app/templates/tienda/pagina.html:1864
+msgid "Tu email"
+msgstr "メールアドレス"
+
+#: app/templates/tienda/pagina.html:1803
+#: app/templates/tienda/servicios.html:1348
+msgid "Suscribirme"
+msgstr "登録する"
+
+#: app/templates/tienda/pagina.html:1816
+msgid "No te lo pierdas"
+msgstr "お見逃しなく"
+
+#: app/templates/tienda/pagina.html:1817
+msgid "Tu próximo favorito"
+msgstr "次のお気に入り"
+
+#: app/templates/tienda/pagina.html:1817
+msgid "te está esperando."
+msgstr "あなたを待っています。"
+
+#: app/templates/tienda/pagina.html:1818
+msgid ""
+"Miles de productos, marcas verificadas y envío gratis a todo México. Todo"
+" en un solo lugar."
+msgstr "何千もの商品、認証済みブランド、メキシコ全土送料無料。すべてがここに。"
+
+#: app/templates/tienda/pagina.html:1820
+msgid "Explorar el catálogo"
+msgstr "カタログを見る"
+
+#: app/templates/tienda/pagina.html:1832
+msgid ""
+"El puerto del e-commerce donde encuentras todo lo que necesitas con "
+"estilo y calidad."
+msgstr "スタイルと品質を兼ね備え、必要なものがすべて見つかるEコマースの港。"
+
+#: app/templates/tienda/pagina.html:1834
+msgid "ORION en Facebook"
+msgstr "FacebookのORION"
+
+#: app/templates/tienda/pagina.html:1835
+msgid "ORION en Instagram"
+msgstr "InstagramのORION"
+
+#: app/templates/tienda/pagina.html:1836
+msgid "ORION en Tiktok"
+msgstr "TiktokのORION"
+
+#: app/templates/tienda/pagina.html:1837
+msgid "ORION en Youtube"
+msgstr "YoutubeのORION"
+
+#: app/templates/tienda/pagina.html:1841
+msgid "COMPRAS"
+msgstr "購入"
+
+#: app/templates/tienda/pagina.html:1843
+#: app/templates/tienda/servicios.html:1337
+#: app/templates/tienda/servicios.html:1385
+msgid "Ofertas"
+msgstr "オファー"
+
+#: app/templates/tienda/pagina.html:1845
+msgid "Más vendidos"
+msgstr "ベストセラー"
+
+#: app/templates/tienda/pagina.html:1852
+msgid "AYUDA"
+msgstr "ヘルプ"
+
+#: app/templates/tienda/pagina.html:1855
+msgid "Preguntas frecuentes"
+msgstr "よくある質問"
+
+#: app/templates/tienda/pagina.html:1857
+msgid "Términos"
+msgstr "利用規約"
+
+#: app/templates/tienda/pagina.html:1861
+msgid "SUSCRÍBETE"
+msgstr "登録"
+
+#: app/templates/tienda/pagina.html:1868
+msgid "Tarjetas"
+msgstr "カード"
+
+#: app/templates/tienda/pagina.html:1870
+msgid "Seguro"
+msgstr "保険"
+
+#: app/templates/tienda/pagina.html:1874
+msgid "¿Quieres vender en ORION? Únete →"
+msgstr "ORIONで販売しませんか？参加する →"
+
+#: app/templates/tienda/pagina.html:1891
+msgid "Atención al cliente"
+msgstr "カスタマーサービス"
+
+#: app/templates/tienda/pagina.html:1895
+#: app/templates/tienda/widget_chat.html:23
+msgid "Conectando..."
+msgstr "接続中..."
+
+#: app/templates/tienda/mesa_regalos/ver.html:281
+#: app/templates/tienda/mesa_regalos/ver.html:302
+#: app/templates/tienda/pagina.html:1898
+#: app/templates/tienda/widget_chat.html:28
+msgid "Tu nombre *"
+msgstr "お名前 *"
+
+#: app/templates/tienda/mesa_regalos/ver.html:284
+#: app/templates/tienda/mesa_regalos/ver.html:305
+#: app/templates/tienda/pagina.html:1899
+#: app/templates/tienda/widget_chat.html:29
+msgid "Tu email (opcional)"
+msgstr "メールアドレス（任意）"
+
+#: app/templates/tienda/pagina.html:1900
+#: app/templates/tienda/widget_chat.html:31
+#: app/templates/tienda/widget_chat.html:351
+msgid "Iniciar conversación"
+msgstr "会話を開始"
+
+#: app/templates/tienda/pagina.html:1903
+msgid "Escribe un mensaje..."
+msgstr "メッセージを入力..."
+
+#: app/templates/tienda/pagina.html:1937
+msgid "toast-message"
+msgstr "toast-message"
+
+#: app/templates/tienda/pagina.html:1941
+msgid "me-2\">"
+msgstr "me-2\">"
+
+#: app/templates/tienda/pagina.html:1951
+msgid "¡Código copiado! 🎁"
+msgstr "コードをコピーしました！🎁"
+
+#: app/templates/tienda/pagina.html:1992
+msgid "❌ Error al aplicar la promoción. Intenta de nuevo."
+msgstr "❌ プロモーションの適用中にエラーが発生しました。もう一度お試しください。"
+
+#: app/templates/tienda/pagina.html:2120
+#: app/templates/tienda/widget_chat.html:324
+msgid "Por favor ingresa tu nombre."
+msgstr "名前を入力してください。"
+
+#: app/templates/tienda/pagina.html:2128
+msgid "Error al iniciar conversación:"
+msgstr "会話の開始中にエラーが発生しました："
+
+#: app/templates/tienda/pagina.html:2129
+#: app/templates/tienda/widget_chat.html:348
+msgid "Error de conexión."
+msgstr "接続エラー。"
+
+#: app/templates/tienda/pagina.html:2137
+msgid "Error al enviar mensaje."
+msgstr "メッセージの送信中にエラーが発生しました。"
+
+#: app/templates/tienda/marketplace/index.html:226
+#: app/templates/tienda/perfil.html:6
+msgid "Mi Cuenta"
+msgstr "マイアカウント"
+
+#: app/templates/tienda/perfil.html:159
+msgid "Foto de Perfil"
+msgstr "プロフィール写真"
+
+#: app/templates/tienda/perfil.html:162
+msgid "Foto actual:"
+msgstr "現在の写真:"
+
+#: app/templates/tienda/perfil.html:167
+msgid "Nombre(s)"
+msgstr "名"
+
+#: app/templates/tienda/perfil.html:171
+msgid "Apellido Paterno"
+msgstr "父方の姓"
+
+#: app/templates/tienda/perfil.html:175
+msgid "Apellido Materno"
+msgstr "母方の姓"
+
+#: app/templates/tienda/perfil.html:183
+msgid "Fecha de Nacimiento"
+msgstr "生年月日"
+
+#: app/templates/tienda/perfil.html:189
+msgid "Mujer"
+msgstr "女性"
+
+#: app/templates/tienda/perfil.html:190
+msgid "Hombre"
+msgstr "男性"
+
+#: app/templates/tienda/perfil.html:191
+msgid "Prefiero no decirlo"
+msgstr "回答しない"
+
+#: app/templates/tienda/perfil.html:197
+msgid "No puedes cambiar tu correo desde aquí"
+msgstr "ここからはメールを変更できません"
+
+#: app/templates/tienda/perfil.html:201
+msgid "Guardar Cambios"
+msgstr "変更を保存"
+
+#: app/templates/tienda/perfil.html:208
+msgid "Seguridad de la Cuenta"
+msgstr "アカウントのセキュリティ"
+
+#: app/templates/tienda/perfil.html:214 app/templates/tienda/perfil.html:976
+#: app/templates/tienda/rastrear_pedido.html:321
+#: app/templates/tienda/servicios.html:1346
+msgid "Correo electrónico"
+msgstr "メールアドレス"
+
+#: app/templates/tienda/perfil.html:231
+msgid "Sin teléfono registrado"
+msgstr "電話番号が登録されていません"
+
+#: app/templates/tienda/perfil.html:236
+msgid "Registrado"
+msgstr "登録済み"
+
+#: app/templates/tienda/perfil.html:246
+msgid "Contraseña"
+msgstr "パスワード"
+
+#: app/templates/tienda/perfil.html:247
+msgid "Última actualización: hace más de 6 meses"
+msgstr "最終更新: 6か月以上前"
+
+#: app/templates/tienda/perfil.html:251
+msgid "Cambiar"
+msgstr "変更"
+
+#: app/templates/tienda/perfil.html:259
+msgid "Verificación en dos pasos"
+msgstr "2段階認証"
+
+#: app/templates/tienda/perfil.html:260 app/templates/tienda/perfil.html:1916
+msgid "Añade una capa extra de seguridad a tu cuenta"
+msgstr "アカウントにセキュリティをさらに追加"
+
+#: app/templates/tienda/perfil.html:270
+msgid "Configurar Verificación en Dos Pasos"
+msgstr "2段階認証を設定"
+
+#: app/templates/tienda/perfil.html:274
+msgid "Paso 1:"
+msgstr "ステップ1:"
+
+#: app/templates/tienda/perfil.html:274
+msgid "Descarga"
+msgstr "ダウンロード"
+
+#: app/templates/tienda/perfil.html:274
+msgid "o"
+msgstr "または"
+
+#: app/templates/tienda/perfil.html:275
+msgid "en tu teléfono."
+msgstr "お使いの電話で。"
+
+#: app/templates/tienda/perfil.html:278
+msgid "Paso 2:"
+msgstr "ステップ2:"
+
+#: app/templates/tienda/perfil.html:278
+msgid "Escanea este código QR con la app."
+msgstr "このQRコードをアプリでスキャンしてください。"
+
+#: app/templates/tienda/perfil.html:282
+msgid "Código QR 2FA"
+msgstr "2FA QRコード"
+
+#: app/templates/tienda/perfil.html:287
+msgid "O ingresa este código manualmente:"
+msgstr "または、このコードを手動で入力してください:"
+
+#: app/templates/tienda/perfil.html:299
+msgid "Paso 3:"
+msgstr "ステップ3:"
+
+#: app/templates/tienda/perfil.html:299
+msgid "Ingresa el código de 6 dígitos que muestra la app."
+msgstr "アプリに表示される6桁のコードを入力してください。"
+
+#: app/templates/tienda/perfil.html:304
+msgid "Código de verificación"
+msgstr "確認コード"
+
+#: app/templates/tienda/perfil.html:311 app/templates/tienda/perfil.html:2007
+msgid "Activar 2FA"
+msgstr "2FAを有効にする"
+
+#: app/templates/tienda/perfil.html:327
+msgid "Guarda tus códigos de respaldo"
+msgstr "バックアップコードを保存"
+
+#: app/templates/tienda/perfil.html:330
+msgid "Estos códigos te permitirán acceder a tu cuenta si pierdes tu teléfono."
+msgstr "電話を紛失した場合、これらのコードでアカウントにアクセスできます。"
+
+#: app/templates/tienda/perfil.html:331
+msgid "Guárdalos en un lugar seguro. No se volverán a mostrar."
+msgstr "安全な場所に保管してください。二度と表示されません。"
+
+#: app/templates/tienda/perfil.html:338
+msgid "Copiar todos"
+msgstr "すべてコピー"
+
+#: app/templates/tienda/perfil.html:341
+msgid "Descargar .txt"
+msgstr ".txtをダウンロード"
+
+#: app/templates/tienda/perfil.html:344
+msgid "Ya los guardé"
+msgstr "保存しました"
+
+#: app/templates/tienda/perfil.html:352
+msgid "2FA está activo"
+msgstr "2FAが有効です"
+
+#: app/templates/tienda/perfil.html:355
+msgid ""
+"Tu cuenta está protegida con verificación en dos pasos. Cada vez que "
+"inicies sesión se te pedirá un código de tu app autenticadora."
+msgstr "アカウントは2段階認証で保護されています。ログインするたびに、認証アプリのコードが求められます。"
+
+#: app/templates/tienda/perfil.html:360 app/templates/tienda/perfil.html:1427
+msgid "Regenerar códigos de respaldo"
+msgstr "バックアップコードを再生成"
+
+#: app/templates/tienda/perfil.html:363
+msgid "Desactivar 2FA"
+msgstr "2FAを無効にする"
+
+#: app/templates/tienda/perfil.html:371
+msgid "Cambiar contraseña"
+msgstr "パスワードを変更"
+
+#: app/templates/tienda/perfil.html:375
+msgid "Contraseña actual"
+msgstr "現在のパスワード"
+
+#: app/templates/tienda/perfil.html:385
+msgid "Nueva contraseña"
+msgstr "新しいパスワード"
+
+#: app/templates/tienda/perfil.html:401
+msgid "Mínimo 8 caracteres"
+msgstr "最低8文字"
+
+#: app/templates/tienda/perfil.html:402
+msgid "Una mayúscula"
+msgstr "大文字1つ"
+
+#: app/templates/tienda/perfil.html:403
+msgid "Una minúscula"
+msgstr "小文字1つ"
+
+#: app/templates/tienda/perfil.html:404
+msgid "Un número"
+msgstr "数字1つ"
+
+#: app/templates/tienda/perfil.html:405
+msgid "Un símbolo (!@#$...)"
+msgstr "記号1つ (!@#$...)"
+
+#: app/templates/tienda/perfil.html:406
+msgid "Distinta a la actual"
+msgstr "現在のものと異なる"
+
+#: app/templates/tienda/perfil.html:411
+msgid "Confirmar nueva contraseña"
+msgstr "新しいパスワードを確認"
+
+#: app/templates/tienda/perfil.html:423
+msgid "Actualizar contraseña"
+msgstr "パスワードを更新"
+
+#: app/templates/tienda/perfil.html:432
+msgid ""
+"Al cambiar tu contraseña se cerrarán todas tus sesiones activas excepto "
+"esta."
+msgstr "パスワードを変更すると、このセッションを除くすべてのアクティブなセッションが終了します。"
+
+#: app/templates/tienda/perfil.html:442
+msgid "Cerrar sesión en otros dispositivos"
+msgstr "他のデバイスでログアウト"
+
+#: app/templates/tienda/perfil.html:443
+msgid "Si notas actividad sospechosa, cierra todas las sesiones."
+msgstr "不審なアクティビティに気づいたら、すべてのセッションを閉じてください。"
+
+#: app/templates/tienda/perfil.html:446
+msgid "¿Cerrar todas las sesiones?"
+msgstr "すべてのセッションを閉じますか?"
+
+#: app/templates/tienda/perfil.html:448
+msgid "Cerrar sesiones"
+msgstr "セッションを閉じる"
+
+#: app/templates/tienda/perfil.html:459
+msgid "Ver todos"
+msgstr "すべて見る"
+
+#: app/templates/tienda/perfil.html:465
+msgid "Pendientes"
+msgstr "保留中"
+
+#: app/templates/tienda/perfil.html:466
+msgid "Confirmados"
+msgstr "確認済み"
+
+#: app/templates/tienda/perfil.html:467
+msgid "Enviados"
+msgstr "発送済み"
+
+#: app/templates/tienda/perfil.html:468
+msgid "Entregados"
+msgstr "配達済み"
+
+#: app/templates/tienda/perfil.html:469
+msgid "Cancelados"
+msgstr "キャンセル済み"
+
+#: app/templates/tienda/perfil.html:482
+msgid "Fecha no disponible"
+msgstr "日付がありません"
+
+#: app/templates/tienda/perfil.html:488
+msgid "Guía:"
+msgstr "ガイド:"
+
+#: app/templates/tienda/perfil.html:497
+msgid "Entrega estimada:"
+msgstr "お届け予定:"
+
+#: app/templates/tienda/perfil.html:525
+msgid "Ver detalle"
+msgstr "詳細を見る"
+
+#: app/templates/tienda/perfil.html:539
+msgid "No tienes pedidos realizados"
+msgstr "注文がありません"
+
+#: app/templates/tienda/perfil.html:547
+msgid "Mis Direcciones"
+msgstr "私の住所"
+
+#: app/templates/tienda/perfil.html:560 app/templates/tienda/perfil.html:3616
+msgid "Predeterminada"
+msgstr "デフォルト"
+
+#: app/templates/tienda/marketplace/registro.html:313
+#: app/templates/tienda/perfil.html:564 app/templates/tienda/perfil.html:622
+#: app/templates/tienda/perfil.html:1354
+msgid "CP"
+msgstr "郵便番号"
+
+#: app/templates/tienda/perfil.html:578 app/templates/tienda/perfil.html:644
+#: app/templates/tienda/perfil.html:1376
+msgid "Establecer como predeterminada"
+msgstr "デフォルトに設定"
+
+#: app/templates/tienda/perfil.html:585
+msgid "¿Eliminar esta dirección?"
+msgstr "この住所を削除しますか?"
+
+#: app/templates/tienda/perfil.html:597
+msgid "No tienes direcciones registradas"
+msgstr "登録された住所がありません"
+
+#: app/templates/tienda/perfil.html:603
+msgid "Agregar dirección"
+msgstr "住所を追加"
+
+#: app/templates/tienda/perfil.html:606
+msgid "Nueva Dirección"
+msgstr "新しい住所"
+
+#: app/templates/tienda/perfil.html:611 app/templates/tienda/perfil.html:1343
+msgid "Ej: Casa, Oficina"
+msgstr "例: 自宅、会社"
+
+#: app/templates/tienda/perfil.html:618 app/templates/tienda/perfil.html:1350
+msgid "Núm"
+msgstr "番号"
+
+#: app/templates/tienda/perfil.html:638 app/templates/tienda/perfil.html:1370
+msgid "Referencias"
+msgstr "参考情報"
+
+#: app/templates/tienda/perfil.html:639 app/templates/tienda/perfil.html:1371
+msgid "Entre calles, piso, etc."
+msgstr "交差する通り、階など"
+
+#: app/templates/tienda/perfil.html:648
+msgid "Guardar dirección"
+msgstr "住所を保存"
+
+#: app/templates/tienda/perfil.html:660
+msgid "Mis Favoritos"
+msgstr "お気に入り"
+
+#: app/templates/tienda/perfil.html:713 app/templates/tienda/perfil.html:1872
+msgid "No tienes productos en favoritos"
+msgstr "お気に入りに商品がありません"
+
+#: app/templates/tienda/perfil.html:725
+msgid ""
+"El programa de lealtad se abrió en una vista dedicada para que puedas ver"
+" tu nivel, puntos, cupones y beneficios sin recargar el perfil."
+msgstr "ロイヤルティプログラムが専用ビューで開きました。プロフィールを再読み込みせずにレベル、ポイント、クーポン、特典を確認できます。"
+
+#: app/templates/tienda/perfil.html:728
+msgid "Abrir Cliente Consentido"
+msgstr "Cliente Consentidoを開く"
+
+#: app/templates/tienda/perfil.html:738
+msgid ""
+"El monedero digital se abrió en una vista dedicada para que puedas ver el"
+" saldo, la tarjeta y transferir sin recargar el perfil."
+msgstr "デジタルウォレットが専用ビューで開きました。プロフィールを再読み込みせずに残高、カードを確認し、送金できます。"
+
+#: app/templates/tienda/perfil.html:741
+msgid "Abrir mi cartera"
+msgstr "マイウォレットを開く"
+
+#: app/templates/tienda/perfil.html:751
+msgid "Mi Complexión y Tallas"
+msgstr "私の体型とサイズ"
+
+#: app/templates/tienda/perfil.html:753 app/templates/tienda/perfil.html:898
+#: app/templates/tienda/perfil.html:2396 app/templates/tienda/perfil.html:2664
+#: app/templates/tienda/perfil.html:2713 app/templates/tienda/perfil.html:2940
+msgid "Sin datos"
+msgstr "データなし"
+
+#: app/templates/tienda/perfil.html:759
+msgid ""
+"Guarda tus tallas y preferencias para que te recomendemos productos a tu "
+"medida. Esta información es privada."
+msgstr "サイズと好みを保存すると、あなたに合った商品をおすすめできます。この情報は非公開です。"
+
+#: app/templates/tienda/perfil.html:769
+msgid "Medidas básicas"
+msgstr "基本的なサイズ"
+
+#: app/templates/tienda/perfil.html:770
+msgid "Ayúdanos a conocer tu cuerpo para recomendarte mejor."
+msgstr "より良いおすすめのために、あなたの体について教えてください。"
+
+#: app/templates/tienda/perfil.html:792 app/templates/tienda/perfil.html:942
+#: app/templates/tienda/perfil.html:1133 app/templates/tienda/perfil.html:1143
+#: app/templates/tienda/perfil.html:2433
+msgid "Selecciona"
+msgstr "選択"
+
+#: app/templates/tienda/perfil.html:800
+msgid "Pecho (cm)"
+msgstr "胸囲 (cm)"
+
+#: app/templates/tienda/perfil.html:807
+msgid "Cintura (cm)"
+msgstr "ウエスト (cm)"
+
+#: app/templates/tienda/perfil.html:814
+msgid "Cadera (cm)"
+msgstr "ヒップ (cm)"
+
+#: app/templates/tienda/perfil.html:823
+msgid "Mis tallas"
+msgstr "私のサイズ"
+
+#: app/templates/tienda/perfil.html:824
+msgid "Tus tallas habituales en cada categoría."
+msgstr "各カテゴリでの普段のサイズ。"
+
+#: app/templates/tienda/perfil.html:829
+msgid "Camisa / Blusa"
+msgstr "シャツ / ブラウス"
+
+#: app/templates/tienda/perfil.html:837
+#: app/templates/tienda/probador_virtual.html:705
+msgid "Pantalón"
+msgstr "ズボン"
+
+#: app/templates/tienda/perfil.html:853
+msgid "Sujetador"
+msgstr "ブラジャー"
+
+#: app/templates/tienda/perfil.html:864
+msgid "Selecciona los estilos que más te gustan (puedes elegir varios)."
+msgstr "最も好きなスタイルを選択してください (複数選択可)。"
+
+#: app/templates/tienda/perfil.html:870
+msgid "Colores que más sueles usar."
+msgstr "最もよく使う色。"
+
+#: app/templates/tienda/perfil.html:879
+msgid "Borrar datos"
+msgstr "データを消去"
+
+#: app/templates/tienda/perfil.html:885 app/templates/tienda/perfil.html:964
+msgid "Última actualización:"
+msgstr "最終更新:"
+
+#: app/templates/tienda/perfil.html:896
+msgid "Mis Intereses"
+msgstr "私の興味"
+
+#: app/templates/tienda/perfil.html:904
+msgid ""
+"Cuéntanos qué te interesa para mostrarte productos, marcas y contenido "
+"hechos para ti."
+msgstr "興味のあることを教えてください。あなたに合った商品、ブランド、コンテンツを表示します。"
+
+#: app/templates/tienda/perfil.html:908
+msgid "Cargando intereses..."
+msgstr "興味を読み込んでいます..."
+
+#: app/templates/tienda/perfil.html:914
+msgid "Categorías que me interesan"
+msgstr "興味のあるカテゴリ"
+
+#: app/templates/tienda/perfil.html:915
+msgid "Elige las categorías de productos que más te llaman la atención."
+msgstr "最も興味のある商品カテゴリを選択してください。"
+
+#: app/templates/tienda/perfil.html:920
+msgid "Marcas favoritas"
+msgstr "好きなブランド"
+
+#: app/templates/tienda/perfil.html:921
+msgid "Selecciona las marcas que más te gustan."
+msgstr "最も好きなブランドを選択してください。"
+
+#: app/templates/tienda/perfil.html:926
+msgid "Actividades y estilo de vida"
+msgstr "アクティビティとライフスタイル"
+
+#: app/templates/tienda/perfil.html:927
+msgid "Cuéntanos cómo usas nuestros productos."
+msgstr "商品の使い方を教えてください。"
+
+#: app/templates/tienda/perfil.html:932
+msgid "¿Para quién compras?"
+msgstr "誰のために買い物をしますか?"
+
+#: app/templates/tienda/perfil.html:933
+msgid "Nos ayuda a recomendarte productos para tus seres queridos."
+msgstr "大切な人への商品のおすすめに役立ちます。"
+
+#: app/templates/tienda/perfil.html:938
+msgid "Frecuencia de compra"
+msgstr "購入頻度"
+
+#: app/templates/tienda/perfil.html:939
+msgid "¿Con qué frecuencia compras en línea?"
+msgstr "オンラインで買い物をする頻度は?"
+
+#: app/templates/tienda/perfil.html:943
+msgid "Semanal"
+msgstr "毎週"
+
+#: app/templates/tienda/perfil.html:944
+msgid "Quincenal"
+msgstr "隔週"
+
+#: app/templates/tienda/perfil.html:945
+msgid "Mensual"
+msgstr "毎月"
+
+#: app/templates/tienda/perfil.html:946
+msgid "Cada 2 meses"
+msgstr "2か月ごと"
+
+#: app/templates/tienda/perfil.html:947
+msgid "Trimestral"
+msgstr "四半期ごと"
+
+#: app/templates/tienda/perfil.html:948
+msgid "Ocasional"
+msgstr "時々"
+
+#: app/templates/tienda/perfil.html:955
+msgid "Guardar intereses"
+msgstr "興味を保存"
+
+#: app/templates/tienda/perfil.html:958
+msgid "Borrar intereses"
+msgstr "興味を消去"
+
+#: app/templates/tienda/perfil.html:971
+msgid "Preferencias de Comunicación"
+msgstr "連絡設定"
+
+#: app/templates/tienda/perfil.html:972
+msgid "Elige cómo quieres que te contactemos. Puedes cambiarlo cuando quieras."
+msgstr "連絡方法を選択してください。いつでも変更できます。"
+
+#: app/templates/tienda/perfil.html:977
+msgid "Recibe novedades, promociones y confirmaciones de pedidos."
+msgstr "新着情報、プロモーション、注文確認を受け取ります。"
+
+#: app/templates/tienda/perfil.html:980
+msgid "Promociones y ofertas"
+msgstr "プロモーションとオファー"
+
+#: app/templates/tienda/perfil.html:984
+msgid "Confirmaciones y estado de pedidos"
+msgstr "確認と注文状況"
+
+#: app/templates/tienda/perfil.html:984
+msgid "(obligatorio)"
+msgstr "(必須)"
+
+#: app/templates/tienda/perfil.html:988
+msgid "Newsletter mensual"
+msgstr "月刊ニュースレター"
+
+#: app/templates/tienda/perfil.html:993
+msgid "WhatsApp / SMS"
+msgstr "WhatsApp / SMS"
+
+#: app/templates/tienda/perfil.html:994
+msgid "Recibe actualizaciones rápidas sobre tus pedidos."
+msgstr "注文に関する最新情報をすばやく受け取ります。"
+
+#: app/templates/tienda/perfil.html:997
+msgid "Estado de mis pedidos"
+msgstr "注文状況"
+
+#: app/templates/tienda/perfil.html:1001
+msgid "Promociones exclusivas"
+msgstr "限定プロモーション"
+
+#: app/templates/tienda/perfil.html:1006
+msgid "Notificaciones push"
+msgstr "プッシュ通知"
+
+#: app/templates/tienda/perfil.html:1007
+msgid "Avisos en tiempo real dentro de la app."
+msgstr "アプリ内のリアルタイム通知。"
+
+#: app/templates/tienda/perfil.html:1010
+msgid "Actualizaciones de pedidos"
+msgstr "注文の更新"
+
+#: app/templates/tienda/perfil.html:1014
+msgid "Ofertas y descuentos"
+msgstr "オファーと割引"
+
+#: app/templates/tienda/perfil.html:1020 app/templates/tienda/perfil.html:1062
+#: app/templates/tienda/perfil.html:1311
+msgid "Guardar preferencias"
+msgstr "設定を保存"
+
+#: app/templates/tienda/perfil.html:1028
+msgid "Privacidad y Datos"
+msgstr "プライバシーとデータ"
+
+#: app/templates/tienda/perfil.html:1029
+msgid "Administra qué información compartes y descarga tus datos personales."
+msgstr "共有する情報を管理し、個人データをダウンロードできます。"
+
+#: app/templates/tienda/perfil.html:1034
+msgid "Personalización de experiencia"
+msgstr "体験のパーソナライズ"
+
+#: app/templates/tienda/perfil.html:1035
+msgid "Usar mi historial para recomendaciones"
+msgstr "おすすめに履歴を使用"
+
+#: app/templates/tienda/perfil.html:1044
+msgid "Ayúdanos a mejorar con datos agregados"
+msgstr "集計データで改善にご協力ください"
+
+#: app/templates/tienda/perfil.html:1053
+msgid "Ofertas de terceros seleccionados"
+msgstr "厳選された第三者のオファー"
+
+#: app/templates/tienda/perfil.html:1068
+msgid "Descargar mis datos (PDF)"
+msgstr "自分のデータをダウンロード (PDF)"
+
+#: app/templates/tienda/perfil.html:1070
+msgid ""
+"Genera un reporte profesional con toda tu información personal: perfil, "
+"pedidos, direcciones, favoritos y más. Podrás guardarlo como PDF."
+msgstr "プロフィール、注文、住所、お気に入りなど、すべての個人情報を含むプロフェッショナルなレポートを作成します。PDFとして保存できます。"
+
+#: app/templates/tienda/perfil.html:1075
+msgid "Ver y descargar PDF"
+msgstr "PDFを表示してダウンロード"
+
+#: app/templates/tienda/perfil.html:1079
+msgid "Descargar JSON"
+msgstr "JSONをダウンロード"
+
+#: app/templates/tienda/perfil.html:1085 app/templates/tienda/perfil.html:1547
+msgid "Eliminar mi cuenta"
+msgstr "自分のアカウントを削除"
+
+#: app/templates/tienda/perfil.html:1086
+msgid "Esta acción es permanente y no se puede deshacer."
+msgstr "この操作は永続的で元に戻すことはできません。"
+
+#: app/templates/tienda/perfil.html:1091
+msgid "Eliminar cuenta"
+msgstr "アカウントを削除"
+
+#: app/templates/tienda/perfil.html:1102
+msgid ""
+"Aquí puedes ver y descargar las facturas de tus compras. Cada factura "
+"corresponde a uno de tus pedidos."
+msgstr "ここでは購入した商品の請求書を表示・ダウンロードできます。各請求書は1件の注文に対応しています。"
+
+#: app/templates/tienda/perfil.html:1107
+msgid "¿Cómo funciona?"
+msgstr "どのように機能しますか?"
+
+#: app/templates/tienda/perfil.html:1109
+msgid "Configura tus datos fiscales (RFC, razón social, etc.) una sola vez."
+msgstr "税務データ (RFC、会社名など) を一度だけ設定してください。"
+
+#: app/templates/tienda/perfil.html:1110
+msgid ""
+"Cada pedido que hiciste abajo tiene su botón \"PDF\" para descargar su "
+"factura."
+msgstr "下記の各注文には、請求書をダウンロードするための\"PDF\"ボタンがあります。"
+
+#: app/templates/tienda/perfil.html:1111
+msgid "Si aún no has hecho compras, no verás facturas disponibles."
+msgstr "まだ購入されていない場合、請求書は表示されません。"
+
+#: app/templates/tienda/marketplace/registro.html:229
+#: app/templates/tienda/perfil.html:1116
+msgid "Datos fiscales"
+msgstr "税務情報"
+
+#: app/templates/tienda/perfil.html:1117
+msgid "Configura tu RFC y régimen fiscal para futuras facturas."
+msgstr "今後の請求書のためにRFCと税制を設定してください。"
+
+#: app/templates/tienda/perfil.html:1121
+msgid "RFC"
+msgstr "RFC"
+
+#: app/templates/tienda/perfil.html:1128
+msgid "Nombre o empresa"
+msgstr "名前または会社名"
+
+#: app/templates/tienda/perfil.html:1134
+msgid "General de Ley Personas Morales"
+msgstr "一般法 - 法人"
+
+#: app/templates/tienda/perfil.html:1135
+msgid "Sueldos y Salarios"
+msgstr "給与"
+
+#: app/templates/tienda/perfil.html:1136
+msgid "Personas Físicas con Actividades Empresariales"
+msgstr "事業活動を行う個人"
+
+#: app/templates/tienda/perfil.html:1137
+msgid "Sin obligaciones fiscales"
+msgstr "納税義務なし"
+
+#: app/templates/tienda/perfil.html:1144
+msgid "Gastos en general"
+msgstr "一般的な支出"
+
+#: app/templates/tienda/perfil.html:1145
+msgid "Adquisición de mercancías"
+msgstr "商品の取得"
+
+#: app/templates/tienda/perfil.html:1146
+msgid "Honorarios médicos"
+msgstr "医療費"
+
+#: app/templates/tienda/perfil.html:1151
+msgid "Guardar datos fiscales"
+msgstr "税務データを保存"
+
+#: app/templates/tienda/perfil.html:1159
+msgid "Historial de facturas"
+msgstr "請求書履歴"
+
+#: app/templates/tienda/perfil.html:1161
+msgid "Recargar facturas"
+msgstr "請求書を再読み込み"
+
+#: app/templates/tienda/perfil.html:1170
+msgid "Factura"
+msgstr "請求書"
+
+#: app/templates/tienda/perfil.html:1176
+msgid "artículos"
+msgstr "商品"
+
+#: app/templates/tienda/perfil.html:1186
+msgid "Ver factura PDF"
+msgstr "PDF請求書を見る"
+
+#: app/templates/tienda/perfil.html:1195
+msgid "No tienes facturas disponibles porque aún no has realizado compras."
+msgstr "まだ購入されていないため、利用可能な請求書はありません。"
+
+#: app/templates/tienda/perfil.html:1208
+msgid "Agregar método"
+msgstr "方法を追加"
+
+#: app/templates/tienda/perfil.html:1211
+msgid "Administra tus tarjetas y métodos de pago guardados."
+msgstr "保存したカードとお支払い方法を管理できます。"
+
+#: app/templates/tienda/perfil.html:1214
+msgid "Cargando métodos..."
+msgstr "方法を読み込んでいます..."
+
+#: app/templates/tienda/perfil.html:1221
+msgid "No tienes métodos de pago guardados"
+msgstr "保存したお支払い方法がありません"
+
+#: app/templates/tienda/perfil.html:1223
+msgid "Agregar mi primer método"
+msgstr "最初の方法を追加"
+
+#: app/templates/tienda/perfil.html:1230
+msgid "Idioma y Región"
+msgstr "言語と地域"
+
+#: app/templates/tienda/perfil.html:1231
+msgid "Configura el idioma de la interfaz y tu región para envíos."
+msgstr "インターフェースの言語と配送地域を設定してください。"
+
+#: app/templates/tienda/perfil.html:1236
+msgid "Idioma de la interfaz"
+msgstr "インターフェースの言語"
+
+#: app/templates/tienda/perfil.html:1237
+msgid "Selecciona el idioma en el que quieres ver la tienda."
+msgstr "ストアを表示する言語を選択してください。"
+
+#: app/templates/tienda/perfil.html:1239
+msgid "Español (México)"
+msgstr "Español (México)"
+
+#: app/templates/tienda/perfil.html:1240
+msgid "Español (España)"
+msgstr "Español (España)"
+
+#: app/templates/tienda/perfil.html:1241
+msgid "Español (Argentina)"
+msgstr "Español (Argentina)"
+
+#: app/templates/tienda/perfil.html:1242
+msgid "Español (Colombia)"
+msgstr "Español (Colombia)"
+
+#: app/templates/tienda/perfil.html:1243
+msgid "English (US)"
+msgstr "English (US)"
+
+#: app/templates/tienda/perfil.html:1244
+msgid "English (UK)"
+msgstr "English (UK)"
+
+#: app/templates/tienda/perfil.html:1245
+msgid "Português (Brasil)"
+msgstr "Português (Brasil)"
+
+#: app/templates/tienda/perfil.html:1246
+msgid "Português (Portugal)"
+msgstr "Português (Portugal)"
+
+#: app/templates/tienda/perfil.html:1247
+msgid "Français (France)"
+msgstr "Français (France)"
+
+#: app/templates/tienda/perfil.html:1248
+msgid "Deutsch (Deutschland)"
+msgstr "Deutsch (Deutschland)"
+
+#: app/templates/tienda/perfil.html:1249
+msgid "Italiano (Italia)"
+msgstr "Italiano (Italia)"
+
+#: app/templates/tienda/perfil.html:1250
+msgid "日本語 (日本)"
+msgstr "日本語 (日本)"
+
+#: app/templates/tienda/perfil.html:1251
+msgid "中文 (简体)"
+msgstr "中文 (简体)"
+
+#: app/templates/tienda/perfil.html:1256
+msgid "Moneda"
+msgstr "通貨"
+
+#: app/templates/tienda/perfil.html:1257
+msgid "Moneda en la que se muestran los precios."
+msgstr "価格が表示される通貨。"
+
+#: app/templates/tienda/perfil.html:1259
+msgid "Peso mexicano"
+msgstr "メキシコペソ"
+
+#: app/templates/tienda/perfil.html:1260
+msgid "Dólar estadounidense"
+msgstr "米ドル"
+
+#: app/templates/tienda/perfil.html:1261
+msgid "Euro"
+msgstr "ユーロ"
+
+#: app/templates/tienda/perfil.html:1262
+msgid "Libra esterlina"
+msgstr "英ポンド"
+
+#: app/templates/tienda/perfil.html:1263
+msgid "Real brasileño"
+msgstr "ブラジルレアル"
+
+#: app/templates/tienda/perfil.html:1264
+msgid "Peso argentino"
+msgstr "アルゼンチンペソ"
+
+#: app/templates/tienda/perfil.html:1265
+msgid "Peso colombiano"
+msgstr "コロンビアペソ"
+
+#: app/templates/tienda/perfil.html:1266
+msgid "Peso chileno"
+msgstr "チリペソ"
+
+#: app/templates/tienda/perfil.html:1267
+msgid "Yen japonés"
+msgstr "日本円"
+
+#: app/templates/tienda/perfil.html:1268
+msgid "Yuan chino"
+msgstr "中国元"
+
+#: app/templates/tienda/perfil.html:1273
+msgid "Región / País"
+msgstr "地域 / 国"
+
+#: app/templates/tienda/perfil.html:1274
+msgid "Afecta los métodos de envío y disponibilidad de productos."
+msgstr "配送方法と商品の在庫状況に影響します。"
+
+#: app/templates/tienda/perfil.html:1277
+msgid "Estados Unidos"
+msgstr "アメリカ合衆国"
+
+#: app/templates/tienda/perfil.html:1278
+msgid "España"
+msgstr "スペイン"
+
+#: app/templates/tienda/perfil.html:1279
+msgid "Argentina"
+msgstr "アルゼンチン"
+
+#: app/templates/tienda/perfil.html:1280
+msgid "Colombia"
+msgstr "コロンビア"
+
+#: app/templates/tienda/perfil.html:1281
+msgid "Chile"
+msgstr "チリ"
+
+#: app/templates/tienda/perfil.html:1282
+msgid "Perú"
+msgstr "ペルー"
+
+#: app/templates/tienda/perfil.html:1283
+msgid "Brasil"
+msgstr "ブラジル"
+
+#: app/templates/tienda/perfil.html:1284
+msgid "Portugal"
+msgstr "ポルトガル"
+
+#: app/templates/tienda/perfil.html:1285
+msgid "Francia"
+msgstr "フランス"
+
+#: app/templates/tienda/perfil.html:1286
+msgid "Alemania"
+msgstr "ドイツ"
+
+#: app/templates/tienda/perfil.html:1287
+msgid "Italia"
+msgstr "イタリア"
+
+#: app/templates/tienda/perfil.html:1288
+msgid "Japón"
+msgstr "日本"
+
+#: app/templates/tienda/perfil.html:1289
+msgid "China"
+msgstr "中国"
+
+#: app/templates/tienda/perfil.html:1296
+msgid "Vista previa"
+msgstr "プレビュー"
+
+#: app/templates/tienda/perfil.html:1297
+msgid "Así se verán los precios reales en tu cuenta."
+msgstr "アカウントでの実際の価格はこのように表示されます。"
+
+#: app/templates/tienda/perfil.html:1304 app/templates/tienda/perfil.html:2246
+msgid "Cargando productos..."
+msgstr "商品を読み込んでいます..."
+
+#: app/templates/tienda/perfil.html:1335
+msgid "Editar Dirección"
+msgstr "住所を編集"
+
+#: app/templates/tienda/perfil.html:1395
+msgid "Desactivar Verificación en Dos Pasos"
+msgstr "2段階認証を無効にする"
+
+#: app/templates/tienda/perfil.html:1401
+msgid "Al desactivar 2FA, tu cuenta será menos segura. ¿Estás seguro?"
+msgstr "2FAを無効にすると、アカウントの安全性が低下します。よろしいですか?"
+
+#: app/templates/tienda/perfil.html:1403 app/templates/tienda/perfil.html:1434
+msgid "Confirma tu contraseña actual"
+msgstr "現在のパスワードを確認"
+
+#: app/templates/tienda/perfil.html:1405 app/templates/tienda/perfil.html:1436
+msgid "Tu contraseña"
+msgstr "あなたのパスワード"
+
+#: app/templates/tienda/perfil.html:1415
+msgid "Sí, desactivar"
+msgstr "はい、無効にします"
+
+#: app/templates/tienda/perfil.html:1432
+msgid "Esto invalidará todos los códigos anteriores y generará 8 nuevos."
+msgstr "これにより以前のコードはすべて無効になり、8個の新しいコードが生成されます。"
+
+#: app/templates/tienda/perfil.html:1446
+msgid "Regenerar"
+msgstr "再生成"
+
+#: app/templates/tienda/perfil.html:1458
+msgid "Nuevo método de pago"
+msgstr "新しいお支払い方法"
+
+#: app/templates/tienda/perfil.html:1462
+msgid "Tipo de método"
+msgstr "方法の種類"
+
+#: app/templates/tienda/perfil.html:1464
+msgid "Tarjeta de crédito / débito"
+msgstr "クレジット / デビットカード"
+
+#: app/templates/tienda/perfil.html:1466 app/templates/tienda/perfil.html:3611
+msgid "Pago en tienda (OXXO)"
+msgstr "店舗でのお支払い (OXXO)"
+
+#: app/templates/tienda/perfil.html:1472
+msgid "Número de tarjeta"
+msgstr "カード番号"
+
+#: app/templates/tienda/perfil.html:1478
+msgid "Nombre del titular"
+msgstr "カード名義人"
+
+#: app/templates/tienda/perfil.html:1480
+msgid "Como aparece en la tarjeta"
+msgstr "カードに記載のとおり"
+
+#: app/templates/tienda/perfil.html:1484
+msgid "Mes (MM)"
+msgstr "月 (MM)"
+
+#: app/templates/tienda/perfil.html:1490
+msgid "Año (AA)"
+msgstr "年 (YY)"
+
+#: app/templates/tienda/perfil.html:1504
+msgid ""
+"Modo sandbox: la tarjeta se tokeniza localmente sin enviar datos a "
+"ninguna pasarela externa."
+msgstr "サンドボックスモード: カードは外部ゲートウェイにデータを送信せず、ローカルでトークン化されます。"
+
+#: app/templates/tienda/perfil.html:1509
+msgid "Email de PayPal"
+msgstr "PayPalメール"
+
+#: app/templates/tienda/perfil.html:1517
+msgid "Se generará una referencia para pagar en efectivo al finalizar tu compra."
+msgstr "購入完了時に現金で支払うための参照番号が生成されます。"
+
+#: app/templates/tienda/perfil.html:1524
+msgid "Establecer como método predeterminado"
+msgstr "デフォルトの方法に設定"
+
+#: app/templates/tienda/perfil.html:1533
+msgid "Guardar"
+msgstr "保存"
+
+#: app/templates/tienda/perfil.html:1554
+msgid "Esta acción es permanente e irreversible."
+msgstr "この操作は永続的で取り消しできません。"
+
+#: app/templates/tienda/perfil.html:1556
+msgid "Se borrarán tus datos personales, favoritos y preferencias."
+msgstr "個人データ、お気に入り、設定が削除されます。"
+
+#: app/templates/tienda/perfil.html:1557
+msgid ""
+"Tus pedidos se conservarán por temas fiscales, pero sin acceso desde tu "
+"cuenta."
+msgstr "注文は税務上の理由で保持されますが、アカウントからはアクセスできません。"
+
+#: app/templates/tienda/perfil.html:1558
+msgid "Perderás tus puntos, cupones y saldo del monedero."
+msgstr "ポイント、クーポン、ウォレット残高が失われます。"
+
+#: app/templates/tienda/perfil.html:1559
+msgid "No podrás recuperar la cuenta."
+msgstr "アカウントを回復することはできません。"
+
+#: app/templates/tienda/perfil.html:1564
+msgid "Confirma tu contraseña para continuar"
+msgstr "続けるにはパスワードを確認してください"
+
+#: app/templates/tienda/perfil.html:1570
+msgid "Tu contraseña actual"
+msgstr "現在のパスワード"
+
+#: app/templates/tienda/perfil.html:1583
+msgid "Entiendo que esta acción es permanente y no se puede deshacer."
+msgstr "この操作は永続的で元に戻せないことを理解しています。"
+
+#: app/templates/tienda/perfil.html:1599
+msgid "Sí, eliminar mi cuenta"
+msgstr "はい、アカウントを削除します"
+
+#: app/templates/tienda/perfil.html:1692
+msgid "Contraseña débil"
+msgstr "弱いパスワード"
+
+#: app/templates/tienda/perfil.html:1696
+msgid "Contraseña aceptable"
+msgstr "許容できるパスワード"
+
+#: app/templates/tienda/perfil.html:1700
+msgid "Contraseña fuerte"
+msgstr "強いパスワード"
+
+#: app/templates/tienda/perfil.html:1704
+msgid "Contraseña muy fuerte"
+msgstr "非常に強いパスワード"
+
+#: app/templates/tienda/perfil.html:1721
+msgid "Las contraseñas coinciden"
+msgstr "パスワードが一致します"
+
+#: app/templates/tienda/perfil.html:1725
+msgid "Las contraseñas no coinciden"
+msgstr "パスワードが一致しません"
+
+#: app/templates/tienda/perfil.html:1761
+msgid "¿Estás seguro de cancelar este pedido?"
+msgstr "この注文をキャンセルしてもよろしいですか?"
+
+#: app/templates/tienda/perfil.html:1837
+msgid "¿Quitar este producto de favoritos?"
+msgstr "この商品をお気に入りから削除しますか?"
+
+#: app/templates/tienda/perfil.html:1878
+msgid "Producto eliminado de favoritos"
+msgstr "商品がお気に入りから削除されました"
+
+#: app/templates/tienda/perfil.html:1880
+msgid "No se pudo eliminar"
+msgstr "削除できませんでした"
+
+#: app/templates/tienda/perfil.html:1910
+msgid "Activo"
+msgstr "有効"
+
+#: app/templates/tienda/perfil.html:1911
+msgid "Protegido con app autenticadora"
+msgstr "認証アプリで保護"
+
+#: app/templates/tienda/perfil.html:1911
+msgid "códigos de respaldo"
+msgstr "バックアップコード"
+
+#: app/templates/tienda/perfil.html:1915
+msgid "Inactivo"
+msgstr "無効"
+
+#: app/templates/tienda/perfil.html:1944
+msgid "Error al iniciar 2FA"
+msgstr "2FAの開始中にエラーが発生しました"
+
+#: app/templates/tienda/perfil.html:1964
+msgid "Código copiado al portapapeles"
+msgstr "コードをクリップボードにコピーしました"
+
+#: app/templates/tienda/perfil.html:1973
+msgid "Ingresa un código de 6 dígitos"
+msgstr "6桁のコードを入力してください"
+
+#: app/templates/tienda/perfil.html:1996
+msgid "¡2FA activado correctamente!"
+msgstr "2FAが正常に有効になりました!"
+
+#: app/templates/tienda/perfil.html:1999
+msgid "Código incorrecto"
+msgstr "コードが正しくありません"
+
+#: app/templates/tienda/perfil.html:2025
+msgid "Códigos copiados al portapapeles"
+msgstr "コードをクリップボードにコピーしました"
+
+#: app/templates/tienda/perfil.html:2029
+msgid "CÓDIGOS DE RESPALDO - ORION SYSTEM"
+msgstr "バックアップコード - ORION SYSTEM"
+
+#: app/templates/tienda/perfil.html:2030
+msgid "Generados:"
+msgstr "生成済み:"
+
+#: app/templates/tienda/perfil.html:2032
+msgid "⚠️ Guárdalos en un lugar seguro. Cada código solo puede usarse una vez."
+msgstr "⚠️ 安全な場所に保管してください。各コードは1回のみ使用できます。"
+
+#: app/templates/tienda/perfil.html:2062 app/templates/tienda/perfil.html:2101
+#: app/templates/tienda/perfil.html:3113
+msgid "Ingresa tu contraseña"
+msgstr "パスワードを入力してください"
+
+#: app/templates/tienda/perfil.html:2077
+msgid "2FA desactivado"
+msgstr "2FAが無効です"
+
+#: app/templates/tienda/perfil.html:2081 app/templates/tienda/perfil.html:2124
+#: app/templates/tienda/perfil.html:3671 app/templates/tienda/perfil.html:3690
+msgid "Error"
+msgstr "エラー"
+
+#: app/templates/tienda/perfil.html:2122
+msgid "Códigos regenerados correctamente"
+msgstr "コードが正常に再生成されました"
+
+#: app/templates/tienda/perfil.html:2194
+msgid "Preferencias guardadas correctamente"
+msgstr "設定が正常に保存されました"
+
+#: app/templates/tienda/perfil.html:2196 app/templates/tienda/perfil.html:2340
+#: app/templates/tienda/perfil.html:2634 app/templates/tienda/perfil.html:2909
+#: app/templates/tienda/perfil.html:3003 app/templates/tienda/perfil.html:3283
+#: app/templates/tienda/perfil.html:3523 app/templates/tienda/perfil.html:3551
+msgid "Error al guardar"
+msgstr "保存中にエラーが発生しました"
+
+#: app/templates/tienda/perfil.html:2259
+msgid "No hay productos disponibles para mostrar"
+msgstr "表示できる商品がありません"
+
+#: app/templates/tienda/perfil.html:2295
+msgid "Error al cargar productos"
+msgstr "商品の読み込み中にエラーが発生しました"
+
+#: app/templates/tienda/perfil.html:2333
+msgid "Preferencias de idioma guardadas correctamente"
+msgstr "言語設定が正常に保存されました"
+
+#: app/templates/tienda/perfil.html:2376 app/templates/tienda/perfil.html:2697
+msgid "Error al cargar"
+msgstr "読み込みエラー"
+
+#: app/templates/tienda/perfil.html:2393 app/templates/tienda/perfil.html:2625
+msgid "Completo"
+msgstr "完了"
+
+#: app/templates/tienda/perfil.html:2409 app/templates/tienda/perfil.html:2726
+msgid "No se pudo cargar. Intenta de nuevo."
+msgstr "読み込めませんでした。もう一度お試しください。"
+
+#: app/templates/tienda/perfil.html:2581 app/templates/tienda/perfil.html:2855
+msgid "Guardando..."
+msgstr "保存中..."
+
+#: app/templates/tienda/perfil.html:2623
+msgid "Complexión guardada correctamente"
+msgstr "体型が正常に保存されました"
+
+#: app/templates/tienda/perfil.html:2645
+msgid "¿Borrar todos tus datos de complexión?"
+msgstr "体型データをすべて削除しますか?"
+
+#: app/templates/tienda/perfil.html:2656
+msgid "Datos eliminados"
+msgstr "データが削除されました"
+
+#: app/templates/tienda/perfil.html:2710 app/templates/tienda/perfil.html:2900
+msgid "Guardado"
+msgstr "保存済み"
+
+#: app/templates/tienda/perfil.html:2898
+msgid "Intereses guardados correctamente"
+msgstr "興味が正常に保存されました"
+
+#: app/templates/tienda/perfil.html:2920
+msgid "¿Borrar todos tus intereses guardados?"
+msgstr "保存した興味をすべて削除しますか?"
+
+#: app/templates/tienda/perfil.html:2931
+msgid "Intereses eliminados"
+msgstr "興味が削除されました"
+
+#: app/templates/tienda/perfil.html:3001
+msgid "Privacidad guardada correctamente"
+msgstr "プライバシーが正常に保存されました"
+
+#: app/templates/tienda/perfil.html:3022
+msgid "Preparando..."
+msgstr "準備中..."
+
+#: app/templates/tienda/perfil.html:3036
+msgid "No se pudieron descargar tus datos"
+msgstr "データをダウンロードできませんでした"
+
+#: app/templates/tienda/perfil.html:3042
+msgid "El servidor devolvió datos vacíos. Contacta a soporte."
+msgstr "サーバーから空のデータが返されました。サポートにお問い合わせください。"
+
+#: app/templates/tienda/perfil.html:3048
+msgid "Datos descargados correctamente"
+msgstr "データが正常にダウンロードされました"
+
+#: app/templates/tienda/perfil.html:3051
+msgid "Error de conexión al descargar tus datos"
+msgstr "データのダウンロード中に接続エラーが発生しました"
+
+#: app/templates/tienda/perfil.html:3119
+msgid "Debes marcar la casilla de confirmación"
+msgstr "確認チェックボックスにチェックを入れてください"
+
+#: app/templates/tienda/perfil.html:3124
+msgid "¿Estás completamente seguro? Esta acción no se puede deshacer."
+msgstr "本当によろしいですか? この操作は元に戻せません。"
+
+#: app/templates/tienda/perfil.html:3129
+msgid "Eliminando..."
+msgstr "削除中..."
+
+#: app/templates/tienda/perfil.html:3155
+msgid "La ruta /mi-cuenta/eliminar-cuenta NO existe en el backend. Revisa web.py."
+msgstr "ルート /mi-cuenta/eliminar-cuenta はバックエンドに存在しません。web.pyを確認してください。"
+
+#: app/templates/tienda/perfil.html:3157
+msgid ""
+"Tu sesión expiró. Cierra el modal, recarga la página e inicia sesión de "
+"nuevo."
+msgstr "セッションの有効期限が切れました。モーダルを閉じ、ページを再読み込みして再度ログインしてください。"
+
+#: app/templates/tienda/perfil.html:3159
+msgid ""
+"Error interno del servidor (500). Revisa la terminal de Flask para el "
+"traceback."
+msgstr "サーバー内部エラー (500)。トレースバックについてはFlaskターミナルを確認してください。"
+
+#: app/templates/tienda/perfil.html:3161
+msgid "Respuesta inesperada del servidor (HTTP "
+msgstr "サーバーからの予期しない応答 (HTTP "
+
+#: app/templates/tienda/perfil.html:3161
+msgid "). Revisa la consola del navegador."
+msgstr ")。ブラウザのコンソールを確認してください。"
+
+#: app/templates/tienda/perfil.html:3176
+msgid "Cuenta eliminada. Redirigiendo..."
+msgstr "アカウントが削除されました。リダイレクトしています..."
+
+#: app/templates/tienda/perfil.html:3182
+msgid "Error al eliminar la cuenta"
+msgstr "アカウントの削除中にエラーが発生しました"
+
+#: app/templates/tienda/perfil.html:3187
+msgid "Error de conexión: "
+msgstr "接続エラー: "
+
+#: app/templates/tienda/perfil.html:3245 app/templates/tienda/perfil.html:3280
+msgid "Actualizado:"
+msgstr "更新日:"
+
+#: app/templates/tienda/perfil.html:3276
+msgid "Datos fiscales guardados correctamente"
+msgstr "税務データが正常に保存されました"
+
+#: app/templates/tienda/perfil.html:3295
+msgid "ID de pedido inválido"
+msgstr "注文IDが無効です"
+
+#: app/templates/tienda/perfil.html:3314
+msgid "Abriendo factura en nueva pestaña..."
+msgstr "請求書を新しいタブで開いています..."
+
+#: app/templates/tienda/perfil.html:3316
+msgid "Abriendo factura..."
+msgstr "請求書を開いています..."
+
+#: app/templates/tienda/perfil.html:3386
+msgid "No se encontró el modal de métodos de pago."
+msgstr "お支払い方法のモーダルが見つかりませんでした。"
+
+#: app/templates/tienda/perfil.html:3430
+msgid "Número de tarjeta inválido. Verifica los dígitos."
+msgstr "カード番号が無効です。数字を確認してください。"
+
+#: app/templates/tienda/perfil.html:3433
+msgid "Ingresa el nombre del titular."
+msgstr "カード名義人の名前を入力してください。"
+
+#: app/templates/tienda/perfil.html:3436
+msgid "Mes de expiración inválido (01-12)."
+msgstr "有効期限の月が無効です (01-12)。"
+
+#: app/templates/tienda/perfil.html:3439
+msgid "Año de expiración inválido (2 dígitos)."
+msgstr "有効期限の年が無効です (2桁)。"
+
+#: app/templates/tienda/perfil.html:3442
+msgid "CVC inválido (3 o 4 dígitos)."
+msgstr "CVCが無効です (3桁または4桁)。"
+
+#: app/templates/tienda/perfil.html:3482
+msgid "Tarjeta agregada correctamente (sandbox)"
+msgstr "カードが正常に追加されました (サンドボックス)"
+
+#: app/templates/tienda/perfil.html:3485 app/templates/tienda/perfil.html:3489
+msgid "Error al guardar la tarjeta"
+msgstr "カードの保存中にエラーが発生しました"
+
+#: app/templates/tienda/perfil.html:3502
+msgid "Ingresa un email de PayPal válido."
+msgstr "有効なPayPalメールを入力してください。"
+
+#: app/templates/tienda/perfil.html:3520
+msgid "PayPal agregado correctamente"
+msgstr "PayPalが正常に追加されました"
+
+#: app/templates/tienda/perfil.html:3548
+msgid "Pago en tienda agregado"
+msgstr "店舗でのお支払いが追加されました"
+
+#: app/templates/tienda/perfil.html:3583
+msgid "Respuesta no-JSON del servidor"
+msgstr "サーバーからの非JSON応答"
+
+#: app/templates/tienda/perfil.html:3612
+msgid "Referencia generada al finalizar la compra"
+msgstr "購入完了時に生成される参照番号"
+
+#: app/templates/tienda/perfil.html:3621
+msgid "Predeterminar"
+msgstr "デフォルトに設定"
+
+#: app/templates/tienda/perfil.html:3651
+msgid ""
+"No se pudieron cargar los métodos de pago guardados. Puedes agregar uno "
+"nuevo."
+msgstr "保存したお支払い方法を読み込めませんでした。新しいものを追加できます。"
+
+#: app/templates/tienda/perfil.html:3659
+msgid "¿Eliminar este método de pago?"
+msgstr "このお支払い方法を削除しますか?"
+
+#: app/templates/tienda/perfil.html:3668
+msgid "Método eliminado"
+msgstr "方法が削除されました"
+
+#: app/templates/tienda/perfil.html:3687
+msgid "Método predeterminado actualizado"
+msgstr "デフォルトの方法が更新されました"
+
+#: app/templates/tienda/probador_virtual.html:10
+msgid "ORION | Probador Virtual"
+msgstr "ORION | バーチャル試着"
+
+#: app/templates/tienda/probador_virtual.html:578
+msgid "Probador Virtual"
+msgstr "バーチャル試着"
+
+#: app/templates/tienda/probador_virtual.html:582
+msgid "Sube tu foto, elige tus prendas y"
+msgstr "写真をアップロードし、アイテムを選んで"
+
+#: app/templates/tienda/probador_virtual.html:582
+msgid "prueba tu outfit"
+msgstr "コーディネートを試す"
+
+#: app/templates/tienda/probador_virtual.html:582
+msgid "al instante."
+msgstr "すぐに。"
+
+#: app/templates/tienda/probador_virtual.html:598
+msgid "Mi fotografía"
+msgstr "マイフォト"
+
+#: app/templates/tienda/probador_virtual.html:599
+msgid "Sin foto"
+msgstr "写真なし"
+
+#: app/templates/tienda/probador_virtual.html:607
+msgid "Sube tu fotografía"
+msgstr "写真をアップロード"
+
+#: app/templates/tienda/probador_virtual.html:608
+msgid "Preferentemente de cuerpo completo."
+msgstr "できれば全身で。"
+
+#: app/templates/tienda/probador_virtual.html:613
+msgid "Subir fotografía"
+msgstr "写真をアップロード"
+
+#: app/templates/tienda/probador_virtual.html:615
+msgid "o arrastra una imagen aquí"
+msgstr "または画像をここにドラッグ"
+
+#: app/templates/tienda/probador_virtual.html:619
+msgid "Tu fotografía"
+msgstr "あなたの写真"
+
+#: app/templates/tienda/probador_virtual.html:624
+msgid "Generando tu simulación..."
+msgstr "シミュレーションを生成中..."
+
+#: app/templates/tienda/probador_virtual.html:625
+msgid "Esto puede tomar unos segundos."
+msgstr "数秒かかる場合があります。"
+
+#: app/templates/tienda/probador_virtual.html:636
+msgid "Ver original"
+msgstr "原本を見る"
+
+#: app/templates/tienda/probador_virtual.html:639
+msgid "Descargar"
+msgstr "ダウンロード"
+
+#: app/templates/tienda/probador_virtual.html:662
+msgid "Selecciona tu outfit"
+msgstr "コーディネートを選択"
+
+#: app/templates/tienda/probador_virtual.html:670
+msgid "Camisas"
+msgstr "シャツ"
+
+#: app/templates/tienda/probador_virtual.html:671
+msgid "Pantalones"
+msgstr "パンツ"
+
+#: app/templates/tienda/probador_virtual.html:672
+#: app/templates/tienda/probador_virtual.html:706
+msgid "Tenis"
+msgstr "スニーカー"
+
+#: app/templates/tienda/probador_virtual.html:673
+msgid "Chaquetas"
+msgstr "ジャケット"
+
+#: app/templates/tienda/probador_virtual.html:704
+msgid "Vestido"
+msgstr "ドレス"
+
+#: app/templates/tienda/probador_virtual.html:707
+msgid "Chaqueta"
+msgstr "ジャケット"
+
+#: app/templates/tienda/probador_virtual.html:708
+msgid "Prenda"
+msgstr "衣類"
+
+#: app/templates/tienda/probador_virtual.html:722
+msgid "No hay productos disponibles"
+msgstr "利用可能な商品がありません"
+
+#: app/templates/tienda/probador_virtual.html:723
+msgid "Agrega productos desde el catálogo."
+msgstr "カタログから商品を追加してください。"
+
+#: app/templates/tienda/probador_virtual.html:734
+msgid "Productos seleccionados"
+msgstr "選択された商品"
+
+#: app/templates/tienda/probador_virtual.html:738
+#: app/templates/tienda/probador_virtual.html:895
+msgid "Aún no has seleccionado ningún producto."
+msgstr "まだ商品を選択していません。"
+
+#: app/templates/tienda/probador_virtual.html:744
+msgid "Probar outfit"
+msgstr "コーディネートを試す"
+
+#: app/templates/tienda/probador_virtual.html:747
+msgid "Generando..."
+msgstr "生成中..."
+
+#: app/templates/tienda/probador_virtual.html:856
+#: app/templates/tienda/probador_virtual.html:1094
+msgid " Foto subida"
+msgstr " 写真をアップロードしました"
+
+#: app/templates/tienda/probador_virtual.html:864
+msgid "No fue posible subir la fotografía."
+msgstr "写真をアップロードできませんでした。"
+
+#: app/templates/tienda/probador_virtual.html:900
+#, python-brace-format
+msgid "${p.nombre}"
+msgstr "${p.nombre}"
+
+#: app/templates/tienda/probador_virtual.html:947
+msgid "Primero sube tu fotografía."
+msgstr "まず写真をアップロードしてください。"
+
+#: app/templates/tienda/probador_virtual.html:952
+msgid "Selecciona al menos una prenda."
+msgstr "少なくとも1着の衣類を選択してください。"
+
+#: app/templates/tienda/probador_virtual.html:962
+msgid "Enviando tu foto y prendas al motor de IA..."
+msgstr "写真と衣類をAIエンジンに送信中..."
+
+#: app/templates/tienda/probador_virtual.html:983
+msgid "No fue posible iniciar la simulación."
+msgstr "シミュレーションを開始できませんでした。"
+
+#: app/templates/tienda/probador_virtual.html:989
+msgid "🧠 IA generando tu outfit..."
+msgstr "🧠 AIがコーディネートを生成中..."
+
+#: app/templates/tienda/probador_virtual.html:995
+msgid "Error de conexión al preparar el outfit."
+msgstr "コーディネートの準備中に接続エラーが発生しました。"
+
+#: app/templates/tienda/probador_virtual.html:1020
+msgid "⏳ La generación está tomando más de lo esperado..."
+msgstr "⏳ 生成に予想より時間がかかっています..."
+
+#: app/templates/tienda/probador_virtual.html:1021
+msgid "🎨 Creando tu outfit personalizado..."
+msgstr "🎨 パーソナライズされたコーディネートを作成中..."
+
+#: app/templates/tienda/probador_virtual.html:1039
+msgid " Outfit generado"
+msgstr " コーディネートを生成しました"
+
+#: app/templates/tienda/probador_virtual.html:1043
+msgid "Ocurrió un error al generar la simulación."
+msgstr "シミュレーションの生成中にエラーが発生しました。"
+
+#: app/templates/tienda/probador_virtual.html:1086
+msgid "📸 Foto original"
+msgstr "📸 元の写真"
+
+#: app/templates/tienda/rastrear_pedido.html:7
+#: app/templates/tienda/rastrear_pedido.html:206
+#: app/templates/tienda/rastrear_pedido.html:310
+msgid "Rastrear Pedido"
+msgstr "注文を追跡"
+
+#: app/templates/tienda/rastrear_pedido.html:249
+msgid "¡Pedido Encontrado!"
+msgstr "注文が見つかりました！"
+
+#: app/templates/tienda/rastrear_pedido.html:250
+msgid "Detalles de tu pedido"
+msgstr "ご注文の詳細"
+
+#: app/templates/tienda/rastrear_pedido.html:278
+msgid "Unidades"
+msgstr "点"
+
+#: app/templates/tienda/marketplace/index.html:234
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:134
+#: app/templates/tienda/mesa_regalos/ver.html:178
+#: app/templates/tienda/rastrear_pedido.html:302
+msgid "Volver a la tienda"
+msgstr "ストアに戻る"
+
+#: app/templates/tienda/rastrear_pedido.html:311
+msgid "Ingresa tu número de pedido y correo electrónico para rastrear tu compra"
+msgstr "注文番号とメールアドレスを入力して購入を追跡してください"
+
+#: app/templates/tienda/rastrear_pedido.html:316
+msgid "Número de pedido"
+msgstr "注文番号"
+
+#: app/templates/tienda/rastrear_pedido.html:326
+msgid "Rastrear pedido"
+msgstr "注文を追跡"
+
+#: app/templates/tienda/marketplace/registro.html:344
+#: app/templates/tienda/rastrear_pedido.html:339
+#: app/templates/tienda/servicios.html:1412
+msgid "Todos los derechos reservados."
+msgstr "無断転載を禁じます。"
+
+#: app/templates/tienda/servicios.html:7
+#: app/templates/tienda/servicios.html:1149
+msgid "Servicios Exclusivos"
+msgstr "特別なサービス"
+
+#: app/templates/tienda/servicios.html:1032
+msgid "Mesa de regalos"
+msgstr "ギフトレジストリ"
+
+#: app/templates/tienda/servicios.html:1067
+msgid "Ver Todo el Catálogo"
+msgstr "カタログをすべて見る"
+
+#: app/templates/tienda/servicios.html:1073
+msgid "Buscar servicios..."
+msgstr "サービスを検索..."
+
+#: app/templates/tienda/servicios.html:1105
+msgid "Experiencias disponibles ahora"
+msgstr "今すぐ利用できる体験"
+
+#: app/templates/tienda/servicios.html:1110
+msgid "Experience"
+msgstr "Experience"
+
+#: app/templates/tienda/servicios.html:1114
+msgid ""
+"Servicios diseñados para quienes exigen más que una simple compra. "
+"Prioridad, protección y logística inteligente en cada pedido."
+msgstr "ただの買い物以上のものを求める方のためのサービス。すべての注文に優先対応、保護、スマートな物流を。"
+
+#: app/templates/tienda/servicios.html:1119
+msgid "Explorar servicios"
+msgstr "サービスを見る"
+
+#: app/templates/tienda/servicios.html:1122
+#: app/templates/tienda/servicios.html:1256
+msgid "Únete al Club ORION"
+msgstr "ORIONクラブに参加"
+
+#: app/templates/tienda/servicios.html:1128
+msgid "K+"
+msgstr "K+"
+
+#: app/templates/tienda/servicios.html:1129
+msgid "Clientes activos"
+msgstr "アクティブなお客様"
+
+#: app/templates/tienda/servicios.html:1133
+msgid "Satisfacción"
+msgstr "満足度"
+
+#: app/templates/tienda/servicios.html:1137
+msgid "Compra en línea"
+msgstr "オンラインで購入"
+
+#: app/templates/tienda/servicios.html:1150
+msgid "Diseñados para tu comodidad"
+msgstr "快適さのためにデザイン"
+
+#: app/templates/tienda/servicios.html:1151
+msgid "Tres pilares que convierten cada compra en una experiencia sin fricción."
+msgstr "すべての買い物をスムーズな体験に変える3つの柱。"
+
+#: app/templates/tienda/servicios.html:1161
+#: app/templates/tienda/servicios.html:1393
+msgid "Click"
+msgstr "クリック"
+
+#: app/templates/tienda/servicios.html:1161
+msgid "Collect Pro"
+msgstr "Collect Pro"
+
+#: app/templates/tienda/servicios.html:1163
+msgid ""
+"Prioridad absoluta en la preparación de tu pedido. Recíbelo en tienda sin"
+" esperas, sin colas y en tiempo récord."
+msgstr "注文の準備は最優先です。待ち時間なし、行列なし、記録的な速さで店舗で受け取れます。"
+
+#: app/templates/tienda/servicios.html:1166
+msgid "Preparación en menos de 30 min"
+msgstr "30分以内に準備"
+
+#: app/templates/tienda/servicios.html:1167
+msgid "Acceso a caja preferente"
+msgstr "優先レジアクセス"
+
+#: app/templates/tienda/servicios.html:1168
+msgid "Notificaciones en tiempo real"
+msgstr "リアルタイム通知"
+
+#: app/templates/tienda/servicios.html:1171
+msgid "Activar servicio"
+msgstr "サービスを有効化"
+
+#: app/templates/tienda/servicios.html:1178
+msgid "Protección"
+msgstr "保護"
+
+#: app/templates/tienda/servicios.html:1182
+#: app/templates/tienda/servicios.html:1394
+msgid "Garantía Origen"
+msgstr "原産地保証"
+
+#: app/templates/tienda/servicios.html:1184
+msgid ""
+"Sustitución inmediata por equipo completamente nuevo ante cualquier "
+"defecto de fábrica. Cero reparaciones, cero trámites."
+msgstr "製造上の欠陥があった場合、新品と即座に交換します。修理なし、手続きなし。"
+
+#: app/templates/tienda/servicios.html:1187
+msgid "Reemplazo en 24 horas"
+msgstr "24時間以内に交換"
+
+#: app/templates/tienda/servicios.html:1188
+msgid "Cobertura nacional"
+msgstr "全国対応"
+
+#: app/templates/tienda/servicios.html:1189
+msgid "Sin costo adicional"
+msgstr "追加料金なし"
+
+#: app/templates/tienda/servicios.html:1192
+msgid "Conocer más"
+msgstr "詳しく見る"
+
+#: app/templates/tienda/servicios.html:1199
+msgid "Logística"
+msgstr "物流"
+
+#: app/templates/tienda/servicios.html:1203
+msgid "Rastreo GPS Live"
+msgstr "GPSライブ追跡"
+
+#: app/templates/tienda/servicios.html:1205
+msgid ""
+"Visualiza a tu repartidor en tiempo real con precisión milimétrica. Sabe "
+"exactamente cuándo llega tu pedido."
+msgstr "配達員をミリ単位の精度でリアルタイムに確認できます。注文がいつ届くか正確にわかります。"
+
+#: app/templates/tienda/servicios.html:1208
+msgid "Mapa en vivo"
+msgstr "ライブマップ"
+
+#: app/templates/tienda/servicios.html:1209
+msgid "Tiempo estimado al segundo"
+msgstr "秒単位の推定時間"
+
+#: app/templates/tienda/servicios.html:1210
+msgid "Historial de rutas"
+msgstr "ルート履歴"
+
+#: app/templates/tienda/servicios.html:1213
+msgid "Ver demo"
+msgstr "デモを見る"
+
+#: app/templates/tienda/servicios.html:1231
+msgid "¿Por qué somos diferentes?"
+msgstr "なぜ私たちは違うのですか？"
+
+#: app/templates/tienda/servicios.html:1234
+msgid "A diferencia de otras tiendas, en"
+msgstr "他のお店とは違い、"
+
+#: app/templates/tienda/servicios.html:1234
+msgid "ORION tú controlas la logística"
+msgstr "ORION、物流はあなたがコントロール"
+
+#: app/templates/tienda/servicios.html:1235
+msgid "Si tu producto llega tarde, tu siguiente envío es"
+msgstr "商品の到着が遅れた場合、次の送料は"
+
+#: app/templates/tienda/servicios.html:1235
+msgid "totalmente gratis"
+msgstr "完全無料"
+
+#: app/templates/tienda/servicios.html:1236
+msgid "Sin letras chiquitas, sin excusas."
+msgstr "小さな文字も言い訳もなし。"
+
+#: app/templates/tienda/servicios.html:1253
+msgid "Programa de lealtad"
+msgstr "ロイヤルティプログラム"
+
+#: app/templates/tienda/servicios.html:1259
+msgid ""
+"Acumula puntos en cada compra y desbloquea beneficios reales: envíos "
+"gratis, descuentos exclusivos, acceso anticipado a lanzamientos y "
+"atención prioritaria."
+msgstr "購入ごとにポイントをためて、送料無料、限定割引、新商品への先行アクセス、優先サポートなど本物の特典を解除しましょう。"
+
+#: app/templates/tienda/servicios.html:1265
+msgid "Puntos canjeables por descuento en tu siguiente pedido"
+msgstr "次回の注文で割引に交換できるポイント"
+
+#: app/templates/tienda/servicios.html:1269
+msgid "Envío gratis a partir del nivel Plata"
+msgstr "シルバーレベルから送料無料"
+
+#: app/templates/tienda/servicios.html:1273
+msgid "Cupones personalizados según tu historial de compra"
+msgstr "購入履歴に基づくパーソナライズされたクーポン"
+
+#: app/templates/tienda/servicios.html:1277
+msgid "Acceso anticipado a rebajas y nuevos productos"
+msgstr "セールと新商品への先行アクセス"
+
+#: app/templates/tienda/servicios.html:1283
+#: app/templates/tienda/widget_lealtad.html:60
+msgid "Ver mis beneficios"
+msgstr "特典を見る"
+
+#: app/templates/tienda/servicios.html:1286
+msgid "Crear cuenta"
+msgstr "アカウントを作成"
+
+#: app/templates/tienda/servicios.html:1303
+msgid "Oro"
+msgstr "ゴールド"
+
+#: app/templates/tienda/servicios.html:1304
+msgid "Multiplicador 2x"
+msgstr "2倍マルチプライヤー"
+
+#: app/templates/tienda/servicios.html:1337
+msgid "que valen la pena"
+msgstr "価値のある"
+
+#: app/templates/tienda/servicios.html:1340
+msgid ""
+"Recibe lanzamientos, descuentos exclusivos y acceso anticipado a las "
+"mejores promociones de ORION. Solo lo importante, cero spam."
+msgstr "新発売、限定割引、ORIONの最高のプロモーションへの先行アクセスをお届けします。大切なものだけ、スパムはゼロ。"
+
+#: app/templates/tienda/servicios.html:1353
+msgid "Sin spam. Cancela cuando quieras."
+msgstr "スパムなし。いつでもキャンセルできます。"
+
+#: app/templates/tienda/servicios.html:1370
+msgid "Redefiniendo la experiencia de compra con tecnología, cercanía y diseño."
+msgstr "テクノロジー、親しみやすさ、デザインでショッピング体験を再定義。"
+
+#: app/templates/tienda/servicios.html:1375
+msgid "Twitter / X"
+msgstr "Twitter / X"
+
+#: app/templates/tienda/servicios.html:1376
+msgid "TikTok"
+msgstr "TikTok"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:7
+#: app/templates/tienda/marketplace/vendedor_tienda.html:483
+#: app/templates/tienda/marketplace/vendedor_tienda.html:491
+#: app/templates/tienda/marketplace/vendedor_tienda.html:498
+#: app/templates/tienda/servicios.html:1381
+msgid "Tienda"
+msgstr "ストア"
+
+#: app/templates/tienda/servicios.html:1393
+msgid "Collect"
+msgstr "Collect"
+
+#: app/templates/tienda/servicios.html:1395
+msgid "Rastreo GPS"
+msgstr "GPS追跡"
+
+#: app/templates/tienda/servicios.html:1396
+msgid "Club ORION"
+msgstr "ORIONクラブ"
+
+#: app/templates/tienda/marketplace/index.html:315
+#: app/templates/tienda/servicios.html:1401
+msgid "Soporte"
+msgstr "サポート"
+
+#: app/templates/tienda/servicios.html:1403
+msgid "Centro de ayuda"
+msgstr "ヘルプセンター"
+
+#: app/templates/tienda/servicios.html:1405
+msgid "Términos y condiciones"
+msgstr "利用規約"
+
+#: app/templates/tienda/servicios.html:1406
+msgid "Aviso de privacidad"
+msgstr "プライバシー通知"
+
+#: app/templates/tienda/servicios.html:1412
+msgid "ORION System"
+msgstr "ORION System"
+
+#: app/templates/tienda/servicios.html:1413
+msgid "Hecho con"
+msgstr "作成:"
+
+#: app/templates/tienda/servicios.html:1413
+msgid "en México"
+msgstr "メキシコで"
+
+#: app/templates/tienda/servicios.html:1438
+msgid "¡Listo! Revisa tu correo para confirmar."
+msgstr "完了しました！確認のためメールをご確認ください。"
+
+#: app/templates/tienda/servicios.html:1443
+msgid "Bienvenido a las promociones exclusivas de ORION."
+msgstr "ORIONの限定プロモーションへようこそ。"
+
+#: app/templates/tienda/widget_chat.html:16
+msgid "🤖 Asistente virtual 24/7"
+msgstr "🤖 24時間365日バーチャルアシスタント"
+
+#: app/templates/tienda/widget_chat.html:38
+msgid "Escribe tu mensaje..."
+msgstr "メッセージを入力..."
+
+#: app/templates/tienda/widget_chat.html:44
+msgid "¿Precios?"
+msgstr "価格は？"
+
+#: app/templates/tienda/widget_chat.html:45
+msgid "Envíos"
+msgstr "配送"
+
+#: app/templates/tienda/widget_chat.html:46
+msgid "Garantía"
+msgstr "保証"
+
+#: app/templates/tienda/widget_chat.html:47
+msgid "Horario"
+msgstr "営業時間"
+
+#: app/templates/tienda/widget_chat.html:345
+msgid "Error al iniciar conversación."
+msgstr "会話の開始中にエラーが発生しました。"
+
+#: app/templates/tienda/widget_chat.html:388
+#: app/templates/tienda/widget_chat.html:464
+msgid "Tú"
+msgstr "あなた"
+
+#: app/templates/tienda/widget_chat.html:398
+#: app/templates/tienda/widget_chat.html:465
+msgid "🤖 IA"
+msgstr "🤖 AI"
+
+#: app/templates/tienda/widget_chat.html:398
+msgid "Asistente"
+msgstr "アシスタント"
+
+#: app/templates/tienda/widget_chat.html:426
+msgid "No hay mensajes aún. ¡Escribe algo!"
+msgstr "まだメッセージがありません。何か書いてみましょう!"
+
+#: app/templates/tienda/widget_chat.html:447
+msgid ".mensaje-cliente, .mensaje-admin, .mensaje-ia"
+msgstr ".mensaje-cliente, .mensaje-admin, .mensaje-ia"
+
+#: app/templates/tienda/widget_lealtad.html:7
+#: app/templates/tienda/widget_lealtad.html:407
+#: app/templates/tienda/widget_lealtad.html:428
+msgid "Bronce"
+msgstr "ブロンズ"
+
+#: app/templates/tienda/widget_lealtad.html:18
+msgid "Cliente Bronce"
+msgstr "ブロンズ会員"
+
+#: app/templates/tienda/widget_lealtad.html:33
+msgid "Valor"
+msgstr "金額"
+
+#: app/templates/tienda/widget_lealtad.html:43
+msgid "Progreso a"
+msgstr "への進捗"
+
+#: app/templates/tienda/widget_lealtad.html:43
+msgid "Plata"
+msgstr "シルバー"
+
+#: app/templates/tienda/widget_lealtad.html:50
+msgid "Te faltan $0 para subir"
+msgstr "レベルアップまであと $0"
+
+#: app/templates/tienda/widget_lealtad.html:442
+msgid "Te faltan $"
+msgstr "あと $"
+
+#: app/templates/tienda/widget_lealtad.html:442
+msgid "para subir"
+msgstr "レベルアップするには"
+
+#: app/templates/tienda/widget_lealtad.html:451
+msgid "Tus beneficios"
+msgstr "特典"
+
+#: app/templates/tienda/widget_lealtad.html:457
+msgid "Sigue comprando para desbloquear beneficios"
+msgstr "特典をアンロックするには買い物を続けましょう"
+
+#: app/templates/tienda/marketplace/estado.html:7
+msgid "Estado de mi solicitud"
+msgstr "申請状況"
+
+#: app/templates/tienda/marketplace/estado.html:40
+msgid "Solicitud en revisión"
+msgstr "申請を確認中"
+
+#: app/templates/tienda/marketplace/estado.html:42
+msgid "Estamos revisando tu solicitud para"
+msgstr "ご申請を確認中："
+
+#: app/templates/tienda/marketplace/estado.html:43
+msgid ""
+"Nuestro equipo la evaluará en menos de 24 horas. Te notificaremos por "
+"correo cuando esté lista."
+msgstr "チームが24時間以内に評価します。準備ができたらメールでお知らせします。"
+
+#: app/templates/tienda/marketplace/estado.html:53
+msgid "Solicitud rechazada"
+msgstr "申請が却下されました"
+
+#: app/templates/tienda/marketplace/estado.html:55
+msgid "Lamentablemente tu solicitud para"
+msgstr "残念ながら、あなたのリクエストは"
+
+#: app/templates/tienda/marketplace/estado.html:55
+msgid "no fue aprobada."
+msgstr "承認されませんでした。"
+
+#: app/templates/tienda/marketplace/estado.html:61
+msgid "Volver a intentar"
+msgstr "もう一度試す"
+
+#: app/templates/tienda/marketplace/estado.html:68
+msgid "Tienda suspendida"
+msgstr "停止中のストア"
+
+#: app/templates/tienda/marketplace/estado.html:70
+msgid "Tu tienda"
+msgstr "あなたのストア"
+
+#: app/templates/tienda/marketplace/estado.html:70
+msgid "está temporalmente suspendida."
+msgstr "一時的に停止中です。"
+
+#: app/templates/tienda/marketplace/estado.html:71
+msgid "Contacta a soporte para más información."
+msgstr "詳しくはサポートにお問い合わせください。"
+
+#: app/templates/tienda/marketplace/index.html:243
+msgid "Vende en ORION Marketplace"
+msgstr "ORIONマーケットプレイスで販売する"
+
+#: app/templates/tienda/marketplace/index.html:244
+msgid ""
+"Llega a miles de clientes, gestiona tu inventario y recibe pagos "
+"automáticos. Tú te encargas del producto, nosotros de la plataforma."
+msgstr "何千人もの顧客にリーチし、在庫を管理し、自動で支払いを受け取りましょう。商品はあなた、プラットフォームは私たちが担当します。"
+
+#: app/templates/tienda/marketplace/index.html:246
+msgid "Abrir mi tienda"
+msgstr "マイストアを開く"
+
+#: app/templates/tienda/marketplace/index.html:249
+#: app/templates/tienda/marketplace/index.html:324
+msgid "Cómo funciona"
+msgstr "仕組み"
+
+#: app/templates/tienda/marketplace/index.html:261
+msgid "Miles de clientes"
+msgstr "何千人ものお客様"
+
+#: app/templates/tienda/marketplace/index.html:262
+msgid "Accede a toda la audiencia de ORION desde el día uno."
+msgstr "初日からORIONのすべてのユーザーにリーチできます。"
+
+#: app/templates/tienda/marketplace/index.html:268
+msgid "Panel en vivo"
+msgstr "ライブパネル"
+
+#: app/templates/tienda/marketplace/index.html:269
+msgid "Ve tus ventas, stock y comisiones en tiempo real."
+msgstr "売上、在庫、手数料をリアルタイムで確認できます。"
+
+#: app/templates/tienda/marketplace/index.html:275
+msgid "Pagos automáticos"
+msgstr "自動支払い"
+
+#: app/templates/tienda/marketplace/index.html:276
+msgid "Recibe tus ganancias por transferencia cada semana."
+msgstr "毎週、振込で収益を受け取れます。"
+
+#: app/templates/tienda/marketplace/index.html:282
+msgid "Sin inversión"
+msgstr "投資なし"
+
+#: app/templates/tienda/marketplace/index.html:283
+msgid "Registro gratis. Solo pagas comisión por venta."
+msgstr "登録無料。販売ごとの手数料のみお支払いください。"
+
+#: app/templates/tienda/marketplace/index.html:297
+msgid "Vendedores activos"
+msgstr "アクティブな販売者"
+
+#: app/templates/tienda/marketplace/index.html:303
+msgid "Productos disponibles"
+msgstr "利用可能な商品"
+
+#: app/templates/tienda/marketplace/index.html:309
+msgid "Comisión"
+msgstr "手数料"
+
+#: app/templates/tienda/marketplace/index.html:325
+msgid "Abrir tu tienda toma 5 minutos. El proceso es simple."
+msgstr "ストアの開設は5分で完了します。手順はシンプルです。"
+
+#: app/templates/tienda/marketplace/index.html:329
+msgid "Regístrate gratis"
+msgstr "無料で登録"
+
+#: app/templates/tienda/marketplace/index.html:330
+msgid "Llena el formulario con los datos de tu tienda y datos fiscales."
+msgstr "店舗情報と税務情報をフォームに入力してください。"
+
+#: app/templates/tienda/marketplace/index.html:333
+msgid "Espera aprobación"
+msgstr "承認待ち"
+
+#: app/templates/tienda/marketplace/index.html:334
+msgid "Nuestro equipo revisa tu solicitud en menos de 24 horas."
+msgstr "チームが24時間以内にリクエストを確認します。"
+
+#: app/templates/tienda/marketplace/index.html:337
+msgid "Sube productos"
+msgstr "商品をアップロード"
+
+#: app/templates/tienda/marketplace/index.html:338
+msgid "Publica tu catálogo con fotos, precios y stock desde tu panel."
+msgstr "ダッシュボードから写真・価格・在庫付きでカタログを公開しましょう。"
+
+#: app/templates/tienda/marketplace/index.html:341
+msgid "Empieza a vender"
+msgstr "販売を始める"
+
+#: app/templates/tienda/marketplace/index.html:342
+msgid "Recibe pedidos, envíalos y cobra automáticamente cada semana."
+msgstr "注文を受け取り、発送し、毎週自動で入金を受け取りましょう。"
+
+#: app/templates/tienda/marketplace/index.html:350
+msgid "Vendedores destacados"
+msgstr "注目の販売者"
+
+#: app/templates/tienda/marketplace/index.html:351
+msgid "Conoce algunas de las tiendas que ya están vendiendo en ORION."
+msgstr "ORIONですでに販売しているストアをご紹介します。"
+
+#: app/templates/tienda/marketplace/index.html:356
+msgid "Vendedor"
+msgstr "販売者"
+
+#: app/templates/tienda/marketplace/index.html:374
+#: app/templates/tienda/marketplace/vendedor_tienda.html:547
+msgid "Ventas"
+msgstr "売上"
+
+#: app/templates/tienda/marketplace/index.html:384
+msgid "Ver tienda"
+msgstr "ストアを見る"
+
+#: app/templates/tienda/marketplace/index.html:398
+msgid "¿Listo para empezar?"
+msgstr "始める準備はできましたか？"
+
+#: app/templates/tienda/marketplace/index.html:399
+msgid ""
+"Únete a los vendedores que ya están creciendo con ORION. Registro "
+"gratuito, sin mensualidades."
+msgstr "ORIONとともに成長している販売者に参加しましょう。登録は無料、月額料金なし。"
+
+#: app/templates/tienda/marketplace/index.html:401
+msgid "Abrir mi tienda ahora"
+msgstr "今すぐマイストアを開く"
+
+#: app/templates/tienda/marketplace/index.html:408
+#: app/templates/tienda/marketplace/vendedor_tienda.html:708
+#: app/templates/tienda/mesa_regalos/crear.html:367
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:215
+#: app/templates/tienda/mesa_regalos/ver.html:317
+msgid "Todos los derechos reservados"
+msgstr "無断転載を禁じます"
+
+#: app/templates/tienda/marketplace/registro.html:7
+msgid "Registrar mi tienda"
+msgstr "マイストアを登録"
+
+#: app/templates/tienda/marketplace/registro.html:157
+msgid "Registra tu tienda"
+msgstr "ストアを登録"
+
+#: app/templates/tienda/marketplace/registro.html:158
+msgid "Completa el formulario. Revisaremos tu solicitud en menos de 24 horas."
+msgstr "フォームにご記入ください。24時間以内にご申請を確認いたします。"
+
+#: app/templates/tienda/marketplace/registro.html:179
+msgid "Antes de empezar:"
+msgstr "始める前に："
+
+#: app/templates/tienda/marketplace/registro.html:179
+msgid "Ten a la mano tu RFC, CLABE interbancaria (18 dígitos)"
+msgstr "RFCと銀行CLABE（18桁）をお手元にご用意ください"
+
+#: app/templates/tienda/marketplace/registro.html:180
+msgid ""
+"y datos de contacto de tu tienda. El registro es gratuito, solo pagas "
+"comisión por venta."
+msgstr "とストアの連絡先情報。登録は無料で、販売ごとの手数料のみお支払いいただきます。"
+
+#: app/templates/tienda/marketplace/registro.html:187
+msgid "Datos de la tienda"
+msgstr "ストア情報"
+
+#: app/templates/tienda/marketplace/registro.html:192
+msgid "Nombre de la tienda"
+msgstr "ストア名"
+
+#: app/templates/tienda/marketplace/registro.html:198
+msgid "Comisión propuesta (%)"
+msgstr "提案手数料（%）"
+
+#: app/templates/tienda/marketplace/registro.html:202
+msgid "Se negocia con el admin"
+msgstr "管理者と交渉"
+
+#: app/templates/tienda/marketplace/registro.html:205
+msgid "Descripción de tu tienda"
+msgstr "ストアの説明"
+
+#: app/templates/tienda/marketplace/registro.html:207
+msgid "¿Qué vendes? ¿Cuál es tu propuesta?"
+msgstr "何を売っていますか？あなたの提案は何ですか？"
+
+#: app/templates/tienda/marketplace/registro.html:210
+msgid "Categorías que vas a vender"
+msgstr "販売するカテゴリー"
+
+#: app/templates/tienda/marketplace/registro.html:212
+msgid "Belleza"
+msgstr "ビューティー"
+
+#: app/templates/tienda/marketplace/registro.html:212
+msgid "Juguetes"
+msgstr "おもちゃ"
+
+#: app/templates/tienda/marketplace/registro.html:212
+msgid "Libros"
+msgstr "本"
+
+#: app/templates/tienda/marketplace/registro.html:212
+msgid "Mascotas"
+msgstr "ペット"
+
+#: app/templates/tienda/marketplace/registro.html:212
+msgid "Automotriz"
+msgstr "自動車"
+
+#: app/templates/tienda/marketplace/registro.html:212
+msgid "Herramientas"
+msgstr "ツール"
+
+#: app/templates/tienda/marketplace/registro.html:212
+msgid "Videojuegos"
+msgstr "ビデオゲーム"
+
+#: app/templates/tienda/marketplace/registro.html:244
+msgid "Nombre legal o empresa"
+msgstr "正式名称または会社名"
+
+#: app/templates/tienda/marketplace/registro.html:247
+msgid "Teléfono de contacto"
+msgstr "連絡先電話番号"
+
+#: app/templates/tienda/marketplace/registro.html:253
+msgid "Email de contacto"
+msgstr "連絡先メール"
+
+#: app/templates/tienda/marketplace/registro.html:264
+msgid "Datos bancarios (para recibir pagos)"
+msgstr "銀行情報（支払いの受け取り用）"
+
+#: app/templates/tienda/marketplace/registro.html:269
+msgid "Banco"
+msgstr "銀行"
+
+#: app/templates/tienda/marketplace/registro.html:275
+msgid "CLABE interbancaria (18 dígitos)"
+msgstr "銀行間CLABE（18桁）"
+
+#: app/templates/tienda/marketplace/registro.html:282
+msgid "Titular de la cuenta"
+msgstr "口座名義人"
+
+#: app/templates/tienda/marketplace/registro.html:285
+msgid "Como aparece en el banco"
+msgstr "銀行明細に表示される通り"
+
+#: app/templates/tienda/marketplace/registro.html:293
+msgid "Dirección de la tienda"
+msgstr "ストアの住所"
+
+#: app/templates/tienda/marketplace/registro.html:333
+msgid "Enviar solicitud"
+msgstr "申請を送信"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:450
+#: app/templates/tienda/marketplace/vendedor_tienda.html:451
+msgid "Regresar"
+msgstr "戻る"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:505
+msgid "Vendedor verificado"
+msgstr "認証済み販売者"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:520
+msgid "producto"
+msgstr "商品"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:527
+msgid "Ver catálogo"
+msgstr "カタログを見る"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:531
+msgid "Contactar"
+msgstr "お問い合わせ"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:587
+msgid "Productos de la tienda"
+msgstr "店舗の商品"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:589
+msgid "resultado"
+msgstr "結果"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:599
+#: app/templates/tienda/marketplace/vendedor_tienda.html:605
+msgid "Producto"
+msgstr "商品"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:610
+msgid "Hasta 12 MSI"
+msgstr "最大12回まで金利なし"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:621
+msgid "¿Te gustó algo?"
+msgstr "気に入ったものはありましたか？"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:622
+msgid "Agrega los productos de"
+msgstr "の商品を追加"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:622
+msgid "esta tienda"
+msgstr "このストア"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:622
+msgid "a tu bolsa."
+msgstr "バッグに入れる。"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:624
+msgid "Seguir explorando"
+msgstr "探索を続ける"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:630
+msgid "Esta tienda aún no tiene productos"
+msgstr "このストアにはまだ商品がありません"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:631
+msgid "Vuelve pronto —"
+msgstr "またすぐお越しください —"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:631
+msgid "la tienda"
+msgstr "ストア"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:631
+msgid "está preparando novedades."
+msgstr "新商品を準備中です。"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:633
+msgid "Explorar catálogo"
+msgstr "カタログを見る"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:642
+msgid "Sobre la tienda"
+msgstr "ストアについて"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:662
+msgid "Ubicación"
+msgstr "場所"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:681
+msgid "Especialidades"
+msgstr "専門分野"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:696
+msgid "Contactar por"
+msgstr "連絡方法"
+
+#: app/templates/tienda/mesa_regalos/crear.html:7
+#: app/templates/tienda/mesa_regalos/crear.html:356
+msgid "Crear Mesa de Regalos"
+msgstr "ギフトレジストリを作成"
+
+#: app/templates/tienda/mesa_regalos/crear.html:172
+#: app/templates/tienda/mesa_regalos/ver.html:166
+#: app/templates/tienda/mesa_regalos/ver.html:178
+msgid "Mis Mesas"
+msgstr "マイレジストリ"
+
+#: app/templates/tienda/mesa_regalos/crear.html:183
+msgid "Crea tu Mesa de Regalos"
+msgstr "ギフトレジストリを作成"
+
+#: app/templates/tienda/mesa_regalos/crear.html:186
+msgid "Arma tu lista, compártela con tus invitados y recibe"
+msgstr "リストを作ってゲストと共有し、受け取りましょう"
+
+#: app/templates/tienda/mesa_regalos/crear.html:187
+msgid "en tu monedero electrónico ORION."
+msgstr "ORION電子ウォレットで。"
+
+#: app/templates/tienda/mesa_regalos/crear.html:191
+#, python-format
+msgid "% de regreso"
+msgstr "%還元"
+
+#: app/templates/tienda/mesa_regalos/crear.html:201
+msgid "Sin costo"
+msgstr "無料"
+
+#: app/templates/tienda/mesa_regalos/crear.html:201
+msgid "Creación gratuita"
+msgstr "無料で作成"
+
+#: app/templates/tienda/mesa_regalos/crear.html:202
+msgid "en monedero"
+msgstr "ウォレットで"
+
+#: app/templates/tienda/mesa_regalos/crear.html:203
+msgid "Link"
+msgstr "リンク"
+
+#: app/templates/tienda/mesa_regalos/crear.html:203
+msgid "personalizado"
+msgstr "パーソナライズ"
+
+#: app/templates/tienda/mesa_regalos/crear.html:204
+msgid "Fondo de"
+msgstr "の基金"
+
+#: app/templates/tienda/mesa_regalos/crear.html:204
+msgid "efectivo"
+msgstr "現金"
+
+#: app/templates/tienda/mesa_regalos/crear.html:213
+#: app/templates/tienda/mesa_regalos/crear.html:343
+msgid "Evento"
+msgstr "イベント"
+
+#: app/templates/tienda/mesa_regalos/crear.html:214
+#: app/templates/tienda/mesa_regalos/crear.html:345
+msgid "Regalos"
+msgstr "ギフト"
+
+#: app/templates/tienda/mesa_regalos/crear.html:215
+msgid "Efectivo"
+msgstr "現金"
+
+#: app/templates/tienda/mesa_regalos/crear.html:216
+msgid "Compartir"
+msgstr "共有"
+
+#: app/templates/tienda/mesa_regalos/crear.html:221
+msgid "Datos del evento"
+msgstr "イベント情報"
+
+#: app/templates/tienda/mesa_regalos/crear.html:222
+msgid "Cuéntanos sobre tu celebración para personalizar tu mesa."
+msgstr "お祝いについて教えてください。レジストリをパーソナライズします。"
+
+#: app/templates/tienda/mesa_regalos/crear.html:224
+msgid "Tipo de evento"
+msgstr "イベントの種類"
+
+#: app/templates/tienda/mesa_regalos/crear.html:230
+msgid "Bautizo"
+msgstr "洗礼"
+
+#: app/templates/tienda/mesa_regalos/crear.html:231
+msgid "ª Comunión"
+msgstr "初聖体"
+
+#: app/templates/tienda/mesa_regalos/crear.html:232
+msgid "Graduación"
+msgstr "卒業"
+
+#: app/templates/tienda/mesa_regalos/crear.html:233
+msgid "Otro"
+msgstr "その他"
+
+#: app/templates/tienda/mesa_regalos/crear.html:238
+msgid "Nombre del evento *"
+msgstr "イベント名 *"
+
+#: app/templates/tienda/mesa_regalos/crear.html:242
+msgid "Fecha del evento *"
+msgstr "イベント日 *"
+
+#: app/templates/tienda/mesa_regalos/crear.html:246
+msgid "Nombre(s) del festejado(a) *"
+msgstr "主役の名前 *"
+
+#: app/templates/tienda/mesa_regalos/crear.html:250
+msgid "Tu correo electrónico *"
+msgstr "メールアドレス *"
+
+#: app/templates/tienda/mesa_regalos/crear.html:254
+msgid "Mensaje para tus invitados (opcional)"
+msgstr "ゲストへのメッセージ（任意）"
+
+#: app/templates/tienda/mesa_regalos/crear.html:261
+msgid "Siguiente: Elegir regalos"
+msgstr "次へ：ギフトを選ぶ"
+
+#: app/templates/tienda/mesa_regalos/crear.html:267
+msgid "Elige tus regalos"
+msgstr "ギフトを選ぶ"
+
+#: app/templates/tienda/mesa_regalos/crear.html:268
+msgid "Selecciona los productos que te gustaría recibir."
+msgstr "受け取りたい商品を選択してください。"
+
+#: app/templates/tienda/mesa_regalos/crear.html:271
+msgid "Buscar productos... (ej: licuadora, toallas)"
+msgstr "商品を検索...（例：ミキサー、タオル）"
+
+#: app/templates/tienda/mesa_regalos/crear.html:291
+msgid "regalo(s) seleccionado(s)"
+msgstr "選択されたギフト"
+
+#: app/templates/tienda/mesa_regalos/crear.html:292
+msgid "Total:"
+msgstr "合計："
+
+#: app/templates/tienda/mesa_regalos/crear.html:297
+msgid "Siguiente: Fondo de efectivo"
+msgstr "次へ：現金ファンド"
+
+#: app/templates/tienda/mesa_regalos/crear.html:303
+#: app/templates/tienda/mesa_regalos/ver.html:239
+msgid "Fondo de efectivo"
+msgstr "現金基金"
+
+#: app/templates/tienda/mesa_regalos/crear.html:304
+msgid ""
+"Tus invitados también pueden contribuir con efectivo para tu luna de "
+"miel, enganche de casa, etc."
+msgstr "ゲストの方も、ハネムーンや住宅の頭金などのために現金で寄付できます。"
+
+#: app/templates/tienda/mesa_regalos/crear.html:308
+msgid "Activa tu fondo de efectivo"
+msgstr "現金基金を有効化"
+
+#: app/templates/tienda/mesa_regalos/crear.html:309
+msgid ""
+"Los invitados podrán aportar desde $100 MXN. Todo suma a tu monedero "
+"electrónico."
+msgstr "ゲストは$100 MXNから寄付できます。すべて電子ウォレットに入ります。"
+
+#: app/templates/tienda/mesa_regalos/crear.html:315
+msgid "Reset"
+msgstr "リセット"
+
+#: app/templates/tienda/mesa_regalos/crear.html:318
+msgid "Meta personalizada (opcional)"
+msgstr "カスタム目標（任意）"
+
+#: app/templates/tienda/mesa_regalos/crear.html:325
+msgid "Siguiente: Compartir"
+msgstr "次へ：共有"
+
+#: app/templates/tienda/mesa_regalos/crear.html:331
+msgid "Comparte tu mesa"
+msgstr "レジストリを共有"
+
+#: app/templates/tienda/mesa_regalos/crear.html:332
+msgid "Tu mesa está lista. Comparte el link con tus invitados."
+msgstr "テーブルが準備できました。リンクをゲストと共有しましょう。"
+
+#: app/templates/tienda/mesa_regalos/crear.html:335
+msgid "Se generará al crear la mesa..."
+msgstr "レジストリの作成時に生成されます..."
+
+#: app/templates/tienda/mesa_regalos/crear.html:346
+msgid "Valor regalos"
+msgstr "ギフトの金額"
+
+#: app/templates/tienda/mesa_regalos/crear.html:347
+msgid "Fondo efectivo"
+msgstr "手元現金"
+
+#: app/templates/tienda/mesa_regalos/crear.html:349
+msgid "Bonificación 10%"
+msgstr "10%ボーナス"
+
+#: app/templates/tienda/mesa_regalos/crear.html:367
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:215
+#: app/templates/tienda/mesa_regalos/ver.html:317
+msgid "ORION Mesa de Regalos"
+msgstr "ORIONギフトレジストリ"
+
+#: app/templates/tienda/mesa_regalos/crear.html:415
+msgid "Completa los campos obligatorios (*)"
+msgstr "必須項目を入力してください (*)"
+
+#: app/templates/tienda/mesa_regalos/crear.html:416
+msgid "Email inválido"
+msgstr "メールアドレスが無効です"
+
+#: app/templates/tienda/mesa_regalos/crear.html:418
+msgid "Selecciona al menos un regalo"
+msgstr "少なくとも1つのギフトを選択してください"
+
+#: app/templates/tienda/mesa_regalos/crear.html:466
+msgid "Crea primero la mesa para generar el link"
+msgstr "リンクを生成するには、まずレジストリを作成してください"
+
+#: app/templates/tienda/mesa_regalos/crear.html:469
+msgid "Link copiado al portapapeles"
+msgstr "リンクをコピーしました"
+
+#: app/templates/tienda/mesa_regalos/crear.html:476
+msgid "Creando..."
+msgstr "作成中..."
+
+#: app/templates/tienda/mesa_regalos/crear.html:500
+msgid "¡Mesa creada exitosamente!"
+msgstr "テーブルが正常に作成されました！"
+
+#: app/templates/tienda/mesa_regalos/crear.html:503
+msgid "Error al crear la mesa"
+msgstr "レジストリの作成中にエラーが発生しました"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:124
+msgid "Nueva mesa"
+msgstr "新しいレジストリ"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:142
+msgid ""
+"Administra tus listas, revisa los regalos reservados y comparte el link "
+"con tus invitados."
+msgstr "リストを管理し、予約済みのギフトを確認して、リンクをゲストと共有しましょう。"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:144
+msgid "Crear nueva mesa"
+msgstr "新しいレジストリを作成"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:159
+msgid "Activa"
+msgstr "アクティブ"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:161
+msgid "Cerrada"
+msgstr "終了"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:174
+msgid "regalos"
+msgstr "ギフト"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:178
+msgid "Fondo:"
+msgstr "基金:"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:182
+msgid "Bonificación:"
+msgstr "ボーナス："
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:190
+msgid "Ver mesa"
+msgstr "テーブルを見る"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:193
+msgid "Copiar link"
+msgstr "リンクをコピー"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:204
+msgid "Aún no tienes mesas de regalos"
+msgstr "まだギフトレジストリがありません"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:205
+#, python-format
+msgid ""
+"Crea tu primera mesa para bodas, baby showers, XV años y más. Recibe "
+"regalos y 10% de bonificación."
+msgstr "結婚式、ベビーシャワー、キンセアニェーラなどの最初のレジストリを作成しましょう。ギフトと10%のボーナスを受け取れます。"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:207
+msgid "Crear mi primera mesa"
+msgstr "初めてのレジストリを作成"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:223
+msgid "Copiado"
+msgstr "コピーしました"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:229
+msgid "¿Eliminar esta mesa de regalos? Esta acción no se puede deshacer."
+msgstr "このギフトテーブルを削除しますか？この操作は元に戻せません。"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:237
+msgid "Mesa eliminada correctamente"
+msgstr "レジストリを削除しました"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:240
+msgid "Error al eliminar"
+msgstr "削除中にエラーが発生しました"
+
+#: app/templates/tienda/mesa_regalos/ver.html:7
+msgid "Mesa de Regalos ORION"
+msgstr "ORIONギフトレジストリ"
+
+#: app/templates/tienda/mesa_regalos/ver.html:200
+msgid "Regalos recibidos"
+msgstr "受け取ったギフト"
+
+#: app/templates/tienda/mesa_regalos/ver.html:211
+msgid "Lista de regalos"
+msgstr "ギフトリスト"
+
+#: app/templates/tienda/mesa_regalos/ver.html:213
+msgid ""
+"Elige el regalo que quieras obsequiar. Si ya está reservado, puedes "
+"contribuir al fondo de efectivo."
+msgstr "贈りたいギフトを選んでください。すでに予約済みの場合は、現金基金に寄付できます。"
+
+#: app/templates/tienda/mesa_regalos/ver.html:225
+msgid "Reservado"
+msgstr "予約済み"
+
+#: app/templates/tienda/mesa_regalos/ver.html:228
+msgid "Regalar"
+msgstr "贈る"
+
+#: app/templates/tienda/mesa_regalos/ver.html:240
+msgid "También puedes contribuir con efectivo para"
+msgstr "現金で寄付することもできます："
+
+#: app/templates/tienda/mesa_regalos/ver.html:240
+msgid "Todo suma a su monedero electrónico ORION."
+msgstr "すべてORION電子ウォレットに加算されます。"
+
+#: app/templates/tienda/mesa_regalos/ver.html:246
+msgid "recaudados"
+msgstr "集まった"
+
+#: app/templates/tienda/mesa_regalos/ver.html:247
+msgid "Meta: $"
+msgstr "目標: $"
+
+#: app/templates/tienda/mesa_regalos/ver.html:251
+#: app/templates/tienda/mesa_regalos/ver.html:296
+msgid "Contribuir con efectivo"
+msgstr "現金で寄付する"
+
+#: app/templates/tienda/mesa_regalos/ver.html:258
+msgid "Invitados que han regalado"
+msgstr "ギフトを贈ったゲスト"
+
+#: app/templates/tienda/mesa_regalos/ver.html:278
+msgid "Regalar producto"
+msgstr "商品を贈る"
+
+#: app/templates/tienda/mesa_regalos/ver.html:289
+msgid "Confirmar regalo"
+msgstr "ギフトを確認"
+
+#: app/templates/tienda/mesa_regalos/ver.html:297
+msgid "Todo suma al monedero electrónico de"
+msgstr "すべて次の方の電子ウォレットに加算されます："
+
+#: app/templates/tienda/mesa_regalos/ver.html:299
+msgid "Monto a contribuir *"
+msgstr "寄付金額 *"
+
+#: app/templates/tienda/mesa_regalos/ver.html:310
+msgid "Contribuir"
+msgstr "寄付する"
+
+#: app/templates/tienda/mesa_regalos/ver.html:337
+#: app/templates/tienda/mesa_regalos/ver.html:372
+msgid "Ingresa tu nombre"
+msgstr "名前を入力してください"
+
+#: app/templates/tienda/mesa_regalos/ver.html:348
+msgid "¡Gracias por tu regalo! Se ha reservado correctamente."
+msgstr "ギフトありがとうございます！正しく予約されました。"
+
+#: app/templates/tienda/mesa_regalos/ver.html:351
+msgid "Error al reservar"
+msgstr "予約中にエラーが発生しました"
+
+#: app/templates/tienda/mesa_regalos/ver.html:371
+msgid "El monto mínimo es $100"
+msgstr "最低金額は$100です"
+
+#: app/templates/tienda/mesa_regalos/ver.html:383
+msgid "¡Gracias por tu contribución!"
+msgstr "ご寄付ありがとうございます！"
+
+#: app/templates/tienda/mesa_regalos/ver.html:386
+msgid "Error al contribuir"
+msgstr "寄付中にエラーが発生しました"
+
+#~ msgid "Mi Perfil"
+#~ msgstr "マイプロフィール"
+
+#~ msgid "Seguridad"
+#~ msgstr "セキュリティ"
+
+#~ msgid "Mis Pedidos"
+#~ msgstr "注文履歴"
+
+#~ msgid "Direcciones"
+#~ msgstr "住所"
+
+#~ msgid "Favoritos"
+#~ msgstr "お気に入り"
+
+#~ msgid "Comunicaciones"
+#~ msgstr "コミュニケーション"
+
+#~ msgid "Privacidad"
+#~ msgstr "プライバシー"
+
+#~ msgid "Facturación"
+#~ msgstr "請求"
+
+#~ msgid "Métodos de Pago"
+#~ msgstr "支払い方法"
+
+#~ msgid "Idioma"
+#~ msgstr "言語"
+
+#~ msgid "Cerrar Sesión"
+#~ msgstr "ログアウト"
+
+#~ msgid "Información Personal"
+#~ msgstr "個人情報"
+
+#~ msgid "Nombre(s)"
+#~ msgstr "名前"
+
+#~ msgid "Apellido Paterno"
+#~ msgstr "姓"
+
+#~ msgid "Apellido Materno"
+#~ msgstr "母方の姓"
+
+#~ msgid "Teléfono"
+#~ msgstr "電話番号"
+
+#~ msgid "Fecha de Nacimiento"
+#~ msgstr "生年月日"
+
+#~ msgid "Género"
+#~ msgstr "性別"
+
+#~ msgid "Guardar Cambios"
+#~ msgstr "変更を保存"
+
+#~ msgid "Seguridad de la Cuenta"
+#~ msgstr "アカウントのセキュリティ"
+
+#~ msgid "Verificación en dos pasos"
+#~ msgstr "二段階認証"
+
+#~ msgid "Cambiar contraseña"
+#~ msgstr "パスワード変更"
+
+#~ msgid "Contraseña actual"
+#~ msgstr "現在のパスワード"
+
+#~ msgid "Nueva contraseña"
+#~ msgstr "新しいパスワード"
+
+#~ msgid "Confirmar nueva contraseña"
+#~ msgstr "新しいパスワードを確認"
+
+#~ msgid "Actualizar contraseña"
+#~ msgstr "パスワードを更新"
+
+#~ msgid "Ver todos"
+#~ msgstr "すべて表示"
+
+#~ msgid "Todos"
+#~ msgstr "すべて"
+
+#~ msgid "Pendientes"
+#~ msgstr "保留中"
+
+#~ msgid "Confirmados"
+#~ msgstr "確認済み"
+
+#~ msgid "Enviados"
+#~ msgstr "発送済み"
+
+#~ msgid "Entregados"
+#~ msgstr "配達済み"
+
+#~ msgid "Cancelados"
+#~ msgstr "キャンセル済み"
+
+#~ msgid "Ver detalle"
+#~ msgstr "詳細を見る"
+
+#~ msgid "No tienes pedidos realizados"
+#~ msgstr "注文履歴はありません"
+
+#~ msgid "Mis Direcciones"
+#~ msgstr "私の住所"
+
+#~ msgid "Editar"
+#~ msgstr "編集"
+
+#~ msgid "Eliminar"
+#~ msgstr "削除"
+
+#~ msgid "Agregar dirección"
+#~ msgstr "住所を追加"
+
+#~ msgid "Nueva Dirección"
+#~ msgstr "新しい住所"
+
+#~ msgid "Calle"
+#~ msgstr "通り"
+
+#~ msgid "Colonia"
+#~ msgstr "地区"
+
+#~ msgid "Ciudad"
+#~ msgstr "市"
+
+#~ msgid "Estado"
+#~ msgstr "州"
+
+#~ msgid "Guardar dirección"
+#~ msgstr "住所を保存"
+
+#~ msgid "Mis Favoritos"
+#~ msgstr "お気に入り"
+
+#~ msgid "Ver producto"
+#~ msgstr "商品を見る"
+
+#~ msgid "Explorar productos"
+#~ msgstr "商品を探す"
+
+#~ msgid "Preferencias de Comunicación"
+#~ msgstr "コミュニケーション設定"
+
+#~ msgid "Guardar preferencias"
+#~ msgstr "設定を保存"
+
+#~ msgid "Privacidad y Datos"
+#~ msgstr "プライバシーとデータ"
+
+#~ msgid "Eliminar mi cuenta"
+#~ msgstr "アカウントを削除"
+
+#~ msgid "Datos fiscales"
+#~ msgstr "税務情報"
+
+#~ msgid "Historial de facturas"
+#~ msgstr "請求履歴"
+
+#~ msgid "Idioma y Región"
+#~ msgstr "言語と地域"
+
+#~ msgid "Moneda"
+#~ msgstr "通貨"
+
+#~ msgid "Región / País"
+#~ msgstr "地域 / 国"
+
+#~ msgid "Vista previa"
+#~ msgstr "プレビュー"
+
+#~ msgid "Guardar cambios"
+#~ msgstr "変更を保存"
+

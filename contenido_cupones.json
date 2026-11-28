@@ -1,0 +1,74 @@
+[
+  {
+    "_id": "6a55f774c8e0da3532ee1d4f",
+    "codigo": "JY19NBG0",
+    "nombre": "Descuento Julio 2027",
+    "descripcion": "Descuento Julio 2027"
+  },
+  {
+    "_id": "6ad47c7d70a360b4da0c6f0e",
+    "codigo": "AUTO-VIP-1792331997",
+    "nombre": "Descuento VIP Exclusivo",
+    "descripcion": "Generado automáticamente · Segmento VIP"
+  },
+  {
+    "_id": "6ad47c8770a360b4da0c6f0f",
+    "codigo": "AUTO-FRECUE-1792332007",
+    "nombre": "Recompensa Cliente Frecuente",
+    "descripcion": "Generado automáticamente · Segmento Frecuente"
+  },
+  {
+    "_id": "6ad47c9070a360b4da0c6f10",
+    "codigo": "AUTO-OCASIO-1792332016",
+    "nombre": "Incentivo Segunda Compra",
+    "descripcion": "Generado automáticamente · Segmento Ocasional"
+  },
+  {
+    "_id": "6ad47c9970a360b4da0c6f11",
+    "codigo": "AUTO-INACTI-1792332025",
+    "nombre": "Te Extrañamos - Regreso",
+    "descripcion": "Generado automáticamente · Segmento Inactivo"
+  },
+  {
+    "_id": "6ad47ca370a360b4da0c6f12",
+    "codigo": "AUTO-NUEVO-1792332035",
+    "nombre": "Bienvenida Cliente Nuevo",
+    "descripcion": "Generado automáticamente · Segmento Nuevo"
+  },
+  {
+    "_id": "6ad47cac70a360b4da0c6f13",
+    "codigo": "AUTO-TODOS-1792332044",
+    "nombre": "Campaña General",
+    "descripcion": "Generado automáticamente · Todos los clientes"
+  },
+  {
+    "_id": "6ad486d02f40ff1025f314e6",
+    "codigo": "ORION 20",
+    "nombre": "Cliente activo",
+    "descripcion": "Cliente activo"
+  },
+  {
+    "_id": "6ad48a0e2f40ff1025f314e7",
+    "codigo": "AUTO-PUNTOS-DLEH3QZC6M",
+    "nombre": "Canje de Puntos Premium",
+    "descripcion": "Alto saldo de puntos — generado automáticamente"
+  },
+  {
+    "_id": "6ad48a8c2f40ff1025f314e8",
+    "codigo": "AUTO-PUNTOS-DLH6DY7JZ5",
+    "nombre": "Canje de Puntos Premium",
+    "descripcion": "Alto saldo de puntos — generado automáticamente"
+  },
+  {
+    "_id": "6ad495d2886206bc2dea60aa",
+    "codigo": "AUTO-CUMPLE-DN713ZID59",
+    "nombre": "¡Feliz Cumpleaños!",
+    "descripcion": "Cumpleaños del mes — generado automáticamente"
+  },
+  {
+    "_id": "6ad495d2886206bc2dea60ab",
+    "codigo": "AUTO-PUNTOS-DN718NSWXB",
+    "nombre": "Canje de Puntos Premium",
+    "descripcion": "Alto saldo de puntos — generado automáticamente"
+  }
+]

@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devolución {{ devolucion['numero_devolucion'] if devolucion and devolucion['numero_devolucion'] else '' }} | ORION Admin</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --orion-primary: #e10098;
+            --dev-blue: #0284c7;
+            --dev-blue-dark: #0369a1;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+            background: #f5f6f8;
+            color: #1a1a2e;
+        }
+
+        .layout { display: flex; min-height: 100vh; }
+
+        /* ===== SIDEBAR ===== */
+        .sidebar {
+            width: 280px; background: #ffffff; border-right: 2px solid #e8e8e8;
+            padding: 0; height: 100vh; position: fixed; left: 0; top: 0;
+            overflow-y: auto; z-index: 1000; transition: all 0.3s ease;
+            box-shadow: 2px 0 20px rgba(0,0,0,0.05);
+            display: flex; flex-direction: column;
+        }
+        .sidebar .admin-profile {
+            padding: 25px 20px 20px; text-align: center;
+            border-bottom: 1px solid #e8e8e8;
+            background: linear-gradient(135deg, #e10098, #c00080);
+            flex-shrink: 0;
+        }
+        .sidebar .admin-profile .avatar {
+            width: 80px; height: 80px; border-radius: 50%; object-fit: cover;
+            border: 4px solid #fff;
+        }
+        .sidebar .admin-profile .name { font-weight: 700; font-size: 1.1rem; color: #fff; margin-top: 10px; }
+        .sidebar .admin-profile .email { font-size: 0.75rem; color: rgba(255,255,255,0.8); }
+        .sidebar .admin-profile .rol {
+            font-size: 0.65rem; color: #fff; text-transform: uppercase; font-weight: 700;
+            background: rgba(255,255,255,0.2); padding: 2px 12px; border-radius: 20px;
+            display: inline-block; margin-top: 5px;
+        }
+        .sidebar .logo {
+            font-size: 1.8rem; font-weight: 900; color: #e10098;
+            text-align: center; padding: 15px 0 5px; letter-spacing: -1px; flex-shrink: 0;
+        }
+        .sidebar .logo span { color: #1a1a2e; }
+        .sidebar .menu-scroll { flex: 1; overflow-y: auto; padding-bottom: 10px; }
+        .sidebar .panel-title {
+            font-size: 0.65rem; text-transform: uppercase; color: #888;
+            padding: 10px 25px 5px; letter-spacing: 2px; font-weight: 700;
+        }
+        .sidebar a {
+            display: flex; align-items: center; gap: 12px; padding: 11px 25px;
+            color: #555; text-decoration: none; transition: all 0.3s ease;
+            border-left: 3px solid transparent; font-size: 0.85rem; font-weight: 500;
+        }
+        .sidebar a i { width: 20px; font-size: 1rem; color: #888; }
+        .sidebar a:hover, .sidebar a.active {
+            background: #f8f0f5; color: #e10098; border-left-color: #e10098;
+        }
+        .sidebar a:hover i, .sidebar a.active i { color: #e10098; }
+        .sidebar .divider { height: 1px; background: #e8e8e8; margin: 10px 25px; }
+        .sidebar .logout-btn {
+            display: flex; align-items: center; gap: 12px; padding: 11px 25px;
+            color: #dc3545; text-decoration: none; transition: all 0.3s ease;
+            border-left: 3px solid transparent; font-size: 0.85rem; font-weight: 500;
+            cursor: pointer; background: transparent; border: none; width: 100%; text-align: left;
+        }
+        .sidebar .logout-btn i { width: 20px; color: #dc3545; }
+        .sidebar .logout-btn:hover { background: #fdf0f0; border-left-color: #dc3545; }
+
+        /* ===== MAIN ===== */
+        .main {
+            margin-left: 280px; padding: 30px 35px 20px;
+            width: 100%; min-height: 100vh; display: flex; flex-direction: column;
+        }
+
+        /* ===== BACK BAR ===== */
+        .top-bar {
+            display: flex; justify-content: space-between; align-items: center;
+            padding-bottom: 20px; border-bottom: 2px solid #e8e8e8;
+            margin-bottom: 25px; flex-wrap: wrap; gap: 15px;
+        }
+        .top-bar h1 {
+            font-size: 1.4rem; font-weight: 800; color: #1a1a2e;
+            display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+        }
+        .top-bar h1 i { color: var(--dev-blue); }
+        .top-bar .sub {
+            font-size: 0.82rem; color: #64748b; font-weight: 500;
+            margin-top: 4px; display: flex; gap: 10px; flex-wrap: wrap;
+        }
+        .top-bar .sub a {
+            color: var(--orion-primary); text-decoration: none;
+            font-weight: 600;
+        }
+        .top-bar .sub a:hover { text-decoration: underline; }
+
+        .btn-back-admin {
+            background: #ffffff; color: #334155;
+            border: 2px solid #e2e8f0; padding: 9px 18px;
+            border-radius: 50px; font-weight: 700; font-size: 0.82rem;
+            cursor: pointer; transition: all 0.2s; text-decoration: none;
+            display: inline-flex; align-items: center; gap: 8px;
+        }
+        .btn-back-admin:hover {
+            border-color: var(--dev-blue); color: var(--dev-blue);
+            background: #f0f9ff;
+        }
+
+        /* ===== LAYOUT DETALLE ===== */
+        .detalle-layout {
+            display: grid;
+            grid-template-columns: 1fr 380px;
+            gap: 24px;
+        }
+        @media (max-width: 1100px) {
+            .detalle-layout { grid-template-columns: 1fr; }
+        }
+
+        /* ===== CARD BASE ===== */
+        .info-card {
+            background: #ffffff;
+            border: 1px solid #e8e8e8;
+            border-radius: 16px;
+            padding: 24px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            margin-bottom: 20px;
+        }
+        .info-card .card-title {
+            font-size: 0.7rem;
+            color: var(--dev-blue);
+            text-transform: uppercase;
+            font-weight: 800;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+            display: flex; align-items: center; gap: 8px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        .info-card .card-title i { font-size: 1rem; }
+
+        /* ===== HEADER INFO ===== */
+        .header-card {
+            background: linear-gradient(135deg, #f0f9ff, #e0f2fe);
+            border: 2px solid #bae6fd;
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+        .header-card::before {
+            content: ''; position: absolute; top: -30%; right: -10%;
+            width: 200px; height: 200px;
+            background: rgba(2, 132, 199, 0.06); border-radius: 50%;
+        }
+        .header-card .dev-numero {
+            font-size: 1.5rem; font-weight: 900; color: #1a1a2e;
+            display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+            margin-bottom: 8px;
+        }
+        .header-card .dev-numero i { color: var(--dev-blue); }
+        .header-card .dev-numero span { color: var(--dev-blue); }
+        .header-card .monto-grande {
+            font-size: 2rem; font-weight: 900; color: var(--dev-blue);
+            margin-top: 12px;
+        }
+        .header-card .estado-line {
+            display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+            margin-top: 10px;
+        }
+
+        /* ===== BADGES ===== */
+        .badge-dev {
+            display: inline-flex; align-items: center; gap: 5px;
+            padding: 6px 16px; border-radius: 50px;
+            font-size: 0.72rem; font-weight: 800;
+            text-transform: uppercase; letter-spacing: 0.5px;
+        }
+        .badge-dev-solicitada  { background: #fff3cd; color: #856404; }
+        .badge-dev-aprobada    { background: #cce5ff; color: #004085; }
+        .badge-dev-en_transito { background: #d1ecf1; color: #0c5460; }
+        .badge-dev-recibida    { background: #e2e3f5; color: #383d72; }
+        .badge-dev-reembolsada { background: #d4edda; color: #155724; }
+        .badge-dev-rechazada   { background: #f8d7da; color: #721c24; }
+        .badge-dev-cancelada   { background: #e9ecef; color: #6c757d; }
+
+        /* ===== INFO GRID ===== */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+        }
+        .info-item {
+            background: #f8fafc;
+            border-radius: 12px;
+            padding: 14px 16px;
+            border-left: 3px solid var(--dev-blue);
+        }
+        .info-item .label {
+            font-size: 0.68rem;
+            color: #94a3b8;
+            text-transform: uppercase;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            margin-bottom: 4px;
+        }
+        .info-item .value {
+            font-size: 0.9rem;
+            color: #1a1a2e;
+            font-weight: 600;
+            word-break: break-word;
+        }
+        .info-item .value a {
+            color: var(--orion-primary);
+            text-decoration: none;
+        }
+        .info-item .value a:hover { text-decoration: underline; }
+
+        /* ===== MOTIVO ===== */
+        .motivo-box {
+            background: #f0f9ff;
+            border-left: 4px solid var(--dev-blue);
+            border-radius: 10px;
+            padding: 16px 18px;
+            margin-bottom: 15px;
+        }
+        .motivo-box .motivo-label {
+            font-size: 0.7rem; color: #94a3b8;
+            text-transform: uppercase; font-weight: 700;
+            letter-spacing: 0.5px; margin-bottom: 4px;
+        }
+        .motivo-box .motivo-value {
+            font-size: 1rem; font-weight: 700; color: #1a1a2e;
+        }
+        .motivo-box .comentarios {
+            margin-top: 10px; padding-top: 10px;
+            border-top: 1px dashed #bae6fd;
+            font-size: 0.85rem; color: #475569;
+            font-style: italic;
+        }
+
+        /* ===== ITEMS ===== */
+        .items-lista {
+            display: flex; flex-direction: column; gap: 10px;
+        }
+        .item-dev-full {
+            display: flex; align-items: center; gap: 14px;
+            padding: 12px 14px;
+            background: #fafafa;
+            border-radius: 12px;
+            border: 1px solid #f0f0f0;
+        }
+        .item-dev-full img {
+            width: 56px; height: 56px;
+            border-radius: 10px;
+            object-fit: cover;
+            border: 1px solid #eee;
+            background: #fff;
+            flex-shrink: 0;
+        }
+        .item-dev-full .info { flex: 1; min-width: 0; }
+        .item-dev-full .nom {
+            font-weight: 700; font-size: 0.9rem; color: #1a1a2e;
+        }
+        .item-dev-full .meta {
+            font-size: 0.75rem; color: #888; margin-top: 3px;
+        }
+        .item-dev-full .precios {
+            text-align: right;
+            font-size: 0.78rem;
+        }
+        .item-dev-full .precios .unit { color: #888; }
+        .item-dev-full .precios .total {
+            font-weight: 800; color: var(--dev-blue);
+            font-size: 0.95rem; margin-top: 2px;
+        }
+
+        /* ===== TIMELINE ===== */
+        .timeline {
+            position: relative;
+            padding-left: 24px;
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 7px; top: 4px; bottom: 4px;
+            width: 2px;
+            background: #e2e8f0;
+        }
+        .timeline-item {
+            position: relative;
+            padding-bottom: 18px;
+        }
+        .timeline-item:last-child { padding-bottom: 0; }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -22px; top: 4px;
+            width: 14px; height: 14px;
+            border-radius: 50%;
+            background: #cbd5e1;
+            border: 3px solid #fff;
+            box-shadow: 0 0 0 2px #cbd5e1;
+        }
+        .timeline-item.done::before {
+            background: var(--dev-blue);
+            box-shadow: 0 0 0 2px var(--dev-blue);
+        }
+        .timeline-item.current::before {
+            background: #f59e0b;
+            box-shadow: 0 0 0 2px #f59e0b;
+            animation: pulse 1.5s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.15); }
+        }
+        .timeline-item .tl-title {
+            font-weight: 700;
+            font-size: 0.85rem;
+            color: #1a1a2e;
+            text-transform: capitalize;
+        }
+        .timeline-item .tl-fecha {
+            font-size: 0.72rem;
+            color: #94a3b8;
+            margin-top: 2px;
+        }
+        .timeline-item .tl-nota {
+            font-size: 0.78rem;
+            color: #64748b;
+            margin-top: 4px;
+            padding: 6px 10px;
+            background: #f8fafc;
+            border-radius: 6px;
+            border-left: 2px solid #cbd5e1;
+        }
+
+        /* ===== PANEL ACCIONES ===== */
+        .acciones-panel {
+            background: #ffffff;
+            border: 2px solid var(--dev-blue);
+            border-radius: 16px;
+            padding: 22px;
+            box-shadow: 0 8px 30px rgba(2, 132, 199, 0.12);
+            position: sticky;
+            top: 20px;
+        }
+        .acciones-panel .panel-title {
+            font-size: 0.75rem;
+            color: var(--dev-blue);
+            text-transform: uppercase;
+            font-weight: 800;
+            letter-spacing: 1px;
+            margin-bottom: 14px;
+            display: flex; align-items: center; gap: 8px;
+        }
+        .acciones-panel .estado-actual-info {
+            font-size: 0.82rem;
+            color: #64748b;
+            margin-bottom: 16px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .form-group { margin-bottom: 14px; }
+        .form-group label {
+            font-size: 0.72rem;
+            color: #475569;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 6px;
+            display: block;
+        }
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 10px 14px;
+            border: 2px solid #e2e8f0;
+            border-radius: 10px;
+            font-family: inherit;
+            font-size: 0.88rem;
+            background: #f8fafc;
+            transition: all 0.2s;
+        }
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--dev-blue);
+            background: #fff;
+            box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.1);
+        }
+        .form-group textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        .btn-actualizar {
+            width: 100%;
+            background: var(--dev-blue);
+            color: #fff;
+            border: none;
+            padding: 12px 22px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: inherit;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+        .btn-actualizar:hover:not(:disabled) {
+            background: var(--dev-blue-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(2, 132, 199, 0.35);
+        }
+        .btn-actualizar:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .btn-accion-sec {
+            width: 100%;
+            background: transparent;
+            color: #64748b;
+            border: 2px solid #cbd5e1;
+            padding: 10px 22px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.82rem;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: inherit;
+            margin-top: 10px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            text-decoration: none;
+        }
+        .btn-accion-sec:hover {
+            border-color: var(--orion-primary);
+            color: var(--orion-primary);
+        }
+
+        .btn-danger-full {
+            width: 100%;
+            background: transparent;
+            color: #dc3545;
+            border: 2px solid #dc3545;
+            padding: 10px 22px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.82rem;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: inherit;
+            margin-top: 10px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+        .btn-danger-full:hover {
+            background: #dc3545;
+            color: #fff;
+        }
+
+        /* ===== MENSAJES INFORMATIVOS ===== */
+        .alert-info-dev {
+            background: #f0f9ff;
+            border-left: 3px solid var(--dev-blue);
+            border-radius: 8px;
+            padding: 10px 14px;
+            font-size: 0.8rem;
+            color: #0c5460;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+        .alert-info-dev i { margin-top: 2px; }
+
+        /* ===== TOAST ===== */
+        .toast-container {
+            position: fixed; top: 20px; right: 20px; z-index: 9999;
+            display: flex; flex-direction: column; gap: 10px;
+        }
+        .toast {
+            padding: 15px 25px; border-radius: 12px; color: white;
+            font-weight: 600; font-size: 0.9rem;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+            animation: slideIn 0.3s ease;
+            min-width: 250px; max-width: 450px;
+        }
+        .toast-success { background: #28a745; }
+        .toast-error { background: #dc3545; }
+        .toast-warning { background: #ffc107; color: #000; }
+        .toast-info { background: #17a2b8; }
+        @keyframes slideIn {
+            from { transform: translateX(100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        @keyframes slideOut {
+            from { transform: translateX(0); opacity: 1; }
+            to { transform: translateX(100%); opacity: 0; }
+        }
+        .toast-hide { animation: slideOut 0.3s ease forwards; }
+
+        /* ===== LOADING ===== */
+        .loading-overlay {
+            display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0,0,0,0.55); z-index: 9998;
+            justify-content: center; align-items: center; flex-direction: column; gap: 15px;
+        }
+        .loading-overlay.active { display: flex; }
+        .spinner {
+            width: 50px; height: 50px; border: 5px solid #f3f3f3;
+            border-top: 5px solid var(--dev-blue);
+            border-radius: 50%; animation: spin 1s linear infinite;
+        }
+        .loading-text {
+            color: white; font-weight: 700; font-size: 0.9rem;
+            background: rgba(0,0,0,0.6); padding: 8px 20px; border-radius: 50px;
+        }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .sidebar { width: 70px; }
+            .sidebar .logo, .sidebar .panel-title, .sidebar a span,
+            .sidebar .admin-profile .name, .sidebar .admin-profile .email,
+            .sidebar .admin-profile .rol, .sidebar .logout-btn span { display: none; }
+            .sidebar a { padding: 15px; justify-content: center; }
+            .sidebar a i { font-size: 1.3rem; }
+            .sidebar .admin-profile .avatar { width: 40px; height: 40px; }
+            .sidebar .admin-profile { padding: 10px; }
+            .sidebar .logout-btn { padding: 15px; justify-content: center; }
+            .main { margin-left: 70px; padding: 15px; }
+            .detalle-layout { grid-template-columns: 1fr; }
+            .acciones-panel { position: static; }
+        }
+        @media (max-width: 480px) {
+            .info-grid { grid-template-columns: 1fr; }
+            .header-card .monto-grande { font-size: 1.5rem; }
+            .header-card .dev-numero { font-size: 1.2rem; }
+            .item-dev-full { flex-wrap: wrap; }
+            .item-dev-full img { width: 44px; height: 44px; }
+            .item-dev-full .precios { width: 100%; text-align: left; }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- LOADING -->
+<div class="loading-overlay" id="loadingOverlay">
+    <div class="spinner"></div>
+    <div class="loading-text" id="loadingText">Actualizando...</div>
+</div>
+
+<!-- TOAST -->
+<div class="toast-container" id="toastContainer"></div>
+
+<div class="layout">
+
+    <!-- ===== SIDEBAR ===== -->
+    <nav class="sidebar">
+        <div class="admin-profile">
+            {% if session.get('foto') %}
+                <img src="{{ url_for('static', filename='uploads/' + session.get('foto')) }}" class="avatar" alt="Admin">
+            {% else %}
+                <img src="https://ui-avatars.com/api/?name={{ session.get('nombre', 'Admin') }}&background=e10098&color=fff&size=80&bold=true" class="avatar" alt="Admin">
+            {% endif %}
+            <div class="name">{{ session.get('nombre', 'Administrador') }}</div>
+            <div class="email">{{ session.get('email', 'admin@orion.com') }}</div>
+            <div class="rol"><i class="fas fa-shield-alt"></i> Administrador</div>
+        </div>
+
+        <div class="logo">ORION<span>.</span></div>
+
+        <div class="menu-scroll">
+            <div class="panel-title">MENÚ PRINCIPAL</div>
+            <a href="{{ url_for('web.dashboard') }}"><i class="fas fa-home"></i> <span>Inicio</span></a>
+            <a href="{{ url_for('web.lista_usuarios') }}"><i class="fas fa-users"></i> <span>Usuarios</span></a>
+            <a href="{{ url_for('web.lista_categorias') }}"><i class="fas fa-tags"></i> <span>Categorías</span></a>
+            <a href="{{ url_for('web.lista_marcas') }}"><i class="fas fa-building"></i> <span>Marcas</span></a>
+            <a href="{{ url_for('web.lista_productos') }}"><i class="fas fa-box"></i> <span>Productos</span></a>
+            <a href="{{ url_for('web.admin_listar_pedidos') }}"><i class="fas fa-shopping-cart"></i> <span>Pedidos</span></a>
+            <a href="{{ url_for('web.admin_devoluciones') }}" class="active"><i class="fas fa-undo-alt"></i> <span>Devoluciones</span></a>
+            <a href="{{ url_for('web.lista_atributos') }}"><i class="fas fa-list-ul"></i> <span>Atributos</span></a>
+            <div class="divider"></div>
+
+            <div class="panel-title">REPORTES</div>
+            <a href="{{ url_for('web.admin_reporte_ventas') }}"><i class="fas fa-chart-line"></i> <span>Ventas</span></a>
+            <div class="divider"></div>
+
+            <div class="panel-title">PROMOCIONES</div>
+            <a href="{{ url_for('web.admin_listar_promociones') }}"><i class="fas fa-gift"></i> <span>Promociones</span></a>
+            <a href="{{ url_for('web.admin_listar_cupones') }}"><i class="fas fa-ticket-alt"></i> <span>Cupones</span></a>
+
+            <div class="divider"></div>
+            <div class="panel-title">INTELIGENCIA ARTIFICIAL</div>
+            <a href="{{ url_for('web.segmentacion_clientes') }}"><i class="fas fa-pie-chart"></i> <span>Segmentación</span></a>
+            <a href="{{ url_for('web.prediccion_ventas') }}"><i class="fas fa-chart-bar"></i> <span>Predicción Ventas</span></a>
+            <a href="{{ url_for('web.prediccion_abandono') }}"><i class="fas fa-exclamation-triangle"></i> <span>Predicción Abandono</span></a>
+            <a href="{{ url_for('web.deteccion_fraude') }}"><i class="fas fa-shield-alt"></i> <span>Detección Fraude</span></a>
+
+            <div class="divider"></div>
+            <div class="panel-title">CONFIGURACIÓN</div>
+            <a href="{{ url_for('web.analisis') }}"><i class="fas fa-analytics"></i> <span>Análisis</span></a>
+            <a href="{{ url_for('web.inteligencia') }}"><i class="fas fa-brain"></i> <span>Inteligencia</span></a>
+            <a href="{{ url_for('web.reportes') }}"><i class="fas fa-file-alt"></i> <span>Reportes</span></a>
+            <a href="{{ url_for('web.configuracion') }}"><i class="fas fa-cog"></i> <span>Configuración</span></a>
+
+            <div class="divider"></div>
+            <form action="{{ url_for('web.logout') }}" method="GET" style="margin: 0;">
+                <button type="submit" class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i> <span>Cerrar Sesión</span>
+                </button>
+            </form>
+        </div>
+    </nav>
+
+    <!-- ===== CONTENIDO ===== -->
+    <main class="main">
+
+        <header class="top-bar">
+            <div>
+                <h1>
+                    <i class="fas fa-undo-alt"></i>
+                    Devolución
+                    #{{ devolucion['numero_devolucion'] if devolucion and devolucion['numero_devolucion'] else (devolucion['_id']|string|truncate(8, True, '') if devolucion and devolucion['_id'] else 'N/A') }}
+                </h1>
+                <div class="sub">
+                    {% if devolucion %}
+                    <span><i class="fas fa-receipt"></i> Pedido:
+                        <a href="{{ url_for('web.admin_ver_pedido', id=devolucion['pedido_id']) }}">
+                            #{{ devolucion['numero_pedido'] if devolucion['numero_pedido'] else (devolucion['pedido_id']|string|truncate(8, True, '') if devolucion['pedido_id'] else 'N/A') }}
+                        </a>
+                    </span>
+                    <span><i class="fas fa-calendar-plus"></i>
+                        {% set _created = devolucion['created_at'] %}
+                        {% if _created %}
+                            {{ _created.strftime('%d/%m/%Y %H:%M') if _created.strftime is defined else _created }}
+                        {% else %}
+                            N/A
+                        {% endif %}
+                    </span>
+                    {% endif %}
+                </div>
+            </div>
+            <a href="{{ url_for('web.admin_devoluciones') }}" class="btn-back-admin">
+                <i class="fas fa-arrow-left"></i> Volver a la lista
+            </a>
+        </header>
+
+        {% if devolucion %}
+        {#
+          ⚠️ IMPORTANTE — 'devolucion' es un dict de MongoDB.
+          En Jinja2, la sintaxis punto `devolucion.items` devuelve el MÉTODO
+          `dict.items` (builtin), NO la clave 'items' → luego `|length` explota.
+
+          Solución: SIEMPRE acceder con corchetes `devolucion['items']`.
+          Se usa también `'items' in devolucion` para validar la clave antes
+          de acceder (evita UndefinedError si el documento no la tuviera).
+
+          Bonus: aunque se instale `patch_jinja_dict_first` (que prioriza la
+          clave sobre el método), aquí seguimos siendo explícitos para que
+          la plantilla funcione incluso sin el parche.
+        #}
+        {% set items_dev = devolucion['items'] if 'items' in devolucion and devolucion['items'] else [] %}
+        {% set total_items = items_dev|length %}
+
+        <div class="detalle-layout">
+
+            <!-- ===== COLUMNA IZQUIERDA ===== -->
+            <div>
+
+                <!-- HEADER CARD -->
+                <div class="header-card">
+                    <div class="dev-numero">
+                        <i class="fas fa-undo-alt"></i>
+                        Devolución
+                        <span>#{{ devolucion['numero_devolucion'] if devolucion['numero_devolucion'] else (devolucion['_id']|string|truncate(8, True, '') if devolucion['_id'] else 'N/A') }}</span>
+                    </div>
+                    <div class="estado-line">
+                        {% set estado_actual_hdr = devolucion['estado'] if devolucion['estado'] else 'solicitada' %}
+                        <span class="badge-dev badge-dev-{{ estado_actual_hdr }}">
+                            {{ estado_actual_hdr|replace('_',' ')|title }}
+                        </span>
+                    </div>
+                    <div class="monto-grande">
+                        ${{ "%.2f"|format(devolucion['monto_total']|default(0, true)) }} <span style="font-size:0.9rem; color:#64748b; font-weight:600;">MXN</span>
+                    </div>
+                </div>
+
+                <!-- INFO CLIENTE -->
+                <div class="info-card">
+                    <div class="card-title">
+                        <i class="fas fa-user-circle"></i> Cliente
+                    </div>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <div class="label">Nombre</div>
+                            <div class="value">{{ devolucion['usuario_nombre'] or 'No especificado' }}</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="label">Email</div>
+                            <div class="value">{{ devolucion['usuario_email'] or 'No especificado' }}</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="label">Usuario ID</div>
+                            <div class="value" style="font-size:0.78rem; font-family:monospace;">{{ devolucion['usuario_id'] or '—' }}</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MOTIVO -->
+                <div class="info-card">
+                    <div class="card-title">
+                        <i class="fas fa-info-circle"></i> Motivo de la devolución
+                    </div>
+                    <div class="motivo-box">
+                        <div class="motivo-label">Motivo</div>
+                        <div class="motivo-value">
+                            {{ devolucion['motivo_label'] if devolucion['motivo_label'] else (devolucion['motivo']|replace('_',' ')|title if devolucion['motivo'] else 'No especificado') }}
+                        </div>
+                        {% if devolucion['comentarios'] %}
+                        <div class="comentarios">
+                            <i class="fas fa-quote-left" style="opacity:0.6;"></i>
+                            "{{ devolucion['comentarios'] }}"
+                        </div>
+                        {% endif %}
+                    </div>
+                </div>
+
+                <!-- PRODUCTOS -->
+                <div class="info-card">
+                    <div class="card-title">
+                        <i class="fas fa-box-seam"></i> Productos a devolver
+                        <span style="color:#94a3b8; font-weight:600; text-transform:none; letter-spacing:0; font-size:0.75rem; margin-left:auto;">
+                            {{ total_items }} artículo{{ 's' if total_items != 1 else '' }}
+                        </span>
+                    </div>
+                    <div class="items-lista">
+                        {% if total_items > 0 %}
+                            {% for item in items_dev %}
+                            <div class="item-dev-full">
+                                {% set imagen = item['imagen'] or item['foto'] or 'default.jpg' %}
+                                <img src="{{ url_for('static', filename='uploads/productos/' + imagen) }}"
+                                     alt="{{ item['nombre'] or 'Producto' }}"
+                                     onerror="this.src='https://via.placeholder.com/56/1a1a2e/666?text=?'">
+                                <div class="info">
+                                    <div class="nom">{{ item['nombre'] or 'Producto' }}</div>
+                                    <div class="meta">
+                                        Cantidad: {{ item['cantidad']|default(1, true) }}
+                                        {% if item['atributos'] %}
+                                            {% if item['atributos']['color'] %} | Color: {{ item['atributos']['color'] }}{% endif %}
+                                            {% if item['atributos']['tamano'] %} | Talla: {{ item['atributos']['tamano'] }}{% endif %}
+                                        {% endif %}
+                                        {% if item['sku'] %} | SKU: {{ item['sku'] }}{% endif %}
+                                    </div>
+                                </div>
+                                <div class="precios">
+                                    {% set _precio = item['precio']|default(0, true) %}
+                                    {% set _cant = item['cantidad']|default(1, true) %}
+                                    <div class="unit">${{ "%.2f"|format(_precio) }} c/u</div>
+                                    <div class="total">${{ "%.2f"|format(_precio * _cant) }}</div>
+                                </div>
+                            </div>
+                            {% endfor %}
+                        {% else %}
+                            <div style="color:#94a3b8; font-size:0.85rem; padding:15px; text-align:center;">
+                                No se pudieron cargar los productos
+                            </div>
+                        {% endif %}
+                    </div>
+                </div>
+
+                <!-- HISTORIAL -->
+                <div class="info-card">
+                    <div class="card-title">
+                        <i class="fas fa-history"></i> Historial de estados
+                    </div>
+                    <div class="timeline">
+                        {% set historial = devolucion['historial_estados'] if 'historial_estados' in devolucion and devolucion['historial_estados'] else [] %}
+                        {% if historial|length > 0 %}
+                            {% for h in historial %}
+                            <div class="timeline-item
+                                {% if loop.last %}current
+                                {% else %}done{% endif %}">
+                                <div class="tl-title">
+                                    {{ h['estado']|replace('_',' ')|title if h['estado'] else 'Sin estado' }}
+                                    {% if h['por'] %}
+                                        <span style="font-weight:500; color:#94a3b8; font-size:0.72rem;">
+                                            — por {{ h['por'] }}
+                                        </span>
+                                    {% endif %}
+                                </div>
+                                <div class="tl-fecha">
+                                    {% set _f = h['fecha'] %}
+                                    {% if _f %}
+                                        {{ _f.strftime('%d/%m/%Y %H:%M') if _f.strftime is defined else _f }}
+                                    {% else %}
+                                        —
+                                    {% endif %}
+                                </div>
+                                {% if h['nota'] %}
+                                    <div class="tl-nota">{{ h['nota'] }}</div>
+                                {% endif %}
+                            </div>
+                            {% endfor %}
+                        {% else %}
+                            <div style="color:#94a3b8; font-size:0.85rem; padding:10px 0;">
+                                Sin historial de cambios
+                            </div>
+                        {% endif %}
+                    </div>
+                </div>
+
+                <!-- NOTAS ADMIN ACTUALES -->
+                {% if devolucion['notas_admin'] %}
+                <div class="info-card">
+                    <div class="card-title">
+                        <i class="fas fa-sticky-note"></i> Notas internas
+                    </div>
+                    <div style="background:#f8fafc; border-left:3px solid #e10098; border-radius:8px; padding:14px 16px; font-size:0.85rem; color:#334155; white-space:pre-wrap;">{{ devolucion['notas_admin'] }}</div>
+                </div>
+                {% endif %}
+
+            </div>
+
+            <!-- ===== COLUMNA DERECHA: PANEL ACCIONES ===== -->
+            <div>
+                <div class="acciones-panel">
+                    <div class="panel-title">
+                        <i class="fas fa-cog"></i> Gestionar devolución
+                    </div>
+
+                    <div class="estado-actual-info">
+                        Estado actual:
+                        <strong class="badge-dev badge-dev-{{ devolucion['estado'] if devolucion['estado'] else 'solicitada' }}" style="margin-left:6px;">
+                            {{ devolucion['estado']|replace('_',' ')|title if devolucion['estado'] else 'Solicitada' }}
+                        </strong>
+                    </div>
+
+                    {# ⭐ Calcular estados válidos según el actual #}
+                    {% set estado_actual = devolucion['estado'] if devolucion['estado'] else 'solicitada' %}
+                    {% set estados_validos = [] %}
+                    {% if estado_actual == 'solicitada' %}
+                        {% set estados_validos = [('aprobada','Aprobar'), ('rechazada','Rechazar'), ('cancelada','Cancelar')] %}
+                    {% elif estado_actual == 'aprobada' %}
+                        {% set estados_validos = [('en_transito','Marcar en tránsito'), ('cancelada','Cancelar')] %}
+                    {% elif estado_actual == 'en_transito' %}
+                        {% set estados_validos = [('recibida','Marcar como recibida'), ('cancelada','Cancelar')] %}
+                    {% elif estado_actual == 'recibida' %}
+                        {% set estados_validos = [('reembolsada','Reembolsar'), ('rechazada','Rechazar')] %}
+                    {% endif %}
+
+                    {% if estados_validos|length > 0 %}
+                        <div class="alert-info-dev">
+                            <i class="fas fa-info-circle"></i>
+                            <div>Selecciona el nuevo estado y opcionalmente agrega una nota interna para documentar la decisión.</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="selectNuevoEstado">Nuevo estado</label>
+                            <select id="selectNuevoEstado">
+                                {% for val, label in estados_validos %}
+                                    <option value="{{ val }}">{{ label }}</option>
+                                {% endfor %}
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="txtNotasAdmin">Notas internas (opcional)</label>
+                            <textarea id="txtNotasAdmin"
+                                      placeholder="Ej: Se aprobó tras verificar fotos del producto dañado...">{{ devolucion['notas_admin'] or '' }}</textarea>
+                        </div>
+
+                        <button type="button" class="btn-actualizar" id="btnActualizarEstado"
+                                onclick="actualizarEstadoDevolucion()">
+                            <i class="fas fa-save"></i> Actualizar estado
+                        </button>
+                    {% else %}
+                        <div class="alert-info-dev" style="border-left-color:#94a3b8; background:#f8fafc; color:#64748b;">
+                            <i class="fas fa-lock"></i>
+                            <div>Esta devolución está en un estado final (<strong>{{ estado_actual|replace('_',' ')|title }}</strong>) y ya no admite cambios.</div>
+                        </div>
+                    {% endif %}
+
+                    <a href="{{ url_for('web.admin_ver_pedido', id=devolucion['pedido_id']) }}"
+                       class="btn-accion-sec">
+                        <i class="fas fa-external-link-alt"></i> Ver pedido original
+                    </a>
+
+                    {% if estado_actual in ['solicitada', 'aprobada', 'en_transito'] %}
+                    <button type="button" class="btn-danger-full"
+                            onclick="cancelarDevolucionAdmin()">
+                        <i class="fas fa-ban"></i> Cancelar devolución
+                    </button>
+                    {% endif %}
+                </div>
+            </div>
+
+        </div>
+        {% else %}
+        <div style="text-align:center; padding:60px 20px; background:#fff; border-radius:16px; border:1px solid #e8e8e8;">
+            <i class="fas fa-exclamation-triangle" style="font-size:4rem; color:#f59e0b;"></i>
+            <h3 style="margin-top:15px; color:#1a1a2e;">Devolución no encontrada</h3>
+            <p style="color:#888; margin:10px 0 20px;">La devolución que buscas no existe o fue eliminada.</p>
+            <a href="{{ url_for('web.admin_devoluciones') }}" class="btn-back-admin">
+                <i class="fas fa-arrow-left"></i> Volver a la lista
+            </a>
+        </div>
+        {% endif %}
+
+    </main>
+
+</div>
+
+<script>
+    // ============================================================
+    // TOAST
+    // ============================================================
+    function showToast(message, type = 'success') {
+        const container = document.getElementById('toastContainer');
+        const toast = document.createElement('div');
+        toast.className = `toast toast-${type}`;
+        toast.innerHTML = message;
+        container.appendChild(toast);
+        setTimeout(() => {
+            toast.classList.add('toast-hide');
+            setTimeout(() => toast.remove(), 300);
+        }, 3500);
+    }
+
+    // ============================================================
+    // LOADING
+    // ============================================================
+    function showLoading(text = 'Actualizando...') {
+        document.getElementById('loadingText').textContent = text;
+        document.getElementById('loadingOverlay').classList.add('active');
+    }
+    function hideLoading() {
+        document.getElementById('loadingOverlay').classList.remove('active');
+    }
+
+    // ============================================================
+    // ACTUALIZAR ESTADO
+    // ============================================================
+    const DEV_ID = "{{ devolucion['_id']|string if devolucion and devolucion['_id'] else '' }}";
+    const ESTADO_ACTUAL = "{{ devolucion['estado']|default('solicitada') if devolucion else 'solicitada' }}";
+
+    function actualizarEstadoDevolucion() {
+        const select = document.getElementById('selectNuevoEstado');
+        const notasInput = document.getElementById('txtNotasAdmin');
+        const btn = document.getElementById('btnActualizarEstado');
+
+        if (!select || !btn) return;
+
+        const nuevoEstado = select.value;
+        const notas = notasInput ? notasInput.value.trim() : '';
+
+        if (!nuevoEstado) {
+            showToast('⚠️ Selecciona un nuevo estado', 'warning');
+            return;
+        }
+
+        // Confirmación según estado destino
+        let confirmMsg = `¿Cambiar estado de la devolución a "${nuevoEstado.replace('_', ' ')}"?`;
+        if (nuevoEstado === 'reembolsada') {
+            confirmMsg = '⚠️ ¿Confirmar REEMBOLSO?\n\nSe registrará el reembolso al cliente. Esta acción es final.';
+        } else if (nuevoEstado === 'rechazada') {
+            confirmMsg = '¿Rechazar esta devolución?\n\nEl cliente será notificado. Esta acción es final.';
+        } else if (nuevoEstado === 'cancelada') {
+            confirmMsg = '¿Cancelar esta devolución?\n\nEsta acción es final.';
+        }
+
+        if (!confirm(confirmMsg)) return;
+
+        btn.disabled = true;
+        btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Actualizando...';
+        showLoading('Actualizando devolución...');
+
+        fetch('/admin/devoluciones/' + DEV_ID + '/estado', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ estado: nuevoEstado, notas: notas })
+        })
+        .then(r => r.json())
+        .then(data => {
+            hideLoading();
+            if (data.success) {
+                showToast('✅ Estado actualizado a: ' + nuevoEstado.replace('_',' '), 'success');
+                setTimeout(() => location.reload(), 1200);
+            } else {
+                showToast('❌ ' + (data.error || data.message || 'Error al actualizar'), 'error');
+                btn.disabled = false;
+                btn.innerHTML = '<i class="fas fa-save"></i> Actualizar estado';
+            }
+        })
+        .catch(err => {
+            hideLoading();
+            console.error(err);
+            showToast('❌ Error de conexión', 'error');
+            btn.disabled = false;
+            btn.innerHTML = '<i class="fas fa-save"></i> Actualizar estado';
+        });
+    }
+
+    // ============================================================
+    // CANCELAR DEVOLUCIÓN (admin)
+    // ============================================================
+    function cancelarDevolucionAdmin() {
+        if (!confirm('¿Cancelar esta devolución?\n\nEsta acción no se puede deshacer.')) return;
+
+        showLoading('Cancelando devolución...');
+
+        fetch('/admin/devoluciones/' + DEV_ID + '/estado', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ estado: 'cancelada', notas: 'Cancelada por administrador' })
+        })
+        .then(r => r.json())
+        .then(data => {
+            hideLoading();
+            if (data.success) {
+                showToast('✅ Devolución cancelada', 'success');
+                setTimeout(() => location.reload(), 1200);
+            } else {
+                showToast('❌ ' + (data.error || data.message || 'Error al cancelar'), 'error');
+            }
+        })
+        .catch(err => {
+            hideLoading();
+            console.error(err);
+            showToast('❌ Error de conexión', 'error');
+        });
+    }
+</script>
+
+</body>
+</html>

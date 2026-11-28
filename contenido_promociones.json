@@ -1,0 +1,32 @@
+[
+  {
+    "_id": "6a55cd20499ed7db561ad0d6",
+    "nombre": "Promocion5",
+    "descripcion": "holaaaa"
+  },
+  {
+    "_id": "6a55d09e09e7381bf017ea55",
+    "nombre": "Promocion1",
+    "descripcion": "holaaaa"
+  },
+  {
+    "_id": "6a55e8923319ff68749e5aa5",
+    "nombre": "Promocion4",
+    "descripcion": "jjjjjjjjjjjj"
+  },
+  {
+    "_id": "6ad49f7cf2cae7252e16ad42",
+    "nombre": "Canje de Puntos Premium",
+    "descripcion": "Alto saldo de puntos — generada automáticamente"
+  },
+  {
+    "_id": "6b0a4b8d072f355679d0a02f",
+    "nombre": "Promoción automática VIP",
+    "descripcion": "20% de descuento para clientes VIP. Generada automáticamente."
+  },
+  {
+    "_id": "6b0a4b8d072f355679d0a030",
+    "nombre": "Promoción automática Frecuente",
+    "descripcion": "15% de descuento para clientes Frecuente. Generada automáticamente."
+  }
+]

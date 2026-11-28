@@ -1,0 +1,7062 @@
+
+msgid ""
+msgstr ""
+"Project-Id-Version:  ORION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-11-27 20:38-0600\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: zh\n"
+"Language-Team: zh <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: app/__init__.py:472 app/templates/tienda/lealtad_cliente.html:123
+#: app/templates/tienda/monedero.html:197 app/templates/tienda/perfil.html:119
+msgid "Mi Perfil"
+msgstr "我的个人资料"
+
+#: app/__init__.py:473 app/templates/tienda/lealtad_cliente.html:126
+#: app/templates/tienda/monedero.html:198 app/templates/tienda/perfil.html:120
+msgid "Seguridad"
+msgstr "安全"
+
+#: app/templates/tienda/ayuda.html:9 app/templates/tienda/ayuda.html:234
+#: app/templates/tienda/ayuda.html:251 app/templates/tienda/ayuda.html:274
+#: app/templates/tienda/ayuda.html:626 app/templates/tienda/checkout.html:235
+#: app/templates/tienda/lealtad_cliente.html:21
+#: app/templates/tienda/marketplace/index.html:225
+#: app/templates/tienda/mesa_regalos/crear.html:152
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:116
+#: app/templates/tienda/mis_cupones.html:543
+#: app/templates/tienda/mis_devoluciones.html:516
+#: app/templates/tienda/mis_pedidos_clientes.html:1029
+#: app/templates/tienda/mis_promociones.html:401
+#: app/templates/tienda/monedero.html:112 app/templates/tienda/pagina.html:1166
+#: app/templates/tienda/perfil.html:21 app/templates/tienda/perfil.html:531
+#: app/templates/tienda/probador_virtual.html:522
+#: app/templates/tienda/probador_virtual.html:767
+#: app/templates/tienda/rastrear_pedido.html:179
+msgid "Ayuda"
+msgstr "帮助"
+
+#: app/templates/tienda/ayuda.html:227
+msgid "Saltar al contenido"
+msgstr "跳到内容"
+
+#: app/templates/tienda/ayuda.html:232 app/templates/tienda/checkout.html:233
+#: app/templates/tienda/lealtad_cliente.html:19
+#: app/templates/tienda/mesa_regalos/crear.html:150
+#: app/templates/tienda/mis_cupones.html:541
+#: app/templates/tienda/mis_devoluciones.html:514
+#: app/templates/tienda/mis_pedidos_clientes.html:1027
+#: app/templates/tienda/monedero.html:110 app/templates/tienda/pagina.html:1164
+#: app/templates/tienda/perfil.html:19
+#: app/templates/tienda/rastrear_pedido.html:177
+#: app/templates/tienda/servicios.html:1029
+#: app/templates/tienda/servicios.html:1404
+msgid "Encuentra tu tienda"
+msgstr "查找您的商店"
+
+#: app/templates/tienda/ayuda.html:233 app/templates/tienda/checkout.html:234
+#: app/templates/tienda/lealtad_cliente.html:20
+#: app/templates/tienda/marketplace/index.html:224
+#: app/templates/tienda/mesa_regalos/crear.html:151
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:115
+#: app/templates/tienda/mis_cupones.html:542
+#: app/templates/tienda/mis_devoluciones.html:515
+#: app/templates/tienda/mis_pedidos_clientes.html:1028
+#: app/templates/tienda/monedero.html:111 app/templates/tienda/pagina.html:1165
+#: app/templates/tienda/perfil.html:20
+#: app/templates/tienda/rastrear_pedido.html:178
+#: app/templates/tienda/servicios.html:1391
+msgid "Servicios"
+msgstr "服务"
+
+#: app/templates/tienda/ayuda.html:235 app/templates/tienda/ayuda.html:627
+#: app/templates/tienda/lealtad_cliente.html:344
+#: app/templates/tienda/pagina.html:1168
+msgid "Mis cupones"
+msgstr "我的优惠券"
+
+#: app/templates/tienda/ayuda.html:236 app/templates/tienda/ayuda.html:328
+#: app/templates/tienda/ayuda.html:512
+#: app/templates/tienda/mesa_regalos/ver.html:161
+#: app/templates/tienda/pagina.html:1171 app/templates/tienda/pagina.html:1458
+#: app/templates/tienda/pagina.html:1847
+msgid "Mesa de Regalos"
+msgstr "礼品登记"
+
+#: app/templates/tienda/ayuda.html:237 app/templates/tienda/ayuda.html:333
+#: app/templates/tienda/ayuda.html:543 app/templates/tienda/ayuda.html:628
+#: app/templates/tienda/marketplace/index.html:7
+#: app/templates/tienda/pagina.html:1174 app/templates/tienda/pagina.html:1848
+msgid "Marketplace"
+msgstr "集市"
+
+#: app/templates/tienda/ayuda.html:245 app/templates/tienda/monedero.html:121
+msgid "Abrir menú"
+msgstr "打开菜单"
+
+#: app/templates/tienda/ayuda.html:250 app/templates/tienda/ayuda.html:625
+#: app/templates/tienda/catalogo.html:7 app/templates/tienda/catalogo.html:550
+#: app/templates/tienda/marketplace/vendedor_tienda.html:482
+#: app/templates/tienda/rastrear_pedido.html:201
+#: app/templates/tienda/servicios.html:1383
+msgid "Catálogo"
+msgstr "目录"
+
+#: app/templates/tienda/ayuda.html:254 app/templates/tienda/pagina.html:1259
+msgid "HOLA,"
+msgstr "你好，"
+
+#: app/templates/tienda/ayuda.html:256 app/templates/tienda/checkout.html:273
+#: app/templates/tienda/lealtad_cliente.html:72
+#: app/templates/tienda/mis_devoluciones.html:546
+#: app/templates/tienda/mis_pedidos_clientes.html:1089
+#: app/templates/tienda/monedero.html:161 app/templates/tienda/pagina.html:1262
+#: app/templates/tienda/perfil.html:72
+msgid "INICIAR SESIÓN"
+msgstr "登录"
+
+#: app/templates/tienda/ayuda.html:260
+msgid "Carrito"
+msgstr "购物车"
+
+#: app/templates/tienda/ayuda.html:271
+msgid "breadcrumb"
+msgstr "breadcrumb"
+
+#: app/templates/tienda/ayuda.html:273 app/templates/tienda/catalogo.html:549
+#: app/templates/tienda/detalle_producto.html:493
+#: app/templates/tienda/marketplace/vendedor_tienda.html:481
+#: app/templates/tienda/mis_promociones.html:453
+#: app/templates/tienda/rastrear_pedido.html:196
+msgid "Inicio"
+msgstr "首页"
+
+#: app/templates/tienda/ayuda.html:284
+msgid "Centro de Ayuda"
+msgstr "帮助中心"
+
+#: app/templates/tienda/ayuda.html:285
+msgid ""
+"Encuentra respuestas rápidas a tus dudas. Escribe una palabra (ej. envío,"
+" devolución, pago) y te llevamos a la respuesta."
+msgstr "快速找到您疑问的答案。输入一个词（例如：配送、退货、付款），我们会带您找到答案。"
+
+#: app/templates/tienda/ayuda.html:289
+msgid "Buscar en el centro de ayuda"
+msgstr "在帮助中心搜索"
+
+#: app/templates/tienda/ayuda.html:297 app/templates/tienda/monedero.html:147
+msgid "Buscar"
+msgstr "搜索"
+
+#: app/templates/tienda/ayuda.html:308 app/templates/tienda/ayuda.html:340
+msgid "Envíos y entregas"
+msgstr "配送与交付"
+
+#: app/templates/tienda/ayuda.html:309
+msgid "Tiempos, costos y seguimiento de tu pedido."
+msgstr "订单的时间、费用和跟踪。"
+
+#: app/templates/tienda/ayuda.html:313 app/templates/tienda/ayuda.html:383
+#: app/templates/tienda/pagina.html:1856
+msgid "Devoluciones"
+msgstr "退货"
+
+#: app/templates/tienda/ayuda.html:314
+msgid "Cómo devolver un producto y plazos."
+msgstr "如何退货及期限。"
+
+#: app/templates/tienda/ayuda.html:318 app/templates/tienda/ayuda.html:426
+msgid "Pagos"
+msgstr "付款"
+
+#: app/templates/tienda/ayuda.html:319
+msgid "Métodos aceptados, facturación y seguridad."
+msgstr "接受的方式、开票和安全。"
+
+#: app/templates/tienda/ayuda.html:323 app/templates/tienda/ayuda.html:469
+#: app/templates/tienda/mis_promociones.html:402
+#: app/templates/tienda/probador_virtual.html:523
+msgid "Mi cuenta"
+msgstr "我的账户"
+
+#: app/templates/tienda/ayuda.html:324
+msgid "Registro, contraseña y perfil."
+msgstr "注册、密码和个人资料。"
+
+#: app/templates/tienda/ayuda.html:329
+msgid "Crea tu mesa, comparte y recibe bonificación."
+msgstr "创建您的登记，分享并获得奖励。"
+
+#: app/templates/tienda/ayuda.html:334
+msgid "Compra en tiendas de emprendedores y vende en ORION."
+msgstr "在创业者店铺购物，也可在ORION上销售。"
+
+#: app/templates/tienda/ayuda.html:345
+msgid "¿Cuánto tarda mi pedido en llegar?"
+msgstr "我的订单多久能送达？"
+
+#: app/templates/tienda/ayuda.html:350
+msgid ""
+"Los pedidos se procesan en 1–2 días hábiles. El envío estándar tarda 3–5 "
+"días hábiles. Si tu pedido supera los 50 artículos, se considera envío "
+"prioritario con entrega en 1 día hábil."
+msgstr "订单将在 1–2 个工作日内处理。标准配送需要 3–5 个工作日。如果您的订单超过 50 件商品，将视为优先配送，1 个工作日内送达。"
+
+#: app/templates/tienda/ayuda.html:357
+msgid "¿Hacen envíos a todo México?"
+msgstr "你们配送至全墨西哥吗？"
+
+#: app/templates/tienda/ayuda.html:362
+msgid ""
+"Sí, enviamos a todo el territorio nacional. El costo de envío se calcula "
+"al finalizar la compra según tu dirección."
+msgstr "是的，我们配送至全国各地。运费在结账时根据您的地址计算。"
+
+#: app/templates/tienda/ayuda.html:369
+msgid "¿Cómo rastreo mi pedido?"
+msgstr "如何跟踪我的订单？"
+
+#: app/templates/tienda/ayuda.html:374 app/templates/tienda/ayuda.html:503
+#: app/templates/tienda/ayuda.html:534
+msgid "Ve a"
+msgstr "前往"
+
+#: app/templates/tienda/ayuda.html:374
+msgid "Mi cuenta → Mis pedidos"
+msgstr "我的账户 → 我的订单"
+
+#: app/templates/tienda/ayuda.html:374
+msgid ""
+"Ahí verás el estado de cada pedido y la guía de rastreo cuando esté "
+"disponible."
+msgstr "您可以在那里查看每个订单的状态以及可用的物流追踪指南。"
+
+#: app/templates/tienda/ayuda.html:388
+msgid "¿Cuánto tiempo tengo para devolver un producto?"
+msgstr "我有多长时间可以退货？"
+
+#: app/templates/tienda/ayuda.html:393
+msgid ""
+"Tienes 30 días naturales desde la entrega para solicitar una devolución, "
+"siempre que el producto esté en su empaque original y sin uso."
+msgstr "自送达之日起，您有30个自然日可以申请退货，前提是商品未使用且包装完好。"
+
+#: app/templates/tienda/ayuda.html:400
+msgid "¿Cómo solicito una devolución?"
+msgstr "如何申请退货？"
+
+#: app/templates/tienda/ayuda.html:405
+msgid "Escríbenos a"
+msgstr "请写信至"
+
+#: app/templates/tienda/ayuda.html:405
+msgid ""
+"con tu número de pedido y el motivo. Te enviaremos una guía de devolución"
+" sin costo."
+msgstr "请提供您的订单号和原因。我们将免费向您发送退货指南。"
+
+#: app/templates/tienda/ayuda.html:412
+msgid "¿Cuándo recibo mi reembolso?"
+msgstr "我什么时候收到退款？"
+
+#: app/templates/tienda/ayuda.html:417
+msgid ""
+"Una vez que recibimos y verificamos el producto, el reembolso se procesa "
+"en 5–7 días hábiles al mismo método de pago."
+msgstr "收到并核实商品后，退款将在5–7个工作日内退回至同一付款方式。"
+
+#: app/templates/tienda/ayuda.html:431
+msgid "¿Qué métodos de pago aceptan?"
+msgstr "你们接受哪些付款方式？"
+
+#: app/templates/tienda/ayuda.html:436
+msgid ""
+"Aceptamos tarjeta de crédito/débito, PayPal, OXXO y transferencia "
+"bancaria. El método se elige al finalizar la compra."
+msgstr "我们接受信用卡/借记卡、PayPal、OXXO和银行转账。付款方式在结账时选择。"
+
+#: app/templates/tienda/ayuda.html:443
+msgid "¿Puedo pagar en OXXO?"
+msgstr "我可以在 OXXO 付款吗？"
+
+#: app/templates/tienda/ayuda.html:448
+msgid ""
+"Sí. Al elegir OXXO, recibirás una referencia de pago y un voucher "
+"descargable. Tienes 3 días para pagar en tienda."
+msgstr "是的。选择 OXXO 后，您将收到付款参考号和可下载的凭证。您有3天时间到店付款。"
+
+#: app/templates/tienda/ayuda.html:455
+msgid "¿Es seguro comprar en ORION?"
+msgstr "在 ORION 上购物安全吗？"
+
+#: app/templates/tienda/ayuda.html:460
+msgid ""
+"Sí. Usamos conexión cifrada (SSL) y no almacenamos datos de tarjeta en "
+"nuestros servidores. Todos los pagos se procesan con pasarelas "
+"certificadas."
+msgstr "是的。我们使用加密连接（SSL），不在服务器上存储卡片数据。所有付款均通过认证网关处理。"
+
+#: app/templates/tienda/ayuda.html:474
+msgid "¿Cómo creo una cuenta?"
+msgstr "如何创建账户？"
+
+#: app/templates/tienda/ayuda.html:479
+msgid "Haz clic en"
+msgstr "点击"
+
+#: app/templates/tienda/ayuda.html:479
+msgid "Iniciar sesión → Crear cuenta"
+msgstr "登录 → 创建账户"
+
+#: app/templates/tienda/ayuda.html:479
+msgid "llena el formulario con tu correo y contraseña, y confirma tu correo."
+msgstr "请填写表单，输入邮箱和密码，并确认您的邮箱。"
+
+#: app/templates/tienda/ayuda.html:486
+msgid "¿Olvidé mi contraseña, qué hago?"
+msgstr "我忘记了密码，该怎么办？"
+
+#: app/templates/tienda/ayuda.html:491
+msgid "En la pantalla de login, haz clic en"
+msgstr "在登录界面，点击"
+
+#: app/templates/tienda/ayuda.html:491
+msgid "¿Olvidaste tu contraseña?"
+msgstr "忘记密码？"
+
+#: app/templates/tienda/ayuda.html:491
+msgid "y te enviaremos un enlace para restablecerla."
+msgstr "我们将向您发送重置密码的链接。"
+
+#: app/templates/tienda/ayuda.html:498
+msgid "¿Cómo actualizo mis datos personales?"
+msgstr "如何更新我的个人资料？"
+
+#: app/templates/tienda/ayuda.html:503
+msgid "Mi cuenta → Perfil"
+msgstr "我的账户 → 个人资料"
+
+#: app/templates/tienda/ayuda.html:503
+msgid "Ahí puedes actualizar tu nombre, teléfono, dirección y foto de perfil."
+msgstr "您可以在那里更新姓名、电话、地址和头像。"
+
+#: app/templates/tienda/ayuda.html:517
+msgid "¿Qué es la Mesa de Regalos?"
+msgstr "什么是礼物桌？"
+
+#: app/templates/tienda/ayuda.html:522
+msgid ""
+"Es una lista de regalos para bodas, baby showers, XV años y más. Tus "
+"invitados compran de tu lista y tú recibes una"
+msgstr "这是为婚礼、迎婴派对、十五岁生日等准备的礼物清单。宾客从您的清单中购买，您将获得"
+
+#: app/templates/tienda/ayuda.html:522
+msgid "bonificación del 10%"
+msgstr "10% 奖励"
+
+#: app/templates/tienda/ayuda.html:522 app/templates/tienda/pagina.html:1459
+msgid "en tu monedero."
+msgstr "在您的钱包中。"
+
+#: app/templates/tienda/ayuda.html:529
+msgid "¿Cómo creo mi mesa?"
+msgstr "如何创建我的礼物桌？"
+
+#: app/templates/tienda/ayuda.html:534
+msgid "Mesa de Regalos → Crear mi mesa"
+msgstr "礼品登记 → 创建我的登记"
+
+#: app/templates/tienda/ayuda.html:534
+msgid "elige la ocasión, agrega productos y comparte el enlace con tus invitados."
+msgstr "选择场合，添加商品并与宾客分享链接。"
+
+#: app/templates/tienda/ayuda.html:548
+msgid "¿Qué es el Marketplace de ORION?"
+msgstr "什么是 ORION 商城？"
+
+#: app/templates/tienda/ayuda.html:553
+msgid ""
+"Es un espacio donde emprendedores y pequeñas marcas venden sus productos "
+"dentro de ORION. Todos los vendedores pasan por un proceso de "
+"verificación."
+msgstr "这是一个创业者和小品牌在ORION内销售产品的空间。所有卖家都经过验证流程。"
+
+#: app/templates/tienda/ayuda.html:560
+msgid "¿Cómo vendo en ORION?"
+msgstr "如何在 ORION 上销售？"
+
+#: app/templates/tienda/ayuda.html:565
+msgid "Regístrate en"
+msgstr "注册于"
+
+#: app/templates/tienda/ayuda.html:565
+msgid "Marketplace → Vender en ORION"
+msgstr "集市 → 在 ORION 上销售"
+
+#: app/templates/tienda/ayuda.html:565
+msgid "sube tu documentación y una vez aprobado podrás publicar tus productos."
+msgstr "请上传您的文件，审核通过后即可发布您的商品。"
+
+#: app/templates/tienda/ayuda.html:576
+msgid "Correo"
+msgstr "邮箱"
+
+#: app/templates/tienda/ayuda.html:577
+msgid "Respondemos en menos de 24 h."
+msgstr "我们将在 24 小时内回复。"
+
+#: app/templates/tienda/ayuda.html:583 app/templates/tienda/ayuda.html:589
+msgid "Lun a Vie"
+msgstr "周一至周五"
+
+#: app/templates/tienda/ayuda.html:588 app/templates/tienda/mis_datos.html:531
+#: app/templates/tienda/perfil.html:179 app/templates/tienda/perfil.html:229
+msgid "Teléfono"
+msgstr "电话"
+
+#: app/templates/tienda/ayuda.html:594
+msgid "Chat en vivo"
+msgstr "在线客服"
+
+#: app/templates/tienda/ayuda.html:595
+msgid "Disponible en la página principal."
+msgstr "可在首页查看。"
+
+#: app/templates/tienda/ayuda.html:596
+msgid "Ir al chat"
+msgstr "前往聊天"
+
+#: app/templates/tienda/ayuda.html:602
+msgid "¿No encontraste lo que buscabas?"
+msgstr "没找到您要找的东西？"
+
+#: app/templates/tienda/ayuda.html:603
+msgid "Escríbenos y te ayudamos personalmente. Elige el canal que prefieras."
+msgstr "请写信给我们，我们将亲自为您提供帮助。请选择您喜欢的渠道。"
+
+#: app/templates/tienda/ayuda.html:607
+msgid "Enviar correo"
+msgstr "发送邮件"
+
+#: app/templates/tienda/ayuda.html:629
+#: app/templates/tienda/marketplace/vendedor_tienda.html:672
+#: app/templates/tienda/pagina.html:1854
+#: app/templates/tienda/probador_virtual.html:768
+msgid "Contacto"
+msgstr "联系方式"
+
+#: app/templates/tienda/ayuda.html:631 app/templates/tienda/pagina.html:1880
+msgid "ORION System - Todos los derechos reservados"
+msgstr "ORION System - 版权所有"
+
+#: app/templates/tienda/ayuda.html:635 app/templates/tienda/pagina.html:1919
+msgid "Volver arriba"
+msgstr "回到顶部"
+
+#: app/templates/tienda/ayuda.html:684
+msgid "Escribe al menos una palabra (ej. \"envío\", \"devolución\", \"OXXO\")."
+msgstr "请至少输入一个词（例如：\"配送\"、\"退货\"、\"OXXO\"）。"
+
+#: app/templates/tienda/ayuda.html:694
+msgid "No encontramos resultados para \""
+msgstr "未找到以下内容的结果: \""
+
+#: app/templates/tienda/ayuda.html:694
+msgid "\". Prueba con otra palabra o usa los botones de abajo para contactarnos."
+msgstr "\"。请换个词试试，或使用下方的按钮联系我们。"
+
+#: app/templates/tienda/ayuda.html:698
+msgid "Encontramos una respuesta. Te llevamos a ella…"
+msgstr "我们找到了答案。正在带您前往…"
+
+#: app/templates/tienda/ayuda.html:727
+msgid "volver arriba"
+msgstr "回到顶部"
+
+#: app/templates/tienda/catalogo.html:483
+msgid "Catálogo General"
+msgstr "综合目录"
+
+#: app/templates/tienda/catalogo.html:496
+#: app/templates/tienda/checkout.html:264
+#: app/templates/tienda/detalle_producto.html:468
+#: app/templates/tienda/lealtad_cliente.html:56
+#: app/templates/tienda/marketplace/vendedor_tienda.html:456
+#: app/templates/tienda/mis_cupones.html:579
+#: app/templates/tienda/mis_devoluciones.html:529
+#: app/templates/tienda/mis_pedidos_clientes.html:1069
+#: app/templates/tienda/mis_promociones.html:415
+#: app/templates/tienda/monedero.html:146 app/templates/tienda/pagina.html:1237
+#: app/templates/tienda/perfil.html:56
+#: app/templates/tienda/probador_virtual.html:541
+msgid "Buscar productos..."
+msgstr "搜索商品..."
+
+#: app/templates/tienda/catalogo.html:507 app/templates/tienda/pagina.html:1242
+msgid "Buscando..."
+msgstr "搜索中..."
+
+#: app/templates/tienda/catalogo.html:511 app/templates/tienda/pagina.html:1245
+msgid "Ver todos los resultados"
+msgstr "查看全部结果"
+
+#: app/templates/tienda/catalogo.html:514 app/templates/tienda/pagina.html:1247
+msgid "No encontramos productos"
+msgstr "未找到商品"
+
+#: app/templates/tienda/catalogo.html:527
+#: app/templates/tienda/checkout.html:270
+#: app/templates/tienda/detalle_producto.html:480
+#: app/templates/tienda/lealtad_cliente.html:69
+#: app/templates/tienda/marketplace/vendedor_tienda.html:464
+#: app/templates/tienda/mesa_regalos/crear.html:167
+#: app/templates/tienda/mis_cupones.html:592
+#: app/templates/tienda/mis_devoluciones.html:541
+#: app/templates/tienda/mis_pedidos_clientes.html:1084
+#: app/templates/tienda/mis_promociones.html:427
+#: app/templates/tienda/monedero.html:158
+#: app/templates/tienda/probador_virtual.html:553
+#: app/templates/tienda/servicios.html:1086
+msgid "Hola,"
+msgstr "你好，"
+
+#: app/templates/tienda/catalogo.html:531
+#: app/templates/tienda/detalle_producto.html:483
+#: app/templates/tienda/detalle_producto.html:1339
+#: app/templates/tienda/marketplace/vendedor_tienda.html:468
+#: app/templates/tienda/servicios.html:1089
+msgid "Iniciar sesión"
+msgstr "登录"
+
+#: app/templates/tienda/catalogo.html:572
+#: app/templates/tienda/catalogo.html:587
+#: app/templates/tienda/catalogo.html:1407
+msgid "Filtros"
+msgstr "筛选"
+
+#: app/templates/tienda/catalogo.html:581
+#: app/templates/tienda/detalle_producto.html:670
+msgid "Categoría"
+msgstr "类别"
+
+#: app/templates/tienda/catalogo.html:588
+#: app/templates/tienda/probador_virtual.html:642
+msgid "Limpiar"
+msgstr "清除"
+
+#: app/templates/tienda/catalogo.html:594
+msgid "Disponibilidad"
+msgstr "库存情况"
+
+#: app/templates/tienda/catalogo.html:600
+#: app/templates/tienda/catalogo.html:1295
+#: app/templates/tienda/detalle_producto.html:1109
+msgid "En stock"
+msgstr "有货"
+
+#: app/templates/tienda/catalogo.html:605
+#: app/templates/tienda/catalogo.html:919
+#: app/templates/tienda/catalogo.html:1296
+#: app/templates/tienda/detalle_producto.html:1110
+#: app/templates/tienda/pagina.html:1732
+msgid "Agotado"
+msgstr "已售罄"
+
+#: app/templates/tienda/catalogo.html:614
+msgid "Nivel de stock"
+msgstr "库存水平"
+
+#: app/templates/tienda/catalogo.html:618
+msgid "10 o más unidades"
+msgstr "10件或以上"
+
+#: app/templates/tienda/catalogo.html:619
+msgid "5 a 9 unidades"
+msgstr "5至9件"
+
+#: app/templates/tienda/catalogo.html:620
+msgid "1 a 4 unidades"
+msgstr "1至4件"
+
+#: app/templates/tienda/catalogo.html:627
+#: app/templates/tienda/detalle_producto.html:1306
+#: app/templates/tienda/pagina.html:1644
+msgid "Calificación"
+msgstr "评分"
+
+#: app/templates/tienda/catalogo.html:634
+#: app/templates/tienda/catalogo.html:640
+#: app/templates/tienda/catalogo.html:646
+msgid "o más"
+msgstr "或以上"
+
+#: app/templates/tienda/catalogo.html:655
+#: app/templates/tienda/servicios.html:1386
+msgid "Marcas"
+msgstr "品牌"
+
+#: app/templates/tienda/catalogo.html:660
+#: app/templates/tienda/catalogo.html:673
+#: app/templates/tienda/catalogo.html:686
+#: app/templates/tienda/catalogo.html:699
+#: app/templates/tienda/catalogo.html:712
+#: app/templates/tienda/catalogo.html:1054
+msgid "Ver más"
+msgstr "查看更多"
+
+#: app/templates/tienda/catalogo.html:668
+#: app/templates/tienda/catalogo.html:1290
+msgid "Talla"
+msgstr "尺码"
+
+#: app/templates/tienda/catalogo.html:681
+#: app/templates/tienda/catalogo.html:1290
+msgid "Color"
+msgstr "颜色"
+
+#: app/templates/tienda/catalogo.html:694
+#: app/templates/tienda/catalogo.html:1291
+msgid "Material"
+msgstr "材质"
+
+#: app/templates/tienda/catalogo.html:707
+#: app/templates/tienda/catalogo.html:898
+#: app/templates/tienda/detalle_producto.html:525
+#: app/templates/tienda/detalle_producto.html:532
+#: app/templates/tienda/detalle_producto.html:673
+msgid "Vendido por"
+msgstr "由以下卖家出售"
+
+#: app/templates/tienda/catalogo.html:720
+msgid "Precios"
+msgstr "价格"
+
+#: app/templates/tienda/catalogo.html:724
+msgid "Menos de $500"
+msgstr "低于 $500"
+
+#: app/templates/tienda/catalogo.html:729
+msgid "Más de $10000"
+msgstr "超过 $10000"
+
+#: app/templates/tienda/catalogo.html:732
+msgid "Mín"
+msgstr "最小"
+
+#: app/templates/tienda/catalogo.html:734
+msgid "Máx"
+msgstr "最大"
+
+#: app/templates/tienda/catalogo.html:735 app/templates/tienda/pagina.html:1557
+#: app/templates/tienda/pagina.html:1989 app/templates/tienda/pagina.html:1993
+msgid "Aplicar"
+msgstr "应用"
+
+#: app/templates/tienda/catalogo.html:751 app/templates/tienda/perfil.html:662
+#: app/templates/tienda/perfil.html:1865
+msgid "productos"
+msgstr "商品"
+
+#: app/templates/tienda/catalogo.html:759
+msgid "Relevancia"
+msgstr "相关性"
+
+#: app/templates/tienda/catalogo.html:760
+msgid "Precio: menor a mayor"
+msgstr "价格: 从低到高"
+
+#: app/templates/tienda/catalogo.html:761
+msgid "Precio: mayor a menor"
+msgstr "价格: 从高到低"
+
+#: app/templates/tienda/catalogo.html:762
+msgid "Más stock"
+msgstr "更多库存"
+
+#: app/templates/tienda/catalogo.html:769
+msgid "Filtros activos:"
+msgstr "已选筛选："
+
+#: app/templates/tienda/catalogo.html:771
+msgid "Limpiar todo"
+msgstr "全部清除"
+
+#: app/templates/tienda/catalogo.html:905
+#: app/templates/tienda/detalle_producto.html:631
+#: app/templates/tienda/detalle_producto.html:1016
+#: app/templates/tienda/perfil.html:687
+msgid "Quitar de favoritos"
+msgstr "从收藏中删除"
+
+#: app/templates/tienda/catalogo.html:905
+#: app/templates/tienda/detalle_producto.html:631
+#: app/templates/tienda/detalle_producto.html:1016
+msgid "Agregar a favoritos"
+msgstr "加入收藏"
+
+#: app/templates/tienda/catalogo.html:917
+#: app/templates/tienda/mis_promociones.html:525
+#: app/templates/tienda/pagina.html:1732
+#: app/templates/tienda/servicios.html:1157
+msgid "Disponible"
+msgstr "有货"
+
+#: app/templates/tienda/catalogo.html:925
+#: app/templates/tienda/detalle_producto.html:654
+msgid "Probar con mi foto"
+msgstr "用我的照片试穿"
+
+#: app/templates/tienda/catalogo.html:969
+msgid "Listo"
+msgstr "完成"
+
+#: app/templates/tienda/catalogo.html:1023
+msgid "Agregado a favoritos"
+msgstr "已加入收藏"
+
+#: app/templates/tienda/catalogo.html:1023
+msgid "Quitado de favoritos"
+msgstr "已从收藏中移除"
+
+#: app/templates/tienda/catalogo.html:1025
+#: app/templates/tienda/detalle_producto.html:1031
+msgid "No se pudo actualizar"
+msgstr "无法更新"
+
+#: app/templates/tienda/catalogo.html:1029
+#: app/templates/tienda/detalle_producto.html:1041
+#: app/templates/tienda/mesa_regalos/crear.html:508
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:243
+#: app/templates/tienda/mesa_regalos/ver.html:354
+#: app/templates/tienda/mesa_regalos/ver.html:389
+#: app/templates/tienda/mis_devoluciones.html:972
+#: app/templates/tienda/mis_pedidos_clientes.html:1811
+#: app/templates/tienda/monedero.html:447 app/templates/tienda/perfil.html:1784
+#: app/templates/tienda/perfil.html:1886 app/templates/tienda/perfil.html:1956
+#: app/templates/tienda/perfil.html:2003 app/templates/tienda/perfil.html:2085
+#: app/templates/tienda/perfil.html:2128 app/templates/tienda/perfil.html:2199
+#: app/templates/tienda/perfil.html:2343 app/templates/tienda/perfil.html:2637
+#: app/templates/tienda/perfil.html:2668 app/templates/tienda/perfil.html:2912
+#: app/templates/tienda/perfil.html:2945 app/templates/tienda/perfil.html:3006
+#: app/templates/tienda/perfil.html:3286 app/templates/tienda/perfil.html:3526
+#: app/templates/tienda/perfil.html:3554 app/templates/tienda/perfil.html:3674
+#: app/templates/tienda/perfil.html:3693
+msgid "Error de conexión"
+msgstr "连接错误"
+
+#: app/templates/tienda/catalogo.html:1054
+msgid "Ver menos"
+msgstr "收起"
+
+#: app/templates/tienda/catalogo.html:1289
+msgid "Disp."
+msgstr "有货"
+
+#: app/templates/tienda/catalogo.html:1289
+msgid "Stock"
+msgstr "库存"
+
+#: app/templates/tienda/catalogo.html:1289
+msgid "Estrellas"
+msgstr "星级"
+
+#: app/templates/tienda/catalogo.html:1290
+msgid "Marca"
+msgstr "品牌"
+
+#: app/templates/tienda/catalogo.html:1291
+msgid "Vendido"
+msgstr "已售出"
+
+#: app/templates/tienda/catalogo.html:1291
+#: app/templates/tienda/detalle_producto.html:555
+msgid "Precio"
+msgstr "价格"
+
+#: app/templates/tienda/catalogo.html:1297
+msgid "10+ unidades"
+msgstr "10件以上"
+
+#: app/templates/tienda/catalogo.html:1298
+msgid "5-9 unidades"
+msgstr "5-9件"
+
+#: app/templates/tienda/catalogo.html:1299
+msgid "1-4 unidades"
+msgstr "1-4件"
+
+#: app/templates/tienda/catalogo.html:1312
+msgid "★ o más"
+msgstr "★ 或以上"
+
+#: app/templates/tienda/catalogo.html:1326
+msgid "Precio:"
+msgstr "价格:"
+
+#: app/templates/tienda/catalogo.html:1406
+#: app/templates/tienda/detalle_producto.html:403
+#: app/templates/tienda/detalle_producto.html:905
+#: app/templates/tienda/detalle_producto.html:1362
+#: app/templates/tienda/detalle_producto.html:1433
+#: app/templates/tienda/monedero.html:314
+msgid "Cerrar"
+msgstr "关闭"
+
+#: app/templates/tienda/checkout.html:7
+msgid "Checkout"
+msgstr "结账"
+
+#: app/templates/tienda/checkout.html:247
+#: app/templates/tienda/lealtad_cliente.html:35
+#: app/templates/tienda/marketplace/vendedor_tienda.html:555
+#: app/templates/tienda/mis_cupones.html:555
+#: app/templates/tienda/mis_pedidos_clientes.html:1044
+#: app/templates/tienda/monedero.html:126 app/templates/tienda/pagina.html:1198
+#: app/templates/tienda/pagina.html:1846 app/templates/tienda/perfil.html:35
+#: app/templates/tienda/servicios.html:1050
+msgid "Categorías"
+msgstr "分类"
+
+#: app/templates/tienda/checkout.html:289
+msgid "Finalizar compra"
+msgstr "完成购买"
+
+#: app/templates/tienda/checkout.html:291
+msgid "Volver al carrito"
+msgstr "返回购物车"
+
+#: app/templates/tienda/checkout.html:298
+msgid "Datos de envío"
+msgstr "配送信息"
+
+#: app/templates/tienda/checkout.html:301
+msgid "Tipo de entrega"
+msgstr "配送方式"
+
+#: app/templates/tienda/checkout.html:306
+#: app/templates/tienda/detalle_producto.html:637
+msgid "Envío a domicilio"
+msgstr "送货上门"
+
+#: app/templates/tienda/checkout.html:322
+#: app/templates/tienda/marketplace/registro.html:298
+#: app/templates/tienda/perfil.html:614 app/templates/tienda/perfil.html:1346
+msgid "Calle"
+msgstr "街道"
+
+#: app/templates/tienda/checkout.html:326
+#: app/templates/tienda/marketplace/registro.html:303
+msgid "Número"
+msgstr "编号"
+
+#: app/templates/tienda/checkout.html:330
+msgid "Código Postal"
+msgstr "邮政编码"
+
+#: app/templates/tienda/checkout.html:334
+#: app/templates/tienda/marketplace/registro.html:308
+#: app/templates/tienda/perfil.html:626 app/templates/tienda/perfil.html:1358
+msgid "Colonia"
+msgstr "街区"
+
+#: app/templates/tienda/checkout.html:338
+#: app/templates/tienda/marketplace/registro.html:319
+#: app/templates/tienda/perfil.html:630 app/templates/tienda/perfil.html:1362
+msgid "Ciudad"
+msgstr "城市"
+
+#: app/templates/tienda/checkout.html:342
+#: app/templates/tienda/marketplace/registro.html:324
+#: app/templates/tienda/mis_datos.html:604
+#: app/templates/tienda/mis_pedidos_clientes.html:1515
+#: app/templates/tienda/perfil.html:634 app/templates/tienda/perfil.html:1366
+#: app/templates/tienda/rastrear_pedido.html:256
+msgid "Estado"
+msgstr "州"
+
+#: app/templates/tienda/checkout.html:346
+msgid "País"
+msgstr "国家"
+
+#: app/templates/tienda/checkout.html:350
+msgid "Referencias (opcional)"
+msgstr "参考信息（可选）"
+
+#: app/templates/tienda/checkout.html:360
+msgid "Selecciona tu tienda"
+msgstr "选择您的店铺"
+
+#: app/templates/tienda/checkout.html:362
+msgid "Seleccionar..."
+msgstr "选择..."
+
+#: app/templates/tienda/checkout.html:374
+msgid "Recibirás un código para recoger tu pedido en la tienda seleccionada"
+msgstr "您将收到一个代码，用于在所选门店取货"
+
+#: app/templates/tienda/checkout.html:382
+#: app/templates/tienda/mis_pedidos_clientes.html:1275
+msgid "Método de pago"
+msgstr "支付方式"
+
+#: app/templates/tienda/checkout.html:390
+msgid "Tarjeta de crédito/débito"
+msgstr "信用卡/借记卡"
+
+#: app/templates/tienda/checkout.html:408
+msgid "Notas adicionales"
+msgstr "附加备注"
+
+#: app/templates/tienda/checkout.html:409
+msgid "Algún comentario sobre tu pedido..."
+msgstr "关于您订单的备注..."
+
+#: app/templates/tienda/checkout.html:413
+msgid "Realizar pedido"
+msgstr "下单"
+
+#: app/templates/tienda/checkout.html:421
+msgid "Resumen del pedido"
+msgstr "订单摘要"
+
+#: app/templates/tienda/checkout.html:429
+#: app/templates/tienda/detalle_producto.html:613
+#: app/templates/tienda/mis_devoluciones.html:693
+#: app/templates/tienda/mis_pedidos_clientes.html:1362
+#: app/templates/tienda/mis_pedidos_clientes.html:1750
+msgid "Cantidad:"
+msgstr "数量："
+
+#: app/templates/tienda/checkout.html:432
+#: app/templates/tienda/detalle_producto.html:578
+msgid "Color:"
+msgstr "颜色："
+
+#: app/templates/tienda/checkout.html:433
+#: app/templates/tienda/detalle_producto.html:595
+msgid "Tamaño:"
+msgstr "尺码："
+
+#: app/templates/tienda/checkout.html:447
+msgid "Descuento por volumen"
+msgstr "批量折扣"
+
+#: app/templates/tienda/checkout.html:453
+#: app/templates/tienda/mis_pedidos_clientes.html:1385
+msgid "Subtotal"
+msgstr "小计"
+
+#: app/templates/tienda/checkout.html:459
+msgid "Descuento"
+msgstr "折扣"
+
+#: app/templates/tienda/checkout.html:465
+#: app/templates/tienda/mis_pedidos_clientes.html:1389
+msgid "IVA (16%)"
+msgstr "增值税 (16%)"
+
+#: app/templates/tienda/checkout.html:470
+#: app/templates/tienda/checkout.html:525
+#: app/templates/tienda/checkout.html:531
+#: app/templates/tienda/checkout.html:533
+#: app/templates/tienda/mis_pedidos_clientes.html:1400
+msgid "Envío"
+msgstr "配送"
+
+#: app/templates/tienda/checkout.html:473
+#: app/templates/tienda/checkout.html:525
+#: app/templates/tienda/mis_pedidos_clientes.html:1405
+msgid "Gratis"
+msgstr "免费"
+
+#: app/templates/tienda/checkout.html:476
+#: app/templates/tienda/checkout.html:494
+#: app/templates/tienda/checkout.html:531
+msgid "Envío prioritario"
+msgstr "优先配送"
+
+#: app/templates/tienda/checkout.html:486
+#: app/templates/tienda/mis_datos.html:606
+#: app/templates/tienda/mis_pedidos_clientes.html:1410
+#: app/templates/tienda/perfil.html:522
+#: app/templates/tienda/rastrear_pedido.html:272
+msgid "Total"
+msgstr "总计"
+
+#: app/templates/tienda/checkout.html:495
+msgid "Entrega estimada en 1 día hábil"
+msgstr "预计1个工作日送达"
+
+#: app/templates/tienda/checkout.html:503
+msgid "Pedido mayorista"
+msgstr "批发订单"
+
+#: app/templates/tienda/confirmacion_pendiente.html:7
+msgid "Verificación"
+msgstr "验证"
+
+#: app/templates/tienda/confirmacion_pendiente.html:43
+msgid "¡CASI LISTO!"
+msgstr "快完成了！"
+
+#: app/templates/tienda/confirmacion_pendiente.html:44
+msgid "Hemos enviado un enlace de activación a:"
+msgstr "我们已将激活链接发送至:"
+
+#: app/templates/tienda/confirmacion_pendiente.html:47
+msgid "Por favor, revisa tu bandeja de entrada para confirmar tu cuenta."
+msgstr "请查看您的收件箱以确认您的账户。"
+
+#: app/templates/tienda/confirmacion_pendiente.html:51
+msgid "¿No recibiste el correo? Reenviar confirmación"
+msgstr "没收到邮件？重新发送确认邮件"
+
+#: app/templates/tienda/confirmacion_pendiente.html:54
+msgid "VOLVER AL LOGIN"
+msgstr "返回登录"
+
+#: app/templates/tienda/detalle_producto.html:523
+msgid "Ver tienda del vendedor"
+msgstr "查看卖家商店"
+
+#: app/templates/tienda/detalle_producto.html:526
+msgid "· Marketplace"
+msgstr "· 商城"
+
+#: app/templates/tienda/detalle_producto.html:550
+msgid "opiniones"
+msgstr "评价"
+
+#: app/templates/tienda/detalle_producto.html:551
+msgid "Sin opiniones — ¡sé el primero!"
+msgstr "暂无评价 — 成为第一个评价的人！"
+
+#: app/templates/tienda/detalle_producto.html:565
+msgid "Págalo a plazos"
+msgstr "分期付款"
+
+#: app/templates/tienda/detalle_producto.html:567
+#: app/templates/tienda/detalle_producto.html:1528
+msgid "Hasta"
+msgstr "最高"
+
+#: app/templates/tienda/detalle_producto.html:567
+#: app/templates/tienda/detalle_producto.html:1528
+msgid "sin interés"
+msgstr "免息"
+
+#: app/templates/tienda/detalle_producto.html:567
+#: app/templates/tienda/detalle_producto.html:1528
+msgid "Ver opciones"
+msgstr "查看选项"
+
+#: app/templates/tienda/detalle_producto.html:606
+msgid "¿Cuál es mi talla?"
+msgstr "我的尺码是多少？"
+
+#: app/templates/tienda/detalle_producto.html:607
+#: app/templates/tienda/detalle_producto.html:1746
+msgid "Agrega tus medidas y te recomendamos la talla ideal."
+msgstr "添加您的尺寸，我们会推荐最合适的尺码。"
+
+#: app/templates/tienda/detalle_producto.html:609
+#: app/templates/tienda/detalle_producto.html:1747
+msgid "Agregar mis medidas"
+msgstr "添加我的尺寸"
+
+#: app/templates/tienda/detalle_producto.html:622
+msgid "Por favor selecciona color y talla antes de continuar."
+msgstr "请先选择颜色和尺码再继续。"
+
+#: app/templates/tienda/detalle_producto.html:626
+msgid "AGREGAR A LA BOLSA"
+msgstr "加入购物袋"
+
+#: app/templates/tienda/detalle_producto.html:638
+msgid "Devolución gratis 30 días"
+msgstr "30天免费退货"
+
+#: app/templates/tienda/detalle_producto.html:639
+#, python-format
+msgid "Pago 100% seguro"
+msgstr "100% 安全支付"
+
+#: app/templates/tienda/detalle_producto.html:649
+msgid "¿Quieres ver cómo se te vería?"
+msgstr "想看看穿在您身上的效果吗？"
+
+#: app/templates/tienda/detalle_producto.html:650
+msgid "Sube una fotografía y prueba esta prenda virtualmente."
+msgstr "上传一张照片，虚拟试穿这件单品。"
+
+#: app/templates/tienda/detalle_producto.html:663
+msgid "Descripción"
+msgstr "描述"
+
+#: app/templates/tienda/detalle_producto.html:664
+msgid "Detalles del producto"
+msgstr "商品详情"
+
+#: app/templates/tienda/detalle_producto.html:667
+msgid "Sin descripción disponible."
+msgstr "暂无描述。"
+
+#: app/templates/tienda/detalle_producto.html:671
+#: app/templates/tienda/mis_datos.html:539 app/templates/tienda/perfil.html:187
+msgid "Género"
+msgstr "性别"
+
+#: app/templates/tienda/detalle_producto.html:681
+#: app/templates/tienda/detalle_producto.html:697
+msgid "Más productos de"
+msgstr "更多来自...的商品"
+
+#: app/templates/tienda/detalle_producto.html:689
+msgid "Ver todos los productos de este vendedor"
+msgstr "查看该卖家的全部商品"
+
+#: app/templates/tienda/detalle_producto.html:703
+msgid "Ver todos los productos de"
+msgstr "查看以下卖家的全部商品："
+
+#: app/templates/tienda/detalle_producto.html:709
+msgid "Artículos relacionados"
+msgstr "相关商品"
+
+#: app/templates/tienda/detalle_producto.html:720
+msgid "Complementa con"
+msgstr "搭配推荐"
+
+#: app/templates/tienda/detalle_producto.html:732
+msgid "Opiniones de clientes"
+msgstr "客户评价"
+
+#: app/templates/tienda/detalle_producto.html:734
+#: app/templates/tienda/detalle_producto.html:831
+msgid "Escribe tu opinión"
+msgstr "写下您的评价"
+
+#: app/templates/tienda/detalle_producto.html:749
+msgid "valoraciones"
+msgstr "评分"
+
+#: app/templates/tienda/detalle_producto.html:768
+msgid "Usuario ORION"
+msgstr "ORION 用户"
+
+#: app/templates/tienda/detalle_producto.html:769
+msgid "Compra verificada"
+msgstr "已验证购买"
+
+#: app/templates/tienda/detalle_producto.html:787
+msgid "¿Te fue útil?"
+msgstr "这对您有帮助吗？"
+
+#: app/templates/tienda/detalle_producto.html:789
+msgid "Marcar como inapropiado"
+msgstr "标记为不当内容"
+
+#: app/templates/tienda/detalle_producto.html:791
+#: app/templates/tienda/perfil.html:572
+msgid "Editar"
+msgstr "编辑"
+
+#: app/templates/tienda/detalle_producto.html:792
+#: app/templates/tienda/detalle_producto.html:1350
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:196
+#: app/templates/tienda/perfil.html:586
+msgid "Eliminar"
+msgstr "删除"
+
+#: app/templates/tienda/detalle_producto.html:806
+msgid "Fotos actuales (marca para eliminar):"
+msgstr "当前照片（勾选删除）:"
+
+#: app/templates/tienda/detalle_producto.html:816
+msgid "Agregar más fotos"
+msgstr "添加更多照片"
+
+#: app/templates/tienda/detalle_producto.html:818
+#: app/templates/tienda/perfil.html:876 app/templates/tienda/perfil.html:1383
+msgid "Guardar cambios"
+msgstr "保存更改"
+
+#: app/templates/tienda/detalle_producto.html:819
+#: app/templates/tienda/detalle_producto.html:1339
+#: app/templates/tienda/detalle_producto.html:1352
+#: app/templates/tienda/detalle_producto.html:1417
+#: app/templates/tienda/mesa_regalos/ver.html:288
+#: app/templates/tienda/mesa_regalos/ver.html:309
+#: app/templates/tienda/mis_pedidos_clientes.html:1616
+#: app/templates/tienda/perfil.html:314 app/templates/tienda/perfil.html:426
+#: app/templates/tienda/perfil.html:528 app/templates/tienda/perfil.html:649
+#: app/templates/tienda/perfil.html:1382 app/templates/tienda/perfil.html:1413
+#: app/templates/tienda/perfil.html:1444 app/templates/tienda/perfil.html:1531
+#: app/templates/tienda/perfil.html:1592 app/templates/tienda/perfil.html:1779
+#: app/templates/tienda/perfil.html:1785
+msgid "Cancelar"
+msgstr "取消"
+
+#: app/templates/tienda/detalle_producto.html:828
+msgid "¡Sé el primero en opinar!"
+msgstr "成为第一个评价的人！"
+
+#: app/templates/tienda/detalle_producto.html:829
+msgid "Aún no hay opiniones sobre este producto."
+msgstr "该商品暂无评价。"
+
+#: app/templates/tienda/detalle_producto.html:829
+msgid "Comparte tu experiencia y ayuda a otros compradores."
+msgstr "分享您的体验，帮助其他买家。"
+
+#: app/templates/tienda/detalle_producto.html:839
+msgid "Los más vendidos"
+msgstr "畅销商品"
+
+#: app/templates/tienda/detalle_producto.html:849
+msgid "Vistos recientemente"
+msgstr "最近浏览"
+
+#: app/templates/tienda/detalle_producto.html:956
+msgid "Sin variantes configuradas"
+msgstr "未配置变体"
+
+#: app/templates/tienda/detalle_producto.html:1023
+msgid "Agregado a tus favoritos"
+msgstr "已加入您的收藏"
+
+#: app/templates/tienda/detalle_producto.html:1023
+msgid "Quitado de tus favoritos"
+msgstr "已从您的收藏中移除"
+
+#: app/templates/tienda/detalle_producto.html:1109
+#: app/templates/tienda/mis_cupones.html:621
+msgid "disponibles"
+msgstr "有货"
+
+#: app/templates/tienda/detalle_producto.html:1113
+msgid "Combinación no disponible"
+msgstr "该组合不可用"
+
+#: app/templates/tienda/detalle_producto.html:1128
+msgid "Esta combinación no tiene stock disponible"
+msgstr "该组合暂无库存"
+
+#: app/templates/tienda/detalle_producto.html:1161
+msgid "Lo sentimos, esta combinación no tiene stock disponible"
+msgstr "抱歉，该组合暂无库存"
+
+#: app/templates/tienda/detalle_producto.html:1163
+msgid "Solo hay"
+msgstr "仅剩"
+
+#: app/templates/tienda/detalle_producto.html:1163
+msgid "unidades disponibles"
+msgstr "可用件数"
+
+#: app/templates/tienda/detalle_producto.html:1167
+#: app/templates/tienda/detalle_producto.html:1730
+msgid "Error:"
+msgstr "错误："
+
+#: app/templates/tienda/detalle_producto.html:1167
+msgid "No se pudo agregar"
+msgstr "无法添加"
+
+#: app/templates/tienda/detalle_producto.html:1168
+msgid "Error al agregar al carrito"
+msgstr "加入购物车时出错"
+
+#: app/templates/tienda/detalle_producto.html:1212
+msgid "¡Gracias!"
+msgstr "谢谢！"
+
+#: app/templates/tienda/detalle_producto.html:1298
+msgid "Enviar opinión"
+msgstr "提交评价"
+
+#: app/templates/tienda/detalle_producto.html:1303
+msgid "Comparte tu opinión con otros compradores."
+msgstr "与其他买家分享您的看法。"
+
+#: app/templates/tienda/detalle_producto.html:1316
+msgid "Título"
+msgstr "标题"
+
+#: app/templates/tienda/detalle_producto.html:1317
+msgid "Resume tu experiencia"
+msgstr "总结您的体验"
+
+#: app/templates/tienda/detalle_producto.html:1319
+msgid "Comentario"
+msgstr "评论"
+
+#: app/templates/tienda/detalle_producto.html:1320
+msgid "Cuéntanos qué te pareció el producto"
+msgstr "请告诉我们您对该产品的看法"
+
+#: app/templates/tienda/detalle_producto.html:1322
+msgid "Fotos (opcional)"
+msgstr "照片（可选）"
+
+#: app/templates/tienda/detalle_producto.html:1324
+msgid "Agregar fotos"
+msgstr "添加照片"
+
+#: app/templates/tienda/detalle_producto.html:1326
+msgid "Publicar opinión"
+msgstr "发布评价"
+
+#: app/templates/tienda/detalle_producto.html:1337
+msgid "Inicia sesión para continuar"
+msgstr "请登录以继续"
+
+#: app/templates/tienda/detalle_producto.html:1338
+msgid "Necesitas una cuenta para escribir opiniones, votar o reportar."
+msgstr "您需要一个账户才能撰写评价、投票或举报。"
+
+#: app/templates/tienda/detalle_producto.html:1344
+msgid "¿Eliminar esta opinión?"
+msgstr "删除此评价？"
+
+#: app/templates/tienda/detalle_producto.html:1345
+msgid "Esta acción no se puede deshacer."
+msgstr "此操作无法撤销。"
+
+#: app/templates/tienda/detalle_producto.html:1361
+msgid "Mis medidas"
+msgstr "我的尺寸"
+
+#: app/templates/tienda/detalle_producto.html:1369
+msgid "Hombros"
+msgstr "肩宽"
+
+#: app/templates/tienda/detalle_producto.html:1370
+msgid "Brazos"
+msgstr "手臂"
+
+#: app/templates/tienda/detalle_producto.html:1371
+msgid "Cintura"
+msgstr "腰围"
+
+#: app/templates/tienda/detalle_producto.html:1372
+msgid "Ancho"
+msgstr "宽度"
+
+#: app/templates/tienda/detalle_producto.html:1373
+msgid "Caderas"
+msgstr "臀围"
+
+#: app/templates/tienda/detalle_producto.html:1374
+msgid "Muslo sup."
+msgstr "大腿上部"
+
+#: app/templates/tienda/detalle_producto.html:1375
+msgid "Pantorrilla"
+msgstr "小腿"
+
+#: app/templates/tienda/detalle_producto.html:1381
+msgid "Completa tus datos para ver tu silueta personalizada 👆"
+msgstr "完善您的资料以查看个性化身材 👆"
+
+#: app/templates/tienda/detalle_producto.html:1387
+#: app/templates/tienda/perfil.html:775
+msgid "Altura (cm)"
+msgstr "身高 (cm)"
+
+#: app/templates/tienda/detalle_producto.html:1391
+#: app/templates/tienda/perfil.html:782
+msgid "Peso (kg)"
+msgstr "体重 (kg)"
+
+#: app/templates/tienda/detalle_producto.html:1395
+#: app/templates/tienda/perfil.html:789
+msgid "Complexión"
+msgstr "体型"
+
+#: app/templates/tienda/detalle_producto.html:1397
+msgid "Delgada"
+msgstr "苗条"
+
+#: app/templates/tienda/detalle_producto.html:1398
+msgid "Media"
+msgstr "中等"
+
+#: app/templates/tienda/detalle_producto.html:1399
+msgid "Robusta"
+msgstr "坚固"
+
+#: app/templates/tienda/detalle_producto.html:1403
+msgid "Talla camisa"
+msgstr "衬衫尺码"
+
+#: app/templates/tienda/detalle_producto.html:1407
+#: app/templates/tienda/mis_datos.html:813
+msgid "Talla pantalón"
+msgstr "裤子尺码"
+
+#: app/templates/tienda/detalle_producto.html:1411
+#: app/templates/tienda/mis_datos.html:819
+msgid "Talla calzado"
+msgstr "鞋码"
+
+#: app/templates/tienda/detalle_producto.html:1416
+msgid "Guardar mis medidas"
+msgstr "保存我的尺寸"
+
+#: app/templates/tienda/detalle_producto.html:1419
+msgid "Tus medidas son opcionales y solo se usan para recomendarte tallas."
+msgstr "您的尺寸为可选项，仅用于为您推荐尺码。"
+
+#: app/templates/tienda/detalle_producto.html:1432
+msgid "Meses Sin Intereses"
+msgstr "免息分期"
+
+#: app/templates/tienda/detalle_producto.html:1437
+msgid "Precio del producto"
+msgstr "商品价格"
+
+#: app/templates/tienda/detalle_producto.html:1461
+msgid "No hay planes MSI disponibles para este monto."
+msgstr "该金额没有可用的免息方案。"
+
+#: app/templates/tienda/detalle_producto.html:1461
+msgid "El monto mínimo para 3 MSI es"
+msgstr "3期免息分期的最低金额为"
+
+#: app/templates/tienda/detalle_producto.html:1464
+msgid "Opciones disponibles:"
+msgstr "可用选项:"
+
+#: app/templates/tienda/detalle_producto.html:1467
+msgid "SIN INTERÉS"
+msgstr "免息"
+
+#: app/templates/tienda/detalle_producto.html:1467
+msgid "CON INTERÉS"
+msgstr "含利息"
+
+#: app/templates/tienda/detalle_producto.html:1469
+msgid "Total a pagar:"
+msgstr "应付总额："
+
+#: app/templates/tienda/detalle_producto.html:1469
+msgid "por mes"
+msgstr "每月"
+
+#: app/templates/tienda/detalle_producto.html:1506
+msgid "Error al cargar las opciones MSI."
+msgstr "加载免息分期选项时出错。"
+
+#: app/templates/tienda/detalle_producto.html:1528
+#: app/templates/tienda/mis_devoluciones.html:754
+#: app/templates/tienda/mis_devoluciones.html:865
+msgid "de"
+msgstr "的"
+
+#: app/templates/tienda/detalle_producto.html:1724
+msgid "Por favor completa al menos altura, peso y complexión."
+msgstr "请至少填写身高、体重和体型。"
+
+#: app/templates/tienda/detalle_producto.html:1729
+msgid "Medidas guardadas correctamente"
+msgstr "尺寸已保存"
+
+#: app/templates/tienda/detalle_producto.html:1730
+msgid "No se pudieron guardar las medidas"
+msgstr "无法保存尺寸"
+
+#: app/templates/tienda/detalle_producto.html:1731
+msgid "Error de conexión al guardar medidas"
+msgstr "保存尺寸时连接出错"
+
+#: app/templates/tienda/detalle_producto.html:1741
+msgid "Basado en tus medidas, tu talla recomendada es:"
+msgstr "根据您的尺寸，推荐尺码为："
+
+#: app/templates/tienda/detalle_producto.html:1742
+msgid "Editar mis medidas"
+msgstr "编辑我的尺寸"
+
+#: app/templates/tienda/lealtad_cliente.html:7
+#: app/templates/tienda/lealtad_cliente.html:138
+#: app/templates/tienda/monedero.html:202 app/templates/tienda/pagina.html:1925
+#: app/templates/tienda/perfil.html:127 app/templates/tienda/perfil.html:723
+#: app/templates/tienda/widget_lealtad.html:19
+msgid "Cliente Consentido"
+msgstr "Cliente Consentido"
+
+#: app/templates/tienda/lealtad_cliente.html:7
+#: app/templates/tienda/mis_pedidos_clientes.html:7
+#: app/templates/tienda/monedero.html:7
+msgid "| ORION"
+msgstr "| ORION"
+
+#: app/templates/tienda/lealtad_cliente.html:49
+#: app/templates/tienda/monedero.html:140 app/templates/tienda/perfil.html:49
+msgid "No hay categorías disponibles"
+msgstr "没有可用的分类"
+
+#: app/templates/tienda/lealtad_cliente.html:96
+#: app/templates/tienda/lealtad_cliente.html:98
+#: app/templates/tienda/monedero.html:183
+#: app/templates/tienda/monedero.html:185 app/templates/tienda/pagina.html:1255
+#: app/templates/tienda/perfil.html:65 app/templates/tienda/perfil.html:92
+#: app/templates/tienda/perfil.html:94
+#: app/templates/tienda/rastrear_pedido.html:216
+#: app/templates/tienda/rastrear_pedido.html:219
+msgid "Perfil"
+msgstr "个人资料"
+
+#: app/templates/tienda/lealtad_cliente.html:107
+msgid "Compras"
+msgstr "购物"
+
+#: app/templates/tienda/lealtad_cliente.html:111
+#: app/templates/tienda/servicios.html:1309
+#: app/templates/tienda/widget_lealtad.html:29
+msgid "Puntos"
+msgstr "积分"
+
+#: app/templates/tienda/lealtad_cliente.html:115
+#: app/templates/tienda/widget_lealtad.html:37
+msgid "Cupones"
+msgstr "优惠券"
+
+#: app/templates/tienda/lealtad_cliente.html:129
+#: app/templates/tienda/monedero.html:199 app/templates/tienda/perfil.html:121
+#: app/templates/tienda/perfil.html:457
+msgid "Mis Pedidos"
+msgstr "我的订单"
+
+#: app/templates/tienda/lealtad_cliente.html:132
+#: app/templates/tienda/mis_datos.html:504
+#: app/templates/tienda/mis_datos.html:552
+#: app/templates/tienda/monedero.html:192
+#: app/templates/tienda/monedero.html:200 app/templates/tienda/perfil.html:108
+#: app/templates/tienda/perfil.html:122
+msgid "Direcciones"
+msgstr "地址"
+
+#: app/templates/tienda/lealtad_cliente.html:135
+#: app/templates/tienda/mis_datos.html:508
+#: app/templates/tienda/monedero.html:193
+#: app/templates/tienda/monedero.html:201 app/templates/tienda/perfil.html:112
+#: app/templates/tienda/perfil.html:123
+msgid "Favoritos"
+msgstr "收藏"
+
+#: app/templates/tienda/lealtad_cliente.html:141
+#: app/templates/tienda/monedero.html:7 app/templates/tienda/monedero.html:203
+#: app/templates/tienda/perfil.html:132 app/templates/tienda/perfil.html:736
+msgid "Mi cartera"
+msgstr "我的钱包"
+
+#: app/templates/tienda/lealtad_cliente.html:144
+#: app/templates/tienda/monedero.html:204 app/templates/tienda/perfil.html:135
+msgid "Mi Complexión"
+msgstr "我的体型"
+
+#: app/templates/tienda/lealtad_cliente.html:147
+#: app/templates/tienda/monedero.html:205 app/templates/tienda/perfil.html:136
+msgid "Intereses"
+msgstr "兴趣"
+
+#: app/templates/tienda/lealtad_cliente.html:150
+#: app/templates/tienda/monedero.html:206 app/templates/tienda/perfil.html:137
+msgid "Comunicaciones"
+msgstr "通信设置"
+
+#: app/templates/tienda/lealtad_cliente.html:153
+#: app/templates/tienda/mis_datos.html:734
+#: app/templates/tienda/monedero.html:207 app/templates/tienda/perfil.html:138
+#: app/templates/tienda/probador_virtual.html:769
+msgid "Privacidad"
+msgstr "隐私"
+
+#: app/templates/tienda/lealtad_cliente.html:156
+#: app/templates/tienda/monedero.html:208 app/templates/tienda/perfil.html:139
+#: app/templates/tienda/perfil.html:1100
+msgid "Facturación"
+msgstr "开票"
+
+#: app/templates/tienda/lealtad_cliente.html:159
+#: app/templates/tienda/mis_datos.html:637
+#: app/templates/tienda/monedero.html:209 app/templates/tienda/perfil.html:140
+#: app/templates/tienda/perfil.html:1206
+msgid "Métodos de Pago"
+msgstr "付款方式"
+
+#: app/templates/tienda/lealtad_cliente.html:162
+#: app/templates/tienda/monedero.html:210 app/templates/tienda/perfil.html:141
+msgid "Idioma"
+msgstr "语言"
+
+#: app/templates/tienda/lealtad_cliente.html:168
+#: app/templates/tienda/monedero.html:213 app/templates/tienda/perfil.html:146
+msgid "Cerrar Sesión"
+msgstr "退出登录"
+
+#: app/templates/tienda/lealtad_cliente.html:200
+#: app/templates/tienda/pagina.html:1657
+msgid "¡Hola,"
+msgstr "您好，"
+
+#: app/templates/tienda/lealtad_cliente.html:210
+msgid "Nivel actual:"
+msgstr "当前等级:"
+
+#: app/templates/tienda/lealtad_cliente.html:213
+msgid "Disfruta de tus beneficios exclusivos de Cliente Consentido"
+msgstr "尊享您的Cliente Consentido专属权益"
+
+#: app/templates/tienda/lealtad_cliente.html:227
+msgid "Progreso hacia"
+msgstr "迈向...的进度"
+
+#: app/templates/tienda/lealtad_cliente.html:229
+msgid "¡Estás en el nivel máximo!"
+msgstr "您已达到最高等级！"
+
+#: app/templates/tienda/lealtad_cliente.html:236
+msgid "Gasto:"
+msgstr "消费:"
+
+#: app/templates/tienda/lealtad_cliente.html:238
+msgid "Meta:"
+msgstr "目标:"
+
+#: app/templates/tienda/lealtad_cliente.html:240
+msgid "Nivel máximo 🏆"
+msgstr "最高等级 🏆"
+
+#: app/templates/tienda/lealtad_cliente.html:245
+msgid "Te faltan"
+msgstr "还差"
+
+#: app/templates/tienda/lealtad_cliente.html:245
+msgid "para subir de nivel"
+msgstr "升级"
+
+#: app/templates/tienda/lealtad_cliente.html:263
+msgid "Puntos disponibles"
+msgstr "可用积分"
+
+#: app/templates/tienda/lealtad_cliente.html:275
+msgid "Valor en pesos"
+msgstr "以比索计的金额"
+
+#: app/templates/tienda/lealtad_cliente.html:287
+msgid "Compras realizadas"
+msgstr "已完成购买"
+
+#: app/templates/tienda/lealtad_cliente.html:299
+msgid "Gasto acumulado"
+msgstr "累计消费"
+
+#: app/templates/tienda/lealtad_cliente.html:311
+msgid "Bonificación por Mesas de Regalo"
+msgstr "礼品登记奖励"
+
+#: app/templates/tienda/lealtad_cliente.html:314
+#, python-format
+msgid "Recibes un 10% de bonificación en tu monedero por tus mesas activas."
+msgstr "您的活跃登记可为钱包带来 10% 奖励。"
+
+#: app/templates/tienda/lealtad_cliente.html:322
+msgid "Acumulado"
+msgstr "已累积"
+
+#: app/templates/tienda/lealtad_cliente.html:330
+msgid "Tus mesas están generando bonificación"
+msgstr "您的礼物桌正在产生奖励"
+
+#: app/templates/tienda/lealtad_cliente.html:333
+#: app/templates/tienda/monedero.html:289
+msgid "Ver mis mesas"
+msgstr "查看我的礼物桌"
+
+#: app/templates/tienda/lealtad_cliente.html:346
+msgid "Cupones personalizados según tu nivel y comportamiento."
+msgstr "根据您的等级和行为定制的优惠券。"
+
+#: app/templates/tienda/lealtad_cliente.html:383
+msgid "Bienvenida"
+msgstr "欢迎"
+
+#: app/templates/tienda/lealtad_cliente.html:384
+msgid "Nivel"
+msgstr "等级"
+
+#: app/templates/tienda/lealtad_cliente.html:385
+msgid "Reactivación"
+msgstr "重新激活"
+
+#: app/templates/tienda/lealtad_cliente.html:386
+msgid "Próximo nivel"
+msgstr "下一等级"
+
+#: app/templates/tienda/lealtad_cliente.html:387
+msgid "Cupón"
+msgstr "优惠券"
+
+#: app/templates/tienda/lealtad_cliente.html:406
+#: app/templates/tienda/mis_promociones.html:485
+#: app/templates/tienda/mis_promociones.html:489
+#: app/templates/tienda/mis_promociones.html:531
+#: app/templates/tienda/mis_promociones.html:535
+#: app/templates/tienda/pagina.html:1544
+msgid "% OFF"
+msgstr "% OFF"
+
+#: app/templates/tienda/lealtad_cliente.html:408
+#: app/templates/tienda/mis_promociones.html:485
+#: app/templates/tienda/mis_promociones.html:531
+msgid "OFF"
+msgstr "OFF"
+
+#: app/templates/tienda/lealtad_cliente.html:416
+#: app/templates/tienda/mesa_regalos/crear.html:192
+#: app/templates/tienda/mis_cupones.html:724
+#: app/templates/tienda/mis_promociones.html:491
+#: app/templates/tienda/mis_promociones.html:537
+#: app/templates/tienda/pagina.html:1332
+msgid "Envío gratis"
+msgstr "免运费"
+
+#: app/templates/tienda/lealtad_cliente.html:421
+msgid "Regalo"
+msgstr "礼物"
+
+#: app/templates/tienda/lealtad_cliente.html:442
+#: app/templates/tienda/mis_promociones.html:497
+#: app/templates/tienda/mis_promociones.html:543
+msgid "Válido hasta"
+msgstr "有效期至"
+
+#: app/templates/tienda/lealtad_cliente.html:453
+msgid "Aún no tienes cupones disponibles"
+msgstr "您还没有可用的优惠券"
+
+#: app/templates/tienda/lealtad_cliente.html:454
+msgid "Sigue comprando para desbloquear beneficios exclusivos"
+msgstr "继续购物以解锁专属权益"
+
+#: app/templates/tienda/lealtad_cliente.html:463
+msgid "Niveles de Cliente Consentido"
+msgstr "Cliente Consentido 等级"
+
+#: app/templates/tienda/lealtad_cliente.html:465
+msgid "Acumula compras y sube de nivel para desbloquear más beneficios."
+msgstr "累积购物并升级以解锁更多权益。"
+
+#: app/templates/tienda/lealtad_cliente.html:483
+msgid "Desde $0"
+msgstr "从$0起"
+
+#: app/templates/tienda/lealtad_cliente.html:485
+msgid "Desde"
+msgstr "自"
+
+#: app/templates/tienda/lealtad_cliente.html:508
+msgid "Nivel actual"
+msgstr "当前等级"
+
+#: app/templates/tienda/lealtad_cliente.html:520
+msgid "Historial de puntos"
+msgstr "积分记录"
+
+#: app/templates/tienda/lealtad_cliente.html:522
+msgid "Últimos movimientos de tu cuenta."
+msgstr "您账户的最新动态。"
+
+#: app/templates/tienda/lealtad_cliente.html:554
+#: app/templates/tienda/mis_cupones.html:787
+#: app/templates/tienda/mis_devoluciones.html:645
+#: app/templates/tienda/mis_pedidos_clientes.html:1120
+msgid "N/A"
+msgstr "不适用"
+
+#: app/templates/tienda/lealtad_cliente.html:562
+#: app/templates/tienda/widget_lealtad.html:8
+#: app/templates/tienda/widget_lealtad.html:408
+msgid "pts"
+msgstr "积分"
+
+#: app/templates/tienda/lealtad_cliente.html:570
+msgid "Aún no tienes movimientos de puntos"
+msgstr "您还没有积分变动"
+
+#: app/templates/tienda/lealtad_cliente.html:583
+#: app/templates/tienda/mis_cupones.html:864
+#: app/templates/tienda/mis_devoluciones.html:809
+#: app/templates/tienda/monedero.html:302 app/templates/tienda/perfil.html:1325
+msgid "© 2026 ORION SYSTEM. Todos los derechos reservados."
+msgstr "© 2026 ORION SYSTEM. 版权所有。"
+
+#: app/templates/tienda/mis_cupones.html:7
+msgid "Mis Cupones | ORION"
+msgstr "我的优惠券 | ORION"
+
+#: app/templates/tienda/marketplace/registro.html:212
+#: app/templates/tienda/mis_cupones.html:569
+#: app/templates/tienda/mis_pedidos_clientes.html:1059
+msgid "Electrónica"
+msgstr "电子产品"
+
+#: app/templates/tienda/marketplace/registro.html:212
+#: app/templates/tienda/mis_cupones.html:570
+#: app/templates/tienda/mis_pedidos_clientes.html:1060
+#: app/templates/tienda/pagina.html:1482
+msgid "Moda"
+msgstr "时尚"
+
+#: app/templates/tienda/marketplace/registro.html:212
+#: app/templates/tienda/mis_cupones.html:571
+#: app/templates/tienda/mis_pedidos_clientes.html:1061
+msgid "Hogar"
+msgstr "家居"
+
+#: app/templates/tienda/marketplace/registro.html:212
+#: app/templates/tienda/mis_cupones.html:572
+#: app/templates/tienda/mis_pedidos_clientes.html:1062
+msgid "Deportes"
+msgstr "运动"
+
+#: app/templates/tienda/mis_cupones.html:594
+#: app/templates/tienda/rastrear_pedido.html:224
+msgid "Salir"
+msgstr "退出"
+
+#: app/templates/tienda/mis_cupones.html:596
+#: app/templates/tienda/rastrear_pedido.html:228
+msgid "Iniciar Sesión"
+msgstr "登录"
+
+#: app/templates/tienda/mis_cupones.html:597
+#: app/templates/tienda/rastrear_pedido.html:231
+msgid "Registrarse"
+msgstr "注册"
+
+#: app/templates/tienda/mis_cupones.html:615
+msgid "Mis Cupones"
+msgstr "我的优惠券"
+
+#: app/templates/tienda/mis_cupones.html:616
+msgid "Descuentos y beneficios exclusivos para ti"
+msgstr "为您提供的专属折扣与权益"
+
+#: app/templates/tienda/mis_cupones.html:626
+msgid "usados"
+msgstr "二手"
+
+#: app/templates/tienda/mis_cupones.html:631
+msgid "Segmento:"
+msgstr "细分:"
+
+#: app/templates/tienda/mis_cupones.html:653
+msgid "Ya tienes un cupón aplicado en tu carrito:"
+msgstr "您的购物车中已使用一张优惠券："
+
+#: app/templates/tienda/mis_cupones.html:657
+msgid "Quitar cupón"
+msgstr "移除优惠券"
+
+#: app/templates/tienda/mis_cupones.html:665
+msgid "Solo puedes tener"
+msgstr "您最多只能拥有"
+
+#: app/templates/tienda/mis_cupones.html:665
+msgid "un cupón activo a la vez"
+msgstr "一次只能使用一张有效优惠券"
+
+#: app/templates/tienda/mis_cupones.html:665
+msgid ""
+".\n"
+"                Para usar otro, primero quita el cupón actual con el "
+"botón de arriba."
+msgstr ""
+".\n"
+"                要使用其他优惠券，请先点击上方按钮移除当前优惠券。"
+
+#: app/templates/tienda/mis_cupones.html:673
+msgid "🔍 Buscar por código o nombre..."
+msgstr "🔍 按代码或名称搜索..."
+
+#: app/templates/tienda/mis_cupones.html:675
+#: app/templates/tienda/mis_cupones.html:737
+#: app/templates/tienda/perfil.html:464
+#: app/templates/tienda/probador_virtual.html:668
+msgid "Todos"
+msgstr "全部"
+
+#: app/templates/tienda/mis_cupones.html:676
+msgid "Solo disponibles"
+msgstr "仅有货"
+
+#: app/templates/tienda/mis_cupones.html:677
+msgid "Solo usados"
+msgstr "仅二手"
+
+#: app/templates/tienda/mis_cupones.html:695
+msgid "USADO"
+msgstr "二手"
+
+#: app/templates/tienda/mis_cupones.html:700
+msgid "EN USO"
+msgstr "使用中"
+
+#: app/templates/tienda/mis_cupones.html:720
+#: app/templates/tienda/mis_cupones.html:722
+msgid "de descuento"
+msgstr "折扣"
+
+#: app/templates/tienda/mis_cupones.html:741
+msgid "Mín. $"
+msgstr "最小 $"
+
+#: app/templates/tienda/mis_cupones.html:750
+msgid "Ya usado ("
+msgstr "已使用（"
+
+#: app/templates/tienda/mis_cupones.html:755
+msgid "Aplicado al carrito"
+msgstr "已应用至购物车"
+
+#: app/templates/tienda/mis_cupones.html:760
+msgid "Usos:"
+msgstr "使用次数："
+
+#: app/templates/tienda/mis_cupones.html:761
+msgid "· te quedan"
+msgstr "· 您还剩"
+
+#: app/templates/tienda/mis_cupones.html:766
+msgid "Disponible ("
+msgstr "有货 ("
+
+#: app/templates/tienda/mis_cupones.html:766
+msgid "uso"
+msgstr "使用"
+
+#: app/templates/tienda/mis_cupones.html:779
+msgid "Global:"
+msgstr "全局:"
+
+#: app/templates/tienda/mis_cupones.html:779
+msgid "usos"
+msgstr "使用次数"
+
+#: app/templates/tienda/mis_cupones.html:787
+msgid "Válido hasta:"
+msgstr "有效期至："
+
+#: app/templates/tienda/mis_cupones.html:789
+msgid "Sin fecha de expiración"
+msgstr "无有效期"
+
+#: app/templates/tienda/mis_cupones.html:797
+msgid "Ya lo usaste"
+msgstr "已使用"
+
+#: app/templates/tienda/mis_cupones.html:801
+msgid "Quitar del carrito"
+msgstr "从购物车中移除"
+
+#: app/templates/tienda/mis_cupones.html:805
+#: app/templates/tienda/mis_promociones.html:556
+msgid "Agrega más al carrito"
+msgstr "向购物车添加更多"
+
+#: app/templates/tienda/mis_cupones.html:809
+#: app/templates/tienda/mis_promociones.html:560
+msgid "Faltan $"
+msgstr "还差$"
+
+#: app/templates/tienda/mis_cupones.html:814
+msgid "Quita el cupón actual para poder usar este"
+msgstr "请先移除当前优惠券才能使用这张"
+
+#: app/templates/tienda/mis_cupones.html:815
+msgid "Quita el cupón actual primero"
+msgstr "请先移除当前优惠券"
+
+#: app/templates/tienda/mis_cupones.html:821
+msgid "Usar cupón"
+msgstr "使用优惠券"
+
+#: app/templates/tienda/mis_cupones.html:831
+msgid "¡No tienes cupones disponibles!"
+msgstr "您没有可用的优惠券！"
+
+#: app/templates/tienda/mis_cupones.html:833
+msgid "Realiza compras para acumular beneficios y recibir cupones exclusivos."
+msgstr "购物累积福利，领取专属优惠券。"
+
+#: app/templates/tienda/mis_cupones.html:835
+#: app/templates/tienda/mis_promociones.html:576
+msgid "Tu segmento actual:"
+msgstr "您当前的等级："
+
+#: app/templates/tienda/mis_cupones.html:839
+#: app/templates/tienda/perfil.html:540 app/templates/tienda/perfil.html:1196
+msgid "Ir a la tienda"
+msgstr "前往商店"
+
+#: app/templates/tienda/mis_cupones.html:846
+msgid "Historial de cupones usados"
+msgstr "已使用优惠券记录"
+
+#: app/templates/tienda/mis_cupones.html:914
+msgid "¿Aplicar el cupón "
+msgstr "使用优惠券 "
+
+#: app/templates/tienda/mis_cupones.html:914
+msgid " a tu carrito?"
+msgstr " 到您的购物车？"
+
+#: app/templates/tienda/mis_cupones.html:919
+msgid "Aplicando..."
+msgstr "应用中..."
+
+#: app/templates/tienda/mis_cupones.html:930
+msgid "Cupón aplicado"
+msgstr "优惠券已应用"
+
+#: app/templates/tienda/mis_cupones.html:933
+msgid "Cupón no válido"
+msgstr "优惠券无效"
+
+#: app/templates/tienda/mis_cupones.html:937
+msgid "Ya tienes el cupón "
+msgstr "您已有该优惠券 "
+
+#: app/templates/tienda/mis_cupones.html:938
+msgid " aplicado. Quítalo primero para usar otro."
+msgstr " 已应用。请先移除它以使用另一个。"
+
+#: app/templates/tienda/mis_cupones.html:940
+msgid "Este cupón ya está aplicado a tu carrito."
+msgstr "此优惠券已应用于您的购物车。"
+
+#: app/templates/tienda/mis_cupones.html:942
+msgid "No encontramos tu registro de lealtad. Visita /mi-lealtad primero."
+msgstr "未找到您的忠诚度记录。请先访问 /mi-lealtad。"
+
+#: app/templates/tienda/mis_cupones.html:946
+msgid "Cupón \""
+msgstr "优惠券\""
+
+#: app/templates/tienda/mis_cupones.html:946
+msgid "\" no existe. Tus cupones: "
+msgstr "\" 不存在。您的优惠券： "
+
+#: app/templates/tienda/mis_cupones.html:947
+msgid "No tienes cupones disponibles."
+msgstr "您没有可用的优惠券。"
+
+#: app/templates/tienda/mis_cupones.html:949
+msgid "Este cupón ya fue utilizado."
+msgstr "此优惠券已被使用。"
+
+#: app/templates/tienda/mis_cupones.html:951
+msgid "Este cupón ya expiró."
+msgstr "此优惠券已过期。"
+
+#: app/templates/tienda/mis_cupones.html:953
+msgid "Compra mínima: $"
+msgstr "最低购买金额：$"
+
+#: app/templates/tienda/mis_cupones.html:954
+msgid ". Tu subtotal: $"
+msgstr ". 小计：$"
+
+#: app/templates/tienda/mis_cupones.html:965
+msgid "❌ Error al aplicar el cupón"
+msgstr "❌ 应用优惠券时出错"
+
+#: app/templates/tienda/mis_cupones.html:975
+msgid "¿Quitar el cupón \""
+msgstr "移除优惠券 \""
+
+#: app/templates/tienda/mis_cupones.html:975
+msgid "\" de tu carrito?"
+msgstr "\" 从您的购物车中移除？"
+
+#: app/templates/tienda/mis_cupones.html:984
+msgid "Error al quitar el cupón"
+msgstr "移除优惠券时出错"
+
+#: app/templates/tienda/mis_datos.html:7
+msgid "Mis Datos — ORION"
+msgstr "我的资料 — ORION"
+
+#: app/templates/tienda/mis_datos.html:425
+msgid "Reporte de datos personales"
+msgstr "个人数据报告"
+
+#: app/templates/tienda/mis_datos.html:425
+msgid "· Generado el"
+msgstr "· 生成于"
+
+#: app/templates/tienda/marketplace/registro.html:149
+#: app/templates/tienda/mis_datos.html:429
+#: app/templates/tienda/mis_devoluciones.html:796
+msgid "Volver"
+msgstr "返回"
+
+#: app/templates/tienda/mis_datos.html:432
+msgid "Guardar como PDF"
+msgstr "另存为 PDF"
+
+#: app/templates/tienda/mis_datos.html:444
+msgid "SYSTEM"
+msgstr "SYSTEM"
+
+#: app/templates/tienda/mis_datos.html:447
+msgid "Reporte de Datos Personales"
+msgstr "个人数据报告"
+
+#: app/templates/tienda/mis_datos.html:450
+msgid "Documento generado automáticamente ·"
+msgstr "自动生成的文档 ·"
+
+#: app/templates/tienda/mis_datos.html:461
+#: app/templates/tienda/mis_datos.html:465
+msgid "Avatar"
+msgstr "头像"
+
+#: app/templates/tienda/mis_datos.html:478 app/templates/tienda/perfil.html:219
+msgid "Verificado"
+msgstr "已验证"
+
+#: app/templates/tienda/mis_datos.html:480 app/templates/tienda/perfil.html:221
+msgid "Sin verificar"
+msgstr "未验证"
+
+#: app/templates/tienda/mis_datos.html:483
+msgid "Cuenta activa"
+msgstr "账户已激活"
+
+#: app/templates/tienda/mis_datos.html:485
+msgid "Inactiva"
+msgstr "未激活"
+
+#: app/templates/tienda/mis_datos.html:489
+msgid "Miembro desde"
+msgstr "会员自"
+
+#: app/templates/tienda/mis_datos.html:500
+#: app/templates/tienda/mis_datos.html:595
+#: app/templates/tienda/monedero.html:191 app/templates/tienda/perfil.html:104
+msgid "Pedidos"
+msgstr "订单"
+
+#: app/templates/tienda/mis_datos.html:512
+msgid "Métodos pago"
+msgstr "支付方式"
+
+#: app/templates/tienda/mis_datos.html:519 app/templates/tienda/perfil.html:155
+msgid "Información Personal"
+msgstr "个人信息"
+
+#: app/templates/tienda/mis_datos.html:523
+msgid "Nombre completo"
+msgstr "全名"
+
+#: app/templates/tienda/mis_datos.html:527 app/templates/tienda/perfil.html:195
+msgid "Email"
+msgstr "邮箱"
+
+#: app/templates/tienda/mis_datos.html:535
+msgid "Fecha de nacimiento"
+msgstr "出生日期"
+
+#: app/templates/tienda/mis_datos.html:543
+msgid "ID interno"
+msgstr "内部 ID"
+
+#: app/templates/tienda/mis_datos.html:559 app/templates/tienda/perfil.html:610
+#: app/templates/tienda/perfil.html:1342
+msgid "Nombre"
+msgstr "姓名"
+
+#: app/templates/tienda/mis_datos.html:560 app/templates/tienda/perfil.html:558
+msgid "Dirección"
+msgstr "地址"
+
+#: app/templates/tienda/mis_datos.html:561
+msgid "Colonia / CP"
+msgstr "街区 / 邮编"
+
+#: app/templates/tienda/mis_datos.html:562
+msgid "Ciudad / Estado"
+msgstr "城市 / 州"
+
+#: app/templates/tienda/mis_datos.html:563
+#: app/templates/tienda/mis_datos.html:648
+msgid "Predet."
+msgstr "默认"
+
+#: app/templates/tienda/mis_datos.html:587
+msgid "No tienes direcciones registradas."
+msgstr "您没有登记的地址。"
+
+#: app/templates/tienda/mis_datos.html:602 app/templates/tienda/perfil.html:479
+msgid "Pedido"
+msgstr "订单"
+
+#: app/templates/tienda/mesa_regalos/crear.html:344
+#: app/templates/tienda/mis_datos.html:603
+#: app/templates/tienda/rastrear_pedido.html:266
+msgid "Fecha"
+msgstr "日期"
+
+#: app/templates/tienda/mis_datos.html:605
+msgid "Artículos"
+msgstr "商品"
+
+#: app/templates/tienda/mis_datos.html:616
+#: app/templates/tienda/mis_pedidos_clientes.html:1242
+#: app/templates/tienda/perfil.html:238 app/templates/tienda/perfil.html:494
+#: app/templates/tienda/rastrear_pedido.html:259
+msgid "Pendiente"
+msgstr "待处理"
+
+#: app/templates/tienda/mis_datos.html:620
+msgid "artículo(s)"
+msgstr "件"
+
+#: app/templates/tienda/mis_datos.html:629
+msgid "No tienes pedidos registrados."
+msgstr "您没有登记的订单。"
+
+#: app/templates/tienda/mis_datos.html:644
+msgid "Tipo"
+msgstr "类型"
+
+#: app/templates/tienda/mis_datos.html:645
+msgid "Detalle"
+msgstr "详情"
+
+#: app/templates/tienda/mis_datos.html:646
+msgid "Titular"
+msgstr "持卡人"
+
+#: app/templates/tienda/mis_datos.html:647
+msgid "Vence"
+msgstr "到期"
+
+#: app/templates/tienda/mis_datos.html:655
+msgid "💳 Tarjeta"
+msgstr "💳 卡"
+
+#: app/templates/tienda/mis_datos.html:656
+msgid "🅿️ PayPal"
+msgstr "🅿️ PayPal"
+
+#: app/templates/tienda/mis_datos.html:657
+msgid "🏪 OXXO"
+msgstr "🏪 OXXO"
+
+#: app/templates/tienda/mis_datos.html:666
+msgid "Ref:"
+msgstr "参考:"
+
+#: app/templates/tienda/mis_datos.html:685
+msgid "No tienes métodos de pago guardados."
+msgstr "您没有保存的支付方式。"
+
+#: app/templates/tienda/mis_datos.html:693
+msgid "Preferencias"
+msgstr "偏好设置"
+
+#: app/templates/tienda/mis_datos.html:698
+msgid "Comunicación"
+msgstr "沟通"
+
+#: app/templates/tienda/mis_datos.html:703
+msgid "Email promociones"
+msgstr "促销邮件"
+
+#: app/templates/tienda/mis_datos.html:707
+msgid "Email pedidos"
+msgstr "订单邮件"
+
+#: app/templates/tienda/mis_datos.html:711
+msgid "Newsletter"
+msgstr "新闻通讯"
+
+#: app/templates/tienda/mis_datos.html:715
+msgid "WhatsApp pedidos"
+msgstr "WhatsApp 订单"
+
+#: app/templates/tienda/mis_datos.html:719
+msgid "WhatsApp promo"
+msgstr "WhatsApp 促销"
+
+#: app/templates/tienda/mis_datos.html:723
+msgid "Push pedidos"
+msgstr "订单推送"
+
+#: app/templates/tienda/mis_datos.html:727
+msgid "Push promo"
+msgstr "促销推送"
+
+#: app/templates/tienda/mis_datos.html:739
+msgid "Personalización"
+msgstr "个性化定制"
+
+#: app/templates/tienda/mis_datos.html:743
+#: app/templates/tienda/perfil.html:1043
+msgid "Analíticas anónimas"
+msgstr "匿名分析"
+
+#: app/templates/tienda/mis_datos.html:747
+#: app/templates/tienda/perfil.html:1052
+msgid "Compartir con socios"
+msgstr "与合作伙伴分享"
+
+#: app/templates/tienda/mis_datos.html:756
+msgid "Datos Fiscales"
+msgstr "税务信息"
+
+#: app/templates/tienda/marketplace/registro.html:241
+#: app/templates/tienda/marketplace/vendedor_tienda.html:652
+#: app/templates/tienda/mis_datos.html:765
+#: app/templates/tienda/perfil.html:1126
+msgid "Razón social"
+msgstr "公司名称"
+
+#: app/templates/tienda/mis_datos.html:769
+#: app/templates/tienda/perfil.html:1131
+msgid "Régimen fiscal"
+msgstr "税制"
+
+#: app/templates/tienda/mis_datos.html:773
+#: app/templates/tienda/perfil.html:1141
+msgid "Uso de CFDI"
+msgstr "CFDI 用途"
+
+#: app/templates/tienda/mis_datos.html:780
+msgid "No has registrado datos fiscales."
+msgstr "您尚未登记税务信息。"
+
+#: app/templates/tienda/mis_datos.html:789
+msgid "Complexión y Tallas"
+msgstr "体型与尺码"
+
+#: app/templates/tienda/mis_datos.html:795
+msgid "Altura"
+msgstr "身高"
+
+#: app/templates/tienda/mis_datos.html:796
+msgid "cm"
+msgstr "cm"
+
+#: app/templates/tienda/mis_datos.html:801
+msgid "Peso"
+msgstr "体重"
+
+#: app/templates/tienda/mis_datos.html:802
+msgid "kg"
+msgstr "kg"
+
+#: app/templates/tienda/mis_datos.html:807
+msgid "Talla camisa/blusa"
+msgstr "衬衫/女式衬衫尺码"
+
+#: app/templates/tienda/mis_datos.html:825
+msgid "Talla sujetador"
+msgstr "文胸尺码"
+
+#: app/templates/tienda/mis_datos.html:834 app/templates/tienda/perfil.html:863
+msgid "Estilos preferidos"
+msgstr "喜欢的风格"
+
+#: app/templates/tienda/mis_datos.html:847 app/templates/tienda/perfil.html:869
+msgid "Colores favoritos"
+msgstr "喜欢的颜色"
+
+#: app/templates/tienda/mis_datos.html:864
+msgid "· Documento confidencial"
+msgstr "· 机密文件"
+
+#: app/templates/tienda/mis_datos.html:867
+msgid "Generado:"
+msgstr "生成于:"
+
+#: app/templates/tienda/mis_devoluciones.html:7
+msgid "Mis Devoluciones | ORION"
+msgstr "我的退货 | ORION"
+
+#: app/templates/tienda/mis_devoluciones.html:565
+#: app/templates/tienda/mis_pedidos_clientes.html:1137
+msgid "Volver a Mis Pedidos"
+msgstr "返回我的订单"
+
+#: app/templates/tienda/mis_devoluciones.html:575
+msgid "Mis Devoluciones"
+msgstr "我的退货"
+
+#: app/templates/tienda/mis_devoluciones.html:579
+msgid ""
+"Aquí puedes ver el estado de tus devoluciones y cancelarlas si aún están "
+"pendientes."
+msgstr "您可以在此查看退货状态，并在仍待处理时取消退货。"
+
+#: app/templates/tienda/mis_devoluciones.html:585
+#: app/templates/tienda/mis_devoluciones.html:754
+#: app/templates/tienda/mis_devoluciones.html:863
+msgid "devoluciones"
+msgstr "退货"
+
+#: app/templates/tienda/mis_devoluciones.html:590
+msgid "Respuesta en 24-48h"
+msgstr "24-48 小时内回复"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:569
+#: app/templates/tienda/mis_devoluciones.html:611
+#: app/templates/tienda/mis_devoluciones.html:763
+msgid "Todas"
+msgstr "全部"
+
+#: app/templates/tienda/mis_devoluciones.html:612
+msgid "Solicitadas"
+msgstr "已申请"
+
+#: app/templates/tienda/mis_devoluciones.html:613
+msgid "Aprobadas"
+msgstr "已批准"
+
+#: app/templates/tienda/mis_devoluciones.html:614
+msgid "En tránsito"
+msgstr "运输中"
+
+#: app/templates/tienda/mis_devoluciones.html:615
+msgid "Recibidas"
+msgstr "已收到"
+
+#: app/templates/tienda/mis_devoluciones.html:616
+msgid "Reembolsadas"
+msgstr "已退款"
+
+#: app/templates/tienda/mis_devoluciones.html:617
+msgid "Rechazadas"
+msgstr "已拒绝"
+
+#: app/templates/tienda/mis_devoluciones.html:618
+msgid "Canceladas"
+msgstr "已取消"
+
+#: app/templates/tienda/mis_devoluciones.html:632
+msgid "Devolución"
+msgstr "退货"
+
+#: app/templates/tienda/mis_devoluciones.html:636
+msgid "Pedido original:"
+msgstr "原始订单:"
+
+#: app/templates/tienda/mis_devoluciones.html:644
+msgid "Solicitada:"
+msgstr "已申请："
+
+#: app/templates/tienda/mis_devoluciones.html:650
+msgid "Solicitada"
+msgstr "已申请"
+
+#: app/templates/tienda/marketplace/estado.html:57
+#: app/templates/tienda/mis_devoluciones.html:661
+msgid "Motivo:"
+msgstr "原因:"
+
+#: app/templates/tienda/mis_devoluciones.html:662
+#: app/templates/tienda/mis_pedidos_clientes.html:1276
+msgid "No especificado"
+msgstr "未指定"
+
+#: app/templates/tienda/mis_devoluciones.html:671
+#: app/templates/tienda/mis_pedidos_clientes.html:1586
+msgid "Productos a devolver"
+msgstr "要退回的商品"
+
+#: app/templates/tienda/mis_devoluciones.html:695
+msgid "| Color:"
+msgstr "| 颜色："
+
+#: app/templates/tienda/mis_devoluciones.html:696
+msgid "| Talla:"
+msgstr "| 尺码："
+
+#: app/templates/tienda/mis_devoluciones.html:707
+msgid "No se pudieron cargar los productos de esta devolución."
+msgstr "无法加载此退货的商品。"
+
+#: app/templates/tienda/mis_devoluciones.html:718
+msgid "Resolución:"
+msgstr "分辨率:"
+
+#: app/templates/tienda/mis_devoluciones.html:723
+msgid "En revisión por el equipo"
+msgstr "团队审核中"
+
+#: app/templates/tienda/mis_devoluciones.html:729
+msgid "Nota del equipo:"
+msgstr "团队备注:"
+
+#: app/templates/tienda/mis_devoluciones.html:736
+msgid "Ver Pedido"
+msgstr "查看订单"
+
+#: app/templates/tienda/mis_devoluciones.html:743
+msgid "Cancelar Devolución"
+msgstr "取消退货"
+
+#: app/templates/tienda/mis_devoluciones.html:754
+#: app/templates/tienda/mis_devoluciones.html:863
+#: app/templates/tienda/mis_devoluciones.html:865
+msgid "Mostrando"
+msgstr "正在显示"
+
+#: app/templates/tienda/mis_devoluciones.html:758
+msgid "Mostrar:"
+msgstr "显示:"
+
+#: app/templates/tienda/mis_devoluciones.html:775
+msgid "No tienes devoluciones"
+msgstr "您没有退货"
+
+#: app/templates/tienda/mis_devoluciones.html:776
+msgid ""
+"Si necesitas devolver algún producto, puedes hacerlo desde el detalle de "
+"cada pedido."
+msgstr "如果需要退货，您可以在每笔订单的详情中办理。"
+
+#: app/templates/tienda/mis_devoluciones.html:779
+msgid "Ir a Mis Pedidos"
+msgstr "前往我的订单"
+
+#: app/templates/tienda/mis_devoluciones.html:790
+msgid "¿Cancelar devolución?"
+msgstr "取消退货？"
+
+#: app/templates/tienda/mis_devoluciones.html:792
+#: app/templates/tienda/mis_devoluciones.html:928
+msgid ""
+"¿Estás seguro de que deseas cancelar esta devolución? Esta acción no se "
+"puede deshacer."
+msgstr "您确定要取消此次退货吗？此操作无法撤销。"
+
+#: app/templates/tienda/mis_devoluciones.html:799
+#: app/templates/tienda/mis_devoluciones.html:934
+#: app/templates/tienda/mis_devoluciones.html:967
+#: app/templates/tienda/mis_devoluciones.html:974
+#: app/templates/tienda/mis_pedidos_clientes.html:1565
+#: app/templates/tienda/mis_pedidos_clientes.html:1716
+#: app/templates/tienda/mis_pedidos_clientes.html:1723
+msgid "Sí, cancelar"
+msgstr "是，取消"
+
+#: app/templates/tienda/mis_devoluciones.html:861
+msgid "No hay devoluciones con ese estado"
+msgstr "该状态下没有退货"
+
+#: app/templates/tienda/mis_devoluciones.html:863
+msgid "todas"
+msgstr "全部"
+
+#: app/templates/tienda/mis_devoluciones.html:863
+msgid "las"
+msgstr "这些"
+
+#: app/templates/tienda/mis_devoluciones.html:865
+msgid "devolución"
+msgstr "退货"
+
+#: app/templates/tienda/mis_devoluciones.html:917
+msgid "No se pudo identificar la devolución"
+msgstr "无法识别该退货"
+
+#: app/templates/tienda/mis_devoluciones.html:926
+msgid "¿Cancelar la devolución"
+msgstr "取消退货"
+
+#: app/templates/tienda/mis_devoluciones.html:926
+msgid "? Esta acción no se puede deshacer."
+msgstr "？此操作无法撤销。"
+
+#: app/templates/tienda/mis_devoluciones.html:952
+#: app/templates/tienda/mis_pedidos_clientes.html:1699
+msgid "Cancelando..."
+msgstr "取消中..."
+
+#: app/templates/tienda/mis_devoluciones.html:962
+msgid "Devolución cancelada correctamente"
+msgstr "退货已成功取消"
+
+#: app/templates/tienda/mis_devoluciones.html:965
+#: app/templates/tienda/perfil.html:1778
+msgid "Error al cancelar"
+msgstr "取消时出错"
+
+#: app/templates/tienda/mis_devoluciones.html:980
+#: app/templates/tienda/mis_pedidos_clientes.html:1852
+#: app/templates/tienda/monedero.html:385
+msgid "Escape"
+msgstr "Escape"
+
+#: app/templates/tienda/mis_devoluciones.html:996
+msgid "<i class=\"bi bi-"
+msgstr "<i class=\"bi bi-"
+
+#: app/templates/tienda/mis_devoluciones.html:1000
+#: app/templates/tienda/mis_pedidos_clientes.html:1832
+msgid "slideOut 0.5s ease forwards"
+msgstr "slideOut 0.5s ease forwards"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:7
+msgid "Detalle Pedido Cliente #"
+msgstr "客户订单详情 #"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1110
+msgid "Detalle del Pedido"
+msgstr "订单详情"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1114
+#: app/templates/tienda/mis_pedidos_clientes.html:1238
+msgid "Pedido #"
+msgstr "订单 #"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1166
+msgid "Pedido pendiente de pago"
+msgstr "待付款订单"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1167
+msgid "Confirma tu pago para que podamos preparar tu pedido."
+msgstr "请确认付款，以便我们准备您的订单。"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1172
+msgid "¡Tu pago fue confirmado!"
+msgstr "您的付款已确认！"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1173
+msgid "Estamos preparando todo para el envío."
+msgstr "我们正在为发货做准备。"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1178
+msgid "Preparando tu pedido"
+msgstr "正在准备您的订单"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1179
+msgid "Estamos empacando tus productos."
+msgstr "我们正在打包您的商品。"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1184
+msgid "Tu pedido está en camino"
+msgstr "您的订单正在路上"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1187
+msgid "Llegará aproximadamente el"
+msgstr "预计将于"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1189
+msgid "Llegará en la fecha estimada."
+msgstr "将于预计日期送达。"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1196
+msgid "Pedido entregado"
+msgstr "订单已送达"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1197
+msgid "¡Gracias por tu compra!"
+msgstr "感谢您的购买！"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1202
+msgid "Pedido cancelado"
+msgstr "订单已取消"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1203
+msgid "Este pedido ya no está activo."
+msgstr "此订单已不再有效。"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1246
+msgid "Pagado"
+msgstr "已付款"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1248
+msgid "Pago pendiente"
+msgstr "待付款"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1252
+msgid "Click & Collect"
+msgstr "线上下单、到店自取"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1262
+msgid "Devolución:"
+msgstr "退货："
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1271
+msgid "Fecha del pedido"
+msgstr "订单日期"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1272
+#: app/templates/tienda/rastrear_pedido.html:267
+msgid "No disponible"
+msgstr "不可用"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1279
+msgid "Tipo de envío"
+msgstr "配送类型"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1282
+msgid "Recoger en tienda"
+msgstr "到店取货"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1284
+msgid "Domicilio"
+msgstr "地址"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1291
+msgid "Total de unidades"
+msgstr "商品总数"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1296
+msgid "Fecha entrega estimada"
+msgstr "预计送达日期"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1304
+msgid "Entregado"
+msgstr "已送达"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1309
+msgid "Estimado"
+msgstr "预计"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1314
+msgid "Por confirmar"
+msgstr "待确认"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1321
+msgid "Fecha de entrega real"
+msgstr "实际送达日期"
+
+#: app/templates/tienda/marketplace/index.html:373
+#: app/templates/tienda/marketplace/vendedor_tienda.html:551
+#: app/templates/tienda/mis_pedidos_clientes.html:1331
+#: app/templates/tienda/pagina.html:1387
+#: app/templates/tienda/rastrear_pedido.html:286
+msgid "Productos"
+msgstr "商品"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1358
+msgid "SKU:"
+msgstr "SKU:"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1368
+msgid "c/u"
+msgstr "每件"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1375
+msgid "No hay productos en este pedido"
+msgstr "此订单中没有商品"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1376
+msgid "El pedido no contiene productos"
+msgstr "该订单不含商品"
+
+#: app/templates/tienda/mesa_regalos/crear.html:341
+#: app/templates/tienda/mis_pedidos_clientes.html:1383
+msgid "Resumen"
+msgstr "摘要"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1395
+msgid "Descuento ("
+msgstr "折扣 ("
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1420
+msgid "Dirección de envío"
+msgstr "收货地址"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1425
+msgid "CP:"
+msgstr "邮编："
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1425
+#: app/templates/tienda/perfil.html:1276
+msgid "México"
+msgstr "墨西哥"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1427
+msgid "Referencias:"
+msgstr "参考信息:"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1436
+msgid "Tienda de recogida"
+msgstr "自提商店"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1441
+#: app/templates/tienda/mis_promociones.html:523
+msgid "Código:"
+msgstr "代码："
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1451
+msgid "Notas"
+msgstr "备注"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1467
+msgid "Confirmar pago $"
+msgstr "确认付款 $"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1474
+msgid "Descargar factura"
+msgstr "下载发票"
+
+#: app/templates/tienda/marketplace/estado.html:46
+#: app/templates/tienda/mis_pedidos_clientes.html:1479
+msgid "Seguir comprando"
+msgstr "继续购物"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1482
+msgid "Ver todos mis pedidos"
+msgstr "查看我的全部订单"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1490
+msgid "Ver devolución ("
+msgstr "查看退货（"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1495
+#: app/templates/tienda/mis_pedidos_clientes.html:1575
+msgid "Solicitar Devolución"
+msgstr "申请退货"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1501
+#: app/templates/tienda/mis_pedidos_clientes.html:1505
+msgid "Cancelar pedido"
+msgstr "取消订单"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1513
+msgid "Devolución en proceso"
+msgstr "退货处理中"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1524
+#: app/templates/tienda/mis_pedidos_clientes.html:1592
+msgid "Motivo"
+msgstr "原因"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1530
+msgid "Monto a reembolsar"
+msgstr "退款金额"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1536
+msgid "Solicitada el"
+msgstr "申请于"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1542
+msgid "Ver todas mis devoluciones"
+msgstr "查看我的全部退货"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1558
+msgid "¿Cancelar pedido?"
+msgstr "取消订单？"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1559
+msgid ""
+"¿Estás seguro de que deseas cancelar este pedido? Esta acción no se puede"
+" deshacer."
+msgstr "您确定要取消此订单吗？此操作无法撤销。"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1562
+msgid "No, volver"
+msgstr "不，返回"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1583
+msgid "Cuéntanos qué pasó. Revisaremos tu solicitud en 24-48 hrs."
+msgstr "请告诉我们发生了什么。我们将在24-48小时内审核您的申请。"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1588
+#: app/templates/tienda/perfil.html:264 app/templates/tienda/perfil.html:763
+#: app/templates/tienda/perfil.html:3325
+msgid "Cargando..."
+msgstr "加载中..."
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1594
+msgid "— Selecciona un motivo —"
+msgstr "— 选择原因 —"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1600
+msgid "Producto defectuoso"
+msgstr "瑕疵商品"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1601
+msgid "No corresponde a lo pedido"
+msgstr "与所订商品不符"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1602
+msgid "Talla incorrecta"
+msgstr "尺码错误"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1603
+msgid "Dañado en transporte"
+msgstr "运输途中损坏"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1604
+msgid "Arrepentimiento de compra"
+msgstr "购买后悔"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1605
+msgid "Otro motivo"
+msgstr "其他原因"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1610
+msgid "Comentarios (opcional)"
+msgstr "备注（可选）"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1619
+#: app/templates/tienda/mis_pedidos_clientes.html:1774
+#: app/templates/tienda/mis_pedidos_clientes.html:1807
+#: app/templates/tienda/mis_pedidos_clientes.html:1813
+msgid "Enviar Solicitud"
+msgstr "提交申请"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1631
+msgid "© 2026 ORION SYSTEM · Todos los derechos reservados"
+msgstr "© 2026 ORION SYSTEM · 版权所有"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1709
+#: app/templates/tienda/perfil.html:1775
+msgid "Pedido cancelado correctamente"
+msgstr "订单已成功取消"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1714
+msgid "Error al cancelar el pedido"
+msgstr "取消订单时出错"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1721
+msgid "Error al conectar con el servidor"
+msgstr "连接服务器时出错"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1760
+msgid "No se pudieron cargar los productos."
+msgstr "无法加载商品。"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1783
+msgid "Selecciona un motivo de devolución"
+msgstr "选择退货原因"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1790
+msgid "Enviando..."
+msgstr "发送中..."
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1801
+msgid "✅ Solicitud enviada. Te contactaremos pronto."
+msgstr "✅ 申请已发送。我们会尽快与您联系。"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1805
+msgid "Error al enviar"
+msgstr "发送时出错"
+
+#: app/templates/tienda/mis_pedidos_clientes.html:1827
+#, python-brace-format
+msgid "${mensaje}"
+msgstr "${mensaje}"
+
+#: app/templates/tienda/mis_promociones.html:7
+msgid "Mis Promociones | ORION"
+msgstr "我的促销 | ORION"
+
+#: app/templates/tienda/mis_promociones.html:400
+#: app/templates/tienda/probador_virtual.html:521
+#: app/templates/tienda/probador_virtual.html:766
+msgid "Tiendas"
+msgstr "商店"
+
+#: app/templates/tienda/mis_promociones.html:432
+#: app/templates/tienda/probador_virtual.html:558
+msgid "Login"
+msgstr "登录"
+
+#: app/templates/tienda/mis_promociones.html:454
+#: app/templates/tienda/mis_promociones.html:461
+msgid "Mis Promociones"
+msgstr "我的促销"
+
+#: app/templates/tienda/mis_promociones.html:473
+msgid "Promociones destacadas"
+msgstr "精选促销"
+
+#: app/templates/tienda/mis_promociones.html:480
+msgid "Destacada"
+msgstr "精选"
+
+#: app/templates/tienda/mis_promociones.html:489
+#: app/templates/tienda/mis_promociones.html:535
+msgid "Combo"
+msgstr "组合套装"
+
+#: app/templates/tienda/mis_promociones.html:502
+#: app/templates/tienda/mis_promociones.html:552
+msgid "Aplicar promoción"
+msgstr "应用促销"
+
+#: app/templates/tienda/mis_promociones.html:514
+msgid "Promociones disponibles para ti"
+msgstr "为您提供的促销"
+
+#: app/templates/tienda/mis_promociones.html:546
+msgid "Tu carrito: $"
+msgstr "您的购物车：$"
+
+#: app/templates/tienda/mis_promociones.html:560
+msgid "para aplicar"
+msgstr "以便使用"
+
+#: app/templates/tienda/mis_promociones.html:573
+msgid "No hay promociones disponibles en este momento"
+msgstr "目前没有可用的促销"
+
+#: app/templates/tienda/mis_promociones.html:574
+msgid "Vuelve pronto para descubrir nuevas ofertas."
+msgstr "欢迎再来，发现新的优惠。"
+
+#: app/templates/tienda/mis_promociones.html:588
+#: app/templates/tienda/probador_virtual.html:771
+msgid "© 2026 ORION System - Todos los derechos reservados"
+msgstr "© 2026 ORION System - 版权所有"
+
+#: app/templates/tienda/mis_promociones.html:590
+#: app/templates/tienda/probador_virtual.html:773
+msgid "México |"
+msgstr "墨西哥 |"
+
+#: app/templates/tienda/mis_promociones.html:591
+#: app/templates/tienda/probador_virtual.html:774
+msgid "contacto@orion.com |"
+msgstr "contacto@orion.com |"
+
+#: app/templates/tienda/mis_promociones.html:615
+msgid "Error al aplicar promoción"
+msgstr "应用促销时出错"
+
+#: app/templates/tienda/monedero.html:107
+msgid "Volver a Mi Cuenta"
+msgstr "返回我的账户"
+
+#: app/templates/tienda/monedero.html:146
+msgid "Buscar productos"
+msgstr "搜索商品"
+
+#: app/templates/tienda/monedero.html:154
+msgid "Foto de perfil"
+msgstr "头像"
+
+#: app/templates/tienda/monedero.html:163
+msgid "Ver carrito"
+msgstr "查看购物车"
+
+#: app/templates/tienda/monedero.html:189 app/templates/tienda/perfil.html:99
+#: app/templates/tienda/widget_lealtad.html:428
+msgid "Cliente"
+msgstr "客户"
+
+#: app/templates/tienda/monedero.html:220
+msgid "Mi Cartera"
+msgstr "我的钱包"
+
+#: app/templates/tienda/monedero.html:221
+msgid "Saldo, tarjeta y recargas de tu monedero digital ORION."
+msgstr "您的 ORION 数字钱包的余额、卡片和充值。"
+
+#: app/templates/tienda/monedero.html:233
+#: app/templates/tienda/monedero.html:320
+msgid "MONEDERO"
+msgstr "钱包"
+
+#: app/templates/tienda/monedero.html:233
+#: app/templates/tienda/monedero.html:320
+msgid "DIGITAL"
+msgstr "数字"
+
+#: app/templates/tienda/monedero.html:237
+#: app/templates/tienda/monedero.html:324
+msgid "XXXX XXXX XXXX"
+msgstr "XXXX XXXX XXXX"
+
+#: app/templates/tienda/monedero.html:238
+msgid "CVV •••"
+msgstr "CVV •••"
+
+#: app/templates/tienda/monedero.html:246
+msgid "Saldo monedero digital"
+msgstr "数字钱包余额"
+
+#: app/templates/tienda/monedero.html:252
+msgid "Saldo propio:"
+msgstr "自有余额:"
+
+#: app/templates/tienda/monedero.html:256
+msgid "Bonificación Mesas:"
+msgstr "礼品登记奖励："
+
+#: app/templates/tienda/monedero.html:260
+msgid "Total disponible:"
+msgstr "可用总额："
+
+#: app/templates/tienda/monedero.html:268
+msgid "Enter"
+msgstr "Enter"
+
+#: app/templates/tienda/monedero.html:270
+msgid "Recargar mi monedero digital"
+msgstr "为我的数字钱包充值"
+
+#: app/templates/tienda/monedero.html:271
+msgid ""
+"Transfiere saldo desde tu tarjeta al monedero ORION. Úsalo para compras "
+"en línea y pagos en tienda."
+msgstr "将余额从您的卡转入 ORION 钱包。可用于在线购物和店内付款。"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:7
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:141
+#: app/templates/tienda/monedero.html:284
+msgid "Mis Mesas de Regalos"
+msgstr "我的礼品登记"
+
+#: app/templates/tienda/monedero.html:285
+msgid ""
+"Crea y administra tus mesas de regalos, comparte tus eventos y consulta "
+"las aportaciones recibidas."
+msgstr "创建并管理您的礼品登记，分享您的活动并查看收到的出资。"
+
+#: app/templates/tienda/monedero.html:313
+msgid "Recargar mi monedero"
+msgstr "为我的钱包充值"
+
+#: app/templates/tienda/monedero.html:314
+msgid "&times;"
+msgstr "&times;"
+
+#: app/templates/tienda/monedero.html:317
+msgid "Transfiere saldo desde tu tarjeta al monedero ORION."
+msgstr "将余额从您的卡转入 ORION 钱包。"
+
+#: app/templates/tienda/monedero.html:331
+msgid "Monto a recargar"
+msgstr "充值金额"
+
+#: app/templates/tienda/monedero.html:336
+msgid "Últimos 4 dígitos"
+msgstr "最后4位数字"
+
+#: app/templates/tienda/monedero.html:338
+msgid "Los 4 dígitos al reverso de tu tarjeta"
+msgstr "您卡片背面的 4 位数字"
+
+#: app/templates/tienda/monedero.html:338
+msgid "Son los últimos 4 dígitos impresos al reverso de tu tarjeta."
+msgstr "这是印在您卡片背面的最后4位数字。"
+
+#: app/templates/tienda/monedero.html:338
+msgid "Qué es esto"
+msgstr "这是什么"
+
+#: app/templates/tienda/monedero.html:341
+msgid "CVV"
+msgstr "CVV"
+
+#: app/templates/tienda/monedero.html:343
+msgid "Código de seguridad"
+msgstr "安全码"
+
+#: app/templates/tienda/monedero.html:350
+#: app/templates/tienda/monedero.html:381
+#: app/templates/tienda/monedero.html:450
+msgid "Recargar"
+msgstr "充值"
+
+#: app/templates/tienda/monedero.html:415
+msgid "Ingresa un monto válido"
+msgstr "请输入有效金额"
+
+#: app/templates/tienda/monedero.html:416
+msgid "Los últimos 4 dígitos de la tarjeta deben ser 4 números"
+msgstr "卡号后 4 位必须是 4 个数字"
+
+#: app/templates/tienda/monedero.html:417
+msgid "El CVV debe tener 3 dígitos"
+msgstr "CVV必须为3位数字"
+
+#: app/templates/tienda/monedero.html:420
+msgid "Procesando..."
+msgstr "处理中..."
+
+#: app/templates/tienda/monedero.html:431
+msgid "El servidor devolvió una respuesta no válida"
+msgstr "服务器返回了无效响应"
+
+#: app/templates/tienda/monedero.html:434
+msgid "No fue posible procesar la recarga"
+msgstr "无法处理充值"
+
+#: app/templates/tienda/monedero.html:440
+msgid "Recarga exitosa"
+msgstr "充值成功"
+
+#: app/templates/tienda/monedero.html:443
+msgid "Error en la recarga"
+msgstr "重新加载时出错"
+
+#: app/templates/tienda/pagina.html:7
+msgid "El Puerto del E-commerce"
+msgstr "电商之港"
+
+#: app/templates/tienda/pagina.html:1178
+msgid "Mi tienda"
+msgstr "我的店铺"
+
+#: app/templates/tienda/pagina.html:1182
+msgid "Vender en ORION"
+msgstr "在 ORION 上出售"
+
+#: app/templates/tienda/pagina.html:1228
+msgid "Sin categorías"
+msgstr "暂无分类"
+
+#: app/templates/tienda/pagina.html:1270
+msgid "Promos"
+msgstr "促销"
+
+#: app/templates/tienda/pagina.html:1279
+msgid ""
+"¡ENVÍOS GRATIS A TODO MÉXICO! • OFERTAS ESPECIALES POR TIEMPO LIMITADO • "
+"¡DESCUBRE LO NUEVO DE ORION! • 🎁 CREA TU MESA DE REGALOS Y RECIBE 10% DE "
+"BONIFICACIÓN • 🏪 VENDE EN ORION Y LLEGA A MILES DE CLIENTES"
+msgstr "全墨西哥免运费！• 限时特别优惠 • 探索 ORION 新品！• 🎁 创建您的礼物桌并获得10%奖励 • 🏪 在 ORION 上销售，触达数千名客户"
+
+#: app/templates/tienda/pagina.html:1286
+msgid "Código"
+msgstr "代码"
+
+#: app/templates/tienda/pagina.html:1295
+msgid "Slide 1"
+msgstr "幻灯片 1"
+
+#: app/templates/tienda/pagina.html:1296
+msgid "Slide 2"
+msgstr "幻灯片 2"
+
+#: app/templates/tienda/pagina.html:1301
+msgid "Nueva colección 2026"
+msgstr "2026 新品系列"
+
+#: app/templates/tienda/pagina.html:1302
+msgid "Estilo Urbano"
+msgstr "都市风格"
+
+#: app/templates/tienda/pagina.html:1302
+msgid "que Impacta"
+msgstr "有影响力的"
+
+#: app/templates/tienda/pagina.html:1303
+msgid "Descubre la nueva colección de ropa y calzado."
+msgstr "发现全新服装鞋履系列。"
+
+#: app/templates/tienda/pagina.html:1304
+msgid "Comprar Ahora"
+msgstr "立即购买"
+
+#: app/templates/tienda/pagina.html:1306 app/templates/tienda/pagina.html:1403
+msgid "Sneakers 2026"
+msgstr "运动鞋 2026"
+
+#: app/templates/tienda/pagina.html:1306
+msgid "Ver ahora →"
+msgstr "立即查看 →"
+
+#: app/templates/tienda/pagina.html:1310
+msgid "Lo más buscado"
+msgstr "热门搜索"
+
+#: app/templates/tienda/pagina.html:1311
+msgid "Pasos con Estilo"
+msgstr "时尚步伐"
+
+#: app/templates/tienda/pagina.html:1311
+msgid "y Potencia"
+msgstr "与力量"
+
+#: app/templates/tienda/pagina.html:1312
+msgid "Los sneakers más buscados de la temporada."
+msgstr "本季最受搜索的运动鞋。"
+
+#: app/templates/tienda/pagina.html:1313 app/templates/tienda/pagina.html:1605
+msgid "Ver Colección"
+msgstr "查看系列"
+
+#: app/templates/tienda/mesa_regalos/crear.html:296
+#: app/templates/tienda/mesa_regalos/crear.html:324
+#: app/templates/tienda/mesa_regalos/crear.html:355
+#: app/templates/tienda/pagina.html:1319
+msgid "Anterior"
+msgstr "上一页"
+
+#: app/templates/tienda/pagina.html:1323
+#: app/templates/tienda/servicios.html:1313
+msgid "Siguiente"
+msgstr "下一步"
+
+#: app/templates/tienda/pagina.html:1332
+msgid "A todo México en compras seleccionadas"
+msgstr "精选商品配送至墨西哥全境"
+
+#: app/templates/tienda/pagina.html:1336
+#, python-format
+msgid "Compra 100% segura"
+msgstr "100%安全购物"
+
+#: app/templates/tienda/pagina.html:1336
+msgid "Tus datos y pagos protegidos"
+msgstr "您的数据和付款受到保护"
+
+#: app/templates/tienda/pagina.html:1340 app/templates/tienda/pagina.html:1621
+msgid "Devolución fácil"
+msgstr "轻松退货"
+
+#: app/templates/tienda/pagina.html:1340
+msgid "Si no te encanta, lo devuelves"
+msgstr "如果不喜欢，就退掉"
+
+#: app/templates/tienda/pagina.html:1344 app/templates/tienda/pagina.html:1622
+msgid "Soporte 24/7"
+msgstr "24/7 客服支持"
+
+#: app/templates/tienda/pagina.html:1344
+msgid "Te ayudamos cuando lo necesites"
+msgstr "在您需要时我们随时为您提供帮助"
+
+#: app/templates/tienda/pagina.html:1357
+msgid "Vive la experiencia"
+msgstr "体验生活"
+
+#: app/templates/tienda/pagina.html:1360
+msgid "Descubre"
+msgstr "发现"
+
+#: app/templates/tienda/pagina.html:1361
+msgid "tu tienda de confianza."
+msgstr "您值得信赖的商店。"
+
+#: app/templates/tienda/pagina.html:1364
+msgid ""
+"Miles de productos, marcas verificadas y envíos a todo México. Compra "
+"fácil, rápido y seguro."
+msgstr "数千种商品、认证品牌，全墨西哥配送。购物轻松、快速、安全。"
+
+#: app/templates/tienda/pagina.html:1364
+msgid "Todo en un solo lugar."
+msgstr "一切尽在一处。"
+
+#: app/templates/tienda/pagina.html:1368 app/templates/tienda/perfil.html:714
+#: app/templates/tienda/perfil.html:1873
+msgid "Explorar productos"
+msgstr "浏览商品"
+
+#: app/templates/tienda/pagina.html:1371 app/templates/tienda/pagina.html:1626
+#: app/templates/tienda/pagina.html:1821
+msgid "Ver promociones"
+msgstr "查看促销"
+
+#: app/templates/tienda/pagina.html:1378 app/templates/tienda/pagina.html:1640
+msgid "+50K"
+msgstr "+50K"
+
+#: app/templates/tienda/pagina.html:1379
+msgid "Clientes"
+msgstr "客户"
+
+#: app/templates/tienda/pagina.html:1383
+msgid "Rating"
+msgstr "评分"
+
+#: app/templates/tienda/pagina.html:1386
+msgid "+10K"
+msgstr "+10K"
+
+#: app/templates/tienda/pagina.html:1396 app/templates/tienda/pagina.html:1764
+msgid "Tendencia"
+msgstr "趋势"
+
+#: app/templates/tienda/pagina.html:1397 app/templates/tienda/pagina.html:1764
+msgid "Moda Urbana"
+msgstr "都市时尚"
+
+#: app/templates/tienda/pagina.html:1402 app/templates/tienda/pagina.html:1761
+msgid "Top"
+msgstr "热门"
+
+#: app/templates/tienda/pagina.html:1408 app/templates/tienda/pagina.html:1773
+msgid "Elegance"
+msgstr "Elegance"
+
+#: app/templates/tienda/pagina.html:1409 app/templates/tienda/pagina.html:1484
+msgid "Accesorios"
+msgstr "配饰"
+
+#: app/templates/tienda/pagina.html:1414 app/templates/tienda/pagina.html:1767
+msgid "Estilo"
+msgstr "风格"
+
+#: app/templates/tienda/pagina.html:1415 app/templates/tienda/pagina.html:1483
+#: app/templates/tienda/pagina.html:1767 app/templates/tienda/perfil.html:845
+msgid "Calzado"
+msgstr "鞋履"
+
+#: app/templates/tienda/pagina.html:1427
+msgid "Explora"
+msgstr "探索"
+
+#: app/templates/tienda/pagina.html:1428
+msgid "Compra por categoría"
+msgstr "按类别选购"
+
+#: app/templates/tienda/pagina.html:1430 app/templates/tienda/pagina.html:1757
+msgid "Ver todo el catálogo"
+msgstr "查看全部商品目录"
+
+#: app/templates/tienda/pagina.html:1442 app/templates/tienda/pagina.html:1591
+#: app/templates/tienda/pagina.html:1692
+msgid "Ver productos"
+msgstr "查看商品"
+
+#: app/templates/tienda/pagina.html:1459
+msgid "Crea tu lista para bodas, baby showers, XV años y más. Recibe"
+msgstr "为婚礼、迎婴派对、十五岁生日等创建您的清单。获得"
+
+#: app/templates/tienda/mesa_regalos/crear.html:187
+#: app/templates/tienda/pagina.html:1459
+#, python-format
+msgid "% de bonificación"
+msgstr "%奖励"
+
+#: app/templates/tienda/mesa_regalos/crear.html:226
+#: app/templates/tienda/pagina.html:1461
+msgid "Boda"
+msgstr "婚礼"
+
+#: app/templates/tienda/mesa_regalos/crear.html:227
+#: app/templates/tienda/pagina.html:1462
+msgid "Baby Shower"
+msgstr "迎婴派对"
+
+#: app/templates/tienda/mesa_regalos/crear.html:228
+#: app/templates/tienda/pagina.html:1463
+msgid "XV Años"
+msgstr "十五岁生日"
+
+#: app/templates/tienda/mesa_regalos/crear.html:229
+#: app/templates/tienda/pagina.html:1464
+msgid "Cumpleaños"
+msgstr "生日"
+
+#: app/templates/tienda/pagina.html:1468
+msgid "Crear mi mesa"
+msgstr "创建我的登记"
+
+#: app/templates/tienda/pagina.html:1471
+msgid "Mis mesas"
+msgstr "我的登记"
+
+#: app/templates/tienda/pagina.html:1479
+msgid "Marketplace ORION"
+msgstr "ORION 集市"
+
+#: app/templates/tienda/pagina.html:1480
+msgid "Descubre tiendas de emprendedores. ¿Tienes un negocio?"
+msgstr "发现创业者店铺。您有生意吗？"
+
+#: app/templates/tienda/pagina.html:1480
+msgid "Vende en ORION"
+msgstr "在 ORION 上销售"
+
+#: app/templates/tienda/pagina.html:1480
+msgid "y llega a miles de clientes."
+msgstr "触达数千名客户。"
+
+#: app/templates/tienda/pagina.html:1485
+msgid "Deportivo"
+msgstr "运动"
+
+#: app/templates/tienda/pagina.html:1489
+msgid "Explorar"
+msgstr "浏览"
+
+#: app/templates/tienda/pagina.html:1493
+msgid "Mi panel"
+msgstr "我的面板"
+
+#: app/templates/tienda/pagina.html:1497
+msgid "Vender"
+msgstr "出售"
+
+#: app/templates/tienda/pagina.html:1512
+msgid "Oferta relámpago"
+msgstr "限时抢购"
+
+#: app/templates/tienda/pagina.html:1513
+msgid "% OFF extra"
+msgstr "额外 % OFF"
+
+#: app/templates/tienda/pagina.html:1513
+msgid "por tiempo limitado"
+msgstr "限时"
+
+#: app/templates/tienda/pagina.html:1514
+msgid "Usa el código en tu compra y aprovecha antes de que se acabe el día."
+msgstr "在购物时使用该代码，赶在今天结束前享受优惠。"
+
+#: app/templates/tienda/pagina.html:1517
+msgid "Horas"
+msgstr "小时"
+
+#: app/templates/tienda/pagina.html:1518
+msgid "Min"
+msgstr "分钟"
+
+#: app/templates/tienda/pagina.html:1519
+msgid "Seg"
+msgstr "秒"
+
+#: app/templates/tienda/mesa_regalos/crear.html:336
+#: app/templates/tienda/pagina.html:1523 app/templates/tienda/perfil.html:290
+msgid "Copiar"
+msgstr "复制"
+
+#: app/templates/tienda/pagina.html:1533
+msgid "Promociones Destacadas"
+msgstr "精选促销"
+
+#: app/templates/tienda/pagina.html:1535 app/templates/tienda/pagina.html:1668
+msgid "Ver todas"
+msgstr "查看全部"
+
+#: app/templates/tienda/pagina.html:1545
+msgid "🚚 ENVÍO GRATIS"
+msgstr "🚚 免运费"
+
+#: app/templates/tienda/pagina.html:1546
+msgid "x"
+msgstr "x"
+
+#: app/templates/tienda/pagina.html:1547
+msgid "🔥 COMBO"
+msgstr "🔥 套餐"
+
+#: app/templates/tienda/pagina.html:1549
+msgid "🎂 CUMPLEAÑOS"
+msgstr "🎂 生日"
+
+#: app/templates/tienda/pagina.html:1550
+msgid "🎯 OFERTA"
+msgstr "🎯 优惠"
+
+#: app/templates/tienda/pagina.html:1571
+msgid "MARCAS DESTACADAS"
+msgstr "精选品牌"
+
+#: app/templates/tienda/pagina.html:1572 app/templates/tienda/pagina.html:1708
+msgid "Ver todo"
+msgstr "查看全部"
+
+#: app/templates/tienda/pagina.html:1588
+msgid "Marca oficial"
+msgstr "官方品牌"
+
+#: app/templates/tienda/pagina.html:1590
+msgid "Explorar marca"
+msgstr "浏览品牌"
+
+#: app/templates/tienda/pagina.html:1600
+msgid "NUEVA COLECCIÓN"
+msgstr "新品系列"
+
+#: app/templates/tienda/pagina.html:1603
+msgid "Lanzamiento Exclusivo"
+msgstr "独家发售"
+
+#: app/templates/tienda/pagina.html:1604
+msgid "Descubre lo último en ropa y calzado para tu día a día."
+msgstr "发现适合日常生活的最新服装鞋履。"
+
+#: app/templates/tienda/pagina.html:1615
+msgid "Experiencia ORION"
+msgstr "ORION体验"
+
+#: app/templates/tienda/pagina.html:1616
+msgid "Compra"
+msgstr "购买"
+
+#: app/templates/tienda/pagina.html:1616
+msgid "inteligente"
+msgstr "智能"
+
+#: app/templates/tienda/pagina.html:1616
+msgid "recibe"
+msgstr "领取"
+
+#: app/templates/tienda/pagina.html:1616
+msgid "más"
+msgstr "更多"
+
+#: app/templates/tienda/pagina.html:1616
+msgid "de lo que esperas."
+msgstr "超出您的预期。"
+
+#: app/templates/tienda/pagina.html:1617
+msgid "En ORION unimos"
+msgstr "在ORION，我们汇聚"
+
+#: app/templates/tienda/pagina.html:1617
+msgid "tecnología"
+msgstr "科技"
+
+#: app/templates/tienda/pagina.html:1617
+msgid "envíos rápidos"
+msgstr "快速配送"
+
+#: app/templates/tienda/pagina.html:1617
+msgid "y"
+msgstr "和"
+
+#: app/templates/tienda/pagina.html:1617
+msgid "atención personalizada"
+msgstr "个性化服务"
+
+#: app/templates/tienda/pagina.html:1617
+msgid "para darte la mejor experiencia de compra en línea."
+msgstr "为您提供最佳的在线购物体验。"
+
+#: app/templates/tienda/pagina.html:1619
+msgid "Envíos gratis"
+msgstr "免运费"
+
+#: app/templates/tienda/pagina.html:1620
+msgid "Compra segura"
+msgstr "安全购物"
+
+#: app/templates/tienda/pagina.html:1625
+msgid "Empezar a comprar"
+msgstr "开始购物"
+
+#: app/templates/tienda/pagina.html:1633 app/templates/tienda/pagina.html:1770
+#: app/templates/tienda/pagina.html:1844
+msgid "Nuevo"
+msgstr "新品"
+
+#: app/templates/tienda/pagina.html:1634
+msgid "Colección Primavera 2026"
+msgstr "2026春季系列"
+
+#: app/templates/tienda/pagina.html:1635
+msgid "Descubre lo más nuevo →"
+msgstr "发现最新 →"
+
+#: app/templates/tienda/pagina.html:1640
+msgid "Clientes felices"
+msgstr "满意客户"
+
+#: app/templates/tienda/pagina.html:1658
+msgid ""
+"Este es tu espacio exclusivo. Disfruta de descuentos, recomendaciones "
+"personalizadas y beneficios únicos."
+msgstr "这是您的专属空间。享受折扣、个性化推荐和独特权益。"
+
+#: app/templates/tienda/pagina.html:1661
+msgid "Tu código VIP"
+msgstr "您的 VIP 代码"
+
+#: app/templates/tienda/pagina.html:1664
+msgid "Copiar código"
+msgstr "复制代码"
+
+#: app/templates/tienda/pagina.html:1668
+msgid "Sugerencias para ti"
+msgstr "为您推荐"
+
+#: app/templates/tienda/pagina.html:1685
+msgid "Ver precio"
+msgstr "查看价格"
+
+#: app/templates/tienda/pagina.html:1692 app/templates/tienda/pagina.html:1743
+#: app/templates/tienda/servicios.html:1384
+msgid "Novedades"
+msgstr "最新动态"
+
+#: app/templates/tienda/pagina.html:1693
+msgid "Mejores precios"
+msgstr "最优惠价格"
+
+#: app/templates/tienda/pagina.html:1693
+msgid "Ver ofertas"
+msgstr "查看优惠"
+
+#: app/templates/tienda/pagina.html:1694
+msgid "Tendencias"
+msgstr "热门趋势"
+
+#: app/templates/tienda/pagina.html:1694 app/templates/tienda/pagina.html:1761
+#: app/templates/tienda/pagina.html:1764 app/templates/tienda/pagina.html:1767
+#: app/templates/tienda/pagina.html:1770 app/templates/tienda/pagina.html:1773
+#: app/templates/tienda/pagina.html:1776
+msgid "Ver ahora"
+msgstr "立即查看"
+
+#: app/templates/tienda/pagina.html:1695
+#: app/templates/tienda/servicios.html:1334
+msgid "Promociones"
+msgstr "促销"
+
+#: app/templates/tienda/pagina.html:1695
+msgid "Ver promos"
+msgstr "查看优惠"
+
+#: app/templates/tienda/pagina.html:1707
+msgid "MÁS VENDIDOS"
+msgstr "畅销商品"
+
+#: app/templates/tienda/pagina.html:1725
+msgid "Top #"
+msgstr "热门 #"
+
+#: app/templates/tienda/pagina.html:1728
+msgid "Más vendido"
+msgstr "最畅销"
+
+#: app/templates/tienda/pagina.html:1734 app/templates/tienda/perfil.html:703
+msgid "Ver producto"
+msgstr "查看商品"
+
+#: app/templates/tienda/pagina.html:1741
+msgid "Top #1"
+msgstr "热门 #1"
+
+#: app/templates/tienda/pagina.html:1741
+msgid "Los favoritos"
+msgstr "收藏"
+
+#: app/templates/tienda/pagina.html:1741
+msgid "Lo más vendido de la semana"
+msgstr "本周畅销"
+
+#: app/templates/tienda/pagina.html:1741
+msgid "Descubrir"
+msgstr "探索"
+
+#: app/templates/tienda/pagina.html:1742
+msgid "Top #2"
+msgstr "热门 #2"
+
+#: app/templates/tienda/pagina.html:1742
+msgid "Precios bajos"
+msgstr "低价"
+
+#: app/templates/tienda/pagina.html:1742
+msgid "Ofertas irresistibles"
+msgstr "不容错过的优惠"
+
+#: app/templates/tienda/pagina.html:1742
+msgid "Ahorra ya"
+msgstr "立即省钱"
+
+#: app/templates/tienda/pagina.html:1743
+msgid "Top #3"
+msgstr "热门 #3"
+
+#: app/templates/tienda/pagina.html:1743
+msgid "Recién llegados"
+msgstr "新品到货"
+
+#: app/templates/tienda/pagina.html:1743
+msgid "Ver nuevos"
+msgstr "查看新品"
+
+#: app/templates/tienda/pagina.html:1754
+msgid "Inspírate"
+msgstr "获取灵感"
+
+#: app/templates/tienda/pagina.html:1755
+msgid "Arma tu look"
+msgstr "打造你的造型"
+
+#: app/templates/tienda/pagina.html:1761
+msgid "Sneakers"
+msgstr "运动鞋"
+
+#: app/templates/tienda/pagina.html:1770
+msgid "Nueva Colección"
+msgstr "新品系列"
+
+#: app/templates/tienda/pagina.html:1773
+#: app/templates/tienda/probador_virtual.html:669
+msgid "Vestidos"
+msgstr "连衣裙"
+
+#: app/templates/tienda/pagina.html:1776
+msgid "Look"
+msgstr "穿搭"
+
+#: app/templates/tienda/pagina.html:1776
+msgid "Streetwear"
+msgstr "街头服饰"
+
+#: app/templates/tienda/pagina.html:1787
+msgid "Descarga nuestra App"
+msgstr "下载我们的App"
+
+#: app/templates/tienda/pagina.html:1788
+msgid "Compra desde tu móvil y obtén beneficios exclusivos."
+msgstr "通过手机购物，享受专属权益。"
+
+#: app/templates/tienda/pagina.html:1790 app/templates/tienda/pagina.html:1791
+msgid "Próximamente"
+msgstr "即将推出"
+
+#: app/templates/tienda/pagina.html:1790
+msgid "App Store"
+msgstr "App Store"
+
+#: app/templates/tienda/pagina.html:1791
+msgid "Google Play"
+msgstr "Google Play"
+
+#: app/templates/tienda/pagina.html:1799
+msgid "Suscríbete"
+msgstr "订阅"
+
+#: app/templates/tienda/pagina.html:1800 app/templates/tienda/pagina.html:1862
+msgid "Recibe ofertas exclusivas y novedades."
+msgstr "接收专属优惠和最新动态。"
+
+#: app/templates/tienda/pagina.html:1802 app/templates/tienda/pagina.html:1864
+msgid "Tu email"
+msgstr "您的邮箱"
+
+#: app/templates/tienda/pagina.html:1803
+#: app/templates/tienda/servicios.html:1348
+msgid "Suscribirme"
+msgstr "订阅"
+
+#: app/templates/tienda/pagina.html:1816
+msgid "No te lo pierdas"
+msgstr "不要错过"
+
+#: app/templates/tienda/pagina.html:1817
+msgid "Tu próximo favorito"
+msgstr "您的下一个最爱"
+
+#: app/templates/tienda/pagina.html:1817
+msgid "te está esperando."
+msgstr "正在等您。"
+
+#: app/templates/tienda/pagina.html:1818
+msgid ""
+"Miles de productos, marcas verificadas y envío gratis a todo México. Todo"
+" en un solo lugar."
+msgstr "数千种商品、认证品牌，全墨西哥免费配送。尽在一处。"
+
+#: app/templates/tienda/pagina.html:1820
+msgid "Explorar el catálogo"
+msgstr "浏览目录"
+
+#: app/templates/tienda/pagina.html:1832
+msgid ""
+"El puerto del e-commerce donde encuentras todo lo que necesitas con "
+"estilo y calidad."
+msgstr "电商之港，在这里您可以找到所需的一切，兼具风格与品质。"
+
+#: app/templates/tienda/pagina.html:1834
+msgid "ORION en Facebook"
+msgstr "Facebook 上的 ORION"
+
+#: app/templates/tienda/pagina.html:1835
+msgid "ORION en Instagram"
+msgstr "Instagram 上的 ORION"
+
+#: app/templates/tienda/pagina.html:1836
+msgid "ORION en Tiktok"
+msgstr "Tiktok 上的 ORION"
+
+#: app/templates/tienda/pagina.html:1837
+msgid "ORION en Youtube"
+msgstr "Youtube 上的 ORION"
+
+#: app/templates/tienda/pagina.html:1841
+msgid "COMPRAS"
+msgstr "购物"
+
+#: app/templates/tienda/pagina.html:1843
+#: app/templates/tienda/servicios.html:1337
+#: app/templates/tienda/servicios.html:1385
+msgid "Ofertas"
+msgstr "优惠"
+
+#: app/templates/tienda/pagina.html:1845
+msgid "Más vendidos"
+msgstr "畅销商品"
+
+#: app/templates/tienda/pagina.html:1852
+msgid "AYUDA"
+msgstr "帮助"
+
+#: app/templates/tienda/pagina.html:1855
+msgid "Preguntas frecuentes"
+msgstr "常见问题"
+
+#: app/templates/tienda/pagina.html:1857
+msgid "Términos"
+msgstr "条款"
+
+#: app/templates/tienda/pagina.html:1861
+msgid "SUSCRÍBETE"
+msgstr "订阅"
+
+#: app/templates/tienda/pagina.html:1868
+msgid "Tarjetas"
+msgstr "卡片"
+
+#: app/templates/tienda/pagina.html:1870
+msgid "Seguro"
+msgstr "保险"
+
+#: app/templates/tienda/pagina.html:1874
+msgid "¿Quieres vender en ORION? Únete →"
+msgstr "想在 ORION 上销售吗？加入我们 →"
+
+#: app/templates/tienda/pagina.html:1891
+msgid "Atención al cliente"
+msgstr "客户服务"
+
+#: app/templates/tienda/pagina.html:1895
+#: app/templates/tienda/widget_chat.html:23
+msgid "Conectando..."
+msgstr "连接中..."
+
+#: app/templates/tienda/mesa_regalos/ver.html:281
+#: app/templates/tienda/mesa_regalos/ver.html:302
+#: app/templates/tienda/pagina.html:1898
+#: app/templates/tienda/widget_chat.html:28
+msgid "Tu nombre *"
+msgstr "您的姓名 *"
+
+#: app/templates/tienda/mesa_regalos/ver.html:284
+#: app/templates/tienda/mesa_regalos/ver.html:305
+#: app/templates/tienda/pagina.html:1899
+#: app/templates/tienda/widget_chat.html:29
+msgid "Tu email (opcional)"
+msgstr "您的邮箱（可选）"
+
+#: app/templates/tienda/pagina.html:1900
+#: app/templates/tienda/widget_chat.html:31
+#: app/templates/tienda/widget_chat.html:351
+msgid "Iniciar conversación"
+msgstr "开始对话"
+
+#: app/templates/tienda/pagina.html:1903
+msgid "Escribe un mensaje..."
+msgstr "写下消息..."
+
+#: app/templates/tienda/pagina.html:1937
+msgid "toast-message"
+msgstr "toast-message"
+
+#: app/templates/tienda/pagina.html:1941
+msgid "me-2\">"
+msgstr "me-2\">"
+
+#: app/templates/tienda/pagina.html:1951
+msgid "¡Código copiado! 🎁"
+msgstr "代码已复制！🎁"
+
+#: app/templates/tienda/pagina.html:1992
+msgid "❌ Error al aplicar la promoción. Intenta de nuevo."
+msgstr "❌ 应用促销时出错。请重试。"
+
+#: app/templates/tienda/pagina.html:2120
+#: app/templates/tienda/widget_chat.html:324
+msgid "Por favor ingresa tu nombre."
+msgstr "请输入您的姓名。"
+
+#: app/templates/tienda/pagina.html:2128
+msgid "Error al iniciar conversación:"
+msgstr "开始对话时出错："
+
+#: app/templates/tienda/pagina.html:2129
+#: app/templates/tienda/widget_chat.html:348
+msgid "Error de conexión."
+msgstr "连接错误。"
+
+#: app/templates/tienda/pagina.html:2137
+msgid "Error al enviar mensaje."
+msgstr "发送消息时出错。"
+
+#: app/templates/tienda/marketplace/index.html:226
+#: app/templates/tienda/perfil.html:6
+msgid "Mi Cuenta"
+msgstr "我的账户"
+
+#: app/templates/tienda/perfil.html:159
+msgid "Foto de Perfil"
+msgstr "头像"
+
+#: app/templates/tienda/perfil.html:162
+msgid "Foto actual:"
+msgstr "当前照片:"
+
+#: app/templates/tienda/perfil.html:167
+msgid "Nombre(s)"
+msgstr "名"
+
+#: app/templates/tienda/perfil.html:171
+msgid "Apellido Paterno"
+msgstr "父姓"
+
+#: app/templates/tienda/perfil.html:175
+msgid "Apellido Materno"
+msgstr "母姓"
+
+#: app/templates/tienda/perfil.html:183
+msgid "Fecha de Nacimiento"
+msgstr "出生日期"
+
+#: app/templates/tienda/perfil.html:189
+msgid "Mujer"
+msgstr "女"
+
+#: app/templates/tienda/perfil.html:190
+msgid "Hombre"
+msgstr "男"
+
+#: app/templates/tienda/perfil.html:191
+msgid "Prefiero no decirlo"
+msgstr "不愿透露"
+
+#: app/templates/tienda/perfil.html:197
+msgid "No puedes cambiar tu correo desde aquí"
+msgstr "您无法在此处更改邮箱"
+
+#: app/templates/tienda/perfil.html:201
+msgid "Guardar Cambios"
+msgstr "保存更改"
+
+#: app/templates/tienda/perfil.html:208
+msgid "Seguridad de la Cuenta"
+msgstr "账户安全"
+
+#: app/templates/tienda/perfil.html:214 app/templates/tienda/perfil.html:976
+#: app/templates/tienda/rastrear_pedido.html:321
+#: app/templates/tienda/servicios.html:1346
+msgid "Correo electrónico"
+msgstr "电子邮箱"
+
+#: app/templates/tienda/perfil.html:231
+msgid "Sin teléfono registrado"
+msgstr "未注册电话"
+
+#: app/templates/tienda/perfil.html:236
+msgid "Registrado"
+msgstr "已注册"
+
+#: app/templates/tienda/perfil.html:246
+msgid "Contraseña"
+msgstr "密码"
+
+#: app/templates/tienda/perfil.html:247
+msgid "Última actualización: hace más de 6 meses"
+msgstr "上次更新: 6 个多月前"
+
+#: app/templates/tienda/perfil.html:251
+msgid "Cambiar"
+msgstr "更改"
+
+#: app/templates/tienda/perfil.html:259
+msgid "Verificación en dos pasos"
+msgstr "两步验证"
+
+#: app/templates/tienda/perfil.html:260 app/templates/tienda/perfil.html:1916
+msgid "Añade una capa extra de seguridad a tu cuenta"
+msgstr "为您的账户添加一层额外的安全保护"
+
+#: app/templates/tienda/perfil.html:270
+msgid "Configurar Verificación en Dos Pasos"
+msgstr "设置两步验证"
+
+#: app/templates/tienda/perfil.html:274
+msgid "Paso 1:"
+msgstr "步骤 1:"
+
+#: app/templates/tienda/perfil.html:274
+msgid "Descarga"
+msgstr "下载"
+
+#: app/templates/tienda/perfil.html:274
+msgid "o"
+msgstr "或"
+
+#: app/templates/tienda/perfil.html:275
+msgid "en tu teléfono."
+msgstr "在您的手机上。"
+
+#: app/templates/tienda/perfil.html:278
+msgid "Paso 2:"
+msgstr "步骤 2:"
+
+#: app/templates/tienda/perfil.html:278
+msgid "Escanea este código QR con la app."
+msgstr "请使用应用扫描此二维码。"
+
+#: app/templates/tienda/perfil.html:282
+msgid "Código QR 2FA"
+msgstr "双重验证二维码"
+
+#: app/templates/tienda/perfil.html:287
+msgid "O ingresa este código manualmente:"
+msgstr "或手动输入此代码:"
+
+#: app/templates/tienda/perfil.html:299
+msgid "Paso 3:"
+msgstr "步骤 3:"
+
+#: app/templates/tienda/perfil.html:299
+msgid "Ingresa el código de 6 dígitos que muestra la app."
+msgstr "请输入应用显示的 6 位数字代码。"
+
+#: app/templates/tienda/perfil.html:304
+msgid "Código de verificación"
+msgstr "验证码"
+
+#: app/templates/tienda/perfil.html:311 app/templates/tienda/perfil.html:2007
+msgid "Activar 2FA"
+msgstr "启用双重验证"
+
+#: app/templates/tienda/perfil.html:327
+msgid "Guarda tus códigos de respaldo"
+msgstr "保存您的备用代码"
+
+#: app/templates/tienda/perfil.html:330
+msgid "Estos códigos te permitirán acceder a tu cuenta si pierdes tu teléfono."
+msgstr "如果您丢失了手机, 这些代码可让您访问账户。"
+
+#: app/templates/tienda/perfil.html:331
+msgid "Guárdalos en un lugar seguro. No se volverán a mostrar."
+msgstr "请将其保存在安全的地方。它们不会再次显示。"
+
+#: app/templates/tienda/perfil.html:338
+msgid "Copiar todos"
+msgstr "全部复制"
+
+#: app/templates/tienda/perfil.html:341
+msgid "Descargar .txt"
+msgstr "下载 .txt"
+
+#: app/templates/tienda/perfil.html:344
+msgid "Ya los guardé"
+msgstr "我已保存"
+
+#: app/templates/tienda/perfil.html:352
+msgid "2FA está activo"
+msgstr "双重验证已启用"
+
+#: app/templates/tienda/perfil.html:355
+msgid ""
+"Tu cuenta está protegida con verificación en dos pasos. Cada vez que "
+"inicies sesión se te pedirá un código de tu app autenticadora."
+msgstr "您的账户受两步验证保护。每次登录时, 系统都会要求您提供身份验证应用中的代码。"
+
+#: app/templates/tienda/perfil.html:360 app/templates/tienda/perfil.html:1427
+msgid "Regenerar códigos de respaldo"
+msgstr "重新生成备用代码"
+
+#: app/templates/tienda/perfil.html:363
+msgid "Desactivar 2FA"
+msgstr "停用双重验证"
+
+#: app/templates/tienda/perfil.html:371
+msgid "Cambiar contraseña"
+msgstr "更改密码"
+
+#: app/templates/tienda/perfil.html:375
+msgid "Contraseña actual"
+msgstr "当前密码"
+
+#: app/templates/tienda/perfil.html:385
+msgid "Nueva contraseña"
+msgstr "新密码"
+
+#: app/templates/tienda/perfil.html:401
+msgid "Mínimo 8 caracteres"
+msgstr "至少 8 个字符"
+
+#: app/templates/tienda/perfil.html:402
+msgid "Una mayúscula"
+msgstr "一个大写字母"
+
+#: app/templates/tienda/perfil.html:403
+msgid "Una minúscula"
+msgstr "一个小写字母"
+
+#: app/templates/tienda/perfil.html:404
+msgid "Un número"
+msgstr "一个数字"
+
+#: app/templates/tienda/perfil.html:405
+msgid "Un símbolo (!@#$...)"
+msgstr "一个符号 (!@#$...)"
+
+#: app/templates/tienda/perfil.html:406
+msgid "Distinta a la actual"
+msgstr "与当前的不同"
+
+#: app/templates/tienda/perfil.html:411
+msgid "Confirmar nueva contraseña"
+msgstr "确认新密码"
+
+#: app/templates/tienda/perfil.html:423
+msgid "Actualizar contraseña"
+msgstr "更新密码"
+
+#: app/templates/tienda/perfil.html:432
+msgid ""
+"Al cambiar tu contraseña se cerrarán todas tus sesiones activas excepto "
+"esta."
+msgstr "更改密码后, 除本次会话外的所有活动会话都将关闭。"
+
+#: app/templates/tienda/perfil.html:442
+msgid "Cerrar sesión en otros dispositivos"
+msgstr "在其他设备上退出登录"
+
+#: app/templates/tienda/perfil.html:443
+msgid "Si notas actividad sospechosa, cierra todas las sesiones."
+msgstr "如果您发现可疑活动, 请关闭所有会话。"
+
+#: app/templates/tienda/perfil.html:446
+msgid "¿Cerrar todas las sesiones?"
+msgstr "关闭所有会话吗?"
+
+#: app/templates/tienda/perfil.html:448
+msgid "Cerrar sesiones"
+msgstr "关闭会话"
+
+#: app/templates/tienda/perfil.html:459
+msgid "Ver todos"
+msgstr "查看全部"
+
+#: app/templates/tienda/perfil.html:465
+msgid "Pendientes"
+msgstr "待处理"
+
+#: app/templates/tienda/perfil.html:466
+msgid "Confirmados"
+msgstr "已确认"
+
+#: app/templates/tienda/perfil.html:467
+msgid "Enviados"
+msgstr "已发货"
+
+#: app/templates/tienda/perfil.html:468
+msgid "Entregados"
+msgstr "已送达"
+
+#: app/templates/tienda/perfil.html:469
+msgid "Cancelados"
+msgstr "已取消"
+
+#: app/templates/tienda/perfil.html:482
+msgid "Fecha no disponible"
+msgstr "日期不可用"
+
+#: app/templates/tienda/perfil.html:488
+msgid "Guía:"
+msgstr "指南:"
+
+#: app/templates/tienda/perfil.html:497
+msgid "Entrega estimada:"
+msgstr "预计送达:"
+
+#: app/templates/tienda/perfil.html:525
+msgid "Ver detalle"
+msgstr "查看详情"
+
+#: app/templates/tienda/perfil.html:539
+msgid "No tienes pedidos realizados"
+msgstr "您没有已下的订单"
+
+#: app/templates/tienda/perfil.html:547
+msgid "Mis Direcciones"
+msgstr "我的地址"
+
+#: app/templates/tienda/perfil.html:560 app/templates/tienda/perfil.html:3616
+msgid "Predeterminada"
+msgstr "默认"
+
+#: app/templates/tienda/marketplace/registro.html:313
+#: app/templates/tienda/perfil.html:564 app/templates/tienda/perfil.html:622
+#: app/templates/tienda/perfil.html:1354
+msgid "CP"
+msgstr "邮编"
+
+#: app/templates/tienda/perfil.html:578 app/templates/tienda/perfil.html:644
+#: app/templates/tienda/perfil.html:1376
+msgid "Establecer como predeterminada"
+msgstr "设为默认"
+
+#: app/templates/tienda/perfil.html:585
+msgid "¿Eliminar esta dirección?"
+msgstr "删除此地址吗?"
+
+#: app/templates/tienda/perfil.html:597
+msgid "No tienes direcciones registradas"
+msgstr "您没有已注册的地址"
+
+#: app/templates/tienda/perfil.html:603
+msgid "Agregar dirección"
+msgstr "添加地址"
+
+#: app/templates/tienda/perfil.html:606
+msgid "Nueva Dirección"
+msgstr "新地址"
+
+#: app/templates/tienda/perfil.html:611 app/templates/tienda/perfil.html:1343
+msgid "Ej: Casa, Oficina"
+msgstr "例如: 家、办公室"
+
+#: app/templates/tienda/perfil.html:618 app/templates/tienda/perfil.html:1350
+msgid "Núm"
+msgstr "编号"
+
+#: app/templates/tienda/perfil.html:638 app/templates/tienda/perfil.html:1370
+msgid "Referencias"
+msgstr "参考信息"
+
+#: app/templates/tienda/perfil.html:639 app/templates/tienda/perfil.html:1371
+msgid "Entre calles, piso, etc."
+msgstr "交叉街道、楼层等"
+
+#: app/templates/tienda/perfil.html:648
+msgid "Guardar dirección"
+msgstr "保存地址"
+
+#: app/templates/tienda/perfil.html:660
+msgid "Mis Favoritos"
+msgstr "我的收藏"
+
+#: app/templates/tienda/perfil.html:713 app/templates/tienda/perfil.html:1872
+msgid "No tienes productos en favoritos"
+msgstr "您的收藏中没有商品"
+
+#: app/templates/tienda/perfil.html:725
+msgid ""
+"El programa de lealtad se abrió en una vista dedicada para que puedas ver"
+" tu nivel, puntos, cupones y beneficios sin recargar el perfil."
+msgstr "忠诚度计划已在专用视图中打开, 您可以在其中查看等级、积分、优惠券和权益, 而无需重新加载个人资料。"
+
+#: app/templates/tienda/perfil.html:728
+msgid "Abrir Cliente Consentido"
+msgstr "打开 Cliente Consentido"
+
+#: app/templates/tienda/perfil.html:738
+msgid ""
+"El monedero digital se abrió en una vista dedicada para que puedas ver el"
+" saldo, la tarjeta y transferir sin recargar el perfil."
+msgstr "数字钱包已在专用视图中打开, 您可以在其中查看余额、卡片并进行转账, 而无需重新加载个人资料。"
+
+#: app/templates/tienda/perfil.html:741
+msgid "Abrir mi cartera"
+msgstr "打开我的钱包"
+
+#: app/templates/tienda/perfil.html:751
+msgid "Mi Complexión y Tallas"
+msgstr "我的体型和尺码"
+
+#: app/templates/tienda/perfil.html:753 app/templates/tienda/perfil.html:898
+#: app/templates/tienda/perfil.html:2396 app/templates/tienda/perfil.html:2664
+#: app/templates/tienda/perfil.html:2713 app/templates/tienda/perfil.html:2940
+msgid "Sin datos"
+msgstr "无数据"
+
+#: app/templates/tienda/perfil.html:759
+msgid ""
+"Guarda tus tallas y preferencias para que te recomendemos productos a tu "
+"medida. Esta información es privada."
+msgstr "保存您的尺码和偏好, 以便我们为您推荐合身的产品。此信息是私密的。"
+
+#: app/templates/tienda/perfil.html:769
+msgid "Medidas básicas"
+msgstr "基本尺寸"
+
+#: app/templates/tienda/perfil.html:770
+msgid "Ayúdanos a conocer tu cuerpo para recomendarte mejor."
+msgstr "请帮助我们了解您的体型, 以便更好地为您推荐。"
+
+#: app/templates/tienda/perfil.html:792 app/templates/tienda/perfil.html:942
+#: app/templates/tienda/perfil.html:1133 app/templates/tienda/perfil.html:1143
+#: app/templates/tienda/perfil.html:2433
+msgid "Selecciona"
+msgstr "选择"
+
+#: app/templates/tienda/perfil.html:800
+msgid "Pecho (cm)"
+msgstr "胸围 (cm)"
+
+#: app/templates/tienda/perfil.html:807
+msgid "Cintura (cm)"
+msgstr "腰围 (cm)"
+
+#: app/templates/tienda/perfil.html:814
+msgid "Cadera (cm)"
+msgstr "臀围 (cm)"
+
+#: app/templates/tienda/perfil.html:823
+msgid "Mis tallas"
+msgstr "我的尺码"
+
+#: app/templates/tienda/perfil.html:824
+msgid "Tus tallas habituales en cada categoría."
+msgstr "您在每个分类中的常用尺码。"
+
+#: app/templates/tienda/perfil.html:829
+msgid "Camisa / Blusa"
+msgstr "衬衫 / 女式衬衫"
+
+#: app/templates/tienda/perfil.html:837
+#: app/templates/tienda/probador_virtual.html:705
+msgid "Pantalón"
+msgstr "裤子"
+
+#: app/templates/tienda/perfil.html:853
+msgid "Sujetador"
+msgstr "文胸"
+
+#: app/templates/tienda/perfil.html:864
+msgid "Selecciona los estilos que más te gustan (puedes elegir varios)."
+msgstr "请选择您最喜欢的风格 (可多选)。"
+
+#: app/templates/tienda/perfil.html:870
+msgid "Colores que más sueles usar."
+msgstr "您最常用的颜色。"
+
+#: app/templates/tienda/perfil.html:879
+msgid "Borrar datos"
+msgstr "清除数据"
+
+#: app/templates/tienda/perfil.html:885 app/templates/tienda/perfil.html:964
+msgid "Última actualización:"
+msgstr "上次更新:"
+
+#: app/templates/tienda/perfil.html:896
+msgid "Mis Intereses"
+msgstr "我的兴趣"
+
+#: app/templates/tienda/perfil.html:904
+msgid ""
+"Cuéntanos qué te interesa para mostrarte productos, marcas y contenido "
+"hechos para ti."
+msgstr "请告诉我们您的兴趣, 以便向您展示为您量身打造的产品、品牌和内容。"
+
+#: app/templates/tienda/perfil.html:908
+msgid "Cargando intereses..."
+msgstr "正在加载兴趣..."
+
+#: app/templates/tienda/perfil.html:914
+msgid "Categorías que me interesan"
+msgstr "我感兴趣的分类"
+
+#: app/templates/tienda/perfil.html:915
+msgid "Elige las categorías de productos que más te llaman la atención."
+msgstr "请选择最吸引您的商品分类。"
+
+#: app/templates/tienda/perfil.html:920
+msgid "Marcas favoritas"
+msgstr "喜欢的品牌"
+
+#: app/templates/tienda/perfil.html:921
+msgid "Selecciona las marcas que más te gustan."
+msgstr "请选择您最喜欢的品牌。"
+
+#: app/templates/tienda/perfil.html:926
+msgid "Actividades y estilo de vida"
+msgstr "活动与生活方式"
+
+#: app/templates/tienda/perfil.html:927
+msgid "Cuéntanos cómo usas nuestros productos."
+msgstr "请告诉我们您如何使用我们的产品。"
+
+#: app/templates/tienda/perfil.html:932
+msgid "¿Para quién compras?"
+msgstr "您为谁购物?"
+
+#: app/templates/tienda/perfil.html:933
+msgid "Nos ayuda a recomendarte productos para tus seres queridos."
+msgstr "这有助于我们为您所爱的人推荐产品。"
+
+#: app/templates/tienda/perfil.html:938
+msgid "Frecuencia de compra"
+msgstr "购买频率"
+
+#: app/templates/tienda/perfil.html:939
+msgid "¿Con qué frecuencia compras en línea?"
+msgstr "您多久在线购物一次?"
+
+#: app/templates/tienda/perfil.html:943
+msgid "Semanal"
+msgstr "每周"
+
+#: app/templates/tienda/perfil.html:944
+msgid "Quincenal"
+msgstr "每两周"
+
+#: app/templates/tienda/perfil.html:945
+msgid "Mensual"
+msgstr "每月"
+
+#: app/templates/tienda/perfil.html:946
+msgid "Cada 2 meses"
+msgstr "每 2 个月"
+
+#: app/templates/tienda/perfil.html:947
+msgid "Trimestral"
+msgstr "每季度"
+
+#: app/templates/tienda/perfil.html:948
+msgid "Ocasional"
+msgstr "偶尔"
+
+#: app/templates/tienda/perfil.html:955
+msgid "Guardar intereses"
+msgstr "保存兴趣"
+
+#: app/templates/tienda/perfil.html:958
+msgid "Borrar intereses"
+msgstr "清除兴趣"
+
+#: app/templates/tienda/perfil.html:971
+msgid "Preferencias de Comunicación"
+msgstr "通信偏好设置"
+
+#: app/templates/tienda/perfil.html:972
+msgid "Elige cómo quieres que te contactemos. Puedes cambiarlo cuando quieras."
+msgstr "请选择您希望我们与您联系的方式。您可以随时更改。"
+
+#: app/templates/tienda/perfil.html:977
+msgid "Recibe novedades, promociones y confirmaciones de pedidos."
+msgstr "接收新品、促销和订单确认信息。"
+
+#: app/templates/tienda/perfil.html:980
+msgid "Promociones y ofertas"
+msgstr "促销与优惠"
+
+#: app/templates/tienda/perfil.html:984
+msgid "Confirmaciones y estado de pedidos"
+msgstr "确认和订单状态"
+
+#: app/templates/tienda/perfil.html:984
+msgid "(obligatorio)"
+msgstr "(必填)"
+
+#: app/templates/tienda/perfil.html:988
+msgid "Newsletter mensual"
+msgstr "每月通讯"
+
+#: app/templates/tienda/perfil.html:993
+msgid "WhatsApp / SMS"
+msgstr "WhatsApp / 短信"
+
+#: app/templates/tienda/perfil.html:994
+msgid "Recibe actualizaciones rápidas sobre tus pedidos."
+msgstr "接收有关您订单的快速更新。"
+
+#: app/templates/tienda/perfil.html:997
+msgid "Estado de mis pedidos"
+msgstr "我的订单状态"
+
+#: app/templates/tienda/perfil.html:1001
+msgid "Promociones exclusivas"
+msgstr "独家促销"
+
+#: app/templates/tienda/perfil.html:1006
+msgid "Notificaciones push"
+msgstr "推送通知"
+
+#: app/templates/tienda/perfil.html:1007
+msgid "Avisos en tiempo real dentro de la app."
+msgstr "应用内实时通知。"
+
+#: app/templates/tienda/perfil.html:1010
+msgid "Actualizaciones de pedidos"
+msgstr "订单更新"
+
+#: app/templates/tienda/perfil.html:1014
+msgid "Ofertas y descuentos"
+msgstr "优惠和折扣"
+
+#: app/templates/tienda/perfil.html:1020 app/templates/tienda/perfil.html:1062
+#: app/templates/tienda/perfil.html:1311
+msgid "Guardar preferencias"
+msgstr "保存偏好设置"
+
+#: app/templates/tienda/perfil.html:1028
+msgid "Privacidad y Datos"
+msgstr "隐私与数据"
+
+#: app/templates/tienda/perfil.html:1029
+msgid "Administra qué información compartes y descarga tus datos personales."
+msgstr "管理您分享的信息并下载您的个人数据。"
+
+#: app/templates/tienda/perfil.html:1034
+msgid "Personalización de experiencia"
+msgstr "体验个性化"
+
+#: app/templates/tienda/perfil.html:1035
+msgid "Usar mi historial para recomendaciones"
+msgstr "使用我的历史记录进行推荐"
+
+#: app/templates/tienda/perfil.html:1044
+msgid "Ayúdanos a mejorar con datos agregados"
+msgstr "请通过汇总数据帮助我们改进"
+
+#: app/templates/tienda/perfil.html:1053
+msgid "Ofertas de terceros seleccionados"
+msgstr "精选第三方优惠"
+
+#: app/templates/tienda/perfil.html:1068
+msgid "Descargar mis datos (PDF)"
+msgstr "下载我的数据 (PDF)"
+
+#: app/templates/tienda/perfil.html:1070
+msgid ""
+"Genera un reporte profesional con toda tu información personal: perfil, "
+"pedidos, direcciones, favoritos y más. Podrás guardarlo como PDF."
+msgstr "生成一份包含您所有个人信息的专业报告: 个人资料、订单、地址、收藏等。您可以将其保存为 PDF。"
+
+#: app/templates/tienda/perfil.html:1075
+msgid "Ver y descargar PDF"
+msgstr "查看并下载 PDF"
+
+#: app/templates/tienda/perfil.html:1079
+msgid "Descargar JSON"
+msgstr "下载 JSON"
+
+#: app/templates/tienda/perfil.html:1085 app/templates/tienda/perfil.html:1547
+msgid "Eliminar mi cuenta"
+msgstr "删除我的账户"
+
+#: app/templates/tienda/perfil.html:1086
+msgid "Esta acción es permanente y no se puede deshacer."
+msgstr "此操作是永久性的, 无法撤销。"
+
+#: app/templates/tienda/perfil.html:1091
+msgid "Eliminar cuenta"
+msgstr "删除账户"
+
+#: app/templates/tienda/perfil.html:1102
+msgid ""
+"Aquí puedes ver y descargar las facturas de tus compras. Cada factura "
+"corresponde a uno de tus pedidos."
+msgstr "您可以在此查看和下载购买商品的发票。每张发票对应您的一笔订单。"
+
+#: app/templates/tienda/perfil.html:1107
+msgid "¿Cómo funciona?"
+msgstr "如何使用?"
+
+#: app/templates/tienda/perfil.html:1109
+msgid "Configura tus datos fiscales (RFC, razón social, etc.) una sola vez."
+msgstr "只需设置一次您的税务信息 (RFC、公司名称等)。"
+
+#: app/templates/tienda/perfil.html:1110
+msgid ""
+"Cada pedido que hiciste abajo tiene su botón \"PDF\" para descargar su "
+"factura."
+msgstr "您在下方下的每笔订单都有一个\"PDF\"按钮, 可下载其发票。"
+
+#: app/templates/tienda/perfil.html:1111
+msgid "Si aún no has hecho compras, no verás facturas disponibles."
+msgstr "如果您尚未购买任何商品, 将看不到可用的发票。"
+
+#: app/templates/tienda/marketplace/registro.html:229
+#: app/templates/tienda/perfil.html:1116
+msgid "Datos fiscales"
+msgstr "税务信息"
+
+#: app/templates/tienda/perfil.html:1117
+msgid "Configura tu RFC y régimen fiscal para futuras facturas."
+msgstr "为今后的发票设置您的 RFC 和税制。"
+
+#: app/templates/tienda/perfil.html:1121
+msgid "RFC"
+msgstr "RFC"
+
+#: app/templates/tienda/perfil.html:1128
+msgid "Nombre o empresa"
+msgstr "姓名或公司"
+
+#: app/templates/tienda/perfil.html:1134
+msgid "General de Ley Personas Morales"
+msgstr "一般法 - 法人"
+
+#: app/templates/tienda/perfil.html:1135
+msgid "Sueldos y Salarios"
+msgstr "工资与薪水"
+
+#: app/templates/tienda/perfil.html:1136
+msgid "Personas Físicas con Actividades Empresariales"
+msgstr "从事商业活动的个人"
+
+#: app/templates/tienda/perfil.html:1137
+msgid "Sin obligaciones fiscales"
+msgstr "无纳税义务"
+
+#: app/templates/tienda/perfil.html:1144
+msgid "Gastos en general"
+msgstr "一般支出"
+
+#: app/templates/tienda/perfil.html:1145
+msgid "Adquisición de mercancías"
+msgstr "商品采购"
+
+#: app/templates/tienda/perfil.html:1146
+msgid "Honorarios médicos"
+msgstr "医疗费用"
+
+#: app/templates/tienda/perfil.html:1151
+msgid "Guardar datos fiscales"
+msgstr "保存税务信息"
+
+#: app/templates/tienda/perfil.html:1159
+msgid "Historial de facturas"
+msgstr "发票历史"
+
+#: app/templates/tienda/perfil.html:1161
+msgid "Recargar facturas"
+msgstr "重新加载发票"
+
+#: app/templates/tienda/perfil.html:1170
+msgid "Factura"
+msgstr "发票"
+
+#: app/templates/tienda/perfil.html:1176
+msgid "artículos"
+msgstr "商品"
+
+#: app/templates/tienda/perfil.html:1186
+msgid "Ver factura PDF"
+msgstr "查看 PDF 发票"
+
+#: app/templates/tienda/perfil.html:1195
+msgid "No tienes facturas disponibles porque aún no has realizado compras."
+msgstr "由于您尚未购买任何商品, 因此没有可用的发票。"
+
+#: app/templates/tienda/perfil.html:1208
+msgid "Agregar método"
+msgstr "添加方式"
+
+#: app/templates/tienda/perfil.html:1211
+msgid "Administra tus tarjetas y métodos de pago guardados."
+msgstr "管理您保存的卡片和付款方式。"
+
+#: app/templates/tienda/perfil.html:1214
+msgid "Cargando métodos..."
+msgstr "正在加载方式..."
+
+#: app/templates/tienda/perfil.html:1221
+msgid "No tienes métodos de pago guardados"
+msgstr "您没有保存的付款方式"
+
+#: app/templates/tienda/perfil.html:1223
+msgid "Agregar mi primer método"
+msgstr "添加我的第一种方式"
+
+#: app/templates/tienda/perfil.html:1230
+msgid "Idioma y Región"
+msgstr "语言和地区"
+
+#: app/templates/tienda/perfil.html:1231
+msgid "Configura el idioma de la interfaz y tu región para envíos."
+msgstr "设置界面语言和您的配送地区。"
+
+#: app/templates/tienda/perfil.html:1236
+msgid "Idioma de la interfaz"
+msgstr "界面语言"
+
+#: app/templates/tienda/perfil.html:1237
+msgid "Selecciona el idioma en el que quieres ver la tienda."
+msgstr "请选择您希望查看商店的语言。"
+
+#: app/templates/tienda/perfil.html:1239
+msgid "Español (México)"
+msgstr "Español (México)"
+
+#: app/templates/tienda/perfil.html:1240
+msgid "Español (España)"
+msgstr "Español (España)"
+
+#: app/templates/tienda/perfil.html:1241
+msgid "Español (Argentina)"
+msgstr "Español (Argentina)"
+
+#: app/templates/tienda/perfil.html:1242
+msgid "Español (Colombia)"
+msgstr "Español (Colombia)"
+
+#: app/templates/tienda/perfil.html:1243
+msgid "English (US)"
+msgstr "English (US)"
+
+#: app/templates/tienda/perfil.html:1244
+msgid "English (UK)"
+msgstr "English (UK)"
+
+#: app/templates/tienda/perfil.html:1245
+msgid "Português (Brasil)"
+msgstr "Português (Brasil)"
+
+#: app/templates/tienda/perfil.html:1246
+msgid "Português (Portugal)"
+msgstr "Português (Portugal)"
+
+#: app/templates/tienda/perfil.html:1247
+msgid "Français (France)"
+msgstr "Français (France)"
+
+#: app/templates/tienda/perfil.html:1248
+msgid "Deutsch (Deutschland)"
+msgstr "Deutsch (Deutschland)"
+
+#: app/templates/tienda/perfil.html:1249
+msgid "Italiano (Italia)"
+msgstr "Italiano (Italia)"
+
+#: app/templates/tienda/perfil.html:1250
+msgid "日本語 (日本)"
+msgstr "日本語 (日本)"
+
+#: app/templates/tienda/perfil.html:1251
+msgid "中文 (简体)"
+msgstr "中文 (简体)"
+
+#: app/templates/tienda/perfil.html:1256
+msgid "Moneda"
+msgstr "货币"
+
+#: app/templates/tienda/perfil.html:1257
+msgid "Moneda en la que se muestran los precios."
+msgstr "价格显示的货币。"
+
+#: app/templates/tienda/perfil.html:1259
+msgid "Peso mexicano"
+msgstr "墨西哥比索"
+
+#: app/templates/tienda/perfil.html:1260
+msgid "Dólar estadounidense"
+msgstr "美元"
+
+#: app/templates/tienda/perfil.html:1261
+msgid "Euro"
+msgstr "欧元"
+
+#: app/templates/tienda/perfil.html:1262
+msgid "Libra esterlina"
+msgstr "英镑"
+
+#: app/templates/tienda/perfil.html:1263
+msgid "Real brasileño"
+msgstr "巴西雷亚尔"
+
+#: app/templates/tienda/perfil.html:1264
+msgid "Peso argentino"
+msgstr "阿根廷比索"
+
+#: app/templates/tienda/perfil.html:1265
+msgid "Peso colombiano"
+msgstr "哥伦比亚比索"
+
+#: app/templates/tienda/perfil.html:1266
+msgid "Peso chileno"
+msgstr "智利比索"
+
+#: app/templates/tienda/perfil.html:1267
+msgid "Yen japonés"
+msgstr "日元"
+
+#: app/templates/tienda/perfil.html:1268
+msgid "Yuan chino"
+msgstr "人民币"
+
+#: app/templates/tienda/perfil.html:1273
+msgid "Región / País"
+msgstr "地区 / 国家"
+
+#: app/templates/tienda/perfil.html:1274
+msgid "Afecta los métodos de envío y disponibilidad de productos."
+msgstr "会影响配送方式和商品库存。"
+
+#: app/templates/tienda/perfil.html:1277
+msgid "Estados Unidos"
+msgstr "美国"
+
+#: app/templates/tienda/perfil.html:1278
+msgid "España"
+msgstr "西班牙"
+
+#: app/templates/tienda/perfil.html:1279
+msgid "Argentina"
+msgstr "阿根廷"
+
+#: app/templates/tienda/perfil.html:1280
+msgid "Colombia"
+msgstr "哥伦比亚"
+
+#: app/templates/tienda/perfil.html:1281
+msgid "Chile"
+msgstr "智利"
+
+#: app/templates/tienda/perfil.html:1282
+msgid "Perú"
+msgstr "秘鲁"
+
+#: app/templates/tienda/perfil.html:1283
+msgid "Brasil"
+msgstr "巴西"
+
+#: app/templates/tienda/perfil.html:1284
+msgid "Portugal"
+msgstr "葡萄牙"
+
+#: app/templates/tienda/perfil.html:1285
+msgid "Francia"
+msgstr "法国"
+
+#: app/templates/tienda/perfil.html:1286
+msgid "Alemania"
+msgstr "德国"
+
+#: app/templates/tienda/perfil.html:1287
+msgid "Italia"
+msgstr "意大利"
+
+#: app/templates/tienda/perfil.html:1288
+msgid "Japón"
+msgstr "日本"
+
+#: app/templates/tienda/perfil.html:1289
+msgid "China"
+msgstr "中国"
+
+#: app/templates/tienda/perfil.html:1296
+msgid "Vista previa"
+msgstr "预览"
+
+#: app/templates/tienda/perfil.html:1297
+msgid "Así se verán los precios reales en tu cuenta."
+msgstr "您的账户中实际价格将显示为这样。"
+
+#: app/templates/tienda/perfil.html:1304 app/templates/tienda/perfil.html:2246
+msgid "Cargando productos..."
+msgstr "正在加载商品..."
+
+#: app/templates/tienda/perfil.html:1335
+msgid "Editar Dirección"
+msgstr "编辑地址"
+
+#: app/templates/tienda/perfil.html:1395
+msgid "Desactivar Verificación en Dos Pasos"
+msgstr "停用两步验证"
+
+#: app/templates/tienda/perfil.html:1401
+msgid "Al desactivar 2FA, tu cuenta será menos segura. ¿Estás seguro?"
+msgstr "停用双重验证后, 您的账户安全性会降低。确定吗?"
+
+#: app/templates/tienda/perfil.html:1403 app/templates/tienda/perfil.html:1434
+msgid "Confirma tu contraseña actual"
+msgstr "确认您当前的密码"
+
+#: app/templates/tienda/perfil.html:1405 app/templates/tienda/perfil.html:1436
+msgid "Tu contraseña"
+msgstr "您的密码"
+
+#: app/templates/tienda/perfil.html:1415
+msgid "Sí, desactivar"
+msgstr "是, 停用"
+
+#: app/templates/tienda/perfil.html:1432
+msgid "Esto invalidará todos los códigos anteriores y generará 8 nuevos."
+msgstr "这将使所有以前的代码失效, 并生成 8 个新代码。"
+
+#: app/templates/tienda/perfil.html:1446
+msgid "Regenerar"
+msgstr "重新生成"
+
+#: app/templates/tienda/perfil.html:1458
+msgid "Nuevo método de pago"
+msgstr "新的付款方式"
+
+#: app/templates/tienda/perfil.html:1462
+msgid "Tipo de método"
+msgstr "方式类型"
+
+#: app/templates/tienda/perfil.html:1464
+msgid "Tarjeta de crédito / débito"
+msgstr "信用卡 / 借记卡"
+
+#: app/templates/tienda/perfil.html:1466 app/templates/tienda/perfil.html:3611
+msgid "Pago en tienda (OXXO)"
+msgstr "店内付款 (OXXO)"
+
+#: app/templates/tienda/perfil.html:1472
+msgid "Número de tarjeta"
+msgstr "卡号"
+
+#: app/templates/tienda/perfil.html:1478
+msgid "Nombre del titular"
+msgstr "持卡人姓名"
+
+#: app/templates/tienda/perfil.html:1480
+msgid "Como aparece en la tarjeta"
+msgstr "与卡片上显示的一致"
+
+#: app/templates/tienda/perfil.html:1484
+msgid "Mes (MM)"
+msgstr "月 (MM)"
+
+#: app/templates/tienda/perfil.html:1490
+msgid "Año (AA)"
+msgstr "年 (YY)"
+
+#: app/templates/tienda/perfil.html:1504
+msgid ""
+"Modo sandbox: la tarjeta se tokeniza localmente sin enviar datos a "
+"ninguna pasarela externa."
+msgstr "沙盒模式: 卡片在本地进行令牌化, 不会向任何外部网关发送数据。"
+
+#: app/templates/tienda/perfil.html:1509
+msgid "Email de PayPal"
+msgstr "PayPal 邮箱"
+
+#: app/templates/tienda/perfil.html:1517
+msgid "Se generará una referencia para pagar en efectivo al finalizar tu compra."
+msgstr "结账时将生成一个现金付款参考号。"
+
+#: app/templates/tienda/perfil.html:1524
+msgid "Establecer como método predeterminado"
+msgstr "设为默认方式"
+
+#: app/templates/tienda/perfil.html:1533
+msgid "Guardar"
+msgstr "保存"
+
+#: app/templates/tienda/perfil.html:1554
+msgid "Esta acción es permanente e irreversible."
+msgstr "此操作是永久性的, 不可逆转。"
+
+#: app/templates/tienda/perfil.html:1556
+msgid "Se borrarán tus datos personales, favoritos y preferencias."
+msgstr "您的个人数据、收藏和偏好设置将被删除。"
+
+#: app/templates/tienda/perfil.html:1557
+msgid ""
+"Tus pedidos se conservarán por temas fiscales, pero sin acceso desde tu "
+"cuenta."
+msgstr "您的订单将因税务原因保留, 但无法从您的账户访问。"
+
+#: app/templates/tienda/perfil.html:1558
+msgid "Perderás tus puntos, cupones y saldo del monedero."
+msgstr "您将失去积分、优惠券和钱包余额。"
+
+#: app/templates/tienda/perfil.html:1559
+msgid "No podrás recuperar la cuenta."
+msgstr "您将无法恢复账户。"
+
+#: app/templates/tienda/perfil.html:1564
+msgid "Confirma tu contraseña para continuar"
+msgstr "请确认密码以继续"
+
+#: app/templates/tienda/perfil.html:1570
+msgid "Tu contraseña actual"
+msgstr "您当前的密码"
+
+#: app/templates/tienda/perfil.html:1583
+msgid "Entiendo que esta acción es permanente y no se puede deshacer."
+msgstr "我了解此操作是永久性的, 无法撤销。"
+
+#: app/templates/tienda/perfil.html:1599
+msgid "Sí, eliminar mi cuenta"
+msgstr "是, 删除我的账户"
+
+#: app/templates/tienda/perfil.html:1692
+msgid "Contraseña débil"
+msgstr "弱密码"
+
+#: app/templates/tienda/perfil.html:1696
+msgid "Contraseña aceptable"
+msgstr "可接受的密码"
+
+#: app/templates/tienda/perfil.html:1700
+msgid "Contraseña fuerte"
+msgstr "强密码"
+
+#: app/templates/tienda/perfil.html:1704
+msgid "Contraseña muy fuerte"
+msgstr "非常强的密码"
+
+#: app/templates/tienda/perfil.html:1721
+msgid "Las contraseñas coinciden"
+msgstr "密码一致"
+
+#: app/templates/tienda/perfil.html:1725
+msgid "Las contraseñas no coinciden"
+msgstr "密码不一致"
+
+#: app/templates/tienda/perfil.html:1761
+msgid "¿Estás seguro de cancelar este pedido?"
+msgstr "确定要取消此订单吗?"
+
+#: app/templates/tienda/perfil.html:1837
+msgid "¿Quitar este producto de favoritos?"
+msgstr "将此商品从收藏中删除吗?"
+
+#: app/templates/tienda/perfil.html:1878
+msgid "Producto eliminado de favoritos"
+msgstr "商品已从收藏中删除"
+
+#: app/templates/tienda/perfil.html:1880
+msgid "No se pudo eliminar"
+msgstr "无法删除"
+
+#: app/templates/tienda/perfil.html:1910
+msgid "Activo"
+msgstr "启用"
+
+#: app/templates/tienda/perfil.html:1911
+msgid "Protegido con app autenticadora"
+msgstr "受身份验证应用保护"
+
+#: app/templates/tienda/perfil.html:1911
+msgid "códigos de respaldo"
+msgstr "备用代码"
+
+#: app/templates/tienda/perfil.html:1915
+msgid "Inactivo"
+msgstr "未启用"
+
+#: app/templates/tienda/perfil.html:1944
+msgid "Error al iniciar 2FA"
+msgstr "启动双重验证时出错"
+
+#: app/templates/tienda/perfil.html:1964
+msgid "Código copiado al portapapeles"
+msgstr "代码已复制到剪贴板"
+
+#: app/templates/tienda/perfil.html:1973
+msgid "Ingresa un código de 6 dígitos"
+msgstr "请输入 6 位数字代码"
+
+#: app/templates/tienda/perfil.html:1996
+msgid "¡2FA activado correctamente!"
+msgstr "双重验证已成功启用!"
+
+#: app/templates/tienda/perfil.html:1999
+msgid "Código incorrecto"
+msgstr "代码不正确"
+
+#: app/templates/tienda/perfil.html:2025
+msgid "Códigos copiados al portapapeles"
+msgstr "代码已复制到剪贴板"
+
+#: app/templates/tienda/perfil.html:2029
+msgid "CÓDIGOS DE RESPALDO - ORION SYSTEM"
+msgstr "备用代码 - ORION SYSTEM"
+
+#: app/templates/tienda/perfil.html:2030
+msgid "Generados:"
+msgstr "已生成:"
+
+#: app/templates/tienda/perfil.html:2032
+msgid "⚠️ Guárdalos en un lugar seguro. Cada código solo puede usarse una vez."
+msgstr "⚠️ 请将其保存在安全的地方。每个代码只能使用一次。"
+
+#: app/templates/tienda/perfil.html:2062 app/templates/tienda/perfil.html:2101
+#: app/templates/tienda/perfil.html:3113
+msgid "Ingresa tu contraseña"
+msgstr "请输入您的密码"
+
+#: app/templates/tienda/perfil.html:2077
+msgid "2FA desactivado"
+msgstr "双重验证已停用"
+
+#: app/templates/tienda/perfil.html:2081 app/templates/tienda/perfil.html:2124
+#: app/templates/tienda/perfil.html:3671 app/templates/tienda/perfil.html:3690
+msgid "Error"
+msgstr "错误"
+
+#: app/templates/tienda/perfil.html:2122
+msgid "Códigos regenerados correctamente"
+msgstr "代码已成功重新生成"
+
+#: app/templates/tienda/perfil.html:2194
+msgid "Preferencias guardadas correctamente"
+msgstr "偏好设置已成功保存"
+
+#: app/templates/tienda/perfil.html:2196 app/templates/tienda/perfil.html:2340
+#: app/templates/tienda/perfil.html:2634 app/templates/tienda/perfil.html:2909
+#: app/templates/tienda/perfil.html:3003 app/templates/tienda/perfil.html:3283
+#: app/templates/tienda/perfil.html:3523 app/templates/tienda/perfil.html:3551
+msgid "Error al guardar"
+msgstr "保存时出错"
+
+#: app/templates/tienda/perfil.html:2259
+msgid "No hay productos disponibles para mostrar"
+msgstr "没有可显示的商品"
+
+#: app/templates/tienda/perfil.html:2295
+msgid "Error al cargar productos"
+msgstr "加载商品时出错"
+
+#: app/templates/tienda/perfil.html:2333
+msgid "Preferencias de idioma guardadas correctamente"
+msgstr "语言偏好设置已成功保存"
+
+#: app/templates/tienda/perfil.html:2376 app/templates/tienda/perfil.html:2697
+msgid "Error al cargar"
+msgstr "加载错误"
+
+#: app/templates/tienda/perfil.html:2393 app/templates/tienda/perfil.html:2625
+msgid "Completo"
+msgstr "完整"
+
+#: app/templates/tienda/perfil.html:2409 app/templates/tienda/perfil.html:2726
+msgid "No se pudo cargar. Intenta de nuevo."
+msgstr "无法加载。请重试。"
+
+#: app/templates/tienda/perfil.html:2581 app/templates/tienda/perfil.html:2855
+msgid "Guardando..."
+msgstr "正在保存..."
+
+#: app/templates/tienda/perfil.html:2623
+msgid "Complexión guardada correctamente"
+msgstr "体型已成功保存"
+
+#: app/templates/tienda/perfil.html:2645
+msgid "¿Borrar todos tus datos de complexión?"
+msgstr "删除所有体型数据吗?"
+
+#: app/templates/tienda/perfil.html:2656
+msgid "Datos eliminados"
+msgstr "数据已删除"
+
+#: app/templates/tienda/perfil.html:2710 app/templates/tienda/perfil.html:2900
+msgid "Guardado"
+msgstr "已保存"
+
+#: app/templates/tienda/perfil.html:2898
+msgid "Intereses guardados correctamente"
+msgstr "兴趣已成功保存"
+
+#: app/templates/tienda/perfil.html:2920
+msgid "¿Borrar todos tus intereses guardados?"
+msgstr "删除所有已保存的兴趣吗?"
+
+#: app/templates/tienda/perfil.html:2931
+msgid "Intereses eliminados"
+msgstr "兴趣已删除"
+
+#: app/templates/tienda/perfil.html:3001
+msgid "Privacidad guardada correctamente"
+msgstr "隐私设置已成功保存"
+
+#: app/templates/tienda/perfil.html:3022
+msgid "Preparando..."
+msgstr "准备中..."
+
+#: app/templates/tienda/perfil.html:3036
+msgid "No se pudieron descargar tus datos"
+msgstr "无法下载您的数据"
+
+#: app/templates/tienda/perfil.html:3042
+msgid "El servidor devolvió datos vacíos. Contacta a soporte."
+msgstr "服务器返回了空数据。请联系客服。"
+
+#: app/templates/tienda/perfil.html:3048
+msgid "Datos descargados correctamente"
+msgstr "数据已成功下载"
+
+#: app/templates/tienda/perfil.html:3051
+msgid "Error de conexión al descargar tus datos"
+msgstr "下载您的数据时出现连接错误"
+
+#: app/templates/tienda/perfil.html:3119
+msgid "Debes marcar la casilla de confirmación"
+msgstr "您必须勾选确认框"
+
+#: app/templates/tienda/perfil.html:3124
+msgid "¿Estás completamente seguro? Esta acción no se puede deshacer."
+msgstr "您完全确定吗? 此操作无法撤销。"
+
+#: app/templates/tienda/perfil.html:3129
+msgid "Eliminando..."
+msgstr "正在删除..."
+
+#: app/templates/tienda/perfil.html:3155
+msgid "La ruta /mi-cuenta/eliminar-cuenta NO existe en el backend. Revisa web.py."
+msgstr "路由 /mi-cuenta/eliminar-cuenta 在后端不存在。请检查 web.py。"
+
+#: app/templates/tienda/perfil.html:3157
+msgid ""
+"Tu sesión expiró. Cierra el modal, recarga la página e inicia sesión de "
+"nuevo."
+msgstr "您的会话已过期。请关闭弹窗, 重新加载页面并再次登录。"
+
+#: app/templates/tienda/perfil.html:3159
+msgid ""
+"Error interno del servidor (500). Revisa la terminal de Flask para el "
+"traceback."
+msgstr "服务器内部错误 (500)。请查看 Flask 终端以获取回溯信息。"
+
+#: app/templates/tienda/perfil.html:3161
+msgid "Respuesta inesperada del servidor (HTTP "
+msgstr "服务器意外响应 (HTTP "
+
+#: app/templates/tienda/perfil.html:3161
+msgid "). Revisa la consola del navegador."
+msgstr ")。请检查浏览器控制台。"
+
+#: app/templates/tienda/perfil.html:3176
+msgid "Cuenta eliminada. Redirigiendo..."
+msgstr "账户已删除。正在跳转..."
+
+#: app/templates/tienda/perfil.html:3182
+msgid "Error al eliminar la cuenta"
+msgstr "删除账户时出错"
+
+#: app/templates/tienda/perfil.html:3187
+msgid "Error de conexión: "
+msgstr "连接错误: "
+
+#: app/templates/tienda/perfil.html:3245 app/templates/tienda/perfil.html:3280
+msgid "Actualizado:"
+msgstr "更新时间:"
+
+#: app/templates/tienda/perfil.html:3276
+msgid "Datos fiscales guardados correctamente"
+msgstr "税务信息已成功保存"
+
+#: app/templates/tienda/perfil.html:3295
+msgid "ID de pedido inválido"
+msgstr "订单 ID 无效"
+
+#: app/templates/tienda/perfil.html:3314
+msgid "Abriendo factura en nueva pestaña..."
+msgstr "正在新标签页中打开发票..."
+
+#: app/templates/tienda/perfil.html:3316
+msgid "Abriendo factura..."
+msgstr "正在打开发票..."
+
+#: app/templates/tienda/perfil.html:3386
+msgid "No se encontró el modal de métodos de pago."
+msgstr "未找到付款方式弹窗。"
+
+#: app/templates/tienda/perfil.html:3430
+msgid "Número de tarjeta inválido. Verifica los dígitos."
+msgstr "卡号无效。请检查数字。"
+
+#: app/templates/tienda/perfil.html:3433
+msgid "Ingresa el nombre del titular."
+msgstr "请输入持卡人姓名。"
+
+#: app/templates/tienda/perfil.html:3436
+msgid "Mes de expiración inválido (01-12)."
+msgstr "到期月份无效 (01-12)。"
+
+#: app/templates/tienda/perfil.html:3439
+msgid "Año de expiración inválido (2 dígitos)."
+msgstr "到期年份无效 (2 位数字)。"
+
+#: app/templates/tienda/perfil.html:3442
+msgid "CVC inválido (3 o 4 dígitos)."
+msgstr "CVC 无效 (3 或 4 位数字)。"
+
+#: app/templates/tienda/perfil.html:3482
+msgid "Tarjeta agregada correctamente (sandbox)"
+msgstr "卡片已成功添加 (沙盒)"
+
+#: app/templates/tienda/perfil.html:3485 app/templates/tienda/perfil.html:3489
+msgid "Error al guardar la tarjeta"
+msgstr "保存卡片时出错"
+
+#: app/templates/tienda/perfil.html:3502
+msgid "Ingresa un email de PayPal válido."
+msgstr "请输入有效的 PayPal 邮箱。"
+
+#: app/templates/tienda/perfil.html:3520
+msgid "PayPal agregado correctamente"
+msgstr "PayPal 已成功添加"
+
+#: app/templates/tienda/perfil.html:3548
+msgid "Pago en tienda agregado"
+msgstr "已添加店内付款"
+
+#: app/templates/tienda/perfil.html:3583
+msgid "Respuesta no-JSON del servidor"
+msgstr "服务器返回非 JSON 响应"
+
+#: app/templates/tienda/perfil.html:3612
+msgid "Referencia generada al finalizar la compra"
+msgstr "结账时生成的参考号"
+
+#: app/templates/tienda/perfil.html:3621
+msgid "Predeterminar"
+msgstr "设为默认"
+
+#: app/templates/tienda/perfil.html:3651
+msgid ""
+"No se pudieron cargar los métodos de pago guardados. Puedes agregar uno "
+"nuevo."
+msgstr "无法加载保存的付款方式。您可以添加一种新的。"
+
+#: app/templates/tienda/perfil.html:3659
+msgid "¿Eliminar este método de pago?"
+msgstr "删除此付款方式吗?"
+
+#: app/templates/tienda/perfil.html:3668
+msgid "Método eliminado"
+msgstr "方式已删除"
+
+#: app/templates/tienda/perfil.html:3687
+msgid "Método predeterminado actualizado"
+msgstr "默认方式已更新"
+
+#: app/templates/tienda/probador_virtual.html:10
+msgid "ORION | Probador Virtual"
+msgstr "ORION | 虚拟试衣间"
+
+#: app/templates/tienda/probador_virtual.html:578
+msgid "Probador Virtual"
+msgstr "虚拟试衣间"
+
+#: app/templates/tienda/probador_virtual.html:582
+msgid "Sube tu foto, elige tus prendas y"
+msgstr "上传您的照片，选择您的单品并"
+
+#: app/templates/tienda/probador_virtual.html:582
+msgid "prueba tu outfit"
+msgstr "试穿您的穿搭"
+
+#: app/templates/tienda/probador_virtual.html:582
+msgid "al instante."
+msgstr "即时到账。"
+
+#: app/templates/tienda/probador_virtual.html:598
+msgid "Mi fotografía"
+msgstr "我的照片"
+
+#: app/templates/tienda/probador_virtual.html:599
+msgid "Sin foto"
+msgstr "无照片"
+
+#: app/templates/tienda/probador_virtual.html:607
+msgid "Sube tu fotografía"
+msgstr "上传您的照片"
+
+#: app/templates/tienda/probador_virtual.html:608
+msgid "Preferentemente de cuerpo completo."
+msgstr "最好是全身照。"
+
+#: app/templates/tienda/probador_virtual.html:613
+msgid "Subir fotografía"
+msgstr "上传照片"
+
+#: app/templates/tienda/probador_virtual.html:615
+msgid "o arrastra una imagen aquí"
+msgstr "或将图片拖到此处"
+
+#: app/templates/tienda/probador_virtual.html:619
+msgid "Tu fotografía"
+msgstr "您的照片"
+
+#: app/templates/tienda/probador_virtual.html:624
+msgid "Generando tu simulación..."
+msgstr "正在生成您的模拟..."
+
+#: app/templates/tienda/probador_virtual.html:625
+msgid "Esto puede tomar unos segundos."
+msgstr "这可能需要几秒钟。"
+
+#: app/templates/tienda/probador_virtual.html:636
+msgid "Ver original"
+msgstr "查看原图"
+
+#: app/templates/tienda/probador_virtual.html:639
+msgid "Descargar"
+msgstr "下载"
+
+#: app/templates/tienda/probador_virtual.html:662
+msgid "Selecciona tu outfit"
+msgstr "选择您的搭配"
+
+#: app/templates/tienda/probador_virtual.html:670
+msgid "Camisas"
+msgstr "衬衫"
+
+#: app/templates/tienda/probador_virtual.html:671
+msgid "Pantalones"
+msgstr "裤子"
+
+#: app/templates/tienda/probador_virtual.html:672
+#: app/templates/tienda/probador_virtual.html:706
+msgid "Tenis"
+msgstr "运动鞋"
+
+#: app/templates/tienda/probador_virtual.html:673
+msgid "Chaquetas"
+msgstr "夹克"
+
+#: app/templates/tienda/probador_virtual.html:704
+msgid "Vestido"
+msgstr "连衣裙"
+
+#: app/templates/tienda/probador_virtual.html:707
+msgid "Chaqueta"
+msgstr "夹克"
+
+#: app/templates/tienda/probador_virtual.html:708
+msgid "Prenda"
+msgstr "服装"
+
+#: app/templates/tienda/probador_virtual.html:722
+msgid "No hay productos disponibles"
+msgstr "暂无可用商品"
+
+#: app/templates/tienda/probador_virtual.html:723
+msgid "Agrega productos desde el catálogo."
+msgstr "从目录中添加商品。"
+
+#: app/templates/tienda/probador_virtual.html:734
+msgid "Productos seleccionados"
+msgstr "已选商品"
+
+#: app/templates/tienda/probador_virtual.html:738
+#: app/templates/tienda/probador_virtual.html:895
+msgid "Aún no has seleccionado ningún producto."
+msgstr "您尚未选择任何商品。"
+
+#: app/templates/tienda/probador_virtual.html:744
+msgid "Probar outfit"
+msgstr "试穿搭配"
+
+#: app/templates/tienda/probador_virtual.html:747
+msgid "Generando..."
+msgstr "正在生成..."
+
+#: app/templates/tienda/probador_virtual.html:856
+#: app/templates/tienda/probador_virtual.html:1094
+msgid " Foto subida"
+msgstr " 照片已上传"
+
+#: app/templates/tienda/probador_virtual.html:864
+msgid "No fue posible subir la fotografía."
+msgstr "无法上传照片。"
+
+#: app/templates/tienda/probador_virtual.html:900
+#, python-brace-format
+msgid "${p.nombre}"
+msgstr "${p.nombre}"
+
+#: app/templates/tienda/probador_virtual.html:947
+msgid "Primero sube tu fotografía."
+msgstr "请先上传您的照片。"
+
+#: app/templates/tienda/probador_virtual.html:952
+msgid "Selecciona al menos una prenda."
+msgstr "请至少选择一件服装。"
+
+#: app/templates/tienda/probador_virtual.html:962
+msgid "Enviando tu foto y prendas al motor de IA..."
+msgstr "正在将您的照片和服装发送至AI引擎..."
+
+#: app/templates/tienda/probador_virtual.html:983
+msgid "No fue posible iniciar la simulación."
+msgstr "无法启动模拟。"
+
+#: app/templates/tienda/probador_virtual.html:989
+msgid "🧠 IA generando tu outfit..."
+msgstr "🧠 AI 正在生成您的穿搭..."
+
+#: app/templates/tienda/probador_virtual.html:995
+msgid "Error de conexión al preparar el outfit."
+msgstr "准备穿搭时连接出错。"
+
+#: app/templates/tienda/probador_virtual.html:1020
+msgid "⏳ La generación está tomando más de lo esperado..."
+msgstr "⏳ 生成时间超出预期..."
+
+#: app/templates/tienda/probador_virtual.html:1021
+msgid "🎨 Creando tu outfit personalizado..."
+msgstr "🎨 正在为您打造个性化穿搭..."
+
+#: app/templates/tienda/probador_virtual.html:1039
+msgid " Outfit generado"
+msgstr " 穿搭已生成"
+
+#: app/templates/tienda/probador_virtual.html:1043
+msgid "Ocurrió un error al generar la simulación."
+msgstr "生成模拟时出错。"
+
+#: app/templates/tienda/probador_virtual.html:1086
+msgid "📸 Foto original"
+msgstr "📸 原始照片"
+
+#: app/templates/tienda/rastrear_pedido.html:7
+#: app/templates/tienda/rastrear_pedido.html:206
+#: app/templates/tienda/rastrear_pedido.html:310
+msgid "Rastrear Pedido"
+msgstr "跟踪订单"
+
+#: app/templates/tienda/rastrear_pedido.html:249
+msgid "¡Pedido Encontrado!"
+msgstr "已找到订单！"
+
+#: app/templates/tienda/rastrear_pedido.html:250
+msgid "Detalles de tu pedido"
+msgstr "您的订单详情"
+
+#: app/templates/tienda/rastrear_pedido.html:278
+msgid "Unidades"
+msgstr "件"
+
+#: app/templates/tienda/marketplace/index.html:234
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:134
+#: app/templates/tienda/mesa_regalos/ver.html:178
+#: app/templates/tienda/rastrear_pedido.html:302
+msgid "Volver a la tienda"
+msgstr "返回商店"
+
+#: app/templates/tienda/rastrear_pedido.html:311
+msgid "Ingresa tu número de pedido y correo electrónico para rastrear tu compra"
+msgstr "输入订单号和电子邮件以跟踪您的购买"
+
+#: app/templates/tienda/rastrear_pedido.html:316
+msgid "Número de pedido"
+msgstr "订单号"
+
+#: app/templates/tienda/rastrear_pedido.html:326
+msgid "Rastrear pedido"
+msgstr "跟踪订单"
+
+#: app/templates/tienda/marketplace/registro.html:344
+#: app/templates/tienda/rastrear_pedido.html:339
+#: app/templates/tienda/servicios.html:1412
+msgid "Todos los derechos reservados."
+msgstr "版权所有。"
+
+#: app/templates/tienda/servicios.html:7
+#: app/templates/tienda/servicios.html:1149
+msgid "Servicios Exclusivos"
+msgstr "专属服务"
+
+#: app/templates/tienda/servicios.html:1032
+msgid "Mesa de regalos"
+msgstr "礼品登记"
+
+#: app/templates/tienda/servicios.html:1067
+msgid "Ver Todo el Catálogo"
+msgstr "查看全部商品目录"
+
+#: app/templates/tienda/servicios.html:1073
+msgid "Buscar servicios..."
+msgstr "搜索服务..."
+
+#: app/templates/tienda/servicios.html:1105
+msgid "Experiencias disponibles ahora"
+msgstr "现可体验"
+
+#: app/templates/tienda/servicios.html:1110
+msgid "Experience"
+msgstr "Experience"
+
+#: app/templates/tienda/servicios.html:1114
+msgid ""
+"Servicios diseñados para quienes exigen más que una simple compra. "
+"Prioridad, protección y logística inteligente en cada pedido."
+msgstr "为追求超越简单购物体验的用户而设计的服务。每笔订单都享有优先权、保障和智能物流。"
+
+#: app/templates/tienda/servicios.html:1119
+msgid "Explorar servicios"
+msgstr "浏览服务"
+
+#: app/templates/tienda/servicios.html:1122
+#: app/templates/tienda/servicios.html:1256
+msgid "Únete al Club ORION"
+msgstr "加入 ORION 俱乐部"
+
+#: app/templates/tienda/servicios.html:1128
+msgid "K+"
+msgstr "K+"
+
+#: app/templates/tienda/servicios.html:1129
+msgid "Clientes activos"
+msgstr "活跃客户"
+
+#: app/templates/tienda/servicios.html:1133
+msgid "Satisfacción"
+msgstr "满意度"
+
+#: app/templates/tienda/servicios.html:1137
+msgid "Compra en línea"
+msgstr "在线购物"
+
+#: app/templates/tienda/servicios.html:1150
+msgid "Diseñados para tu comodidad"
+msgstr "为您的舒适而设计"
+
+#: app/templates/tienda/servicios.html:1151
+msgid "Tres pilares que convierten cada compra en una experiencia sin fricción."
+msgstr "三大支柱，让每次购物都成为无摩擦的体验。"
+
+#: app/templates/tienda/servicios.html:1161
+#: app/templates/tienda/servicios.html:1393
+msgid "Click"
+msgstr "点击"
+
+#: app/templates/tienda/servicios.html:1161
+msgid "Collect Pro"
+msgstr "Collect Pro"
+
+#: app/templates/tienda/servicios.html:1163
+msgid ""
+"Prioridad absoluta en la preparación de tu pedido. Recíbelo en tienda sin"
+" esperas, sin colas y en tiempo récord."
+msgstr "您的订单享有绝对优先准备权。到店取货无需等待、无需排队，创纪录的速度。"
+
+#: app/templates/tienda/servicios.html:1166
+msgid "Preparación en menos de 30 min"
+msgstr "30 分钟内备好"
+
+#: app/templates/tienda/servicios.html:1167
+msgid "Acceso a caja preferente"
+msgstr "优先结账通道"
+
+#: app/templates/tienda/servicios.html:1168
+msgid "Notificaciones en tiempo real"
+msgstr "实时通知"
+
+#: app/templates/tienda/servicios.html:1171
+msgid "Activar servicio"
+msgstr "启用服务"
+
+#: app/templates/tienda/servicios.html:1178
+msgid "Protección"
+msgstr "保障"
+
+#: app/templates/tienda/servicios.html:1182
+#: app/templates/tienda/servicios.html:1394
+msgid "Garantía Origen"
+msgstr "原产地保修"
+
+#: app/templates/tienda/servicios.html:1184
+msgid ""
+"Sustitución inmediata por equipo completamente nuevo ante cualquier "
+"defecto de fábrica. Cero reparaciones, cero trámites."
+msgstr "如有任何出厂缺陷，立即更换为全新设备。无需维修，无需手续。"
+
+#: app/templates/tienda/servicios.html:1187
+msgid "Reemplazo en 24 horas"
+msgstr "24 小时内换货"
+
+#: app/templates/tienda/servicios.html:1188
+msgid "Cobertura nacional"
+msgstr "全国覆盖"
+
+#: app/templates/tienda/servicios.html:1189
+msgid "Sin costo adicional"
+msgstr "无额外费用"
+
+#: app/templates/tienda/servicios.html:1192
+msgid "Conocer más"
+msgstr "了解更多"
+
+#: app/templates/tienda/servicios.html:1199
+msgid "Logística"
+msgstr "物流"
+
+#: app/templates/tienda/servicios.html:1203
+msgid "Rastreo GPS Live"
+msgstr "GPS 实时跟踪"
+
+#: app/templates/tienda/servicios.html:1205
+msgid ""
+"Visualiza a tu repartidor en tiempo real con precisión milimétrica. Sabe "
+"exactamente cuándo llega tu pedido."
+msgstr "以毫米级精度实时查看您的配送员。准确了解订单何时送达。"
+
+#: app/templates/tienda/servicios.html:1208
+msgid "Mapa en vivo"
+msgstr "实时地图"
+
+#: app/templates/tienda/servicios.html:1209
+msgid "Tiempo estimado al segundo"
+msgstr "精确到秒的预计时间"
+
+#: app/templates/tienda/servicios.html:1210
+msgid "Historial de rutas"
+msgstr "路线记录"
+
+#: app/templates/tienda/servicios.html:1213
+msgid "Ver demo"
+msgstr "查看演示"
+
+#: app/templates/tienda/servicios.html:1231
+msgid "¿Por qué somos diferentes?"
+msgstr "为什么我们与众不同？"
+
+#: app/templates/tienda/servicios.html:1234
+msgid "A diferencia de otras tiendas, en"
+msgstr "与其他商店不同，在"
+
+#: app/templates/tienda/servicios.html:1234
+msgid "ORION tú controlas la logística"
+msgstr "ORION，由您掌控物流"
+
+#: app/templates/tienda/servicios.html:1235
+msgid "Si tu producto llega tarde, tu siguiente envío es"
+msgstr "如果您的商品迟到了，您的下一单运费为"
+
+#: app/templates/tienda/servicios.html:1235
+msgid "totalmente gratis"
+msgstr "完全免费"
+
+#: app/templates/tienda/servicios.html:1236
+msgid "Sin letras chiquitas, sin excusas."
+msgstr "没有小字条款，没有借口。"
+
+#: app/templates/tienda/servicios.html:1253
+msgid "Programa de lealtad"
+msgstr "忠诚度计划"
+
+#: app/templates/tienda/servicios.html:1259
+msgid ""
+"Acumula puntos en cada compra y desbloquea beneficios reales: envíos "
+"gratis, descuentos exclusivos, acceso anticipado a lanzamientos y "
+"atención prioritaria."
+msgstr "每次购物累积积分，解锁真实权益：免运费、专属折扣、新品提前购买和优先客服。"
+
+#: app/templates/tienda/servicios.html:1265
+msgid "Puntos canjeables por descuento en tu siguiente pedido"
+msgstr "可在下次订单中兑换折扣的积分"
+
+#: app/templates/tienda/servicios.html:1269
+msgid "Envío gratis a partir del nivel Plata"
+msgstr "白银等级起免运费"
+
+#: app/templates/tienda/servicios.html:1273
+msgid "Cupones personalizados según tu historial de compra"
+msgstr "根据您的购买记录定制的优惠券"
+
+#: app/templates/tienda/servicios.html:1277
+msgid "Acceso anticipado a rebajas y nuevos productos"
+msgstr "提前参与折扣和新品"
+
+#: app/templates/tienda/servicios.html:1283
+#: app/templates/tienda/widget_lealtad.html:60
+msgid "Ver mis beneficios"
+msgstr "查看我的权益"
+
+#: app/templates/tienda/servicios.html:1286
+msgid "Crear cuenta"
+msgstr "创建账户"
+
+#: app/templates/tienda/servicios.html:1303
+msgid "Oro"
+msgstr "金色"
+
+#: app/templates/tienda/servicios.html:1304
+msgid "Multiplicador 2x"
+msgstr "2 倍乘数"
+
+#: app/templates/tienda/servicios.html:1337
+msgid "que valen la pena"
+msgstr "值得的"
+
+#: app/templates/tienda/servicios.html:1340
+msgid ""
+"Recibe lanzamientos, descuentos exclusivos y acceso anticipado a las "
+"mejores promociones de ORION. Solo lo importante, cero spam."
+msgstr "抢先了解新品、专属折扣和 ORION 最佳促销。只推送重要内容，零垃圾邮件。"
+
+#: app/templates/tienda/servicios.html:1353
+msgid "Sin spam. Cancela cuando quieras."
+msgstr "无垃圾邮件。随时取消。"
+
+#: app/templates/tienda/servicios.html:1370
+msgid "Redefiniendo la experiencia de compra con tecnología, cercanía y diseño."
+msgstr "以技术、贴心和设计重新定义购物体验。"
+
+#: app/templates/tienda/servicios.html:1375
+msgid "Twitter / X"
+msgstr "Twitter / X"
+
+#: app/templates/tienda/servicios.html:1376
+msgid "TikTok"
+msgstr "TikTok"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:7
+#: app/templates/tienda/marketplace/vendedor_tienda.html:483
+#: app/templates/tienda/marketplace/vendedor_tienda.html:491
+#: app/templates/tienda/marketplace/vendedor_tienda.html:498
+#: app/templates/tienda/servicios.html:1381
+msgid "Tienda"
+msgstr "商店"
+
+#: app/templates/tienda/servicios.html:1393
+msgid "Collect"
+msgstr "Collect"
+
+#: app/templates/tienda/servicios.html:1395
+msgid "Rastreo GPS"
+msgstr "GPS 跟踪"
+
+#: app/templates/tienda/servicios.html:1396
+msgid "Club ORION"
+msgstr "ORION俱乐部"
+
+#: app/templates/tienda/marketplace/index.html:315
+#: app/templates/tienda/servicios.html:1401
+msgid "Soporte"
+msgstr "客服支持"
+
+#: app/templates/tienda/servicios.html:1403
+msgid "Centro de ayuda"
+msgstr "帮助中心"
+
+#: app/templates/tienda/servicios.html:1405
+msgid "Términos y condiciones"
+msgstr "条款和条件"
+
+#: app/templates/tienda/servicios.html:1406
+msgid "Aviso de privacidad"
+msgstr "隐私声明"
+
+#: app/templates/tienda/servicios.html:1412
+msgid "ORION System"
+msgstr "ORION System"
+
+#: app/templates/tienda/servicios.html:1413
+msgid "Hecho con"
+msgstr "用...制作"
+
+#: app/templates/tienda/servicios.html:1413
+msgid "en México"
+msgstr "在墨西哥"
+
+#: app/templates/tienda/servicios.html:1438
+msgid "¡Listo! Revisa tu correo para confirmar."
+msgstr "完成！请查看您的邮箱进行确认。"
+
+#: app/templates/tienda/servicios.html:1443
+msgid "Bienvenido a las promociones exclusivas de ORION."
+msgstr "欢迎来到ORION专属促销。"
+
+#: app/templates/tienda/widget_chat.html:16
+msgid "🤖 Asistente virtual 24/7"
+msgstr "🤖 24/7 虚拟助手"
+
+#: app/templates/tienda/widget_chat.html:38
+msgid "Escribe tu mensaje..."
+msgstr "写下您的消息..."
+
+#: app/templates/tienda/widget_chat.html:44
+msgid "¿Precios?"
+msgstr "价格？"
+
+#: app/templates/tienda/widget_chat.html:45
+msgid "Envíos"
+msgstr "配送"
+
+#: app/templates/tienda/widget_chat.html:46
+msgid "Garantía"
+msgstr "保修"
+
+#: app/templates/tienda/widget_chat.html:47
+msgid "Horario"
+msgstr "营业时间"
+
+#: app/templates/tienda/widget_chat.html:345
+msgid "Error al iniciar conversación."
+msgstr "开始对话时出错。"
+
+#: app/templates/tienda/widget_chat.html:388
+#: app/templates/tienda/widget_chat.html:464
+msgid "Tú"
+msgstr "您"
+
+#: app/templates/tienda/widget_chat.html:398
+#: app/templates/tienda/widget_chat.html:465
+msgid "🤖 IA"
+msgstr "🤖 AI"
+
+#: app/templates/tienda/widget_chat.html:398
+msgid "Asistente"
+msgstr "助手"
+
+#: app/templates/tienda/widget_chat.html:426
+msgid "No hay mensajes aún. ¡Escribe algo!"
+msgstr "还没有消息。写点什么吧!"
+
+#: app/templates/tienda/widget_chat.html:447
+msgid ".mensaje-cliente, .mensaje-admin, .mensaje-ia"
+msgstr ".mensaje-cliente, .mensaje-admin, .mensaje-ia"
+
+#: app/templates/tienda/widget_lealtad.html:7
+#: app/templates/tienda/widget_lealtad.html:407
+#: app/templates/tienda/widget_lealtad.html:428
+msgid "Bronce"
+msgstr "青铜"
+
+#: app/templates/tienda/widget_lealtad.html:18
+msgid "Cliente Bronce"
+msgstr "青铜客户"
+
+#: app/templates/tienda/widget_lealtad.html:33
+msgid "Valor"
+msgstr "金额"
+
+#: app/templates/tienda/widget_lealtad.html:43
+msgid "Progreso a"
+msgstr "进度到"
+
+#: app/templates/tienda/widget_lealtad.html:43
+msgid "Plata"
+msgstr "银色"
+
+#: app/templates/tienda/widget_lealtad.html:50
+msgid "Te faltan $0 para subir"
+msgstr "升级还差 $0"
+
+#: app/templates/tienda/widget_lealtad.html:442
+msgid "Te faltan $"
+msgstr "还差 $"
+
+#: app/templates/tienda/widget_lealtad.html:442
+msgid "para subir"
+msgstr "升级"
+
+#: app/templates/tienda/widget_lealtad.html:451
+msgid "Tus beneficios"
+msgstr "您的权益"
+
+#: app/templates/tienda/widget_lealtad.html:457
+msgid "Sigue comprando para desbloquear beneficios"
+msgstr "继续购物以解锁权益"
+
+#: app/templates/tienda/marketplace/estado.html:7
+msgid "Estado de mi solicitud"
+msgstr "我的申请状态"
+
+#: app/templates/tienda/marketplace/estado.html:40
+msgid "Solicitud en revisión"
+msgstr "申请审核中"
+
+#: app/templates/tienda/marketplace/estado.html:42
+msgid "Estamos revisando tu solicitud para"
+msgstr "我们正在审核您的申请："
+
+#: app/templates/tienda/marketplace/estado.html:43
+msgid ""
+"Nuestro equipo la evaluará en menos de 24 horas. Te notificaremos por "
+"correo cuando esté lista."
+msgstr "我们的团队将在 24 小时内进行评估。准备就绪后我们将通过电子邮件通知您。"
+
+#: app/templates/tienda/marketplace/estado.html:53
+msgid "Solicitud rechazada"
+msgstr "申请被拒绝"
+
+#: app/templates/tienda/marketplace/estado.html:55
+msgid "Lamentablemente tu solicitud para"
+msgstr "很遗憾，您的申请"
+
+#: app/templates/tienda/marketplace/estado.html:55
+msgid "no fue aprobada."
+msgstr "未获批准。"
+
+#: app/templates/tienda/marketplace/estado.html:61
+msgid "Volver a intentar"
+msgstr "重试"
+
+#: app/templates/tienda/marketplace/estado.html:68
+msgid "Tienda suspendida"
+msgstr "已暂停的商店"
+
+#: app/templates/tienda/marketplace/estado.html:70
+msgid "Tu tienda"
+msgstr "您的商店"
+
+#: app/templates/tienda/marketplace/estado.html:70
+msgid "está temporalmente suspendida."
+msgstr "暂时暂停营业。"
+
+#: app/templates/tienda/marketplace/estado.html:71
+msgid "Contacta a soporte para más información."
+msgstr "如需更多信息，请联系客服。"
+
+#: app/templates/tienda/marketplace/index.html:243
+msgid "Vende en ORION Marketplace"
+msgstr "在 ORION 商城上销售"
+
+#: app/templates/tienda/marketplace/index.html:244
+msgid ""
+"Llega a miles de clientes, gestiona tu inventario y recibe pagos "
+"automáticos. Tú te encargas del producto, nosotros de la plataforma."
+msgstr "触达数千客户，管理库存并自动收款。您负责产品，我们负责平台。"
+
+#: app/templates/tienda/marketplace/index.html:246
+msgid "Abrir mi tienda"
+msgstr "开设我的店铺"
+
+#: app/templates/tienda/marketplace/index.html:249
+#: app/templates/tienda/marketplace/index.html:324
+msgid "Cómo funciona"
+msgstr "如何运作"
+
+#: app/templates/tienda/marketplace/index.html:261
+msgid "Miles de clientes"
+msgstr "数千客户"
+
+#: app/templates/tienda/marketplace/index.html:262
+msgid "Accede a toda la audiencia de ORION desde el día uno."
+msgstr "从第一天起即可触达ORION的全部受众。"
+
+#: app/templates/tienda/marketplace/index.html:268
+msgid "Panel en vivo"
+msgstr "实时面板"
+
+#: app/templates/tienda/marketplace/index.html:269
+msgid "Ve tus ventas, stock y comisiones en tiempo real."
+msgstr "实时查看您的销售额、库存和佣金。"
+
+#: app/templates/tienda/marketplace/index.html:275
+msgid "Pagos automáticos"
+msgstr "自动付款"
+
+#: app/templates/tienda/marketplace/index.html:276
+msgid "Recibe tus ganancias por transferencia cada semana."
+msgstr "每周通过转账收取您的收益。"
+
+#: app/templates/tienda/marketplace/index.html:282
+msgid "Sin inversión"
+msgstr "无需投资"
+
+#: app/templates/tienda/marketplace/index.html:283
+msgid "Registro gratis. Solo pagas comisión por venta."
+msgstr "免费注册。仅按每笔销售支付佣金。"
+
+#: app/templates/tienda/marketplace/index.html:297
+msgid "Vendedores activos"
+msgstr "活跃卖家"
+
+#: app/templates/tienda/marketplace/index.html:303
+msgid "Productos disponibles"
+msgstr "可用商品"
+
+#: app/templates/tienda/marketplace/index.html:309
+msgid "Comisión"
+msgstr "佣金"
+
+#: app/templates/tienda/marketplace/index.html:325
+msgid "Abrir tu tienda toma 5 minutos. El proceso es simple."
+msgstr "开设店铺只需5分钟，流程简单。"
+
+#: app/templates/tienda/marketplace/index.html:329
+msgid "Regístrate gratis"
+msgstr "免费注册"
+
+#: app/templates/tienda/marketplace/index.html:330
+msgid "Llena el formulario con los datos de tu tienda y datos fiscales."
+msgstr "请填写表格，输入您的店铺和税务信息。"
+
+#: app/templates/tienda/marketplace/index.html:333
+msgid "Espera aprobación"
+msgstr "等待批准"
+
+#: app/templates/tienda/marketplace/index.html:334
+msgid "Nuestro equipo revisa tu solicitud en menos de 24 horas."
+msgstr "我们的团队将在 24 小时内审核您的申请。"
+
+#: app/templates/tienda/marketplace/index.html:337
+msgid "Sube productos"
+msgstr "上传商品"
+
+#: app/templates/tienda/marketplace/index.html:338
+msgid "Publica tu catálogo con fotos, precios y stock desde tu panel."
+msgstr "通过您的面板发布包含照片、价格和库存的目录。"
+
+#: app/templates/tienda/marketplace/index.html:341
+msgid "Empieza a vender"
+msgstr "开始销售"
+
+#: app/templates/tienda/marketplace/index.html:342
+msgid "Recibe pedidos, envíalos y cobra automáticamente cada semana."
+msgstr "接收订单、发货，每周自动收款。"
+
+#: app/templates/tienda/marketplace/index.html:350
+msgid "Vendedores destacados"
+msgstr "精选卖家"
+
+#: app/templates/tienda/marketplace/index.html:351
+msgid "Conoce algunas de las tiendas que ya están vendiendo en ORION."
+msgstr "认识一些已经在ORION上销售的店铺。"
+
+#: app/templates/tienda/marketplace/index.html:356
+msgid "Vendedor"
+msgstr "卖家"
+
+#: app/templates/tienda/marketplace/index.html:374
+#: app/templates/tienda/marketplace/vendedor_tienda.html:547
+msgid "Ventas"
+msgstr "销售额"
+
+#: app/templates/tienda/marketplace/index.html:384
+msgid "Ver tienda"
+msgstr "查看商店"
+
+#: app/templates/tienda/marketplace/index.html:398
+msgid "¿Listo para empezar?"
+msgstr "准备开始了吗？"
+
+#: app/templates/tienda/marketplace/index.html:399
+msgid ""
+"Únete a los vendedores que ya están creciendo con ORION. Registro "
+"gratuito, sin mensualidades."
+msgstr "加入已经在 ORION 上不断成长的卖家行列。免费注册，无月费。"
+
+#: app/templates/tienda/marketplace/index.html:401
+msgid "Abrir mi tienda ahora"
+msgstr "立即开设我的店铺"
+
+#: app/templates/tienda/marketplace/index.html:408
+#: app/templates/tienda/marketplace/vendedor_tienda.html:708
+#: app/templates/tienda/mesa_regalos/crear.html:367
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:215
+#: app/templates/tienda/mesa_regalos/ver.html:317
+msgid "Todos los derechos reservados"
+msgstr "版权所有"
+
+#: app/templates/tienda/marketplace/registro.html:7
+msgid "Registrar mi tienda"
+msgstr "注册我的店铺"
+
+#: app/templates/tienda/marketplace/registro.html:157
+msgid "Registra tu tienda"
+msgstr "注册您的店铺"
+
+#: app/templates/tienda/marketplace/registro.html:158
+msgid "Completa el formulario. Revisaremos tu solicitud en menos de 24 horas."
+msgstr "请填写表格。我们将在24小时内审核您的申请。"
+
+#: app/templates/tienda/marketplace/registro.html:179
+msgid "Antes de empezar:"
+msgstr "开始之前："
+
+#: app/templates/tienda/marketplace/registro.html:179
+msgid "Ten a la mano tu RFC, CLABE interbancaria (18 dígitos)"
+msgstr "请准备好您的 RFC 和银行 CLABE（18位数字）"
+
+#: app/templates/tienda/marketplace/registro.html:180
+msgid ""
+"y datos de contacto de tu tienda. El registro es gratuito, solo pagas "
+"comisión por venta."
+msgstr "以及您商店的联系方式。注册免费，仅按每笔销售支付佣金。"
+
+#: app/templates/tienda/marketplace/registro.html:187
+msgid "Datos de la tienda"
+msgstr "店铺信息"
+
+#: app/templates/tienda/marketplace/registro.html:192
+msgid "Nombre de la tienda"
+msgstr "店铺名称"
+
+#: app/templates/tienda/marketplace/registro.html:198
+msgid "Comisión propuesta (%)"
+msgstr "建议佣金（%）"
+
+#: app/templates/tienda/marketplace/registro.html:202
+msgid "Se negocia con el admin"
+msgstr "与管理员协商"
+
+#: app/templates/tienda/marketplace/registro.html:205
+msgid "Descripción de tu tienda"
+msgstr "店铺描述"
+
+#: app/templates/tienda/marketplace/registro.html:207
+msgid "¿Qué vendes? ¿Cuál es tu propuesta?"
+msgstr "您卖什么？您的卖点是什么？"
+
+#: app/templates/tienda/marketplace/registro.html:210
+msgid "Categorías que vas a vender"
+msgstr "您将销售的类别"
+
+#: app/templates/tienda/marketplace/registro.html:212
+msgid "Belleza"
+msgstr "美妆"
+
+#: app/templates/tienda/marketplace/registro.html:212
+msgid "Juguetes"
+msgstr "玩具"
+
+#: app/templates/tienda/marketplace/registro.html:212
+msgid "Libros"
+msgstr "图书"
+
+#: app/templates/tienda/marketplace/registro.html:212
+msgid "Mascotas"
+msgstr "宠物"
+
+#: app/templates/tienda/marketplace/registro.html:212
+msgid "Automotriz"
+msgstr "汽车用品"
+
+#: app/templates/tienda/marketplace/registro.html:212
+msgid "Herramientas"
+msgstr "工具"
+
+#: app/templates/tienda/marketplace/registro.html:212
+msgid "Videojuegos"
+msgstr "电子游戏"
+
+#: app/templates/tienda/marketplace/registro.html:244
+msgid "Nombre legal o empresa"
+msgstr "法定名称或公司"
+
+#: app/templates/tienda/marketplace/registro.html:247
+msgid "Teléfono de contacto"
+msgstr "联系电话"
+
+#: app/templates/tienda/marketplace/registro.html:253
+msgid "Email de contacto"
+msgstr "联系邮箱"
+
+#: app/templates/tienda/marketplace/registro.html:264
+msgid "Datos bancarios (para recibir pagos)"
+msgstr "银行信息（用于收款）"
+
+#: app/templates/tienda/marketplace/registro.html:269
+msgid "Banco"
+msgstr "银行"
+
+#: app/templates/tienda/marketplace/registro.html:275
+msgid "CLABE interbancaria (18 dígitos)"
+msgstr "银行间CLABE（18位数字）"
+
+#: app/templates/tienda/marketplace/registro.html:282
+msgid "Titular de la cuenta"
+msgstr "账户持有人"
+
+#: app/templates/tienda/marketplace/registro.html:285
+msgid "Como aparece en el banco"
+msgstr "与银行账单上显示的一致"
+
+#: app/templates/tienda/marketplace/registro.html:293
+msgid "Dirección de la tienda"
+msgstr "店铺地址"
+
+#: app/templates/tienda/marketplace/registro.html:333
+msgid "Enviar solicitud"
+msgstr "提交申请"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:450
+#: app/templates/tienda/marketplace/vendedor_tienda.html:451
+msgid "Regresar"
+msgstr "返回"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:505
+msgid "Vendedor verificado"
+msgstr "已验证卖家"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:520
+msgid "producto"
+msgstr "商品"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:527
+msgid "Ver catálogo"
+msgstr "查看目录"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:531
+msgid "Contactar"
+msgstr "联系"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:587
+msgid "Productos de la tienda"
+msgstr "店铺商品"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:589
+msgid "resultado"
+msgstr "结果"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:599
+#: app/templates/tienda/marketplace/vendedor_tienda.html:605
+msgid "Producto"
+msgstr "商品"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:610
+msgid "Hasta 12 MSI"
+msgstr "最长 12 期免息"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:621
+msgid "¿Te gustó algo?"
+msgstr "您喜欢什么吗？"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:622
+msgid "Agrega los productos de"
+msgstr "添加以下商品"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:622
+msgid "esta tienda"
+msgstr "本店"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:622
+msgid "a tu bolsa."
+msgstr "放入您的购物袋。"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:624
+msgid "Seguir explorando"
+msgstr "继续探索"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:630
+msgid "Esta tienda aún no tiene productos"
+msgstr "该店铺暂无商品"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:631
+msgid "Vuelve pronto —"
+msgstr "欢迎再来 —"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:631
+msgid "la tienda"
+msgstr "该商店"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:631
+msgid "está preparando novedades."
+msgstr "正在准备新品。"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:633
+msgid "Explorar catálogo"
+msgstr "浏览目录"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:642
+msgid "Sobre la tienda"
+msgstr "关于本店"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:662
+msgid "Ubicación"
+msgstr "位置"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:681
+msgid "Especialidades"
+msgstr "专长"
+
+#: app/templates/tienda/marketplace/vendedor_tienda.html:696
+msgid "Contactar por"
+msgstr "通过以下方式联系"
+
+#: app/templates/tienda/mesa_regalos/crear.html:7
+#: app/templates/tienda/mesa_regalos/crear.html:356
+msgid "Crear Mesa de Regalos"
+msgstr "创建礼品登记"
+
+#: app/templates/tienda/mesa_regalos/crear.html:172
+#: app/templates/tienda/mesa_regalos/ver.html:166
+#: app/templates/tienda/mesa_regalos/ver.html:178
+msgid "Mis Mesas"
+msgstr "我的登记"
+
+#: app/templates/tienda/mesa_regalos/crear.html:183
+msgid "Crea tu Mesa de Regalos"
+msgstr "创建您的礼品登记"
+
+#: app/templates/tienda/mesa_regalos/crear.html:186
+msgid "Arma tu lista, compártela con tus invitados y recibe"
+msgstr "创建您的清单，与宾客分享并获得"
+
+#: app/templates/tienda/mesa_regalos/crear.html:187
+msgid "en tu monedero electrónico ORION."
+msgstr "在您的 ORION 电子钱包中。"
+
+#: app/templates/tienda/mesa_regalos/crear.html:191
+#, python-format
+msgid "% de regreso"
+msgstr "%返还"
+
+#: app/templates/tienda/mesa_regalos/crear.html:201
+msgid "Sin costo"
+msgstr "免费"
+
+#: app/templates/tienda/mesa_regalos/crear.html:201
+msgid "Creación gratuita"
+msgstr "免费创建"
+
+#: app/templates/tienda/mesa_regalos/crear.html:202
+msgid "en monedero"
+msgstr "钱包中"
+
+#: app/templates/tienda/mesa_regalos/crear.html:203
+msgid "Link"
+msgstr "链接"
+
+#: app/templates/tienda/mesa_regalos/crear.html:203
+msgid "personalizado"
+msgstr "个性化"
+
+#: app/templates/tienda/mesa_regalos/crear.html:204
+msgid "Fondo de"
+msgstr "基金"
+
+#: app/templates/tienda/mesa_regalos/crear.html:204
+msgid "efectivo"
+msgstr "现金"
+
+#: app/templates/tienda/mesa_regalos/crear.html:213
+#: app/templates/tienda/mesa_regalos/crear.html:343
+msgid "Evento"
+msgstr "活动"
+
+#: app/templates/tienda/mesa_regalos/crear.html:214
+#: app/templates/tienda/mesa_regalos/crear.html:345
+msgid "Regalos"
+msgstr "礼物"
+
+#: app/templates/tienda/mesa_regalos/crear.html:215
+msgid "Efectivo"
+msgstr "现金"
+
+#: app/templates/tienda/mesa_regalos/crear.html:216
+msgid "Compartir"
+msgstr "分享"
+
+#: app/templates/tienda/mesa_regalos/crear.html:221
+msgid "Datos del evento"
+msgstr "活动信息"
+
+#: app/templates/tienda/mesa_regalos/crear.html:222
+msgid "Cuéntanos sobre tu celebración para personalizar tu mesa."
+msgstr "请告诉我们您的庆祝活动，以便个性化您的登记。"
+
+#: app/templates/tienda/mesa_regalos/crear.html:224
+msgid "Tipo de evento"
+msgstr "活动类型"
+
+#: app/templates/tienda/mesa_regalos/crear.html:230
+msgid "Bautizo"
+msgstr "洗礼"
+
+#: app/templates/tienda/mesa_regalos/crear.html:231
+msgid "ª Comunión"
+msgstr "初领圣体"
+
+#: app/templates/tienda/mesa_regalos/crear.html:232
+msgid "Graduación"
+msgstr "毕业"
+
+#: app/templates/tienda/mesa_regalos/crear.html:233
+msgid "Otro"
+msgstr "其他"
+
+#: app/templates/tienda/mesa_regalos/crear.html:238
+msgid "Nombre del evento *"
+msgstr "活动名称 *"
+
+#: app/templates/tienda/mesa_regalos/crear.html:242
+msgid "Fecha del evento *"
+msgstr "活动日期 *"
+
+#: app/templates/tienda/mesa_regalos/crear.html:246
+msgid "Nombre(s) del festejado(a) *"
+msgstr "庆祝者姓名 *"
+
+#: app/templates/tienda/mesa_regalos/crear.html:250
+msgid "Tu correo electrónico *"
+msgstr "您的电子邮箱 *"
+
+#: app/templates/tienda/mesa_regalos/crear.html:254
+msgid "Mensaje para tus invitados (opcional)"
+msgstr "给宾客的留言（可选）"
+
+#: app/templates/tienda/mesa_regalos/crear.html:261
+msgid "Siguiente: Elegir regalos"
+msgstr "下一步：选择礼物"
+
+#: app/templates/tienda/mesa_regalos/crear.html:267
+msgid "Elige tus regalos"
+msgstr "选择您的礼物"
+
+#: app/templates/tienda/mesa_regalos/crear.html:268
+msgid "Selecciona los productos que te gustaría recibir."
+msgstr "请选择您想收到的商品。"
+
+#: app/templates/tienda/mesa_regalos/crear.html:271
+msgid "Buscar productos... (ej: licuadora, toallas)"
+msgstr "搜索商品...（例如：搅拌机、毛巾）"
+
+#: app/templates/tienda/mesa_regalos/crear.html:291
+msgid "regalo(s) seleccionado(s)"
+msgstr "已选礼物"
+
+#: app/templates/tienda/mesa_regalos/crear.html:292
+msgid "Total:"
+msgstr "总计："
+
+#: app/templates/tienda/mesa_regalos/crear.html:297
+msgid "Siguiente: Fondo de efectivo"
+msgstr "下一步：现金基金"
+
+#: app/templates/tienda/mesa_regalos/crear.html:303
+#: app/templates/tienda/mesa_regalos/ver.html:239
+msgid "Fondo de efectivo"
+msgstr "现金基金"
+
+#: app/templates/tienda/mesa_regalos/crear.html:304
+msgid ""
+"Tus invitados también pueden contribuir con efectivo para tu luna de "
+"miel, enganche de casa, etc."
+msgstr "您的宾客也可以用现金为您的蜜月、购房首付等捐助。"
+
+#: app/templates/tienda/mesa_regalos/crear.html:308
+msgid "Activa tu fondo de efectivo"
+msgstr "启用您的现金基金"
+
+#: app/templates/tienda/mesa_regalos/crear.html:309
+msgid ""
+"Los invitados podrán aportar desde $100 MXN. Todo suma a tu monedero "
+"electrónico."
+msgstr "宾客可从 $100 MXN 起捐赠。全部进入您的电子钱包。"
+
+#: app/templates/tienda/mesa_regalos/crear.html:315
+msgid "Reset"
+msgstr "重置"
+
+#: app/templates/tienda/mesa_regalos/crear.html:318
+msgid "Meta personalizada (opcional)"
+msgstr "自定义目标（可选）"
+
+#: app/templates/tienda/mesa_regalos/crear.html:325
+msgid "Siguiente: Compartir"
+msgstr "下一步：分享"
+
+#: app/templates/tienda/mesa_regalos/crear.html:331
+msgid "Comparte tu mesa"
+msgstr "分享您的登记"
+
+#: app/templates/tienda/mesa_regalos/crear.html:332
+msgid "Tu mesa está lista. Comparte el link con tus invitados."
+msgstr "您的礼物桌已准备就绪。请与宾客分享链接。"
+
+#: app/templates/tienda/mesa_regalos/crear.html:335
+msgid "Se generará al crear la mesa..."
+msgstr "将在创建登记时生成..."
+
+#: app/templates/tienda/mesa_regalos/crear.html:346
+msgid "Valor regalos"
+msgstr "礼物金额"
+
+#: app/templates/tienda/mesa_regalos/crear.html:347
+msgid "Fondo efectivo"
+msgstr "现金余额"
+
+#: app/templates/tienda/mesa_regalos/crear.html:349
+msgid "Bonificación 10%"
+msgstr "10%奖励"
+
+#: app/templates/tienda/mesa_regalos/crear.html:367
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:215
+#: app/templates/tienda/mesa_regalos/ver.html:317
+msgid "ORION Mesa de Regalos"
+msgstr "ORION 礼品登记"
+
+#: app/templates/tienda/mesa_regalos/crear.html:415
+msgid "Completa los campos obligatorios (*)"
+msgstr "请填写必填项 (*)"
+
+#: app/templates/tienda/mesa_regalos/crear.html:416
+msgid "Email inválido"
+msgstr "邮箱无效"
+
+#: app/templates/tienda/mesa_regalos/crear.html:418
+msgid "Selecciona al menos un regalo"
+msgstr "请至少选择一份礼物"
+
+#: app/templates/tienda/mesa_regalos/crear.html:466
+msgid "Crea primero la mesa para generar el link"
+msgstr "请先创建登记以生成链接"
+
+#: app/templates/tienda/mesa_regalos/crear.html:469
+msgid "Link copiado al portapapeles"
+msgstr "链接已复制到剪贴板"
+
+#: app/templates/tienda/mesa_regalos/crear.html:476
+msgid "Creando..."
+msgstr "创建中..."
+
+#: app/templates/tienda/mesa_regalos/crear.html:500
+msgid "¡Mesa creada exitosamente!"
+msgstr "礼物桌创建成功！"
+
+#: app/templates/tienda/mesa_regalos/crear.html:503
+msgid "Error al crear la mesa"
+msgstr "创建登记时出错"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:124
+msgid "Nueva mesa"
+msgstr "新建登记"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:142
+msgid ""
+"Administra tus listas, revisa los regalos reservados y comparte el link "
+"con tus invitados."
+msgstr "管理您的清单，查看已预订的礼物，并与宾客分享链接。"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:144
+msgid "Crear nueva mesa"
+msgstr "创建新登记"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:159
+msgid "Activa"
+msgstr "有效"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:161
+msgid "Cerrada"
+msgstr "已关闭"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:174
+msgid "regalos"
+msgstr "礼物"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:178
+msgid "Fondo:"
+msgstr "基金:"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:182
+msgid "Bonificación:"
+msgstr "奖励："
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:190
+msgid "Ver mesa"
+msgstr "查看礼物桌"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:193
+msgid "Copiar link"
+msgstr "复制链接"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:204
+msgid "Aún no tienes mesas de regalos"
+msgstr "您还没有礼品登记"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:205
+#, python-format
+msgid ""
+"Crea tu primera mesa para bodas, baby showers, XV años y más. Recibe "
+"regalos y 10% de bonificación."
+msgstr "为婚礼、迎婴派对、十五岁生日等创建您的首个登记。获得礼物和10%奖励。"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:207
+msgid "Crear mi primera mesa"
+msgstr "创建我的首个登记"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:223
+msgid "Copiado"
+msgstr "已复制"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:229
+msgid "¿Eliminar esta mesa de regalos? Esta acción no se puede deshacer."
+msgstr "删除此礼物桌？此操作无法撤销。"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:237
+msgid "Mesa eliminada correctamente"
+msgstr "登记已成功删除"
+
+#: app/templates/tienda/mesa_regalos/mis_mesas.html:240
+msgid "Error al eliminar"
+msgstr "删除时出错"
+
+#: app/templates/tienda/mesa_regalos/ver.html:7
+msgid "Mesa de Regalos ORION"
+msgstr "ORION 礼品登记"
+
+#: app/templates/tienda/mesa_regalos/ver.html:200
+msgid "Regalos recibidos"
+msgstr "收到的礼物"
+
+#: app/templates/tienda/mesa_regalos/ver.html:211
+msgid "Lista de regalos"
+msgstr "礼物清单"
+
+#: app/templates/tienda/mesa_regalos/ver.html:213
+msgid ""
+"Elige el regalo que quieras obsequiar. Si ya está reservado, puedes "
+"contribuir al fondo de efectivo."
+msgstr "选择您想赠送的礼物。如果已被预订，您可以向现金基金出资。"
+
+#: app/templates/tienda/mesa_regalos/ver.html:225
+msgid "Reservado"
+msgstr "已预订"
+
+#: app/templates/tienda/mesa_regalos/ver.html:228
+msgid "Regalar"
+msgstr "赠送"
+
+#: app/templates/tienda/mesa_regalos/ver.html:240
+msgid "También puedes contribuir con efectivo para"
+msgstr "您也可以用现金为以下事项捐助"
+
+#: app/templates/tienda/mesa_regalos/ver.html:240
+msgid "Todo suma a su monedero electrónico ORION."
+msgstr "全部计入您的 ORION 电子钱包。"
+
+#: app/templates/tienda/mesa_regalos/ver.html:246
+msgid "recaudados"
+msgstr "已筹集"
+
+#: app/templates/tienda/mesa_regalos/ver.html:247
+msgid "Meta: $"
+msgstr "目标: $"
+
+#: app/templates/tienda/mesa_regalos/ver.html:251
+#: app/templates/tienda/mesa_regalos/ver.html:296
+msgid "Contribuir con efectivo"
+msgstr "以现金出资"
+
+#: app/templates/tienda/mesa_regalos/ver.html:258
+msgid "Invitados que han regalado"
+msgstr "已送礼的宾客"
+
+#: app/templates/tienda/mesa_regalos/ver.html:278
+msgid "Regalar producto"
+msgstr "赠送商品"
+
+#: app/templates/tienda/mesa_regalos/ver.html:289
+msgid "Confirmar regalo"
+msgstr "确认礼物"
+
+#: app/templates/tienda/mesa_regalos/ver.html:297
+msgid "Todo suma al monedero electrónico de"
+msgstr "全部计入以下用户的电子钱包："
+
+#: app/templates/tienda/mesa_regalos/ver.html:299
+msgid "Monto a contribuir *"
+msgstr "捐赠金额 *"
+
+#: app/templates/tienda/mesa_regalos/ver.html:310
+msgid "Contribuir"
+msgstr "出资"
+
+#: app/templates/tienda/mesa_regalos/ver.html:337
+#: app/templates/tienda/mesa_regalos/ver.html:372
+msgid "Ingresa tu nombre"
+msgstr "请输入您的姓名"
+
+#: app/templates/tienda/mesa_regalos/ver.html:348
+msgid "¡Gracias por tu regalo! Se ha reservado correctamente."
+msgstr "感谢您的礼物！已成功预订。"
+
+#: app/templates/tienda/mesa_regalos/ver.html:351
+msgid "Error al reservar"
+msgstr "预订时出错"
+
+#: app/templates/tienda/mesa_regalos/ver.html:371
+msgid "El monto mínimo es $100"
+msgstr "最低金额为$100"
+
+#: app/templates/tienda/mesa_regalos/ver.html:383
+msgid "¡Gracias por tu contribución!"
+msgstr "感谢您的捐助！"
+
+#: app/templates/tienda/mesa_regalos/ver.html:386
+msgid "Error al contribuir"
+msgstr "出资时出错"
+
+#~ msgid "Mi Perfil"
+#~ msgstr "我的个人资料"
+
+#~ msgid "Seguridad"
+#~ msgstr "安全"
+
+#~ msgid "Mis Pedidos"
+#~ msgstr "我的订单"
+
+#~ msgid "Direcciones"
+#~ msgstr "地址"
+
+#~ msgid "Favoritos"
+#~ msgstr "收藏"
+
+#~ msgid "Comunicaciones"
+#~ msgstr "通信"
+
+#~ msgid "Privacidad"
+#~ msgstr "隐私"
+
+#~ msgid "Facturación"
+#~ msgstr "账单"
+
+#~ msgid "Métodos de Pago"
+#~ msgstr "付款方式"
+
+#~ msgid "Idioma"
+#~ msgstr "语言"
+
+#~ msgid "Cerrar Sesión"
+#~ msgstr "退出登录"
+
+#~ msgid "Información Personal"
+#~ msgstr "个人信息"
+
+#~ msgid "Nombre(s)"
+#~ msgstr "名字"
+
+#~ msgid "Apellido Paterno"
+#~ msgstr "姓氏"
+
+#~ msgid "Apellido Materno"
+#~ msgstr "母姓"
+
+#~ msgid "Teléfono"
+#~ msgstr "电话"
+
+#~ msgid "Fecha de Nacimiento"
+#~ msgstr "出生日期"
+
+#~ msgid "Género"
+#~ msgstr "性别"
+
+#~ msgid "Guardar Cambios"
+#~ msgstr "保存更改"
+
+#~ msgid "Seguridad de la Cuenta"
+#~ msgstr "账户安全"
+
+#~ msgid "Verificación en dos pasos"
+#~ msgstr "两步验证"
+
+#~ msgid "Cambiar contraseña"
+#~ msgstr "修改密码"
+
+#~ msgid "Contraseña actual"
+#~ msgstr "当前密码"
+
+#~ msgid "Nueva contraseña"
+#~ msgstr "新密码"
+
+#~ msgid "Confirmar nueva contraseña"
+#~ msgstr "确认新密码"
+
+#~ msgid "Actualizar contraseña"
+#~ msgstr "更新密码"
+
+#~ msgid "Ver todos"
+#~ msgstr "查看全部"
+
+#~ msgid "Todos"
+#~ msgstr "全部"
+
+#~ msgid "Pendientes"
+#~ msgstr "待处理"
+
+#~ msgid "Confirmados"
+#~ msgstr "已确认"
+
+#~ msgid "Enviados"
+#~ msgstr "已发货"
+
+#~ msgid "Entregados"
+#~ msgstr "已送达"
+
+#~ msgid "Cancelados"
+#~ msgstr "已取消"
+
+#~ msgid "Ver detalle"
+#~ msgstr "查看详情"
+
+#~ msgid "No tienes pedidos realizados"
+#~ msgstr "您没有订单"
+
+#~ msgid "Mis Direcciones"
+#~ msgstr "我的地址"
+
+#~ msgid "Editar"
+#~ msgstr "编辑"
+
+#~ msgid "Eliminar"
+#~ msgstr "删除"
+
+#~ msgid "Agregar dirección"
+#~ msgstr "添加地址"
+
+#~ msgid "Nueva Dirección"
+#~ msgstr "新地址"
+
+#~ msgid "Calle"
+#~ msgstr "街道"
+
+#~ msgid "Colonia"
+#~ msgstr "小区"
+
+#~ msgid "Ciudad"
+#~ msgstr "城市"
+
+#~ msgid "Estado"
+#~ msgstr "州"
+
+#~ msgid "Guardar dirección"
+#~ msgstr "保存地址"
+
+#~ msgid "Mis Favoritos"
+#~ msgstr "我的收藏"
+
+#~ msgid "Ver producto"
+#~ msgstr "查看商品"
+
+#~ msgid "Explorar productos"
+#~ msgstr "浏览商品"
+
+#~ msgid "Preferencias de Comunicación"
+#~ msgstr "通信偏好"
+
+#~ msgid "Guardar preferencias"
+#~ msgstr "保存偏好"
+
+#~ msgid "Privacidad y Datos"
+#~ msgstr "隐私和数据"
+
+#~ msgid "Eliminar mi cuenta"
+#~ msgstr "删除我的账户"
+
+#~ msgid "Datos fiscales"
+#~ msgstr "税务信息"
+
+#~ msgid "Historial de facturas"
+#~ msgstr "发票历史"
+
+#~ msgid "Idioma y Región"
+#~ msgstr "语言和地区"
+
+#~ msgid "Moneda"
+#~ msgstr "货币"
+
+#~ msgid "Región / País"
+#~ msgstr "地区 / 国家"
+
+#~ msgid "Vista previa"
+#~ msgstr "预览"
+
+#~ msgid "Guardar cambios"
+#~ msgstr "保存更改"
+

@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vendedores | ORION Admin</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html, body { height: 100%; }
+        body { font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif; background: #f5f6f8; color: #1a1a2e; }
+        .layout { display: flex; min-height: 100vh; }
+
+        /* ========== SIDEBAR (igual que dashboard) ========== */
+        .sidebar {
+            width: 280px; background: #ffffff; border-right: 2px solid #e8e8e8;
+            padding: 0; height: 100vh; position: fixed; left: 0; top: 0;
+            overflow-y: auto; z-index: 1000; transition: all 0.3s ease;
+            box-shadow: 2px 0 20px rgba(0,0,0,0.05);
+            display: flex; flex-direction: column;
+        }
+        .sidebar .admin-profile {
+            padding: 25px 20px 20px; text-align: center;
+            border-bottom: 1px solid #e8e8e8;
+            background: linear-gradient(135deg, #e10098, #c00080);
+            margin-bottom: 10px; flex-shrink: 0;
+            text-decoration: none; color: inherit; display: block;
+            transition: all 0.3s ease;
+        }
+        .sidebar .admin-profile:hover {
+            background: linear-gradient(135deg, #e10098, #c00080);
+            filter: brightness(1.08);
+        }
+        .sidebar .admin-profile .avatar {
+            width: 80px; height: 80px; border-radius: 50%; object-fit: cover;
+            border: 4px solid #fff; box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        .sidebar .admin-profile .name { font-weight: 700; font-size: 1.1rem; color: #fff; margin-top: 10px; }
+        .sidebar .admin-profile .email { font-size: 0.75rem; color: rgba(255,255,255,0.8); }
+        .sidebar .admin-profile .rol {
+            font-size: 0.65rem; color: #fff; text-transform: uppercase; font-weight: 700;
+            background: rgba(255,255,255,0.2); padding: 2px 12px; border-radius: 20px;
+            display: inline-block; margin-top: 5px;
+        }
+        .sidebar .admin-profile:hover,
+        .sidebar .admin-profile.active {
+            background: linear-gradient(135deg, #e10098, #c00080) !important;
+        }
+        .sidebar .logo {
+            font-size: 1.8rem; font-weight: 900; color: #e10098;
+            text-align: center; padding: 15px 0 5px; letter-spacing: -1px;
+            flex-shrink: 0;
+        }
+        .sidebar .logo span { color: #1a1a2e; }
+        .sidebar .menu-scroll { flex: 1; overflow-y: auto; padding-bottom: 10px; }
+        .sidebar .menu-scroll::-webkit-scrollbar { width: 3px; }
+        .sidebar .menu-scroll::-webkit-scrollbar-track { background: #f5f6f8; }
+        .sidebar .menu-scroll::-webkit-scrollbar-thumb { background: #e10098; border-radius: 4px; }
+        .sidebar .panel-title {
+            font-size: 0.65rem; text-transform: uppercase; color: #888;
+            padding: 10px 25px 5px; letter-spacing: 2px; font-weight: 700;
+        }
+        .sidebar a {
+            display: flex; align-items: center; gap: 12px; padding: 11px 25px;
+            color: #555; text-decoration: none; transition: all 0.3s ease;
+            border-left: 3px solid transparent; font-size: 0.85rem; font-weight: 500;
+        }
+        .sidebar a i { width: 20px; font-size: 1rem; color: #888; }
+        .sidebar a:hover, .sidebar a.active { background: #f8f0f5; color: #e10098; border-left-color: #e10098; }
+        .sidebar a:hover i, .sidebar a.active i { color: #e10098; }
+        .sidebar .menu-badge {
+            background: #e10098; color: #fff;
+            padding: 1px 8px; border-radius: 20px;
+            font-size: 0.62rem; font-weight: 800;
+            margin-left: auto;
+            min-width: 20px; text-align: center;
+        }
+        .sidebar .divider { height: 1px; background: #e8e8e8; margin: 10px 25px; }
+        .sidebar .logout-btn {
+            display: flex; align-items: center; gap: 12px; padding: 11px 25px;
+            color: #dc3545; text-decoration: none; transition: all 0.3s ease;
+            border-left: 3px solid transparent; font-size: 0.85rem; font-weight: 500;
+            cursor: pointer; background: transparent; border: none; width: 100%; text-align: left;
+        }
+        .sidebar .logout-btn i { width: 20px; font-size: 1rem; color: #dc3545; }
+        .sidebar .logout-btn:hover { background: #fdf0f0; border-left-color: #dc3545; }
+
+        /* ========== MAIN ========== */
+        .main { margin-left: 280px; padding: 30px 35px 20px; width: 100%; min-height: 100vh; display: flex; flex-direction: column; }
+        .top-bar { display: flex; justify-content: space-between; align-items: center; padding-bottom: 20px; border-bottom: 2px solid #e8e8e8; margin-bottom: 25px; flex-wrap: wrap; gap: 15px; flex-shrink: 0; }
+        .top-bar h1 { font-size: 1.6rem; font-weight: 800; color: #1a1a2e; display: flex; align-items: center; gap: 10px; }
+        .top-bar h1 i { color: #e10098; }
+        .top-bar .tag { background: #e10098; color: #fff; padding: 5px 18px; border-radius: 20px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; display: flex; align-items: center; gap: 6px; }
+        .content-wrapper { flex: 1; display: flex; flex-direction: column; }
+
+        /* ========== HERO ========== */
+        .hero { background: linear-gradient(135deg, #fff, #faf0f5); padding: 25px 30px; border-radius: 16px; border: 1px solid #e8e8e8; margin-bottom: 25px; box-shadow: 0 2px 10px rgba(0,0,0,0.03); flex-shrink: 0; }
+        .hero h2 { color: #1a1a2e; margin-bottom: 8px; font-weight: 800; font-size: 1.3rem; }
+        .hero h2 i { color: #e10098; }
+        .hero p { color: #666; margin-bottom: 15px; font-size: 0.95rem; line-height: 1.6; }
+        .hero strong { color: #e10098; }
+
+        /* ========== STATS ========== */
+        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 15px; margin-bottom: 25px; flex-shrink: 0; }
+        .stat-card { background: #ffffff; padding: 20px 22px; border-radius: 16px; border: 1px solid #e8e8e8; transition: all 0.3s ease; box-shadow: 0 2px 8px rgba(0,0,0,0.04); position: relative; overflow: hidden; }
+        .stat-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, #e10098, #00d4ff); }
+        .stat-card:hover { border-color: #e10098; transform: translateY(-5px); box-shadow: 0 8px 30px rgba(225, 0, 152, 0.1); }
+        .stat-card .number { font-size: 2rem; font-weight: 900; color: #1a1a2e; display: block; }
+        .stat-card .number span { color: #e10098; }
+        .stat-card .label { color: #888; font-size: 0.72rem; text-transform: uppercase; font-weight: 600; letter-spacing: 0.5px; margin-top: 3px; display: block; }
+
+        /* ========== SECTION BOX ========== */
+        .section-box { background: #ffffff; border-radius: 16px; padding: 25px; border: 1px solid #e8e8e8; margin-bottom: 25px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); flex-shrink: 0; }
+        .section-box h2 { font-size: 1.1rem; font-weight: 800; margin-bottom: 20px; color: #1a1a2e; display: flex; align-items: center; gap: 10px; }
+        .section-box h2 i { color: #e10098; }
+
+        /* ========== FILTROS + BUSCADOR ========== */
+        .table-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 15px; margin-bottom: 20px; flex-wrap: wrap; }
+        .search-box { position: relative; min-width: 260px; flex: 1; max-width: 340px; }
+        .search-box input { width: 100%; padding: 10px 16px 10px 42px; border: 2px solid #e8e8e8; border-radius: 50px; font-size: 0.85rem; font-family: inherit; background: #fff; transition: all 0.3s ease; }
+        .search-box input:focus { border-color: #e10098; box-shadow: 0 0 0 4px rgba(225, 0, 152, 0.1); outline: none; }
+        .search-box i { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: #aaa; }
+        .filter-tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+        .filter-tab { padding: 8px 16px; border-radius: 50px; font-size: 0.75rem; font-weight: 700; border: 2px solid #e8e8e8; background: #fff; color: #666; cursor: pointer; transition: all 0.25s ease; font-family: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+        .filter-tab:hover { border-color: #e10098; color: #e10098; }
+        .filter-tab.active { background: #e10098; color: #fff; border-color: #e10098; box-shadow: 0 4px 14px rgba(225, 0, 152, 0.25); }
+        .filter-tab .count { background: rgba(0,0,0,0.08); padding: 1px 8px; border-radius: 20px; font-size: 0.65rem; font-weight: 800; }
+        .filter-tab.active .count { background: rgba(255,255,255,0.25); }
+
+        /* ========== TABLA ========== */
+        table.vend-table { width: 100%; font-size: 0.88rem; border-collapse: collapse; }
+        table.vend-table thead th { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.8px; color: #888; font-weight: 700; padding: 12px 14px; border-bottom: 2px solid #f0f0f0; text-align: left; background: #fafbfc; }
+        table.vend-table tbody tr { transition: background 0.2s ease; border-bottom: 1px solid #f5f5f5; }
+        table.vend-table tbody tr:hover { background: #fdf6fa; }
+        table.vend-table tbody td { padding: 12px 14px; vertical-align: middle; }
+        .store-cell { display: flex; align-items: center; gap: 12px; min-width: 220px; }
+        .store-logo { width: 48px; height: 48px; border-radius: 12px; object-fit: cover; border: 2px solid #f0f0f0; background: #f5f6f8; flex-shrink: 0; }
+        .store-name { font-weight: 700; color: #1a1a2e; font-size: 0.9rem; }
+        .store-slug { font-size: 0.72rem; color: #888; margin-top: 2px; }
+        .store-slug i { color: #e10098; font-size: 0.65rem; }
+        .contact-line { font-size: 0.8rem; color: #555; line-height: 1.6; }
+        .contact-line i { width: 16px; color: #e10098; }
+        .num-cell { font-weight: 800; color: #1a1a2e; }
+        .money-cell { font-weight: 800; color: #16a34a; }
+
+        /* ========== BADGES ========== */
+        .badge-estado { font-size: 0.65rem; padding: 5px 12px; border-radius: 20px; font-weight: 700; letter-spacing: 0.3px; display: inline-flex; align-items: center; gap: 5px; text-transform: uppercase; }
+        .badge-estado.pendiente { background: #fff3cd; color: #856404; }
+        .badge-estado.aprobado { background: #d1fae5; color: #065f46; }
+        .badge-estado.rechazado { background: #f8d7da; color: #721c24; }
+        .badge-estado.suspendido { background: #e9ecef; color: #6c757d; }
+        .badge-comision { font-size: 0.72rem; padding: 4px 12px; border-radius: 20px; font-weight: 800; background: #ede9fe; color: #5b21b6; display: inline-block; }
+
+        /* ========== BOTONES DE ACCIÓN ========== */
+        .btn-action-group { display: flex; gap: 4px; flex-wrap: wrap; }
+        .btn-mini { padding: 5px 12px; font-size: 0.7rem; border-radius: 8px; font-weight: 700; border: none; transition: all 0.2s ease; display: inline-flex; align-items: center; gap: 5px; cursor: pointer; text-decoration: none; font-family: inherit; }
+        .btn-mini:hover { transform: translateY(-2px); }
+        .btn-mini.btn-ver { background: #e0e7ff; color: #3730a3; }
+        .btn-mini.btn-aprobar { background: #d1fae5; color: #065f46; }
+        .btn-mini.btn-rechazar { background: #fee2e2; color: #991b1b; }
+        .btn-mini.btn-suspender { background: #fef3c7; color: #92400e; }
+        .btn-mini.btn-eliminar { background: #f8d7da; color: #721c24; }
+
+        .empty-state { text-align: center; padding: 60px 20px; color: #aaa; }
+        .empty-state i { font-size: 3rem; opacity: 0.3; display: block; margin-bottom: 15px; }
+        .empty-state p { margin: 5px 0; }
+        .empty-state .small { font-size: 0.82rem; color: #bbb; }
+
+        /* ========== FOOTER ========== */
+        .footer-info { background: #ffffff; padding: 15px 25px; border-radius: 16px; border: 1px solid #e8e8e8; text-align: center; margin-top: auto; flex-shrink: 0; box-shadow: 0 -2px 10px rgba(0,0,0,0.03); }
+        .footer-info p { color: #888; font-size: 0.75rem; margin: 0; display: flex; align-items: center; justify-content: center; gap: 15px; flex-wrap: wrap; }
+        .footer-info p .separator { color: #ddd; }
+        .footer-info i { color: #e10098; }
+        .footer-info .heart { color: #e10098; animation: heartbeat 1.5s infinite; }
+        @keyframes heartbeat { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.2); } }
+
+        /* ========== TOAST ========== */
+        .toast-container { position: fixed; top: 20px; right: 20px; z-index: 9999; display: flex; flex-direction: column; gap: 10px; }
+        .toast-notification { padding: 12px 20px; border-radius: 10px; color: white; font-weight: 600; box-shadow: 0 4px 20px rgba(0,0,0,0.15); display: flex; align-items: center; gap: 10px; animation: slideIn 0.4s ease; min-width: 250px; font-size: 0.88rem; }
+        .toast-notification.success { background: #198754; }
+        .toast-notification.error { background: #dc3545; }
+        .toast-notification.warning { background: #ffc107; color: #1a1a2e; }
+        @keyframes slideIn { from { transform: translateX(100%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+        @keyframes slideOut { from { transform: translateX(0); opacity: 1; } to { transform: translateX(100%); opacity: 0; } }
+
+        /* ========== RESPONSIVE ========== */
+        @media (max-width: 992px) {
+            .sidebar { width: 70px; }
+            .sidebar .logo, .sidebar .panel-title, .sidebar a span,
+            .sidebar .admin-profile .name, .sidebar .admin-profile .email,
+            .sidebar .admin-profile .rol, .sidebar .logout-btn span, .sidebar .menu-badge { display: none; }
+            .sidebar a { padding: 15px; justify-content: center; }
+            .sidebar a i { font-size: 1.3rem; margin: 0; }
+            .sidebar .admin-profile .avatar { width: 40px; height: 40px; }
+            .sidebar .admin-profile { padding: 10px; }
+            .sidebar .logout-btn { padding: 15px; justify-content: center; }
+            .sidebar .logout-btn i { font-size: 1.3rem; margin: 0; }
+            .main { margin-left: 70px; width: calc(100% - 70px); padding: 15px; }
+        }
+        @media (max-width: 768px) {
+            .top-bar h1 { font-size: 1.2rem; }
+            .top-bar { flex-direction: column; align-items: flex-start; }
+            .hero { padding: 20px; }
+            .hero h2 { font-size: 1.1rem; }
+            .section-box { padding: 15px; }
+            .table-toolbar { flex-direction: column; align-items: stretch; }
+            .search-box { max-width: none; }
+        }
+    </style>
+</head>
+
+<body>
+{% set _dev_pendientes = devoluciones_pendientes if devoluciones_pendientes is defined else 0 %}
+<!-- ORION-ADMIN-VENDEDORES-v2 -->
+
+<div class="layout">
+
+    <nav class="sidebar">
+
+        <!-- ⭐ Bloque del admin clickeable → /admin/perfil -->
+        <a href="{{ url_for('web.admin_perfil') }}" class="admin-profile" title="Mi Perfil">
+            {% if session.get('foto') %}
+                <img src="{{ url_for('static', filename='uploads/' + session.get('foto')) }}" class="avatar" alt="Admin">
+            {% else %}
+                <img src="https://ui-avatars.com/api/?name={{ session.get('nombre', 'Admin') }}&background=e10098&color=fff&size=80&bold=true" class="avatar" alt="Admin">
+            {% endif %}
+            <div class="name">{{ session.get('nombre', 'Administrador') }}</div>
+            <div class="email">{{ session.get('email', 'admin@orion.com') }}</div>
+            <div class="rol"><i class="fas fa-shield-alt"></i> Administrador</div>
+        </a>
+
+        <div class="logo">ORION<span>.</span></div>
+
+        <div class="menu-scroll">
+
+            {# v4: el menú principal queda COMPLETO como estaba originalmente.
+               Es la navegación del sistema y no se toca. Lo que se ordenó
+               es solo el cuerpo (las secciones del otro lado). #}
+
+            <!-- ⭐ Mi Perfil (link directo en el menú) -->
+            <a href="{{ url_for('web.admin_perfil') }}"><i class="fas fa-user-circle" style="color: #e10098;"></i> <span>Mi Perfil</span></a>
+
+            <div class="divider"></div>
+
+            <div class="panel-title">MENÚ PRINCIPAL</div>
+
+            <a href="{{ url_for('web.dashboard') }}"><i class="fas fa-home"></i> <span>Dashboard</span></a>
+            <a href="{{ url_for('web.lista_usuarios') }}"><i class="fas fa-users"></i> <span>Usuarios</span></a>
+            <a href="{{ url_for('web.lista_categorias') }}"><i class="fas fa-tags"></i> <span>Categorías</span></a>
+            <a href="{{ url_for('web.lista_marcas') }}"><i class="fas fa-building"></i> <span>Marcas</span></a>
+            <a href="{{ url_for('web.lista_productos') }}"><i class="fas fa-box"></i> <span>Productos</span></a>
+            <a href="{{ url_for('web.admin_combos') }}"><i class="fas fa-layer-group" style="color: #fd7e14;"></i> <span>Combos</span></a>
+            <a href="{{ url_for('web.admin_marketplace_vendedores') }}" class="active"><i class="fas fa-store" style="color: #0284c7;"></i> <span>Marketplace</span></a>
+            <a href="{{ url_for('web.admin_resenas') }}"><i class="fas fa-star" style="color: #ffc107;"></i> <span>Reseñas</span></a>
+            <a href="{{ url_for('web.admin_chat_panel') }}"><i class="fas fa-comment-dots" style="color: #00d4ff;"></i> <span>Chat en vivo</span></a>
+            <a href="{{ url_for('web.admin_listar_pedidos') }}"><i class="fas fa-shopping-cart"></i> <span>Pedidos</span></a>
+
+            {# ⭐ Devoluciones (con badge de pendientes) #}
+            <a href="{{ url_for('web.admin_devoluciones') }}" class="{% if request.endpoint and 'devolucion' in (request.endpoint or '') %}active{% endif %}">
+                <i class="fas fa-undo-alt" style="color: #e10098;"></i> <span>Devoluciones</span>
+                {% if _dev_pendientes > 0 %}
+                <span class="menu-badge">{{ _dev_pendientes }}</span>
+                {% endif %}
+            </a>
+
+            <a href="{{ url_for('web.lista_atributos') }}"><i class="fas fa-list-ul"></i> <span>Atributos</span></a>
+            <a href="{{ url_for('web.listar_temporadas') }}"><i class="fas fa-calendar-alt" style="color: #f9a825;"></i> <span>Temporadas</span></a>
+
+            <div class="divider"></div>
+
+            <div class="panel-title">REPORTES</div>
+            <a href="{{ url_for('web.admin_reporte_ventas') }}"><i class="fas fa-chart-line"></i> <span>Ventas</span></a>
+
+            <div class="divider"></div>
+
+            <div class="panel-title">PROMOCIONES</div>
+            <a href="{{ url_for('web.admin_listar_promociones') }}"><i class="fas fa-gift"></i> <span>Promociones</span></a>
+            <a href="{{ url_for('web.admin_listar_cupones') }}"><i class="fas fa-ticket-alt"></i> <span>Cupones</span></a>
+            <a href="{{ url_for('web.admin_lealtad_panel') }}"><i class="fas fa-crown" style="color: #e10098;"></i> <span>Cliente Consentido</span></a>
+
+            <div class="divider"></div>
+
+            <div class="panel-title">FINANZAS</div>
+            <a href="{{ url_for('web.admin_monedero_panel') }}"><i class="fas fa-wallet" style="color: #e10098;"></i> <span>Monedero ORION</span></a>
+
+            <div class="divider"></div>
+
+            <div class="panel-title">INTELIGENCIA ARTIFICIAL</div>
+            <a href="{{ url_for('web.admin_analisis_supervisado') }}"><i class="fas fa-brain" style="color: #6f42c1;"></i> <span>Análisis Supervisado</span></a>
+            <a href="{{ url_for('web.segmentacion_clientes') }}"><i class="fas fa-pie-chart"></i> <span>Segmentación</span></a>
+            <a href="{{ url_for('web.clasificacion_binaria') }}"><i class="fas fa-toggle-on" style="color: #17a2b8;"></i> <span>Clasificación Binaria</span></a>
+            <a href="{{ url_for('web.admin_dashboard_auditoria') }}"><i class="fas fa-shield-check" style="color: #0d47a1;"></i> <span>Auditoría</span></a>
+
+            <div class="divider"></div>
+
+            <div class="panel-title">CONFIGURACIÓN</div>
+            <a href="{{ url_for('web.analisis') }}"><i class="fas fa-chart-pie"></i> <span>Análisis</span></a>
+            <a href="{{ url_for('web.inteligencia') }}"><i class="fas fa-brain"></i> <span>Inteligencia</span></a>
+            <a href="{{ url_for('web.reportes') }}"><i class="fas fa-file-alt"></i> <span>Reportes</span></a>
+            <a href="{{ url_for('web.configuracion') }}"><i class="fas fa-cog"></i> <span>Configuración</span></a>
+            <a href="{{ url_for('web.configuracion_envios') }}"><i class="fas fa-truck" style="color: #0ea5e9;"></i> <span>Envíos</span></a>
+            <a href="{{ url_for('web.configuracion_pagos') }}"><i class="fas fa-credit-card" style="color: #22c55e;"></i> <span>Pagos</span></a>
+            <a href="{{ url_for('web.configuracion_impuestos') }}"><i class="fas fa-percent" style="color: #f59e0b;"></i> <span>Impuestos</span></a>
+            <a href="{{ url_for('web.configuracion_tiendas') }}"><i class="fas fa-store-alt" style="color: #8b5cf6;"></i> <span>Tiendas</span></a>
+            <a href="{{ url_for('web.admin_monedero_config') }}"><i class="fas fa-wallet" style="color: #e10098;"></i> <span>Config. Monedero</span></a>
+            <a href="{{ url_for('web.migraciones') }}"><i class="fas fa-database" style="color: #ef4444;"></i> <span>Migraciones</span></a>
+
+            <div class="divider"></div>
+
+            <form action="{{ url_for('web.logout') }}" method="GET" style="margin: 0;">
+                <button type="submit" class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i> <span>Cerrar Sesión</span>
+                </button>
+            </form>
+
+        </div>
+
+    </nav>
+
+    <!-- ========== MAIN ========== -->
+    <main class="main">
+
+        <header class="top-bar">
+            <h1><i class="fas fa-store"></i> Vendedores del Marketplace</h1>
+            <div class="tag"><i class="fas fa-shield-alt"></i> Admin</div>
+        </header>
+
+        <div class="content-wrapper">
+
+            <!-- HERO -->
+            <section class="hero">
+                <h2><i class="fas fa-store-alt"></i> Gestiona las tiendas del marketplace</h2>
+                <p>
+                    Revisa las solicitudes de nuevos vendedores, <strong>aprueba o rechaza</strong> tiendas,
+                    ajusta su <strong>comisión</strong>, consulta sus ventas e ingresos y suspende o elimina
+                    vendedores cuando sea necesario.
+                </p>
+                <div style="margin-top: 15px; display: flex; gap: 10px; flex-wrap: wrap;">
+                    <span class="badge bg-secondary" style="font-size:0.85rem; padding:6px 16px;">
+                        <i class="fas fa-store me-1"></i> {{ counts.todos|default(0) }} vendedores
+                    </span>
+                    <span class="badge bg-warning" style="font-size:0.85rem; padding:6px 16px;">
+                        <i class="fas fa-clock me-1"></i> {{ counts.pendiente|default(0) }} pendientes de revisión
+                    </span>
+                </div>
+            </section>
+
+            <!-- STATS -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="number"><span>{{ counts.todos|default(0) }}</span></div>
+                    <div class="label">Total Vendedores</div>
+                </div>
+                <div class="stat-card">
+                    <div class="number"><span>{{ counts.pendiente|default(0) }}</span></div>
+                    <div class="label">Pendientes</div>
+                </div>
+                <div class="stat-card">
+                    <div class="number"><span>{{ counts.aprobado|default(0) }}</span></div>
+                    <div class="label">Aprobados</div>
+                </div>
+                <div class="stat-card">
+                    <div class="number"><span>{{ counts.rechazado|default(0) }}</span></div>
+                    <div class="label">Rechazados</div>
+                </div>
+                <div class="stat-card">
+                    <div class="number"><span>{{ counts.suspendido|default(0) }}</span></div>
+                    <div class="label">Suspendidos</div>
+                </div>
+            </div>
+
+            <!-- TABLA -->
+            <div class="section-box">
+                <h2><i class="fas fa-list"></i> Lista de Vendedores</h2>
+
+                {% set _ef = estado_filtro if estado_filtro is defined else 'todos' %}
+                <div class="table-toolbar">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="searchVend" placeholder="Buscar por tienda, email o slug…" oninput="aplicarBusqueda()">
+                    </div>
+                    <div class="filter-tabs">
+                        <a class="filter-tab {% if _ef == 'todos' %}active{% endif %}" href="{{ url_for('web.admin_marketplace_vendedores') }}">Todos <span class="count">{{ counts.todos|default(0) }}</span></a>
+                        <a class="filter-tab {% if _ef == 'pendiente' %}active{% endif %}" href="{{ url_for('web.admin_marketplace_vendedores') }}?estado=pendiente">Pendientes <span class="count">{{ counts.pendiente|default(0) }}</span></a>
+                        <a class="filter-tab {% if _ef == 'aprobado' %}active{% endif %}" href="{{ url_for('web.admin_marketplace_vendedores') }}?estado=aprobado">Aprobados <span class="count">{{ counts.aprobado|default(0) }}</span></a>
+                        <a class="filter-tab {% if _ef == 'rechazado' %}active{% endif %}" href="{{ url_for('web.admin_marketplace_vendedores') }}?estado=rechazado">Rechazados <span class="count">{{ counts.rechazado|default(0) }}</span></a>
+                        <a class="filter-tab {% if _ef == 'suspendido' %}active{% endif %}" href="{{ url_for('web.admin_marketplace_vendedores') }}?estado=suspendido">Suspendidos <span class="count">{{ counts.suspendido|default(0) }}</span></a>
+                    </div>
+                </div>
+
+                <div style="overflow-x:auto;">
+                    <table class="vend-table" id="tablaVend">
+                        <thead>
+                            <tr>
+                                <th>Tienda</th>
+                                <th>Contacto</th>
+                                <th>Estado</th>
+                                <th>Comisión</th>
+                                <th>Productos</th>
+                                <th>Ventas</th>
+                                <th>Ingresos</th>
+                                <th style="text-align:right;">Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for v in vendedores %}
+                            <tr class="vend-row" data-search="{{ (v.nombre_tienda or '')|lower }} {{ (v.email_contacto or '')|lower }} {{ (v.slug or '')|lower }}">
+                                <td>
+                                    <div class="store-cell">
+                                        {% if v.logo %}
+                                        {% set _logo_src = v.logo if v.logo.startswith('http') else url_for('static', filename=v.logo if 'uploads/' in v.logo else 'uploads/vendedores/' + v.logo) %}
+                                        <img src="{{ _logo_src }}" class="store-logo" alt="{{ v.nombre_tienda or 'Tienda' }}"
+                                             onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name={{ (v.nombre_tienda or 'V')|urlencode }}&background=0284c7&color=fff&size=48&bold=true';">
+                                        {% else %}
+                                        <img src="https://ui-avatars.com/api/?name={{ (v.nombre_tienda or 'V')|urlencode }}&background=0284c7&color=fff&size=48&bold=true" class="store-logo" alt="{{ v.nombre_tienda or 'Tienda' }}">
+                                        {% endif %}
+                                        <div>
+                                            <div class="store-name">{{ v.nombre_tienda or 'Sin nombre' }}</div>
+                                            {% if v.slug %}
+                                            <div class="store-slug"><i class="fas fa-link"></i> /marketplace/tienda/{{ v.slug }}</div>
+                                            {% endif %}
+                                            {% if v.created_at %}
+                                            <div class="store-slug"><i class="fas fa-calendar-alt"></i> {{ v.created_at.strftime('%d/%m/%Y') if v.created_at.strftime is defined else v.created_at }}</div>
+                                            {% endif %}
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="contact-line">
+                                        {% if v.email_contacto %}<div><i class="fas fa-envelope"></i> {{ v.email_contacto }}</div>{% endif %}
+                                        {% if v.telefono %}<div><i class="fas fa-phone"></i> {{ v.telefono }}</div>{% endif %}
+                                        {% if not v.email_contacto and not v.telefono %}<span style="color:#aaa;">Sin contacto</span>{% endif %}
+                                    </div>
+                                </td>
+                                <td>
+                                    <span class="badge-estado {{ v.estado or 'pendiente' }}">
+                                        <i class="fas fa-circle" style="font-size: 0.4rem;"></i>
+                                        {{ (v.estado or 'pendiente')|title }}
+                                    </span>
+                                </td>
+                                <td><span class="badge-comision">{{ (v.comision_pct if v.comision_pct is defined else 15) }}%</span></td>
+                                <td class="num-cell">{{ v.metricas.productos|default(0) }}</td>
+                                <td class="num-cell">{{ v.metricas.ventas|default(0) }}</td>
+                                <td class="money-cell">${{ "%.2f"|format(v.metricas.ingresos|default(0)) }}</td>
+                                <td style="text-align:right;">
+                                    <div class="btn-action-group" style="justify-content: flex-end;">
+                                        <a href="{{ url_for('web.admin_marketplace_vendedor_detalle', vid=v._id) }}" class="btn-mini btn-ver" title="Ver detalle">
+                                            <i class="fas fa-eye"></i> Ver
+                                        </a>
+                                        {% if v.estado == 'pendiente' or v.estado == 'rechazado' %}
+                                        <button type="button" class="btn-mini btn-aprobar" onclick="cambiarEstado('{{ v._id }}', 'aprobado', false, '{{ (v.nombre_tienda or '')|replace("'", "\\'") }}')" title="Aprobar vendedor">
+                                            <i class="fas fa-check"></i> Aprobar
+                                        </button>
+                                        {% endif %}
+                                        {% if v.estado == 'pendiente' %}
+                                        <button type="button" class="btn-mini btn-rechazar" onclick="cambiarEstado('{{ v._id }}', 'rechazado', true, '{{ (v.nombre_tienda or '')|replace("'", "\\'") }}')" title="Rechazar vendedor">
+                                            <i class="fas fa-times"></i> Rechazar
+                                        </button>
+                                        {% endif %}
+                                        {% if v.estado == 'aprobado' %}
+                                        <button type="button" class="btn-mini btn-suspender" onclick="cambiarEstado('{{ v._id }}', 'suspendido', true, '{{ (v.nombre_tienda or '')|replace("'", "\\'") }}')" title="Suspender vendedor">
+                                            <i class="fas fa-pause"></i> Suspender
+                                        </button>
+                                        {% endif %}
+                                        {% if v.estado == 'suspendido' %}
+                                        <button type="button" class="btn-mini btn-aprobar" onclick="cambiarEstado('{{ v._id }}', 'aprobado', false, '{{ (v.nombre_tienda or '')|replace("'", "\\'") }}')" title="Reactivar vendedor">
+                                            <i class="fas fa-play"></i> Reactivar
+                                        </button>
+                                        {% endif %}
+                                        <button type="button" class="btn-mini btn-eliminar" onclick="eliminarVendedor('{{ v._id }}', '{{ (v.nombre_tienda or '')|replace("'", "\\'") }}')" title="Eliminar vendedor">
+                                            <i class="fas fa-trash"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            {% else %}
+                            <tr>
+                                <td colspan="8">
+                                    <div class="empty-state">
+                                        <i class="fas fa-store-slash"></i>
+                                        <p>No hay vendedores en este estado</p>
+                                        <p class="small">Prueba con otro filtro o espera nuevas solicitudes de registro.</p>
+                                    </div>
+                                </td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+
+                <div id="emptySearch" style="display:none; text-align:center; padding: 40px 20px;">
+                    <i class="fas fa-search" style="font-size:3rem; color:#ddd;"></i>
+                    <p style="color:#aaa; margin-top:12px;">No se encontraron vendedores con ese criterio</p>
+                </div>
+            </div>
+
+            <!-- FOOTER -->
+            <div class="footer-info">
+                <p>
+                    <i class="fas fa-clock"></i>
+                    <span id="fecha-actual"></span>
+                    <span class="separator">|</span>
+                    <i class="fas fa-shield-alt"></i> ORION System v2.0
+                    <span class="separator">|</span>
+                    <i class="fas fa-copyright"></i> Todos los derechos reservados
+                    <span class="separator">|</span>
+                    <span class="heart"><i class="fas fa-heart"></i></span>
+                </p>
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<!-- ===== TOAST CONTAINER ===== -->
+<div class="toast-container" id="toastContainer"></div>
+
+<!-- ===== SCRIPTS ===== -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    // ============================================================
+    // BUSCADOR LOCAL
+    // ============================================================
+    function aplicarBusqueda() {
+        const q = (document.getElementById('searchVend').value || '').toLowerCase().trim();
+        let visibles = 0;
+        document.querySelectorAll('#tablaVend .vend-row').forEach(row => {
+            const ok = !q || (row.dataset.search || '').includes(q);
+            row.style.display = ok ? '' : 'none';
+            if (ok) visibles++;
+        });
+        const empty = document.getElementById('emptySearch');
+        if (empty) empty.style.display = (visibles === 0 && document.querySelectorAll('#tablaVend .vend-row').length > 0) ? 'block' : 'none';
+    }
+
+    // ============================================================
+    // CAMBIAR ESTADO (aprobar / rechazar / suspender / reactivar)
+    // ============================================================
+    async function cambiarEstado(vid, estado, pideMotivo, nombre) {
+        let motivo = '';
+        if (pideMotivo) {
+            motivo = prompt(estado === 'rechazado'
+                ? 'Motivo del rechazo de "' + nombre + '":'
+                : 'Motivo de la suspensión de "' + nombre + '":');
+            if (motivo === null) return;
+        }
+        try {
+            const r = await fetch('/api/admin/marketplace/vendedores/' + vid + '/estado', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ estado: estado, motivo: motivo })
+            });
+            const data = await r.json();
+            if (data.success) {
+                mostrarToast(data.message || 'Estado actualizado', 'success');
+                setTimeout(() => location.reload(), 900);
+            } else {
+                mostrarToast(data.error || 'Error al actualizar el estado', 'error');
+            }
+        } catch (e) {
+            console.error(e);
+            mostrarToast('Error de conexión con el servidor', 'error');
+        }
+    }
+
+    // ============================================================
+    // ELIMINAR VENDEDOR
+    // ============================================================
+    async function eliminarVendedor(vid, nombre) {
+        if (!confirm('¿Eliminar al vendedor "' + nombre + '"?\nEsta acción no se puede deshacer.')) return;
+        try {
+            const r = await fetch('/api/admin/marketplace/vendedores/' + vid + '/eliminar', { method: 'DELETE' });
+            const data = await r.json();
+            if (data.success) {
+                mostrarToast(data.message || 'Vendedor eliminado', 'success');
+                setTimeout(() => location.reload(), 900);
+            } else {
+                mostrarToast(data.error || 'Error al eliminar', 'error');
+            }
+        } catch (e) {
+            console.error(e);
+            mostrarToast('Error de conexión con el servidor', 'error');
+        }
+    }
+
+    // ============================================================
+    // TOAST
+    // ============================================================
+    function mostrarToast(mensaje, tipo = 'success') {
+        const container = document.getElementById('toastContainer');
+        if (!container) return;
+        const toast = document.createElement('div');
+        toast.className = 'toast-notification ' + tipo;
+        const icono = tipo === 'success' ? 'check-circle' : (tipo === 'warning' ? 'exclamation-triangle' : 'exclamation-circle');
+        toast.innerHTML = '<i class="fas fa-' + icono + '"></i> ' + mensaje;
+        container.appendChild(toast);
+        setTimeout(() => {
+            toast.style.animation = 'slideOut 0.4s ease forwards';
+            setTimeout(() => toast.remove(), 400);
+        }, 3500);
+    }
+
+    // ============================================================
+    // FLASH MESSAGES → TOAST + FECHA
+    // ============================================================
+    document.addEventListener('DOMContentLoaded', function() {
+        const ahora = new Date();
+        const fechaEl = document.getElementById('fecha-actual');
+        if (fechaEl) {
+            fechaEl.textContent = ahora.toLocaleString('es-MX', {
+                day: '2-digit', month: '2-digit', year: 'numeric',
+                hour: '2-digit', minute: '2-digit'
+            });
+        }
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    mostrarToast({{ message|tojson }}, '{{ "success" if category == "success" else ("error" if category == "danger" else category) }}');
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,1255 @@
+# ORION - Traducciones (zh) de la plantilla de Mi Cuenta (perfil.html)
+# Generado desde perfil.html (ORION-PERFIL-I18N-v1). Solo perfil; NO reemplaza messages.po.
+# Para usarlo: ver merge_perfil_idiomas.ps1 (rellena solo los msgstr vacíos de tu messages.po).
+msgid ""
+msgstr ""
+"Project-Id-Version: ORION\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh\n"
+
+msgid "(obligatorio)"
+msgstr "(必填)"
+
+msgid "). Revisa la consola del navegador."
+msgstr ")。请检查浏览器控制台。"
+
+msgid "2FA desactivado"
+msgstr "双重验证已停用"
+
+msgid "2FA está activo"
+msgstr "双重验证已启用"
+
+msgid "Abriendo factura en nueva pestaña..."
+msgstr "正在新标签页中打开发票..."
+
+msgid "Abriendo factura..."
+msgstr "正在打开发票..."
+
+msgid "Abrir Cliente Consentido"
+msgstr "打开 Cliente Consentido"
+
+msgid "Abrir mi cartera"
+msgstr "打开我的钱包"
+
+msgid "Activar 2FA"
+msgstr "启用双重验证"
+
+msgid "Actividades y estilo de vida"
+msgstr "活动与生活方式"
+
+msgid "Activo"
+msgstr "启用"
+
+msgid "Actualizaciones de pedidos"
+msgstr "订单更新"
+
+msgid "Actualizado:"
+msgstr "更新时间:"
+
+msgid "Actualizar contraseña"
+msgstr "更新密码"
+
+msgid "Administra qué información compartes y descarga tus datos personales."
+msgstr "管理您分享的信息并下载您的个人数据。"
+
+msgid "Administra tus tarjetas y métodos de pago guardados."
+msgstr "管理您保存的卡片和付款方式。"
+
+msgid "Adquisición de mercancías"
+msgstr "商品采购"
+
+msgid "Afecta los métodos de envío y disponibilidad de productos."
+msgstr "会影响配送方式和商品库存。"
+
+msgid "Agregar dirección"
+msgstr "添加地址"
+
+msgid "Agregar mi primer método"
+msgstr "添加我的第一种方式"
+
+msgid "Agregar método"
+msgstr "添加方式"
+
+msgid "Al cambiar tu contraseña se cerrarán todas tus sesiones activas excepto esta."
+msgstr "更改密码后, 除本次会话外的所有活动会话都将关闭。"
+
+msgid "Al desactivar 2FA, tu cuenta será menos segura. ¿Estás seguro?"
+msgstr "停用双重验证后, 您的账户安全性会降低。确定吗?"
+
+msgid "Alemania"
+msgstr "德国"
+
+msgid "Altura (cm)"
+msgstr "身高 (cm)"
+
+msgid "Analíticas anónimas"
+msgstr "匿名分析"
+
+msgid "Apellido Materno"
+msgstr "母姓"
+
+msgid "Apellido Paterno"
+msgstr "父姓"
+
+msgid "Aquí puedes ver y descargar las facturas de tus compras. Cada factura corresponde a uno de tus pedidos."
+msgstr "您可以在此查看和下载购买商品的发票。每张发票对应您的一笔订单。"
+
+msgid "Argentina"
+msgstr "阿根廷"
+
+msgid "Así se verán los precios reales en tu cuenta."
+msgstr "您的账户中实际价格将显示为这样。"
+
+msgid "Avisos en tiempo real dentro de la app."
+msgstr "应用内实时通知。"
+
+msgid "Ayuda"
+msgstr "帮助"
+
+msgid "Ayúdanos a conocer tu cuerpo para recomendarte mejor."
+msgstr "请帮助我们了解您的体型, 以便更好地为您推荐。"
+
+msgid "Ayúdanos a mejorar con datos agregados"
+msgstr "请通过汇总数据帮助我们改进"
+
+msgid "Añade una capa extra de seguridad a tu cuenta"
+msgstr "为您的账户添加一层额外的安全保护"
+
+msgid "Año (AA)"
+msgstr "年 (YY)"
+
+msgid "Año de expiración inválido (2 dígitos)."
+msgstr "到期年份无效 (2 位数字)。"
+
+msgid "Borrar datos"
+msgstr "清除数据"
+
+msgid "Borrar intereses"
+msgstr "清除兴趣"
+
+msgid "Brasil"
+msgstr "巴西"
+
+msgid "Buscar productos..."
+msgstr "搜索商品..."
+
+msgid "CP"
+msgstr "邮编"
+
+msgid "CVC inválido (3 o 4 dígitos)."
+msgstr "CVC 无效 (3 或 4 位数字)。"
+
+msgid "Cada 2 meses"
+msgstr "每 2 个月"
+
+msgid "Cada pedido que hiciste abajo tiene su botón \"PDF\" para descargar su factura."
+msgstr "您在下方下的每笔订单都有一个\"PDF\"按钮, 可下载其发票。"
+
+msgid "Cadera (cm)"
+msgstr "臀围 (cm)"
+
+msgid "Calle"
+msgstr "街道"
+
+msgid "Calzado"
+msgstr "鞋履"
+
+msgid "Cambiar"
+msgstr "更改"
+
+msgid "Cambiar contraseña"
+msgstr "更改密码"
+
+msgid "Camisa / Blusa"
+msgstr "衬衫 / 女式衬衫"
+
+msgid "Cancelados"
+msgstr "已取消"
+
+msgid "Cancelar"
+msgstr "取消"
+
+msgid "Cargando intereses..."
+msgstr "正在加载兴趣..."
+
+msgid "Cargando métodos..."
+msgstr "正在加载方式..."
+
+msgid "Cargando productos..."
+msgstr "正在加载商品..."
+
+msgid "Cargando..."
+msgstr "加载中..."
+
+msgid "Categorías"
+msgstr "分类"
+
+msgid "Categorías que me interesan"
+msgstr "我感兴趣的分类"
+
+msgid "Cerrar Sesión"
+msgstr "退出登录"
+
+msgid "Cerrar sesiones"
+msgstr "关闭会话"
+
+msgid "Cerrar sesión en otros dispositivos"
+msgstr "在其他设备上退出登录"
+
+msgid "Chile"
+msgstr "智利"
+
+msgid "China"
+msgstr "中国"
+
+msgid "Cintura (cm)"
+msgstr "腰围 (cm)"
+
+msgid "Ciudad"
+msgstr "城市"
+
+msgid "Cliente"
+msgstr "客户"
+
+msgid "Cliente Consentido"
+msgstr "Cliente Consentido"
+
+msgid "Colombia"
+msgstr "哥伦比亚"
+
+msgid "Colonia"
+msgstr "街区"
+
+msgid "Colores favoritos"
+msgstr "喜欢的颜色"
+
+msgid "Colores que más sueles usar."
+msgstr "您最常用的颜色。"
+
+msgid "Como aparece en la tarjeta"
+msgstr "与卡片上显示的一致"
+
+msgid "Compartir con socios"
+msgstr "与合作伙伴分享"
+
+msgid "Completo"
+msgstr "完整"
+
+msgid "Complexión"
+msgstr "体型"
+
+msgid "Complexión guardada correctamente"
+msgstr "体型已成功保存"
+
+msgid "Comunicaciones"
+msgstr "通信设置"
+
+msgid "Configura el idioma de la interfaz y tu región para envíos."
+msgstr "设置界面语言和您的配送地区。"
+
+msgid "Configura tu RFC y régimen fiscal para futuras facturas."
+msgstr "为今后的发票设置您的 RFC 和税制。"
+
+msgid "Configura tus datos fiscales (RFC, razón social, etc.) una sola vez."
+msgstr "只需设置一次您的税务信息 (RFC、公司名称等)。"
+
+msgid "Configurar Verificación en Dos Pasos"
+msgstr "设置两步验证"
+
+msgid "Confirma tu contraseña actual"
+msgstr "确认您当前的密码"
+
+msgid "Confirma tu contraseña para continuar"
+msgstr "请确认密码以继续"
+
+msgid "Confirmaciones y estado de pedidos"
+msgstr "确认和订单状态"
+
+msgid "Confirmados"
+msgstr "已确认"
+
+msgid "Confirmar nueva contraseña"
+msgstr "确认新密码"
+
+msgid "Contraseña"
+msgstr "密码"
+
+msgid "Contraseña aceptable"
+msgstr "可接受的密码"
+
+msgid "Contraseña actual"
+msgstr "当前密码"
+
+msgid "Contraseña débil"
+msgstr "弱密码"
+
+msgid "Contraseña fuerte"
+msgstr "强密码"
+
+msgid "Contraseña muy fuerte"
+msgstr "非常强的密码"
+
+msgid "Copiar"
+msgstr "复制"
+
+msgid "Copiar todos"
+msgstr "全部复制"
+
+msgid "Correo electrónico"
+msgstr "电子邮箱"
+
+msgid "Cuenta eliminada. Redirigiendo..."
+msgstr "账户已删除。正在跳转..."
+
+msgid "Cuéntanos cómo usas nuestros productos."
+msgstr "请告诉我们您如何使用我们的产品。"
+
+msgid "Cuéntanos qué te interesa para mostrarte productos, marcas y contenido hechos para ti."
+msgstr "请告诉我们您的兴趣, 以便向您展示为您量身打造的产品、品牌和内容。"
+
+msgid "CÓDIGOS DE RESPALDO - ORION SYSTEM"
+msgstr "备用代码 - ORION SYSTEM"
+
+msgid "Código QR 2FA"
+msgstr "双重验证二维码"
+
+msgid "Código copiado al portapapeles"
+msgstr "代码已复制到剪贴板"
+
+msgid "Código de verificación"
+msgstr "验证码"
+
+msgid "Código incorrecto"
+msgstr "代码不正确"
+
+msgid "Códigos copiados al portapapeles"
+msgstr "代码已复制到剪贴板"
+
+msgid "Códigos regenerados correctamente"
+msgstr "代码已成功重新生成"
+
+msgid "Datos descargados correctamente"
+msgstr "数据已成功下载"
+
+msgid "Datos eliminados"
+msgstr "数据已删除"
+
+msgid "Datos fiscales"
+msgstr "税务信息"
+
+msgid "Datos fiscales guardados correctamente"
+msgstr "税务信息已成功保存"
+
+msgid "Debes marcar la casilla de confirmación"
+msgstr "您必须勾选确认框"
+
+msgid "Desactivar 2FA"
+msgstr "停用双重验证"
+
+msgid "Desactivar Verificación en Dos Pasos"
+msgstr "停用两步验证"
+
+msgid "Descarga"
+msgstr "下载"
+
+msgid "Descargar .txt"
+msgstr "下载 .txt"
+
+msgid "Descargar JSON"
+msgstr "下载 JSON"
+
+msgid "Descargar mis datos (PDF)"
+msgstr "下载我的数据 (PDF)"
+
+msgid "Deutsch (Deutschland)"
+msgstr "Deutsch (Deutschland)"
+
+msgid "Direcciones"
+msgstr "地址"
+
+msgid "Dirección"
+msgstr "地址"
+
+msgid "Distinta a la actual"
+msgstr "与当前的不同"
+
+msgid "Dólar estadounidense"
+msgstr "美元"
+
+msgid "Editar"
+msgstr "编辑"
+
+msgid "Editar Dirección"
+msgstr "编辑地址"
+
+msgid "Ej: Casa, Oficina"
+msgstr "例如: 家、办公室"
+
+msgid "El monedero digital se abrió en una vista dedicada para que puedas ver el saldo, la tarjeta y transferir sin recargar el perfil."
+msgstr "数字钱包已在专用视图中打开, 您可以在其中查看余额、卡片并进行转账, 而无需重新加载个人资料。"
+
+msgid "El programa de lealtad se abrió en una vista dedicada para que puedas ver tu nivel, puntos, cupones y beneficios sin recargar el perfil."
+msgstr "忠诚度计划已在专用视图中打开, 您可以在其中查看等级、积分、优惠券和权益, 而无需重新加载个人资料。"
+
+msgid "El servidor devolvió datos vacíos. Contacta a soporte."
+msgstr "服务器返回了空数据。请联系客服。"
+
+msgid "Elige cómo quieres que te contactemos. Puedes cambiarlo cuando quieras."
+msgstr "请选择您希望我们与您联系的方式。您可以随时更改。"
+
+msgid "Elige las categorías de productos que más te llaman la atención."
+msgstr "请选择最吸引您的商品分类。"
+
+msgid "Eliminando..."
+msgstr "正在删除..."
+
+msgid "Eliminar"
+msgstr "删除"
+
+msgid "Eliminar cuenta"
+msgstr "删除账户"
+
+msgid "Eliminar mi cuenta"
+msgstr "删除我的账户"
+
+msgid "Email"
+msgstr "邮箱"
+
+msgid "Email de PayPal"
+msgstr "PayPal 邮箱"
+
+msgid "Encuentra tu tienda"
+msgstr "查找您的商店"
+
+msgid "English (UK)"
+msgstr "English (UK)"
+
+msgid "English (US)"
+msgstr "English (US)"
+
+msgid "Entiendo que esta acción es permanente y no se puede deshacer."
+msgstr "我了解此操作是永久性的, 无法撤销。"
+
+msgid "Entre calles, piso, etc."
+msgstr "交叉街道、楼层等"
+
+msgid "Entrega estimada:"
+msgstr "预计送达:"
+
+msgid "Entregados"
+msgstr "已送达"
+
+msgid "Enviados"
+msgstr "已发货"
+
+msgid "Error"
+msgstr "错误"
+
+msgid "Error al cancelar"
+msgstr "取消时出错"
+
+msgid "Error al cargar"
+msgstr "加载错误"
+
+msgid "Error al cargar productos"
+msgstr "加载商品时出错"
+
+msgid "Error al eliminar la cuenta"
+msgstr "删除账户时出错"
+
+msgid "Error al guardar"
+msgstr "保存时出错"
+
+msgid "Error al guardar la tarjeta"
+msgstr "保存卡片时出错"
+
+msgid "Error al iniciar 2FA"
+msgstr "启动双重验证时出错"
+
+msgid "Error de conexión"
+msgstr "连接错误"
+
+msgid "Error de conexión al descargar tus datos"
+msgstr "下载您的数据时出现连接错误"
+
+msgid "Error de conexión: "
+msgstr "连接错误: "
+
+msgid "Error interno del servidor (500). Revisa la terminal de Flask para el traceback."
+msgstr "服务器内部错误 (500)。请查看 Flask 终端以获取回溯信息。"
+
+msgid "Escanea este código QR con la app."
+msgstr "请使用应用扫描此二维码。"
+
+msgid "España"
+msgstr "西班牙"
+
+msgid "Español (Argentina)"
+msgstr "Español (Argentina)"
+
+msgid "Español (Colombia)"
+msgstr "Español (Colombia)"
+
+msgid "Español (España)"
+msgstr "Español (España)"
+
+msgid "Español (México)"
+msgstr "Español (México)"
+
+msgid "Esta acción es permanente e irreversible."
+msgstr "此操作是永久性的, 不可逆转。"
+
+msgid "Esta acción es permanente y no se puede deshacer."
+msgstr "此操作是永久性的, 无法撤销。"
+
+msgid "Establecer como método predeterminado"
+msgstr "设为默认方式"
+
+msgid "Establecer como predeterminada"
+msgstr "设为默认"
+
+msgid "Estado"
+msgstr "州"
+
+msgid "Estado de mis pedidos"
+msgstr "我的订单状态"
+
+msgid "Estados Unidos"
+msgstr "美国"
+
+msgid "Estilos preferidos"
+msgstr "喜欢的风格"
+
+msgid "Esto invalidará todos los códigos anteriores y generará 8 nuevos."
+msgstr "这将使所有以前的代码失效, 并生成 8 个新代码。"
+
+msgid "Estos códigos te permitirán acceder a tu cuenta si pierdes tu teléfono."
+msgstr "如果您丢失了手机, 这些代码可让您访问账户。"
+
+msgid "Euro"
+msgstr "欧元"
+
+msgid "Explorar productos"
+msgstr "浏览商品"
+
+msgid "Factura"
+msgstr "发票"
+
+msgid "Facturación"
+msgstr "开票"
+
+msgid "Favoritos"
+msgstr "收藏"
+
+msgid "Fecha de Nacimiento"
+msgstr "出生日期"
+
+msgid "Fecha no disponible"
+msgstr "日期不可用"
+
+msgid "Foto actual:"
+msgstr "当前照片:"
+
+msgid "Foto de Perfil"
+msgstr "头像"
+
+msgid "Francia"
+msgstr "法国"
+
+msgid "Français (France)"
+msgstr "Français (France)"
+
+msgid "Frecuencia de compra"
+msgstr "购买频率"
+
+msgid "Gastos en general"
+msgstr "一般支出"
+
+msgid "Genera un reporte profesional con toda tu información personal: perfil, pedidos, direcciones, favoritos y más. Podrás guardarlo como PDF."
+msgstr "生成一份包含您所有个人信息的专业报告: 个人资料、订单、地址、收藏等。您可以将其保存为 PDF。"
+
+msgid "Generados:"
+msgstr "已生成:"
+
+msgid "General de Ley Personas Morales"
+msgstr "一般法 - 法人"
+
+msgid "Guarda tus códigos de respaldo"
+msgstr "保存您的备用代码"
+
+msgid "Guarda tus tallas y preferencias para que te recomendemos productos a tu medida. Esta información es privada."
+msgstr "保存您的尺码和偏好, 以便我们为您推荐合身的产品。此信息是私密的。"
+
+msgid "Guardado"
+msgstr "已保存"
+
+msgid "Guardando..."
+msgstr "正在保存..."
+
+msgid "Guardar"
+msgstr "保存"
+
+msgid "Guardar Cambios"
+msgstr "保存更改"
+
+msgid "Guardar cambios"
+msgstr "保存更改"
+
+msgid "Guardar datos fiscales"
+msgstr "保存税务信息"
+
+msgid "Guardar dirección"
+msgstr "保存地址"
+
+msgid "Guardar intereses"
+msgstr "保存兴趣"
+
+msgid "Guardar preferencias"
+msgstr "保存偏好设置"
+
+msgid "Guárdalos en un lugar seguro. No se volverán a mostrar."
+msgstr "请将其保存在安全的地方。它们不会再次显示。"
+
+msgid "Guía:"
+msgstr "指南:"
+
+msgid "Género"
+msgstr "性别"
+
+msgid "Historial de facturas"
+msgstr "发票历史"
+
+msgid "Hombre"
+msgstr "男"
+
+msgid "Honorarios médicos"
+msgstr "医疗费用"
+
+msgid "ID de pedido inválido"
+msgstr "订单 ID 无效"
+
+msgid "INICIAR SESIÓN"
+msgstr "登录"
+
+msgid "Idioma"
+msgstr "语言"
+
+msgid "Idioma de la interfaz"
+msgstr "界面语言"
+
+msgid "Idioma y Región"
+msgstr "语言和地区"
+
+msgid "Inactivo"
+msgstr "未启用"
+
+msgid "Información Personal"
+msgstr "个人信息"
+
+msgid "Ingresa el código de 6 dígitos que muestra la app."
+msgstr "请输入应用显示的 6 位数字代码。"
+
+msgid "Ingresa el nombre del titular."
+msgstr "请输入持卡人姓名。"
+
+msgid "Ingresa tu contraseña"
+msgstr "请输入您的密码"
+
+msgid "Ingresa un código de 6 dígitos"
+msgstr "请输入 6 位数字代码"
+
+msgid "Ingresa un email de PayPal válido."
+msgstr "请输入有效的 PayPal 邮箱。"
+
+msgid "Intereses"
+msgstr "兴趣"
+
+msgid "Intereses eliminados"
+msgstr "兴趣已删除"
+
+msgid "Intereses guardados correctamente"
+msgstr "兴趣已成功保存"
+
+msgid "Ir a la tienda"
+msgstr "前往商店"
+
+msgid "Italia"
+msgstr "意大利"
+
+msgid "Italiano (Italia)"
+msgstr "Italiano (Italia)"
+
+msgid "Japón"
+msgstr "日本"
+
+msgid "La ruta /mi-cuenta/eliminar-cuenta NO existe en el backend. Revisa web.py."
+msgstr "路由 /mi-cuenta/eliminar-cuenta 在后端不存在。请检查 web.py。"
+
+msgid "Las contraseñas coinciden"
+msgstr "密码一致"
+
+msgid "Las contraseñas no coinciden"
+msgstr "密码不一致"
+
+msgid "Libra esterlina"
+msgstr "英镑"
+
+msgid "Marcas favoritas"
+msgstr "喜欢的品牌"
+
+msgid "Medidas básicas"
+msgstr "基本尺寸"
+
+msgid "Mensual"
+msgstr "每月"
+
+msgid "Mes (MM)"
+msgstr "月 (MM)"
+
+msgid "Mes de expiración inválido (01-12)."
+msgstr "到期月份无效 (01-12)。"
+
+msgid "Mi Complexión"
+msgstr "我的体型"
+
+msgid "Mi Complexión y Tallas"
+msgstr "我的体型和尺码"
+
+msgid "Mi Cuenta"
+msgstr "我的账户"
+
+msgid "Mi Perfil"
+msgstr "我的个人资料"
+
+msgid "Mi cartera"
+msgstr "我的钱包"
+
+msgid "Mis Direcciones"
+msgstr "我的地址"
+
+msgid "Mis Favoritos"
+msgstr "我的收藏"
+
+msgid "Mis Intereses"
+msgstr "我的兴趣"
+
+msgid "Mis Pedidos"
+msgstr "我的订单"
+
+msgid "Mis tallas"
+msgstr "我的尺码"
+
+msgid "Modo sandbox: la tarjeta se tokeniza localmente sin enviar datos a ninguna pasarela externa."
+msgstr "沙盒模式: 卡片在本地进行令牌化, 不会向任何外部网关发送数据。"
+
+msgid "Moneda"
+msgstr "货币"
+
+msgid "Moneda en la que se muestran los precios."
+msgstr "价格显示的货币。"
+
+msgid "Mujer"
+msgstr "女"
+
+msgid "Método eliminado"
+msgstr "方式已删除"
+
+msgid "Método predeterminado actualizado"
+msgstr "默认方式已更新"
+
+msgid "Métodos de Pago"
+msgstr "付款方式"
+
+msgid "México"
+msgstr "墨西哥"
+
+msgid "Mínimo 8 caracteres"
+msgstr "至少 8 个字符"
+
+msgid "Newsletter mensual"
+msgstr "每月通讯"
+
+msgid "No hay categorías disponibles"
+msgstr "没有可用的分类"
+
+msgid "No hay productos disponibles para mostrar"
+msgstr "没有可显示的商品"
+
+msgid "No podrás recuperar la cuenta."
+msgstr "您将无法恢复账户。"
+
+msgid "No puedes cambiar tu correo desde aquí"
+msgstr "您无法在此处更改邮箱"
+
+msgid "No se encontró el modal de métodos de pago."
+msgstr "未找到付款方式弹窗。"
+
+msgid "No se pudieron cargar los métodos de pago guardados. Puedes agregar uno nuevo."
+msgstr "无法加载保存的付款方式。您可以添加一种新的。"
+
+msgid "No se pudieron descargar tus datos"
+msgstr "无法下载您的数据"
+
+msgid "No se pudo cargar. Intenta de nuevo."
+msgstr "无法加载。请重试。"
+
+msgid "No se pudo eliminar"
+msgstr "无法删除"
+
+msgid "No tienes direcciones registradas"
+msgstr "您没有已注册的地址"
+
+msgid "No tienes facturas disponibles porque aún no has realizado compras."
+msgstr "由于您尚未购买任何商品, 因此没有可用的发票。"
+
+msgid "No tienes métodos de pago guardados"
+msgstr "您没有保存的付款方式"
+
+msgid "No tienes pedidos realizados"
+msgstr "您没有已下的订单"
+
+msgid "No tienes productos en favoritos"
+msgstr "您的收藏中没有商品"
+
+msgid "Nombre"
+msgstr "姓名"
+
+msgid "Nombre del titular"
+msgstr "持卡人姓名"
+
+msgid "Nombre o empresa"
+msgstr "姓名或公司"
+
+msgid "Nombre(s)"
+msgstr "名"
+
+msgid "Nos ayuda a recomendarte productos para tus seres queridos."
+msgstr "这有助于我们为您所爱的人推荐产品。"
+
+msgid "Notificaciones push"
+msgstr "推送通知"
+
+msgid "Nueva Dirección"
+msgstr "新地址"
+
+msgid "Nueva contraseña"
+msgstr "新密码"
+
+msgid "Nuevo método de pago"
+msgstr "新的付款方式"
+
+msgid "Núm"
+msgstr "编号"
+
+msgid "Número de tarjeta"
+msgstr "卡号"
+
+msgid "Número de tarjeta inválido. Verifica los dígitos."
+msgstr "卡号无效。请检查数字。"
+
+msgid "O ingresa este código manualmente:"
+msgstr "或手动输入此代码:"
+
+msgid "Ocasional"
+msgstr "偶尔"
+
+msgid "Ofertas de terceros seleccionados"
+msgstr "精选第三方优惠"
+
+msgid "Ofertas y descuentos"
+msgstr "优惠和折扣"
+
+msgid "Pago en tienda (OXXO)"
+msgstr "店内付款 (OXXO)"
+
+msgid "Pago en tienda agregado"
+msgstr "已添加店内付款"
+
+msgid "Pantalón"
+msgstr "裤子"
+
+msgid "Paso 1:"
+msgstr "步骤 1:"
+
+msgid "Paso 2:"
+msgstr "步骤 2:"
+
+msgid "Paso 3:"
+msgstr "步骤 3:"
+
+msgid "PayPal agregado correctamente"
+msgstr "PayPal 已成功添加"
+
+msgid "Pecho (cm)"
+msgstr "胸围 (cm)"
+
+msgid "Pedido"
+msgstr "订单"
+
+msgid "Pedido cancelado correctamente"
+msgstr "订单已成功取消"
+
+msgid "Pedidos"
+msgstr "订单"
+
+msgid "Pendiente"
+msgstr "待处理"
+
+msgid "Pendientes"
+msgstr "待处理"
+
+msgid "Perderás tus puntos, cupones y saldo del monedero."
+msgstr "您将失去积分、优惠券和钱包余额。"
+
+msgid "Perfil"
+msgstr "个人资料"
+
+msgid "Personalización de experiencia"
+msgstr "体验个性化"
+
+msgid "Personas Físicas con Actividades Empresariales"
+msgstr "从事商业活动的个人"
+
+msgid "Perú"
+msgstr "秘鲁"
+
+msgid "Peso (kg)"
+msgstr "体重 (kg)"
+
+msgid "Peso argentino"
+msgstr "阿根廷比索"
+
+msgid "Peso chileno"
+msgstr "智利比索"
+
+msgid "Peso colombiano"
+msgstr "哥伦比亚比索"
+
+msgid "Peso mexicano"
+msgstr "墨西哥比索"
+
+msgid "Portugal"
+msgstr "葡萄牙"
+
+msgid "Português (Brasil)"
+msgstr "Português (Brasil)"
+
+msgid "Português (Portugal)"
+msgstr "Português (Portugal)"
+
+msgid "Predeterminada"
+msgstr "默认"
+
+msgid "Predeterminar"
+msgstr "设为默认"
+
+msgid "Preferencias de Comunicación"
+msgstr "通信偏好设置"
+
+msgid "Preferencias de idioma guardadas correctamente"
+msgstr "语言偏好设置已成功保存"
+
+msgid "Preferencias guardadas correctamente"
+msgstr "偏好设置已成功保存"
+
+msgid "Prefiero no decirlo"
+msgstr "不愿透露"
+
+msgid "Preparando..."
+msgstr "准备中..."
+
+msgid "Privacidad"
+msgstr "隐私"
+
+msgid "Privacidad guardada correctamente"
+msgstr "隐私设置已成功保存"
+
+msgid "Privacidad y Datos"
+msgstr "隐私与数据"
+
+msgid "Producto eliminado de favoritos"
+msgstr "商品已从收藏中删除"
+
+msgid "Promociones exclusivas"
+msgstr "独家促销"
+
+msgid "Promociones y ofertas"
+msgstr "促销与优惠"
+
+msgid "Protegido con app autenticadora"
+msgstr "受身份验证应用保护"
+
+msgid "Quincenal"
+msgstr "每两周"
+
+msgid "Quitar de favoritos"
+msgstr "从收藏中删除"
+
+msgid "RFC"
+msgstr "RFC"
+
+msgid "Razón social"
+msgstr "公司名称"
+
+msgid "Real brasileño"
+msgstr "巴西雷亚尔"
+
+msgid "Recargar facturas"
+msgstr "重新加载发票"
+
+msgid "Recibe actualizaciones rápidas sobre tus pedidos."
+msgstr "接收有关您订单的快速更新。"
+
+msgid "Recibe novedades, promociones y confirmaciones de pedidos."
+msgstr "接收新品、促销和订单确认信息。"
+
+msgid "Referencia generada al finalizar la compra"
+msgstr "结账时生成的参考号"
+
+msgid "Referencias"
+msgstr "参考信息"
+
+msgid "Regenerar"
+msgstr "重新生成"
+
+msgid "Regenerar códigos de respaldo"
+msgstr "重新生成备用代码"
+
+msgid "Registrado"
+msgstr "已注册"
+
+msgid "Región / País"
+msgstr "地区 / 国家"
+
+msgid "Respuesta inesperada del servidor (HTTP "
+msgstr "服务器意外响应 (HTTP "
+
+msgid "Respuesta no-JSON del servidor"
+msgstr "服务器返回非 JSON 响应"
+
+msgid "Régimen fiscal"
+msgstr "税制"
+
+msgid "Se borrarán tus datos personales, favoritos y preferencias."
+msgstr "您的个人数据、收藏和偏好设置将被删除。"
+
+msgid "Se generará una referencia para pagar en efectivo al finalizar tu compra."
+msgstr "结账时将生成一个现金付款参考号。"
+
+msgid "Seguridad"
+msgstr "安全"
+
+msgid "Seguridad de la Cuenta"
+msgstr "账户安全"
+
+msgid "Selecciona"
+msgstr "选择"
+
+msgid "Selecciona el idioma en el que quieres ver la tienda."
+msgstr "请选择您希望查看商店的语言。"
+
+msgid "Selecciona las marcas que más te gustan."
+msgstr "请选择您最喜欢的品牌。"
+
+msgid "Selecciona los estilos que más te gustan (puedes elegir varios)."
+msgstr "请选择您最喜欢的风格 (可多选)。"
+
+msgid "Semanal"
+msgstr "每周"
+
+msgid "Servicios"
+msgstr "服务"
+
+msgid "Si aún no has hecho compras, no verás facturas disponibles."
+msgstr "如果您尚未购买任何商品, 将看不到可用的发票。"
+
+msgid "Si notas actividad sospechosa, cierra todas las sesiones."
+msgstr "如果您发现可疑活动, 请关闭所有会话。"
+
+msgid "Sin datos"
+msgstr "无数据"
+
+msgid "Sin obligaciones fiscales"
+msgstr "无纳税义务"
+
+msgid "Sin teléfono registrado"
+msgstr "未注册电话"
+
+msgid "Sin verificar"
+msgstr "未验证"
+
+msgid "Sueldos y Salarios"
+msgstr "工资与薪水"
+
+msgid "Sujetador"
+msgstr "文胸"
+
+msgid "Sí, desactivar"
+msgstr "是, 停用"
+
+msgid "Sí, eliminar mi cuenta"
+msgstr "是, 删除我的账户"
+
+msgid "Tarjeta agregada correctamente (sandbox)"
+msgstr "卡片已成功添加 (沙盒)"
+
+msgid "Tarjeta de crédito / débito"
+msgstr "信用卡 / 借记卡"
+
+msgid "Teléfono"
+msgstr "电话"
+
+msgid "Tipo de método"
+msgstr "方式类型"
+
+msgid "Todos"
+msgstr "全部"
+
+msgid "Total"
+msgstr "总计"
+
+msgid "Trimestral"
+msgstr "每季度"
+
+msgid "Tu contraseña"
+msgstr "您的密码"
+
+msgid "Tu contraseña actual"
+msgstr "您当前的密码"
+
+msgid "Tu cuenta está protegida con verificación en dos pasos. Cada vez que inicies sesión se te pedirá un código de tu app autenticadora."
+msgstr "您的账户受两步验证保护。每次登录时, 系统都会要求您提供身份验证应用中的代码。"
+
+msgid "Tu sesión expiró. Cierra el modal, recarga la página e inicia sesión de nuevo."
+msgstr "您的会话已过期。请关闭弹窗, 重新加载页面并再次登录。"
+
+msgid "Tus pedidos se conservarán por temas fiscales, pero sin acceso desde tu cuenta."
+msgstr "您的订单将因税务原因保留, 但无法从您的账户访问。"
+
+msgid "Tus tallas habituales en cada categoría."
+msgstr "您在每个分类中的常用尺码。"
+
+msgid "Un número"
+msgstr "一个数字"
+
+msgid "Un símbolo (!@#$...)"
+msgstr "一个符号 (!@#$...)"
+
+msgid "Una mayúscula"
+msgstr "一个大写字母"
+
+msgid "Una minúscula"
+msgstr "一个小写字母"
+
+msgid "Usar mi historial para recomendaciones"
+msgstr "使用我的历史记录进行推荐"
+
+msgid "Uso de CFDI"
+msgstr "CFDI 用途"
+
+msgid "Ver detalle"
+msgstr "查看详情"
+
+msgid "Ver factura PDF"
+msgstr "查看 PDF 发票"
+
+msgid "Ver producto"
+msgstr "查看商品"
+
+msgid "Ver todos"
+msgstr "查看全部"
+
+msgid "Ver y descargar PDF"
+msgstr "查看并下载 PDF"
+
+msgid "Verificación en dos pasos"
+msgstr "两步验证"
+
+msgid "Verificado"
+msgstr "已验证"
+
+msgid "Vista previa"
+msgstr "预览"
+
+msgid "WhatsApp / SMS"
+msgstr "WhatsApp / 短信"
+
+msgid "Ya los guardé"
+msgstr "我已保存"
+
+msgid "Yen japonés"
+msgstr "日元"
+
+msgid "Yuan chino"
+msgstr "人民币"
+
+msgid "artículos"
+msgstr "件商品"
+
+msgid "códigos de respaldo"
+msgstr "备用代码"
+
+msgid "en tu teléfono."
+msgstr "在您的手机上。"
+
+msgid "o"
+msgstr "或"
+
+msgid "productos"
+msgstr "商品"
+
+msgid "¡2FA activado correctamente!"
+msgstr "双重验证已成功启用!"
+
+msgid "© 2026 ORION SYSTEM. Todos los derechos reservados."
+msgstr "© 2026 ORION SYSTEM. 版权所有。"
+
+msgid "¿Borrar todos tus datos de complexión?"
+msgstr "删除所有体型数据吗?"
+
+msgid "¿Borrar todos tus intereses guardados?"
+msgstr "删除所有已保存的兴趣吗?"
+
+msgid "¿Cerrar todas las sesiones?"
+msgstr "关闭所有会话吗?"
+
+msgid "¿Con qué frecuencia compras en línea?"
+msgstr "您多久在线购物一次?"
+
+msgid "¿Cómo funciona?"
+msgstr "如何使用?"
+
+msgid "¿Eliminar esta dirección?"
+msgstr "删除此地址吗?"
+
+msgid "¿Eliminar este método de pago?"
+msgstr "删除此付款方式吗?"
+
+msgid "¿Estás completamente seguro? Esta acción no se puede deshacer."
+msgstr "您完全确定吗? 此操作无法撤销。"
+
+msgid "¿Estás seguro de cancelar este pedido?"
+msgstr "确定要取消此订单吗?"
+
+msgid "¿Para quién compras?"
+msgstr "您为谁购物?"
+
+msgid "¿Quitar este producto de favoritos?"
+msgstr "将此商品从收藏中删除吗?"
+
+msgid "Última actualización:"
+msgstr "上次更新:"
+
+msgid "Última actualización: hace más de 6 meses"
+msgstr "上次更新: 6 个多月前"
+
+msgid "⚠️ Guárdalos en un lugar seguro. Cada código solo puede usarse una vez."
+msgstr "⚠️ 请将其保存在安全的地方。每个代码只能使用一次。"
+
+msgid "中文 (简体)"
+msgstr "中文 (简体)"
+
+msgid "日本語 (日本)"
+msgstr "日本語 (日本)"
+

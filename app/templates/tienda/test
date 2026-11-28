@@ -1,0 +1,5 @@
+> db.auditoria.find({}, {usuario:1, accion:1, fecha:1}).sort({fecha:-1}).limit(4)
+{ usuario: "Itzel", accion: "producto.crear",        fecha: ISODate("2026-11-07T15:10:44Z") }
+{ usuario: "Itzel", accion: "producto.editar",       fecha: ISODate("2026-11-07T15:12:09Z") }
+{ usuario: "Itzel", accion: "pedido.cambiar_estado", fecha: ISODate("2026-11-07T15:20:31Z") }
+{ usuario: "Itzel", accion: "producto.eliminar",     fecha: ISODate("2026-11-07T15:25:02Z") }

@@ -1,0 +1,74 @@
+[
+  {
+    "_id": "6a255e480313ce21243e3f85",
+    "nombre": "Hombre"
+  },
+  {
+    "_id": "6a255e540313ce21243e3f86",
+    "nombre": "Calzado"
+  },
+  {
+    "_id": "6a255e610313ce21243e3f87",
+    "nombre": "Tenis"
+  },
+  {
+    "_id": "6a26016c052774790d51f869",
+    "nombre": "Mujer"
+  },
+  {
+    "_id": "6a2601ba052774790d51f86a",
+    "nombre": "Fashion Fest"
+  },
+  {
+    "_id": "6a2601c3052774790d51f86b",
+    "nombre": "Ropa "
+  },
+  {
+    "_id": "6a2722b859e0f2d4426355ae",
+    "nombre": "zapatos"
+  },
+  {
+    "_id": "6a2722dc59e0f2d4426355af",
+    "nombre": "Tenis casuales"
+  },
+  {
+    "_id": "6a2723ec59e0f2d4426355b1",
+    "nombre": "vestidos"
+  },
+  {
+    "_id": "6a27ecbbd767c49467fc739d",
+    "nombre": "Zapatillas"
+  },
+  {
+    "_id": "6a27ee85d767c49467fc739f",
+    "nombre": "Blusas"
+  },
+  {
+    "_id": "6a27f11cd767c49467fc73a3",
+    "nombre": "Ropa"
+  },
+  {
+    "_id": "6a27f132d767c49467fc73a4",
+    "nombre": "Camisas"
+  },
+  {
+    "_id": "6a388bee5b8b4d92ef34b205",
+    "nombre": "Playera"
+  },
+  {
+    "_id": "6a388ea27006fe5671e06ab0",
+    "nombre": "Electronicos"
+  },
+  {
+    "_id": "6a388eaf7006fe5671e06ab1",
+    "nombre": "Mac"
+  },
+  {
+    "_id": "6a388eba7006fe5671e06ab2",
+    "nombre": "Telefonos"
+  },
+  {
+    "_id": "6acc306693d6514f7c09c7fb",
+    "nombre": "Lenovo"
+  }
+]

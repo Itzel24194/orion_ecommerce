@@ -1,0 +1,3896 @@
+# ORION - Traducciones (es) de la tanda i18n (27 plantillas)
+# Generado desde i18n_batch/done/. Solo tanda; NO reemplaza messages.po.
+# Para usarlo: ver merge_batch_idiomas.ps1 (rellena solo los msgstr vacíos de tu messages.po).
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ORION\n"
+"Language: es\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid " Foto subida"
+msgstr " Foto subida"
+
+msgid " Outfit generado"
+msgstr " Outfit generado"
+
+msgid " a tu carrito?"
+msgstr " a tu carrito?"
+
+msgid " aplicado. Quítalo primero para usar otro."
+msgstr " aplicado. Quítalo primero para usar otro."
+
+msgid "\" de tu carrito?"
+msgstr "\" de tu carrito?"
+
+msgid "\" no existe. Tus cupones: "
+msgstr "\" no existe. Tus cupones: "
+
+msgid ""
+"\". Prueba con otra palabra o usa los botones de abajo para contactarnos."
+msgstr ""
+"\". Prueba con otra palabra o usa los botones de abajo para contactarnos."
+
+msgid "${mensaje}"
+msgstr "${mensaje}"
+
+msgid "${p.nombre}"
+msgstr "${p.nombre}"
+
+msgid "% OFF"
+msgstr "% OFF"
+
+msgid "% OFF extra"
+msgstr "% OFF extra"
+
+msgid "% de bonificación"
+msgstr "% de bonificación"
+
+msgid "% de regreso"
+msgstr "% de regreso"
+
+msgid "&times;"
+msgstr "&times;"
+
+msgid "+10K"
+msgstr "+10K"
+
+msgid "+50K"
+msgstr "+50K"
+
+msgid ""
+".\n"
+"                Para usar otro, primero quita el cupón actual con el botón de arriba."
+msgstr ""
+".\n"
+"                Para usar otro, primero quita el cupón actual con el botón de arriba."
+
+msgid ". Tu subtotal: $"
+msgstr ". Tu subtotal: $"
+
+msgid ".mensaje-cliente, .mensaje-admin, .mensaje-ia"
+msgstr ".mensaje-cliente, .mensaje-admin, .mensaje-ia"
+
+msgid "1 a 4 unidades"
+msgstr "1 a 4 unidades"
+
+msgid "1-4 unidades"
+msgstr "1-4 unidades"
+
+msgid "10 o más unidades"
+msgstr "10 o más unidades"
+
+msgid "10+ unidades"
+msgstr "10+ unidades"
+
+msgid "5 a 9 unidades"
+msgstr "5 a 9 unidades"
+
+msgid "5-9 unidades"
+msgstr "5-9 unidades"
+
+msgid "<i class=\"bi bi-"
+msgstr "<i class=\"bi bi-"
+
+msgid "? Esta acción no se puede deshacer."
+msgstr "? Esta acción no se puede deshacer."
+
+msgid "A diferencia de otras tiendas, en"
+msgstr "A diferencia de otras tiendas, en"
+
+msgid "A todo México en compras seleccionadas"
+msgstr "A todo México en compras seleccionadas"
+
+msgid "AGREGAR A LA BOLSA"
+msgstr "AGREGAR A LA BOLSA"
+
+msgid "AYUDA"
+msgstr "AYUDA"
+
+msgid "Abrir menú"
+msgstr "Abrir menú"
+
+msgid "Abrir mi tienda"
+msgstr "Abrir mi tienda"
+
+msgid "Abrir mi tienda ahora"
+msgstr "Abrir mi tienda ahora"
+
+msgid "Abrir tu tienda toma 5 minutos. El proceso es simple."
+msgstr "Abrir tu tienda toma 5 minutos. El proceso es simple."
+
+msgid "Accede a toda la audiencia de ORION desde el día uno."
+msgstr "Accede a toda la audiencia de ORION desde el día uno."
+
+msgid "Acceso a caja preferente"
+msgstr "Acceso a caja preferente"
+
+msgid "Acceso anticipado a rebajas y nuevos productos"
+msgstr "Acceso anticipado a rebajas y nuevos productos"
+
+msgid "Accesorios"
+msgstr "Accesorios"
+
+msgid ""
+"Aceptamos tarjeta de crédito/débito, PayPal, OXXO y transferencia bancaria. "
+"El método se elige al finalizar la compra."
+msgstr ""
+"Aceptamos tarjeta de crédito/débito, PayPal, OXXO y transferencia bancaria. "
+"El método se elige al finalizar la compra."
+
+msgid "Activa"
+msgstr "Activa"
+
+msgid "Activa tu fondo de efectivo"
+msgstr "Activa tu fondo de efectivo"
+
+msgid "Activar servicio"
+msgstr "Activar servicio"
+
+msgid "Acumula compras y sube de nivel para desbloquear más beneficios."
+msgstr "Acumula compras y sube de nivel para desbloquear más beneficios."
+
+msgid ""
+"Acumula puntos en cada compra y desbloquea beneficios reales: envíos gratis,"
+" descuentos exclusivos, acceso anticipado a lanzamientos y atención "
+"prioritaria."
+msgstr ""
+"Acumula puntos en cada compra y desbloquea beneficios reales: envíos gratis,"
+" descuentos exclusivos, acceso anticipado a lanzamientos y atención "
+"prioritaria."
+
+msgid "Acumulado"
+msgstr "Acumulado"
+
+msgid ""
+"Administra tus listas, revisa los regalos reservados y comparte el link con "
+"tus invitados."
+msgstr ""
+"Administra tus listas, revisa los regalos reservados y comparte el link con "
+"tus invitados."
+
+msgid "Agotado"
+msgstr "Agotado"
+
+msgid "Agrega los productos de"
+msgstr "Agrega los productos de"
+
+msgid "Agrega más al carrito"
+msgstr "Agrega más al carrito"
+
+msgid "Agrega productos desde el catálogo."
+msgstr "Agrega productos desde el catálogo."
+
+msgid "Agrega productos para comenzar tu compra."
+msgstr "Agrega productos para comenzar tu compra."
+
+msgid "Agrega tus medidas y te recomendamos la talla ideal."
+msgstr "Agrega tus medidas y te recomendamos la talla ideal."
+
+msgid "Agregado a favoritos"
+msgstr "Agregado a favoritos"
+
+msgid "Agregado a tus favoritos"
+msgstr "Agregado a tus favoritos"
+
+msgid "Agregar a favoritos"
+msgstr "Agregar a favoritos"
+
+msgid "Agregar fotos"
+msgstr "Agregar fotos"
+
+msgid "Agregar mis medidas"
+msgstr "Agregar mis medidas"
+
+msgid "Agregar más fotos"
+msgstr "Agregar más fotos"
+
+msgid "Ahorra ya"
+msgstr "Ahorra ya"
+
+msgid "Ahí puedes actualizar tu nombre, teléfono, dirección y foto de perfil."
+msgstr ""
+"Ahí puedes actualizar tu nombre, teléfono, dirección y foto de perfil."
+
+msgid ""
+"Ahí verás el estado de cada pedido y la guía de rastreo cuando esté "
+"disponible."
+msgstr ""
+"Ahí verás el estado de cada pedido y la guía de rastreo cuando esté "
+"disponible."
+
+msgid "Algún comentario sobre tu pedido..."
+msgstr "Algún comentario sobre tu pedido..."
+
+msgid "Altura"
+msgstr "Altura"
+
+msgid "Ancho"
+msgstr "Ancho"
+
+msgid "Anterior"
+msgstr "Anterior"
+
+msgid "Antes de empezar:"
+msgstr "Antes de empezar:"
+
+msgid "Aplicada"
+msgstr "Aplicada"
+
+msgid "Aplicado al carrito"
+msgstr "Aplicado al carrito"
+
+msgid "Aplicando..."
+msgstr "Aplicando..."
+
+msgid "Aplicar"
+msgstr "Aplicar"
+
+msgid "Aplicar promoción"
+msgstr "Aplicar promoción"
+
+msgid "App Store"
+msgstr "App Store"
+
+msgid "Aprobadas"
+msgstr "Aprobadas"
+
+msgid ""
+"Aquí puedes ver el estado de tus devoluciones y cancelarlas si aún están "
+"pendientes."
+msgstr ""
+"Aquí puedes ver el estado de tus devoluciones y cancelarlas si aún están "
+"pendientes."
+
+msgid "Arma tu lista, compártela con tus invitados y recibe"
+msgstr "Arma tu lista, compártela con tus invitados y recibe"
+
+msgid "Arma tu look"
+msgstr "Arma tu look"
+
+msgid "Arrepentimiento de compra"
+msgstr "Arrepentimiento de compra"
+
+msgid "Artículos"
+msgstr "Artículos"
+
+msgid "Artículos relacionados"
+msgstr "Artículos relacionados"
+
+msgid "Asistente"
+msgstr "Asistente"
+
+msgid "Atención al cliente"
+msgstr "Atención al cliente"
+
+msgid "Automotriz"
+msgstr "Automotriz"
+
+msgid "Avatar"
+msgstr "Avatar"
+
+msgid "Aviso de privacidad"
+msgstr "Aviso de privacidad"
+
+msgid "Aún no has seleccionado ningún producto."
+msgstr "Aún no has seleccionado ningún producto."
+
+msgid "Aún no hay opiniones sobre este producto."
+msgstr "Aún no hay opiniones sobre este producto."
+
+msgid "Aún no tienes cupones disponibles"
+msgstr "Aún no tienes cupones disponibles"
+
+msgid "Aún no tienes mesas de regalos"
+msgstr "Aún no tienes mesas de regalos"
+
+msgid "Aún no tienes movimientos de puntos"
+msgstr "Aún no tienes movimientos de puntos"
+
+msgid "Baby Shower"
+msgstr "Baby Shower"
+
+msgid "Banco"
+msgstr "Banco"
+
+msgid "Basado en tus medidas, tu talla recomendada es:"
+msgstr "Basado en tus medidas, tu talla recomendada es:"
+
+msgid "Bautizo"
+msgstr "Bautizo"
+
+msgid "Belleza"
+msgstr "Belleza"
+
+msgid "Bienvenida"
+msgstr "Bienvenida"
+
+msgid "Bienvenido a las promociones exclusivas de ORION."
+msgstr "Bienvenido a las promociones exclusivas de ORION."
+
+msgid "Boda"
+msgstr "Boda"
+
+msgid "Bonificación 10%"
+msgstr "Bonificación 10%"
+
+msgid "Bonificación Mesas:"
+msgstr "Bonificación Mesas:"
+
+msgid "Bonificación por Mesas de Regalo"
+msgstr "Bonificación por Mesas de Regalo"
+
+msgid "Bonificación:"
+msgstr "Bonificación:"
+
+msgid "Brazos"
+msgstr "Brazos"
+
+msgid "Bronce"
+msgstr "Bronce"
+
+msgid "Buscando..."
+msgstr "Buscando..."
+
+msgid "Buscar"
+msgstr "Buscar"
+
+msgid "Buscar en el centro de ayuda"
+msgstr "Buscar en el centro de ayuda"
+
+msgid "Buscar productos"
+msgstr "Buscar productos"
+
+msgid "Buscar productos... (ej: licuadora, toallas)"
+msgstr "Buscar productos... (ej: licuadora, toallas)"
+
+msgid "Buscar servicios..."
+msgstr "Buscar servicios..."
+
+msgid "C.P."
+msgstr "C.P."
+
+msgid "CLABE interbancaria (18 dígitos)"
+msgstr "CLABE interbancaria (18 dígitos)"
+
+msgid "COMPRAS"
+msgstr "COMPRAS"
+
+msgid "CON INTERÉS"
+msgstr "CON INTERÉS"
+
+msgid "CP:"
+msgstr "CP:"
+
+msgid "CVC inválido"
+msgstr "CVC inválido"
+
+msgid "CVV"
+msgstr "CVV"
+
+msgid "CVV •••"
+msgstr "CVV •••"
+
+msgid "Caderas"
+msgstr "Caderas"
+
+msgid "Calculando opciones..."
+msgstr "Calculando opciones..."
+
+msgid "Calificación"
+msgstr "Calificación"
+
+msgid "Calle y número"
+msgstr "Calle y número"
+
+msgid "Camisas"
+msgstr "Camisas"
+
+msgid "Canceladas"
+msgstr "Canceladas"
+
+msgid "Cancelando..."
+msgstr "Cancelando..."
+
+msgid "Cancelar Devolución"
+msgstr "Cancelar Devolución"
+
+msgid "Cancelar pedido"
+msgstr "Cancelar pedido"
+
+msgid "Cantidad:"
+msgstr "Cantidad:"
+
+msgid "Cargo único a la tarjeta"
+msgstr "Cargo único a la tarjeta"
+
+msgid "Carrito"
+msgstr "Carrito"
+
+msgid "Categoría"
+msgstr "Categoría"
+
+msgid "Categorías que vas a vender"
+msgstr "Categorías que vas a vender"
+
+msgid "Catálogo"
+msgstr "Catálogo"
+
+msgid "Catálogo General"
+msgstr "Catálogo General"
+
+msgid "Centro de Ayuda"
+msgstr "Centro de Ayuda"
+
+msgid "Centro de ayuda"
+msgstr "Centro de ayuda"
+
+msgid "Cerrada"
+msgstr "Cerrada"
+
+msgid "Cerrar"
+msgstr "Cerrar"
+
+msgid "Chaqueta"
+msgstr "Chaqueta"
+
+msgid "Chaquetas"
+msgstr "Chaquetas"
+
+msgid "Chat en vivo"
+msgstr "Chat en vivo"
+
+msgid "Checkout"
+msgstr "Checkout"
+
+msgid "Cintura"
+msgstr "Cintura"
+
+msgid "Ciudad / Estado"
+msgstr "Ciudad / Estado"
+
+msgid "Click"
+msgstr "Click"
+
+msgid "Click & Collect"
+msgstr "Click & Collect"
+
+msgid "Cliente Bronce"
+msgstr "Cliente Bronce"
+
+msgid "Clientes"
+msgstr "Clientes"
+
+msgid "Clientes activos"
+msgstr "Clientes activos"
+
+msgid "Clientes felices"
+msgstr "Clientes felices"
+
+msgid "Club ORION"
+msgstr "Club ORION"
+
+msgid "Cobertura nacional"
+msgstr "Cobertura nacional"
+
+msgid "Colección Primavera 2026"
+msgstr "Colección Primavera 2026"
+
+msgid "Collect"
+msgstr "Collect"
+
+msgid "Collect Pro"
+msgstr "Collect Pro"
+
+msgid "Colonia / CP"
+msgstr "Colonia / CP"
+
+msgid "Color"
+msgstr "Color"
+
+msgid "Color:"
+msgstr "Color:"
+
+msgid "Combinación no disponible"
+msgstr "Combinación no disponible"
+
+msgid "Combo"
+msgstr "Combo"
+
+msgid "Comentario"
+msgstr "Comentario"
+
+msgid "Comentarios (opcional)"
+msgstr "Comentarios (opcional)"
+
+msgid "Comentarios sobre tu pedido..."
+msgstr "Comentarios sobre tu pedido..."
+
+msgid "Comisión"
+msgstr "Comisión"
+
+msgid "Comisión propuesta (%)"
+msgstr "Comisión propuesta (%)"
+
+msgid "Como aparece en el banco"
+msgstr "Como aparece en el banco"
+
+msgid "Comparte tu experiencia y ayuda a otros compradores."
+msgstr "Comparte tu experiencia y ayuda a otros compradores."
+
+msgid "Comparte tu mesa"
+msgstr "Comparte tu mesa"
+
+msgid "Comparte tu opinión con otros compradores."
+msgstr "Comparte tu opinión con otros compradores."
+
+msgid "Compartir"
+msgstr "Compartir"
+
+msgid "Complementa con"
+msgstr "Complementa con"
+
+msgid "Completa el formulario. Revisaremos tu solicitud en menos de 24 horas."
+msgstr ""
+"Completa el formulario. Revisaremos tu solicitud en menos de 24 horas."
+
+msgid "Completa los campos obligatorios (*)"
+msgstr "Completa los campos obligatorios (*)"
+
+msgid "Completa tus datos para ver tu silueta personalizada 👆"
+msgstr "Completa tus datos para ver tu silueta personalizada 👆"
+
+msgid "Complexión y Tallas"
+msgstr "Complexión y Tallas"
+
+msgid "Compra"
+msgstr "Compra"
+
+msgid "Compra 100% segura"
+msgstr "Compra 100% segura"
+
+msgid "Compra desde tu móvil y obtén beneficios exclusivos."
+msgstr "Compra desde tu móvil y obtén beneficios exclusivos."
+
+msgid "Compra en línea"
+msgstr "Compra en línea"
+
+msgid "Compra en tiendas de emprendedores y vende en ORION."
+msgstr "Compra en tiendas de emprendedores y vende en ORION."
+
+msgid "Compra mínima:"
+msgstr "Compra mínima:"
+
+msgid "Compra mínima: $"
+msgstr "Compra mínima: $"
+
+msgid "Compra por categoría"
+msgstr "Compra por categoría"
+
+msgid "Compra segura"
+msgstr "Compra segura"
+
+msgid "Compra verificada"
+msgstr "Compra verificada"
+
+msgid "Comprar Ahora"
+msgstr "Comprar Ahora"
+
+msgid "Compras"
+msgstr "Compras"
+
+msgid "Compras realizadas"
+msgstr "Compras realizadas"
+
+msgid "Comunicación"
+msgstr "Comunicación"
+
+msgid "Con Devolución"
+msgstr "Con Devolución"
+
+msgid "Conectando..."
+msgstr "Conectando..."
+
+msgid "Confirma tu pago para que podamos preparar tu pedido."
+msgstr "Confirma tu pago para que podamos preparar tu pedido."
+
+msgid "Confirmar"
+msgstr "Confirmar"
+
+msgid "Confirmar pago $"
+msgstr "Confirmar pago $"
+
+msgid "Confirmar regalo"
+msgstr "Confirmar regalo"
+
+msgid "Confirmar tarjeta guardada"
+msgstr "Confirmar tarjeta guardada"
+
+msgid "Conoce algunas de las tiendas que ya están vendiendo en ORION."
+msgstr "Conoce algunas de las tiendas que ya están vendiendo en ORION."
+
+msgid "Conocer más"
+msgstr "Conocer más"
+
+msgid "Contacta a soporte para más información."
+msgstr "Contacta a soporte para más información."
+
+msgid "Contactar"
+msgstr "Contactar"
+
+msgid "Contactar por"
+msgstr "Contactar por"
+
+msgid "Contacto"
+msgstr "Contacto"
+
+msgid "Contribuir"
+msgstr "Contribuir"
+
+msgid "Contribuir con efectivo"
+msgstr "Contribuir con efectivo"
+
+msgid "Copiado"
+msgstr "Copiado"
+
+msgid "Copiar código"
+msgstr "Copiar código"
+
+msgid "Copiar link"
+msgstr "Copiar link"
+
+msgid "Correo"
+msgstr "Correo"
+
+msgid "Crea primero la mesa para generar el link"
+msgstr "Crea primero la mesa para generar el link"
+
+msgid "Crea tu Mesa de Regalos"
+msgstr "Crea tu Mesa de Regalos"
+
+msgid "Crea tu lista para bodas, baby showers, XV años y más. Recibe"
+msgstr "Crea tu lista para bodas, baby showers, XV años y más. Recibe"
+
+msgid "Crea tu mesa, comparte y recibe bonificación."
+msgstr "Crea tu mesa, comparte y recibe bonificación."
+
+msgid ""
+"Crea tu primera mesa para bodas, baby showers, XV años y más. Recibe regalos"
+" y 10% de bonificación."
+msgstr ""
+"Crea tu primera mesa para bodas, baby showers, XV años y más. Recibe regalos"
+" y 10% de bonificación."
+
+msgid ""
+"Crea y administra tus mesas de regalos, comparte tus eventos y consulta las "
+"aportaciones recibidas."
+msgstr ""
+"Crea y administra tus mesas de regalos, comparte tus eventos y consulta las "
+"aportaciones recibidas."
+
+msgid "Creación gratuita"
+msgstr "Creación gratuita"
+
+msgid "Creando..."
+msgstr "Creando..."
+
+msgid "Crear Mesa de Regalos"
+msgstr "Crear Mesa de Regalos"
+
+msgid "Crear cuenta"
+msgstr "Crear cuenta"
+
+msgid "Crear mi mesa"
+msgstr "Crear mi mesa"
+
+msgid "Crear mi primera mesa"
+msgstr "Crear mi primera mesa"
+
+msgid "Crear nueva mesa"
+msgstr "Crear nueva mesa"
+
+msgid "Cuenta activa"
+msgstr "Cuenta activa"
+
+msgid "Cumpleaños"
+msgstr "Cumpleaños"
+
+msgid "Cupones"
+msgstr "Cupones"
+
+msgid "Cupones personalizados según tu historial de compra"
+msgstr "Cupones personalizados según tu historial de compra"
+
+msgid "Cupones personalizados según tu nivel y comportamiento."
+msgstr "Cupones personalizados según tu nivel y comportamiento."
+
+msgid "Cupón"
+msgstr "Cupón"
+
+msgid "Cupón \""
+msgstr "Cupón \""
+
+msgid "Cupón aplicado"
+msgstr "Cupón aplicado"
+
+msgid "Cupón no válido"
+msgstr "Cupón no válido"
+
+msgid "Cuéntanos qué pasó. Revisaremos tu solicitud en 24-48 hrs."
+msgstr "Cuéntanos qué pasó. Revisaremos tu solicitud en 24-48 hrs."
+
+msgid "Cuéntanos qué te pareció el producto"
+msgstr "Cuéntanos qué te pareció el producto"
+
+msgid "Cuéntanos sobre tu celebración para personalizar tu mesa."
+msgstr "Cuéntanos sobre tu celebración para personalizar tu mesa."
+
+msgid "Código"
+msgstr "Código"
+
+msgid "Código Postal"
+msgstr "Código Postal"
+
+msgid "Código de seguridad"
+msgstr "Código de seguridad"
+
+msgid "Código:"
+msgstr "Código:"
+
+msgid "Cómo devolver un producto y plazos."
+msgstr "Cómo devolver un producto y plazos."
+
+msgid "Cómo funciona"
+msgstr "Cómo funciona"
+
+msgid "DIGITAL"
+msgstr "DIGITAL"
+
+msgid "Datos Fiscales"
+msgstr "Datos Fiscales"
+
+msgid "Datos bancarios (para recibir pagos)"
+msgstr "Datos bancarios (para recibir pagos)"
+
+msgid "Datos de envío"
+msgstr "Datos de envío"
+
+msgid "Datos de la tarjeta"
+msgstr "Datos de la tarjeta"
+
+msgid "Datos de la tienda"
+msgstr "Datos de la tienda"
+
+msgid "Datos del evento"
+msgstr "Datos del evento"
+
+msgid "Dañado en transporte"
+msgstr "Dañado en transporte"
+
+msgid "Delgada"
+msgstr "Delgada"
+
+msgid "Deportes"
+msgstr "Deportes"
+
+msgid "Deportivo"
+msgstr "Deportivo"
+
+msgid "Descarga nuestra App"
+msgstr "Descarga nuestra App"
+
+msgid "Descargar"
+msgstr "Descargar"
+
+msgid "Descargar factura"
+msgstr "Descargar factura"
+
+msgid "Descripción"
+msgstr "Descripción"
+
+msgid "Descripción de tu tienda"
+msgstr "Descripción de tu tienda"
+
+msgid "Descubre"
+msgstr "Descubre"
+
+msgid "Descubre la nueva colección de ropa y calzado."
+msgstr "Descubre la nueva colección de ropa y calzado."
+
+msgid "Descubre lo más nuevo →"
+msgstr "Descubre lo más nuevo →"
+
+msgid "Descubre lo último en ropa y calzado para tu día a día."
+msgstr "Descubre lo último en ropa y calzado para tu día a día."
+
+msgid "Descubre tiendas de emprendedores. ¿Tienes un negocio?"
+msgstr "Descubre tiendas de emprendedores. ¿Tienes un negocio?"
+
+msgid "Descubrir"
+msgstr "Descubrir"
+
+msgid "Descuento"
+msgstr "Descuento"
+
+msgid "Descuento ("
+msgstr "Descuento ("
+
+msgid "Descuento por volumen"
+msgstr "Descuento por volumen"
+
+msgid "Descuento volumen"
+msgstr "Descuento volumen"
+
+msgid "Descuentos y beneficios exclusivos para ti"
+msgstr "Descuentos y beneficios exclusivos para ti"
+
+msgid "Desde"
+msgstr "Desde"
+
+msgid "Desde $0"
+msgstr "Desde $0"
+
+msgid "Destacada"
+msgstr "Destacada"
+
+msgid "Detalle"
+msgstr "Detalle"
+
+msgid "Detalle Pedido Cliente #"
+msgstr "Detalle Pedido Cliente #"
+
+msgid "Detalle del Pedido"
+msgstr "Detalle del Pedido"
+
+msgid "Detalles de tu pedido"
+msgstr "Detalles de tu pedido"
+
+msgid "Detalles del producto"
+msgstr "Detalles del producto"
+
+msgid "Devoluciones"
+msgstr "Devoluciones"
+
+msgid "Devolución"
+msgstr "Devolución"
+
+msgid "Devolución cancelada correctamente"
+msgstr "Devolución cancelada correctamente"
+
+msgid "Devolución en proceso"
+msgstr "Devolución en proceso"
+
+msgid "Devolución fácil"
+msgstr "Devolución fácil"
+
+msgid "Devolución gratis 30 días"
+msgstr "Devolución gratis 30 días"
+
+msgid "Devolución:"
+msgstr "Devolución:"
+
+msgid "Dirección de envío"
+msgstr "Dirección de envío"
+
+msgid "Dirección de la tienda"
+msgstr "Dirección de la tienda"
+
+msgid "Diseñados para tu comodidad"
+msgstr "Diseñados para tu comodidad"
+
+msgid "Disfruta de tus beneficios exclusivos de Cliente Consentido"
+msgstr "Disfruta de tus beneficios exclusivos de Cliente Consentido"
+
+msgid "Disp."
+msgstr "Disp."
+
+msgid "Disponibilidad"
+msgstr "Disponibilidad"
+
+msgid "Disponible"
+msgstr "Disponible"
+
+msgid "Disponible ("
+msgstr "Disponible ("
+
+msgid "Disponible en la página principal."
+msgstr "Disponible en la página principal."
+
+msgid "Documento generado automáticamente ·"
+msgstr "Documento generado automáticamente ·"
+
+msgid "Domicilio"
+msgstr "Domicilio"
+
+msgid "EN USO"
+msgstr "EN USO"
+
+msgid "Editar mis medidas"
+msgstr "Editar mis medidas"
+
+msgid "Efectivo"
+msgstr "Efectivo"
+
+msgid "El CVV debe tener 3 dígitos"
+msgstr "El CVV debe tener 3 dígitos"
+
+msgid "El Puerto del E-commerce"
+msgstr "El Puerto del E-commerce"
+
+msgid "El monto mínimo es $100"
+msgstr "El monto mínimo es $100"
+
+msgid "El monto mínimo para 3 MSI es"
+msgstr "El monto mínimo para 3 MSI es"
+
+msgid "El pedido no contiene productos"
+msgstr "El pedido no contiene productos"
+
+msgid ""
+"El puerto del e-commerce donde encuentras todo lo que necesitas con estilo y"
+" calidad."
+msgstr ""
+"El puerto del e-commerce donde encuentras todo lo que necesitas con estilo y"
+" calidad."
+
+msgid "El servidor devolvió una respuesta no válida"
+msgstr "El servidor devolvió una respuesta no válida"
+
+msgid "Electrónica"
+msgstr "Electrónica"
+
+msgid "Elegance"
+msgstr "Elegance"
+
+msgid ""
+"Elige el regalo que quieras obsequiar. Si ya está reservado, puedes "
+"contribuir al fondo de efectivo."
+msgstr ""
+"Elige el regalo que quieras obsequiar. Si ya está reservado, puedes "
+"contribuir al fondo de efectivo."
+
+msgid "Elige tus regalos"
+msgstr "Elige tus regalos"
+
+msgid "Email de contacto"
+msgstr "Email de contacto"
+
+msgid "Email inválido"
+msgstr "Email inválido"
+
+msgid "Email pedidos"
+msgstr "Email pedidos"
+
+msgid "Email promociones"
+msgstr "Email promociones"
+
+msgid "Empezar a comprar"
+msgstr "Empezar a comprar"
+
+msgid "Empieza a vender"
+msgstr "Empieza a vender"
+
+msgid "En ORION unimos"
+msgstr "En ORION unimos"
+
+msgid "En la pantalla de login, haz clic en"
+msgstr "En la pantalla de login, haz clic en"
+
+msgid "En revisión por el equipo"
+msgstr "En revisión por el equipo"
+
+msgid "En stock"
+msgstr "En stock"
+
+msgid "En tránsito"
+msgstr "En tránsito"
+
+msgid "Encontramos una respuesta. Te llevamos a ella…"
+msgstr "Encontramos una respuesta. Te llevamos a ella…"
+
+msgid ""
+"Encuentra respuestas rápidas a tus dudas. Escribe una palabra (ej. envío, "
+"devolución, pago) y te llevamos a la respuesta."
+msgstr ""
+"Encuentra respuestas rápidas a tus dudas. Escribe una palabra (ej. envío, "
+"devolución, pago) y te llevamos a la respuesta."
+
+msgid "Enter"
+msgstr "Enter"
+
+msgid "Entrega en 1 día"
+msgstr "Entrega en 1 día"
+
+msgid "Entrega estimada en 1 día hábil"
+msgstr "Entrega estimada en 1 día hábil"
+
+msgid "Entregado"
+msgstr "Entregado"
+
+msgid "Enviando tu foto y prendas al motor de IA..."
+msgstr "Enviando tu foto y prendas al motor de IA..."
+
+msgid "Enviando..."
+msgstr "Enviando..."
+
+msgid "Enviar Solicitud"
+msgstr "Enviar Solicitud"
+
+msgid "Enviar correo"
+msgstr "Enviar correo"
+
+msgid "Enviar opinión"
+msgstr "Enviar opinión"
+
+msgid "Enviar solicitud"
+msgstr "Enviar solicitud"
+
+msgid "Envío"
+msgstr "Envío"
+
+msgid "Envío a domicilio"
+msgstr "Envío a domicilio"
+
+msgid "Envío gratis"
+msgstr "Envío gratis"
+
+msgid "Envío gratis a partir del nivel Plata"
+msgstr "Envío gratis a partir del nivel Plata"
+
+msgid "Envío prioritario"
+msgstr "Envío prioritario"
+
+msgid "Envíos"
+msgstr "Envíos"
+
+msgid "Envíos gratis"
+msgstr "Envíos gratis"
+
+msgid "Envíos y entregas"
+msgstr "Envíos y entregas"
+
+msgid "Error al agregar al carrito"
+msgstr "Error al agregar al carrito"
+
+msgid "Error al aplicar promoción"
+msgstr "Error al aplicar promoción"
+
+msgid "Error al cancelar el pedido"
+msgstr "Error al cancelar el pedido"
+
+msgid "Error al cargar cupones"
+msgstr "Error al cargar cupones"
+
+msgid "Error al cargar las opciones MSI."
+msgstr "Error al cargar las opciones MSI."
+
+msgid "Error al conectar con el servidor"
+msgstr "Error al conectar con el servidor"
+
+msgid "Error al contribuir"
+msgstr "Error al contribuir"
+
+msgid "Error al crear la mesa"
+msgstr "Error al crear la mesa"
+
+msgid "Error al eliminar"
+msgstr "Error al eliminar"
+
+msgid "Error al enviar"
+msgstr "Error al enviar"
+
+msgid "Error al enviar mensaje."
+msgstr "Error al enviar mensaje."
+
+msgid "Error al iniciar conversación."
+msgstr "Error al iniciar conversación."
+
+msgid "Error al iniciar conversación:"
+msgstr "Error al iniciar conversación:"
+
+msgid "Error al quitar el cupón"
+msgstr "Error al quitar el cupón"
+
+msgid "Error al reservar"
+msgstr "Error al reservar"
+
+msgid "Error de conexión al guardar medidas"
+msgstr "Error de conexión al guardar medidas"
+
+msgid "Error de conexión al preparar el outfit."
+msgstr "Error de conexión al preparar el outfit."
+
+msgid "Error de conexión al procesar el pago"
+msgstr "Error de conexión al procesar el pago"
+
+msgid "Error de conexión."
+msgstr "Error de conexión."
+
+msgid "Error en la recarga"
+msgstr "Error en la recarga"
+
+msgid "Error inesperado al procesar el pago"
+msgstr "Error inesperado al procesar el pago"
+
+msgid "Error:"
+msgstr "Error:"
+
+msgid ""
+"Es un espacio donde emprendedores y pequeñas marcas venden sus productos "
+"dentro de ORION. Todos los vendedores pasan por un proceso de verificación."
+msgstr ""
+"Es un espacio donde emprendedores y pequeñas marcas venden sus productos "
+"dentro de ORION. Todos los vendedores pasan por un proceso de verificación."
+
+msgid ""
+"Es una lista de regalos para bodas, baby showers, XV años y más. Tus "
+"invitados compran de tu lista y tú recibes una"
+msgstr ""
+"Es una lista de regalos para bodas, baby showers, XV años y más. Tus "
+"invitados compran de tu lista y tú recibes una"
+
+msgid "Escape"
+msgstr "Escape"
+
+msgid "Escribe al menos una palabra (ej. \"envío\", \"devolución\", \"OXXO\")."
+msgstr "Escribe al menos una palabra (ej. \"envío\", \"devolución\", \"OXXO\")."
+
+msgid "Escribe tu mensaje..."
+msgstr "Escribe tu mensaje..."
+
+msgid "Escribe tu opinión"
+msgstr "Escribe tu opinión"
+
+msgid "Escribe un mensaje..."
+msgstr "Escribe un mensaje..."
+
+msgid "Escríbenos a"
+msgstr "Escríbenos a"
+
+msgid "Escríbenos y te ayudamos personalmente. Elige el canal que prefieras."
+msgstr "Escríbenos y te ayudamos personalmente. Elige el canal que prefieras."
+
+msgid "Especialidades"
+msgstr "Especialidades"
+
+msgid "Espera aprobación"
+msgstr "Espera aprobación"
+
+msgid "Esta acción no se puede deshacer."
+msgstr "Esta acción no se puede deshacer."
+
+msgid "Esta combinación no tiene stock disponible"
+msgstr "Esta combinación no tiene stock disponible"
+
+msgid "Esta tienda aún no tiene productos"
+msgstr "Esta tienda aún no tiene productos"
+
+msgid "Estado de mi solicitud"
+msgstr "Estado de mi solicitud"
+
+msgid "Estamos empacando tus productos."
+msgstr "Estamos empacando tus productos."
+
+msgid "Estamos preparando todo para el envío."
+msgstr "Estamos preparando todo para el envío."
+
+msgid "Estamos revisando tu solicitud para"
+msgstr "Estamos revisando tu solicitud para"
+
+msgid "Este cupón ya está aplicado a tu carrito."
+msgstr "Este cupón ya está aplicado a tu carrito."
+
+msgid "Este cupón ya expiró."
+msgstr "Este cupón ya expiró."
+
+msgid "Este cupón ya fue utilizado."
+msgstr "Este cupón ya fue utilizado."
+
+msgid ""
+"Este es tu espacio exclusivo. Disfruta de descuentos, recomendaciones "
+"personalizadas y beneficios únicos."
+msgstr ""
+"Este es tu espacio exclusivo. Disfruta de descuentos, recomendaciones "
+"personalizadas y beneficios únicos."
+
+msgid "Este pedido ya no está activo."
+msgstr "Este pedido ya no está activo."
+
+msgid "Estilo"
+msgstr "Estilo"
+
+msgid "Estilo Urbano"
+msgstr "Estilo Urbano"
+
+msgid "Estimado"
+msgstr "Estimado"
+
+msgid "Esto puede tomar unos segundos."
+msgstr "Esto puede tomar unos segundos."
+
+msgid "Estrellas"
+msgstr "Estrellas"
+
+msgid "Evento"
+msgstr "Evento"
+
+msgid "Experience"
+msgstr "Experience"
+
+msgid "Experiencia ORION"
+msgstr "Experiencia ORION"
+
+msgid "Experiencias disponibles ahora"
+msgstr "Experiencias disponibles ahora"
+
+msgid "Explora"
+msgstr "Explora"
+
+msgid "Explora nuestro catálogo y encuentra los productos que necesitas."
+msgstr "Explora nuestro catálogo y encuentra los productos que necesitas."
+
+msgid "Explorar"
+msgstr "Explorar"
+
+msgid "Explorar catálogo"
+msgstr "Explorar catálogo"
+
+msgid "Explorar el catálogo"
+msgstr "Explorar el catálogo"
+
+msgid "Explorar marca"
+msgstr "Explorar marca"
+
+msgid "Explorar servicios"
+msgstr "Explorar servicios"
+
+msgid "Faltan $"
+msgstr "Faltan $"
+
+msgid "Fecha"
+msgstr "Fecha"
+
+msgid "Fecha de entrega real"
+msgstr "Fecha de entrega real"
+
+msgid "Fecha de expiración"
+msgstr "Fecha de expiración"
+
+msgid "Fecha de expiración inválida (MM / AA)"
+msgstr "Fecha de expiración inválida (MM / AA)"
+
+msgid "Fecha de nacimiento"
+msgstr "Fecha de nacimiento"
+
+msgid "Fecha del evento *"
+msgstr "Fecha del evento *"
+
+msgid "Fecha del pedido"
+msgstr "Fecha del pedido"
+
+msgid "Fecha entrega estimada"
+msgstr "Fecha entrega estimada"
+
+msgid "Filtros"
+msgstr "Filtros"
+
+msgid "Filtros activos:"
+msgstr "Filtros activos:"
+
+msgid "Finalizar compra"
+msgstr "Finalizar compra"
+
+msgid "Fondo de"
+msgstr "Fondo de"
+
+msgid "Fondo de efectivo"
+msgstr "Fondo de efectivo"
+
+msgid "Fondo efectivo"
+msgstr "Fondo efectivo"
+
+msgid "Fondo:"
+msgstr "Fondo:"
+
+msgid "Foto de perfil"
+msgstr "Foto de perfil"
+
+msgid "Fotos (opcional)"
+msgstr "Fotos (opcional)"
+
+msgid "Fotos actuales (marca para eliminar):"
+msgstr "Fotos actuales (marca para eliminar):"
+
+msgid "Garantía"
+msgstr "Garantía"
+
+msgid "Garantía Origen"
+msgstr "Garantía Origen"
+
+msgid "Gasto acumulado"
+msgstr "Gasto acumulado"
+
+msgid "Gasto:"
+msgstr "Gasto:"
+
+msgid "Generado:"
+msgstr "Generado:"
+
+msgid "Generando tu simulación..."
+msgstr "Generando tu simulación..."
+
+msgid "Generando..."
+msgstr "Generando..."
+
+msgid "Global:"
+msgstr "Global:"
+
+msgid "Google Play"
+msgstr "Google Play"
+
+msgid "Graduación"
+msgstr "Graduación"
+
+msgid "Gratis"
+msgstr "Gratis"
+
+msgid "Guardar como PDF"
+msgstr "Guardar como PDF"
+
+msgid "Guardar esta tarjeta para futuras compras"
+msgstr "Guardar esta tarjeta para futuras compras"
+
+msgid "Guardar mis medidas"
+msgstr "Guardar mis medidas"
+
+msgid "HOLA,"
+msgstr "HOLA,"
+
+msgid "Hasta"
+msgstr "Hasta"
+
+msgid "Hasta 12 MSI"
+msgstr "Hasta 12 MSI"
+
+msgid "Haz clic en"
+msgstr "Haz clic en"
+
+msgid "Hecho con"
+msgstr "Hecho con"
+
+msgid "Hemos enviado un enlace de activación a:"
+msgstr "Hemos enviado un enlace de activación a:"
+
+msgid "Herramientas"
+msgstr "Herramientas"
+
+msgid "Historial de cupones usados"
+msgstr "Historial de cupones usados"
+
+msgid "Historial de puntos"
+msgstr "Historial de puntos"
+
+msgid "Historial de rutas"
+msgstr "Historial de rutas"
+
+msgid "Hogar"
+msgstr "Hogar"
+
+msgid "Hola,"
+msgstr "Hola,"
+
+msgid "Hombros"
+msgstr "Hombros"
+
+msgid "Horario"
+msgstr "Horario"
+
+msgid "Horas"
+msgstr "Horas"
+
+msgid "ID interno"
+msgstr "ID interno"
+
+msgid "IVA (16%)"
+msgstr "IVA (16%)"
+
+msgid "Inactiva"
+msgstr "Inactiva"
+
+msgid "Ingresa el nombre del titular"
+msgstr "Ingresa el nombre del titular"
+
+msgid "Ingresa tu nombre"
+msgstr "Ingresa tu nombre"
+
+msgid ""
+"Ingresa tu número de pedido y correo electrónico para rastrear tu compra"
+msgstr ""
+"Ingresa tu número de pedido y correo electrónico para rastrear tu compra"
+
+msgid "Ingresa un código"
+msgstr "Ingresa un código"
+
+msgid "Ingresa un monto válido"
+msgstr "Ingresa un monto válido"
+
+msgid "Inicia sesión para continuar"
+msgstr "Inicia sesión para continuar"
+
+msgid "Iniciar Sesión"
+msgstr "Iniciar Sesión"
+
+msgid "Iniciar conversación"
+msgstr "Iniciar conversación"
+
+msgid "Iniciar sesión"
+msgstr "Iniciar sesión"
+
+msgid "Iniciar sesión → Crear cuenta"
+msgstr "Iniciar sesión → Crear cuenta"
+
+msgid "Inicio"
+msgstr "Inicio"
+
+msgid "Inspírate"
+msgstr "Inspírate"
+
+msgid "Invitados que han regalado"
+msgstr "Invitados que han regalado"
+
+msgid "Ir a Mis Pedidos"
+msgstr "Ir a Mis Pedidos"
+
+msgid "Ir al chat"
+msgstr "Ir al chat"
+
+msgid "Juguetes"
+msgstr "Juguetes"
+
+msgid "K+"
+msgstr "K+"
+
+msgid "Lamentablemente tu solicitud para"
+msgstr "Lamentablemente tu solicitud para"
+
+msgid "Lanzamiento Exclusivo"
+msgstr "Lanzamiento Exclusivo"
+
+msgid "Libros"
+msgstr "Libros"
+
+msgid "Limpiar"
+msgstr "Limpiar"
+
+msgid "Limpiar todo"
+msgstr "Limpiar todo"
+
+msgid "Link"
+msgstr "Link"
+
+msgid "Link copiado al portapapeles"
+msgstr "Link copiado al portapapeles"
+
+msgid "Lista de regalos"
+msgstr "Lista de regalos"
+
+msgid "Listo"
+msgstr "Listo"
+
+msgid ""
+"Llega a miles de clientes, gestiona tu inventario y recibe pagos "
+"automáticos. Tú te encargas del producto, nosotros de la plataforma."
+msgstr ""
+"Llega a miles de clientes, gestiona tu inventario y recibe pagos "
+"automáticos. Tú te encargas del producto, nosotros de la plataforma."
+
+msgid "Llegará aproximadamente el"
+msgstr "Llegará aproximadamente el"
+
+msgid "Llegará en la fecha estimada."
+msgstr "Llegará en la fecha estimada."
+
+msgid "Llena el formulario con los datos de tu tienda y datos fiscales."
+msgstr "Llena el formulario con los datos de tu tienda y datos fiscales."
+
+msgid "Lo más buscado"
+msgstr "Lo más buscado"
+
+msgid "Lo más vendido de la semana"
+msgstr "Lo más vendido de la semana"
+
+msgid "Lo sentimos, esta combinación no tiene stock disponible"
+msgstr "Lo sentimos, esta combinación no tiene stock disponible"
+
+msgid "Login"
+msgstr "Login"
+
+msgid "Logística"
+msgstr "Logística"
+
+msgid "Look"
+msgstr "Look"
+
+msgid "Los 4 dígitos al reverso de tu tarjeta"
+msgstr "Los 4 dígitos al reverso de tu tarjeta"
+
+msgid "Los favoritos"
+msgstr "Los favoritos"
+
+msgid ""
+"Los invitados podrán aportar desde $100 MXN. Todo suma a tu monedero "
+"electrónico."
+msgstr ""
+"Los invitados podrán aportar desde $100 MXN. Todo suma a tu monedero "
+"electrónico."
+
+msgid "Los más vendidos"
+msgstr "Los más vendidos"
+
+msgid ""
+"Los pedidos se procesan en 1–2 días hábiles. El envío estándar tarda 3–5 "
+"días hábiles. Si tu pedido supera los 50 artículos, se considera envío "
+"prioritario con entrega en 1 día hábil."
+msgstr ""
+"Los pedidos se procesan en 1–2 días hábiles. El envío estándar tarda 3–5 "
+"días hábiles. Si tu pedido supera los 50 artículos, se considera envío "
+"prioritario con entrega en 1 día hábil."
+
+msgid "Los sneakers más buscados de la temporada."
+msgstr "Los sneakers más buscados de la temporada."
+
+msgid "Los últimos 4 dígitos de la tarjeta deben ser 4 números"
+msgstr "Los últimos 4 dígitos de la tarjeta deben ser 4 números"
+
+msgid "Lun a Vie"
+msgstr "Lun a Vie"
+
+msgid "MARCAS DESTACADAS"
+msgstr "MARCAS DESTACADAS"
+
+msgid "MONEDERO"
+msgstr "MONEDERO"
+
+msgid "Mapa en vivo"
+msgstr "Mapa en vivo"
+
+msgid "Marca"
+msgstr "Marca"
+
+msgid "Marca oficial"
+msgstr "Marca oficial"
+
+msgid "Marcar como inapropiado"
+msgstr "Marcar como inapropiado"
+
+msgid "Marcas"
+msgstr "Marcas"
+
+msgid "Marketplace"
+msgstr "Marketplace"
+
+msgid "Marketplace ORION"
+msgstr "Marketplace ORION"
+
+msgid "Marketplace → Vender en ORION"
+msgstr "Marketplace → Vender en ORION"
+
+msgid "Mascotas"
+msgstr "Mascotas"
+
+msgid "Material"
+msgstr "Material"
+
+msgid "Mayorista"
+msgstr "Mayorista"
+
+msgid "Media"
+msgstr "Media"
+
+msgid "Medidas guardadas correctamente"
+msgstr "Medidas guardadas correctamente"
+
+msgid "Mejores precios"
+msgstr "Mejores precios"
+
+msgid "Menos de $500"
+msgstr "Menos de $500"
+
+msgid "Mensaje para tus invitados (opcional)"
+msgstr "Mensaje para tus invitados (opcional)"
+
+msgid "Mesa de Regalos"
+msgstr "Mesa de Regalos"
+
+msgid "Mesa de Regalos ORION"
+msgstr "Mesa de Regalos ORION"
+
+msgid "Mesa de Regalos → Crear mi mesa"
+msgstr "Mesa de Regalos → Crear mi mesa"
+
+msgid "Mesa de regalos"
+msgstr "Mesa de regalos"
+
+msgid "Mesa eliminada correctamente"
+msgstr "Mesa eliminada correctamente"
+
+msgid "Meses Sin Intereses"
+msgstr "Meses Sin Intereses"
+
+msgid "Meta personalizada (opcional)"
+msgstr "Meta personalizada (opcional)"
+
+msgid "Meta:"
+msgstr "Meta:"
+
+msgid "Meta: $"
+msgstr "Meta: $"
+
+msgid "Mi Carrito"
+msgstr "Mi Carrito"
+
+msgid "Mi Cartera"
+msgstr "Mi Cartera"
+
+msgid "Mi cuenta"
+msgstr "Mi cuenta"
+
+msgid "Mi cuenta → Mis pedidos"
+msgstr "Mi cuenta → Mis pedidos"
+
+msgid "Mi cuenta → Perfil"
+msgstr "Mi cuenta → Perfil"
+
+msgid "Mi fotografía"
+msgstr "Mi fotografía"
+
+msgid "Mi panel"
+msgstr "Mi panel"
+
+msgid "Mi tienda"
+msgstr "Mi tienda"
+
+msgid "Miembro desde"
+msgstr "Miembro desde"
+
+msgid "Miles de clientes"
+msgstr "Miles de clientes"
+
+msgid ""
+"Miles de productos, marcas verificadas y envío gratis a todo México. Todo en"
+" un solo lugar."
+msgstr ""
+"Miles de productos, marcas verificadas y envío gratis a todo México. Todo en"
+" un solo lugar."
+
+msgid ""
+"Miles de productos, marcas verificadas y envíos a todo México. Compra fácil,"
+" rápido y seguro."
+msgstr ""
+"Miles de productos, marcas verificadas y envíos a todo México. Compra fácil,"
+" rápido y seguro."
+
+msgid "Min"
+msgstr "Min"
+
+msgid "Mis Cupones"
+msgstr "Mis Cupones"
+
+msgid "Mis Cupones | ORION"
+msgstr "Mis Cupones | ORION"
+
+msgid "Mis Datos — ORION"
+msgstr "Mis Datos — ORION"
+
+msgid "Mis Devoluciones"
+msgstr "Mis Devoluciones"
+
+msgid "Mis Devoluciones | ORION"
+msgstr "Mis Devoluciones | ORION"
+
+msgid "Mis Mesas"
+msgstr "Mis Mesas"
+
+msgid "Mis Mesas de Regalos"
+msgstr "Mis Mesas de Regalos"
+
+msgid "Mis Pedidos | ORION"
+msgstr "Mis Pedidos | ORION"
+
+msgid "Mis Promociones"
+msgstr "Mis Promociones"
+
+msgid "Mis Promociones | ORION"
+msgstr "Mis Promociones | ORION"
+
+msgid "Mis cupones"
+msgstr "Mis cupones"
+
+msgid "Mis medidas"
+msgstr "Mis medidas"
+
+msgid "Mis mesas"
+msgstr "Mis mesas"
+
+msgid "Mis tarjetas guardadas"
+msgstr "Mis tarjetas guardadas"
+
+msgid "Moda"
+msgstr "Moda"
+
+msgid "Moda Urbana"
+msgstr "Moda Urbana"
+
+msgid "Monto a contribuir *"
+msgstr "Monto a contribuir *"
+
+msgid "Monto a recargar"
+msgstr "Monto a recargar"
+
+msgid "Monto a reembolsar"
+msgstr "Monto a reembolsar"
+
+msgid "Mostrando"
+msgstr "Mostrando"
+
+msgid "Mostrar:"
+msgstr "Mostrar:"
+
+msgid "Motivo"
+msgstr "Motivo"
+
+msgid "Motivo:"
+msgstr "Motivo:"
+
+msgid "Multiplicador 2x"
+msgstr "Multiplicador 2x"
+
+msgid "Muslo sup."
+msgstr "Muslo sup."
+
+msgid "MÁS VENDIDOS"
+msgstr "MÁS VENDIDOS"
+
+msgid "Más de $10000"
+msgstr "Más de $10000"
+
+msgid "Más productos de"
+msgstr "Más productos de"
+
+msgid "Más stock"
+msgstr "Más stock"
+
+msgid "Más vendido"
+msgstr "Más vendido"
+
+msgid "Más vendidos"
+msgstr "Más vendidos"
+
+msgid "Máx"
+msgstr "Máx"
+
+msgid "Método de pago"
+msgstr "Método de pago"
+
+msgid "Métodos aceptados, facturación y seguridad."
+msgstr "Métodos aceptados, facturación y seguridad."
+
+msgid "Métodos pago"
+msgstr "Métodos pago"
+
+msgid "México |"
+msgstr "México |"
+
+msgid "Mín"
+msgstr "Mín"
+
+msgid "Mín."
+msgstr "Mín."
+
+msgid "Mín. $"
+msgstr "Mín. $"
+
+msgid "N/A"
+msgstr "N/A"
+
+msgid "NUEVA COLECCIÓN"
+msgstr "NUEVA COLECCIÓN"
+
+msgid "Necesitas una cuenta para escribir opiniones, votar o reportar."
+msgstr "Necesitas una cuenta para escribir opiniones, votar o reportar."
+
+msgid "Newsletter"
+msgstr "Newsletter"
+
+msgid "Nivel"
+msgstr "Nivel"
+
+msgid "Nivel actual"
+msgstr "Nivel actual"
+
+msgid "Nivel actual:"
+msgstr "Nivel actual:"
+
+msgid "Nivel de stock"
+msgstr "Nivel de stock"
+
+msgid "Nivel máximo 🏆"
+msgstr "Nivel máximo 🏆"
+
+msgid "Niveles de Cliente Consentido"
+msgstr "Niveles de Cliente Consentido"
+
+msgid "No corresponde a lo pedido"
+msgstr "No corresponde a lo pedido"
+
+msgid "No disponible"
+msgstr "No disponible"
+
+msgid "No encontramos productos"
+msgstr "No encontramos productos"
+
+msgid "No encontramos resultados para \""
+msgstr "No encontramos resultados para \""
+
+msgid "No encontramos tu registro de lealtad. Visita /mi-lealtad primero."
+msgstr "No encontramos tu registro de lealtad. Visita /mi-lealtad primero."
+
+msgid "No especificado"
+msgstr "No especificado"
+
+msgid "No fue posible iniciar la simulación."
+msgstr "No fue posible iniciar la simulación."
+
+msgid "No fue posible procesar la recarga"
+msgstr "No fue posible procesar la recarga"
+
+msgid "No fue posible subir la fotografía."
+msgstr "No fue posible subir la fotografía."
+
+msgid "No has registrado datos fiscales."
+msgstr "No has registrado datos fiscales."
+
+msgid "No hay devoluciones con ese estado"
+msgstr "No hay devoluciones con ese estado"
+
+msgid "No hay mensajes aún. ¡Escribe algo!"
+msgstr "No hay mensajes aún. ¡Escribe algo!"
+
+msgid "No hay planes MSI disponibles para este monto."
+msgstr "No hay planes MSI disponibles para este monto."
+
+msgid "No hay productos disponibles"
+msgstr "No hay productos disponibles"
+
+msgid "No hay productos en este pedido"
+msgstr "No hay productos en este pedido"
+
+msgid "No hay promociones disponibles en este momento"
+msgstr "No hay promociones disponibles en este momento"
+
+msgid "No se encontraron pedidos con los filtros aplicados"
+msgstr "No se encontraron pedidos con los filtros aplicados"
+
+msgid "No se pudieron cargar los productos de esta devolución."
+msgstr "No se pudieron cargar los productos de esta devolución."
+
+msgid "No se pudieron cargar los productos."
+msgstr "No se pudieron cargar los productos."
+
+msgid "No se pudieron guardar las medidas"
+msgstr "No se pudieron guardar las medidas"
+
+msgid "No se pudo actualizar"
+msgstr "No se pudo actualizar"
+
+msgid "No se pudo agregar"
+msgstr "No se pudo agregar"
+
+msgid "No se pudo identificar la devolución"
+msgstr "No se pudo identificar la devolución"
+
+msgid "No se pudo procesar el pago"
+msgstr "No se pudo procesar el pago"
+
+msgid "No te lo pierdas"
+msgstr "No te lo pierdas"
+
+msgid "No tienes cupones disponibles."
+msgstr "No tienes cupones disponibles."
+
+msgid "No tienes cupones disponibles. Pide al admin que genere uno."
+msgstr "No tienes cupones disponibles. Pide al admin que genere uno."
+
+msgid "No tienes devoluciones"
+msgstr "No tienes devoluciones"
+
+msgid "No tienes direcciones registradas."
+msgstr "No tienes direcciones registradas."
+
+msgid "No tienes métodos de pago guardados."
+msgstr "No tienes métodos de pago guardados."
+
+msgid "No tienes pedidos registrados."
+msgstr "No tienes pedidos registrados."
+
+msgid "No, volver"
+msgstr "No, volver"
+
+msgid "Nombre completo"
+msgstr "Nombre completo"
+
+msgid "Nombre de la tienda"
+msgstr "Nombre de la tienda"
+
+msgid "Nombre del evento *"
+msgstr "Nombre del evento *"
+
+msgid "Nombre legal o empresa"
+msgstr "Nombre legal o empresa"
+
+msgid "Nombre(s) del festejado(a) *"
+msgstr "Nombre(s) del festejado(a) *"
+
+msgid "Nota del equipo:"
+msgstr "Nota del equipo:"
+
+msgid "Notas"
+msgstr "Notas"
+
+msgid "Notas adicionales"
+msgstr "Notas adicionales"
+
+msgid "Notificaciones en tiempo real"
+msgstr "Notificaciones en tiempo real"
+
+msgid "Novedades"
+msgstr "Novedades"
+
+msgid ""
+"Nuestro equipo la evaluará en menos de 24 horas. Te notificaremos por correo"
+" cuando esté lista."
+msgstr ""
+"Nuestro equipo la evaluará en menos de 24 horas. Te notificaremos por correo"
+" cuando esté lista."
+
+msgid "Nuestro equipo revisa tu solicitud en menos de 24 horas."
+msgstr "Nuestro equipo revisa tu solicitud en menos de 24 horas."
+
+msgid "Nueva Colección"
+msgstr "Nueva Colección"
+
+msgid "Nueva colección 2026"
+msgstr "Nueva colección 2026"
+
+msgid "Nueva mesa"
+msgstr "Nueva mesa"
+
+msgid "Nuevo"
+msgstr "Nuevo"
+
+msgid "Núm. exterior"
+msgstr "Núm. exterior"
+
+msgid "Número"
+msgstr "Número"
+
+msgid "Número de pedido"
+msgstr "Número de pedido"
+
+msgid "Número de tarjeta inválido. Escribe los 16 dígitos."
+msgstr "Número de tarjeta inválido. Escribe los 16 dígitos."
+
+msgid "OFF"
+msgstr "OFF"
+
+msgid "ORION Mesa de Regalos"
+msgstr "ORION Mesa de Regalos"
+
+msgid "ORION System"
+msgstr "ORION System"
+
+msgid "ORION System - Todos los derechos reservados"
+msgstr "ORION System - Todos los derechos reservados"
+
+msgid "ORION en Facebook"
+msgstr "ORION en Facebook"
+
+msgid "ORION en Instagram"
+msgstr "ORION en Instagram"
+
+msgid "ORION en Tiktok"
+msgstr "ORION en Tiktok"
+
+msgid "ORION en Youtube"
+msgstr "ORION en Youtube"
+
+msgid "ORION tú controlas la logística"
+msgstr "ORION tú controlas la logística"
+
+msgid "ORION | Probador Virtual"
+msgstr "ORION | Probador Virtual"
+
+msgid "Ocurrió un error al generar la simulación."
+msgstr "Ocurrió un error al generar la simulación."
+
+msgid "Oferta relámpago"
+msgstr "Oferta relámpago"
+
+msgid "Ofertas"
+msgstr "Ofertas"
+
+msgid "Ofertas irresistibles"
+msgstr "Ofertas irresistibles"
+
+msgid "Opciones disponibles:"
+msgstr "Opciones disponibles:"
+
+msgid "Opiniones de clientes"
+msgstr "Opiniones de clientes"
+
+msgid "Oro"
+msgstr "Oro"
+
+msgid "Otro"
+msgstr "Otro"
+
+msgid "Otro motivo"
+msgstr "Otro motivo"
+
+msgid "Paga a"
+msgstr "Paga a"
+
+msgid "Pagado"
+msgstr "Pagado"
+
+msgid "Pagar"
+msgstr "Pagar"
+
+msgid "Pago"
+msgstr "Pago"
+
+msgid "Pago 100% seguro"
+msgstr "Pago 100% seguro"
+
+msgid "Pago de contado"
+msgstr "Pago de contado"
+
+msgid "Pago pendiente"
+msgstr "Pago pendiente"
+
+msgid "Pago seguro con"
+msgstr "Pago seguro con"
+
+msgid "Pago:"
+msgstr "Pago:"
+
+msgid "Pagos"
+msgstr "Pagos"
+
+msgid "Pagos automáticos"
+msgstr "Pagos automáticos"
+
+msgid "Panel en vivo"
+msgstr "Panel en vivo"
+
+msgid "Pantalones"
+msgstr "Pantalones"
+
+msgid "Pantorrilla"
+msgstr "Pantorrilla"
+
+msgid "Pasos con Estilo"
+msgstr "Pasos con Estilo"
+
+msgid "País"
+msgstr "País"
+
+msgid "Pedido #"
+msgstr "Pedido #"
+
+msgid "Pedido cancelado"
+msgstr "Pedido cancelado"
+
+msgid "Pedido entregado"
+msgstr "Pedido entregado"
+
+msgid "Pedido mayorista"
+msgstr "Pedido mayorista"
+
+msgid "Pedido original:"
+msgstr "Pedido original:"
+
+msgid "Pedido pendiente de pago"
+msgstr "Pedido pendiente de pago"
+
+msgid "Personalización"
+msgstr "Personalización"
+
+msgid "Peso"
+msgstr "Peso"
+
+msgid "Plata"
+msgstr "Plata"
+
+msgid "Por confirmar"
+msgstr "Por confirmar"
+
+msgid "Por favor completa al menos altura, peso y complexión."
+msgstr "Por favor completa al menos altura, peso y complexión."
+
+msgid "Por favor completa los datos de envío"
+msgstr "Por favor completa los datos de envío"
+
+msgid "Por favor ingresa tu nombre."
+msgstr "Por favor ingresa tu nombre."
+
+msgid "Por favor selecciona color y talla antes de continuar."
+msgstr "Por favor selecciona color y talla antes de continuar."
+
+msgid "Por favor selecciona una tienda de recogida"
+msgstr "Por favor selecciona una tienda de recogida"
+
+msgid "Por favor, revisa tu bandeja de entrada para confirmar tu cuenta."
+msgstr "Por favor, revisa tu bandeja de entrada para confirmar tu cuenta."
+
+msgid "Precio"
+msgstr "Precio"
+
+msgid "Precio del producto"
+msgstr "Precio del producto"
+
+msgid "Precio:"
+msgstr "Precio:"
+
+msgid "Precio: mayor a menor"
+msgstr "Precio: mayor a menor"
+
+msgid "Precio: menor a mayor"
+msgstr "Precio: menor a mayor"
+
+msgid "Precios"
+msgstr "Precios"
+
+msgid "Precios bajos"
+msgstr "Precios bajos"
+
+msgid "Predet."
+msgstr "Predet."
+
+msgid "Preferencias"
+msgstr "Preferencias"
+
+msgid "Preferentemente de cuerpo completo."
+msgstr "Preferentemente de cuerpo completo."
+
+msgid "Preguntas frecuentes"
+msgstr "Preguntas frecuentes"
+
+msgid "Prenda"
+msgstr "Prenda"
+
+msgid "Preparación en menos de 30 min"
+msgstr "Preparación en menos de 30 min"
+
+msgid "Preparando"
+msgstr "Preparando"
+
+msgid "Preparando tu pedido"
+msgstr "Preparando tu pedido"
+
+msgid "Primero sube tu fotografía."
+msgstr "Primero sube tu fotografía."
+
+msgid ""
+"Prioridad absoluta en la preparación de tu pedido. Recíbelo en tienda sin "
+"esperas, sin colas y en tiempo récord."
+msgstr ""
+"Prioridad absoluta en la preparación de tu pedido. Recíbelo en tienda sin "
+"esperas, sin colas y en tiempo récord."
+
+msgid "Probador Virtual"
+msgstr "Probador Virtual"
+
+msgid "Probar con mi foto"
+msgstr "Probar con mi foto"
+
+msgid "Probar outfit"
+msgstr "Probar outfit"
+
+msgid "Procesando..."
+msgstr "Procesando..."
+
+msgid "Producto"
+msgstr "Producto"
+
+msgid "Producto defectuoso"
+msgstr "Producto defectuoso"
+
+msgid "Productos"
+msgstr "Productos"
+
+msgid "Productos a devolver"
+msgstr "Productos a devolver"
+
+msgid "Productos de la tienda"
+msgstr "Productos de la tienda"
+
+msgid "Productos disponibles"
+msgstr "Productos disponibles"
+
+msgid "Productos seleccionados"
+msgstr "Productos seleccionados"
+
+msgid "Programa de lealtad"
+msgstr "Programa de lealtad"
+
+msgid "Progreso a"
+msgstr "Progreso a"
+
+msgid "Progreso hacia"
+msgstr "Progreso hacia"
+
+msgid "Promociones"
+msgstr "Promociones"
+
+msgid "Promociones Destacadas"
+msgstr "Promociones Destacadas"
+
+msgid "Promociones destacadas"
+msgstr "Promociones destacadas"
+
+msgid "Promociones disponibles para ti"
+msgstr "Promociones disponibles para ti"
+
+msgid "Promoción"
+msgstr "Promoción"
+
+msgid "Promos"
+msgstr "Promos"
+
+msgid "Protección"
+msgstr "Protección"
+
+msgid "Próximamente"
+msgstr "Próximamente"
+
+msgid "Próximo nivel"
+msgstr "Próximo nivel"
+
+msgid "Publica tu catálogo con fotos, precios y stock desde tu panel."
+msgstr "Publica tu catálogo con fotos, precios y stock desde tu panel."
+
+msgid "Publicar opinión"
+msgstr "Publicar opinión"
+
+msgid "Puntos"
+msgstr "Puntos"
+
+msgid "Puntos canjeables por descuento en tu siguiente pedido"
+msgstr "Puntos canjeables por descuento en tu siguiente pedido"
+
+msgid "Puntos disponibles"
+msgstr "Puntos disponibles"
+
+msgid "Push pedidos"
+msgstr "Push pedidos"
+
+msgid "Push promo"
+msgstr "Push promo"
+
+msgid "Págalo a plazos"
+msgstr "Págalo a plazos"
+
+msgid "Quita el cupón actual para poder usar este"
+msgstr "Quita el cupón actual para poder usar este"
+
+msgid "Quita el cupón actual primero"
+msgstr "Quita el cupón actual primero"
+
+msgid "Quitado de favoritos"
+msgstr "Quitado de favoritos"
+
+msgid "Quitado de tus favoritos"
+msgstr "Quitado de tus favoritos"
+
+msgid "Quitar"
+msgstr "Quitar"
+
+msgid "Quitar cupón"
+msgstr "Quitar cupón"
+
+msgid "Quitar del carrito"
+msgstr "Quitar del carrito"
+
+msgid "Quitar promoción"
+msgstr "Quitar promoción"
+
+msgid "Qué es esto"
+msgstr "Qué es esto"
+
+msgid "Rastrear Pedido"
+msgstr "Rastrear Pedido"
+
+msgid "Rastrear pedido"
+msgstr "Rastrear pedido"
+
+msgid "Rastreo GPS"
+msgstr "Rastreo GPS"
+
+msgid "Rastreo GPS Live"
+msgstr "Rastreo GPS Live"
+
+msgid "Rating"
+msgstr "Rating"
+
+msgid "Reactivación"
+msgstr "Reactivación"
+
+msgid "Realiza compras para acumular beneficios y recibir cupones exclusivos."
+msgstr ""
+"Realiza compras para acumular beneficios y recibir cupones exclusivos."
+
+msgid "Realizar pedido"
+msgstr "Realizar pedido"
+
+msgid "Recarga exitosa"
+msgstr "Recarga exitosa"
+
+msgid "Recargar"
+msgstr "Recargar"
+
+msgid "Recargar mi monedero"
+msgstr "Recargar mi monedero"
+
+msgid "Recargar mi monedero digital"
+msgstr "Recargar mi monedero digital"
+
+msgid "Rechazadas"
+msgstr "Rechazadas"
+
+msgid "Recibe en tu casa"
+msgstr "Recibe en tu casa"
+
+msgid ""
+"Recibe lanzamientos, descuentos exclusivos y acceso anticipado a las mejores"
+" promociones de ORION. Solo lo importante, cero spam."
+msgstr ""
+"Recibe lanzamientos, descuentos exclusivos y acceso anticipado a las mejores"
+" promociones de ORION. Solo lo importante, cero spam."
+
+msgid "Recibe ofertas exclusivas y novedades."
+msgstr "Recibe ofertas exclusivas y novedades."
+
+msgid "Recibe pedidos, envíalos y cobra automáticamente cada semana."
+msgstr "Recibe pedidos, envíalos y cobra automáticamente cada semana."
+
+msgid "Recibe tus ganancias por transferencia cada semana."
+msgstr "Recibe tus ganancias por transferencia cada semana."
+
+msgid "Recibes un 10% de bonificación en tu monedero por tus mesas activas."
+msgstr "Recibes un 10% de bonificación en tu monedero por tus mesas activas."
+
+msgid "Recibidas"
+msgstr "Recibidas"
+
+msgid "Recibirás un código para recoger tu pedido en la tienda seleccionada"
+msgstr "Recibirás un código para recoger tu pedido en la tienda seleccionada"
+
+msgid "Recién llegados"
+msgstr "Recién llegados"
+
+msgid "Recoge en tienda"
+msgstr "Recoge en tienda"
+
+msgid "Recoger en tienda"
+msgstr "Recoger en tienda"
+
+msgid ""
+"Redefiniendo la experiencia de compra con tecnología, cercanía y diseño."
+msgstr ""
+"Redefiniendo la experiencia de compra con tecnología, cercanía y diseño."
+
+msgid "Reembolsadas"
+msgstr "Reembolsadas"
+
+msgid "Reemplazo en 24 horas"
+msgstr "Reemplazo en 24 horas"
+
+msgid "Ref:"
+msgstr "Ref:"
+
+msgid "Referencias (opcional)"
+msgstr "Referencias (opcional)"
+
+msgid "Referencias:"
+msgstr "Referencias:"
+
+msgid "Regalar"
+msgstr "Regalar"
+
+msgid "Regalar producto"
+msgstr "Regalar producto"
+
+msgid "Regalo"
+msgstr "Regalo"
+
+msgid "Regalos"
+msgstr "Regalos"
+
+msgid "Regalos recibidos"
+msgstr "Regalos recibidos"
+
+msgid "Registra tu tienda"
+msgstr "Registra tu tienda"
+
+msgid "Registrar mi tienda"
+msgstr "Registrar mi tienda"
+
+msgid "Registrarse"
+msgstr "Registrarse"
+
+msgid "Registro gratis. Solo pagas comisión por venta."
+msgstr "Registro gratis. Solo pagas comisión por venta."
+
+msgid "Registro, contraseña y perfil."
+msgstr "Registro, contraseña y perfil."
+
+msgid "Regresar"
+msgstr "Regresar"
+
+msgid "Regístrate en"
+msgstr "Regístrate en"
+
+msgid "Regístrate gratis"
+msgstr "Regístrate gratis"
+
+msgid "Relevancia"
+msgstr "Relevancia"
+
+msgid "Reporte de Datos Personales"
+msgstr "Reporte de Datos Personales"
+
+msgid "Reporte de datos personales"
+msgstr "Reporte de datos personales"
+
+msgid "Reservado"
+msgstr "Reservado"
+
+msgid "Reset"
+msgstr "Reset"
+
+msgid "Resolución:"
+msgstr "Resolución:"
+
+msgid "Respondemos en menos de 24 h."
+msgstr "Respondemos en menos de 24 h."
+
+msgid "Respuesta en 24-48h"
+msgstr "Respuesta en 24-48h"
+
+msgid "Resume tu experiencia"
+msgstr "Resume tu experiencia"
+
+msgid "Resumen"
+msgstr "Resumen"
+
+msgid "Resumen del pedido"
+msgstr "Resumen del pedido"
+
+msgid "Robusta"
+msgstr "Robusta"
+
+msgid "SIN INTERÉS"
+msgstr "SIN INTERÉS"
+
+msgid "SKU:"
+msgstr "SKU:"
+
+msgid "SUSCRÍBETE"
+msgstr "SUSCRÍBETE"
+
+msgid "SYSTEM"
+msgstr "SYSTEM"
+
+msgid "Saldo monedero digital"
+msgstr "Saldo monedero digital"
+
+msgid "Saldo propio:"
+msgstr "Saldo propio:"
+
+msgid "Saldo, tarjeta y recargas de tu monedero digital ORION."
+msgstr "Saldo, tarjeta y recargas de tu monedero digital ORION."
+
+msgid "Salir"
+msgstr "Salir"
+
+msgid "Saltar al contenido"
+msgstr "Saltar al contenido"
+
+msgid "Satisfacción"
+msgstr "Satisfacción"
+
+msgid "Se generará al crear la mesa..."
+msgstr "Se generará al crear la mesa..."
+
+msgid "Se negocia con el admin"
+msgstr "Se negocia con el admin"
+
+msgid "Seg"
+msgstr "Seg"
+
+msgid "Segmento:"
+msgstr "Segmento:"
+
+msgid "Seguimiento en tiempo real"
+msgstr "Seguimiento en tiempo real"
+
+msgid "Seguir comprando"
+msgstr "Seguir comprando"
+
+msgid "Seguir explorando"
+msgstr "Seguir explorando"
+
+msgid "Seguro"
+msgstr "Seguro"
+
+msgid "Selecciona al menos un regalo"
+msgstr "Selecciona al menos un regalo"
+
+msgid "Selecciona al menos una prenda."
+msgstr "Selecciona al menos una prenda."
+
+msgid "Selecciona los productos que te gustaría recibir."
+msgstr "Selecciona los productos que te gustaría recibir."
+
+msgid "Selecciona tu outfit"
+msgstr "Selecciona tu outfit"
+
+msgid "Selecciona tu tienda"
+msgstr "Selecciona tu tienda"
+
+msgid "Selecciona un motivo de devolución"
+msgstr "Selecciona un motivo de devolución"
+
+msgid ""
+"Selecciona una tarjeta para usarla. Se cobrará de forma segura (modo "
+"sandbox)."
+msgstr ""
+"Selecciona una tarjeta para usarla. Se cobrará de forma segura (modo "
+"sandbox)."
+
+msgid "Seleccionar..."
+msgstr "Seleccionar..."
+
+msgid "Servicios Exclusivos"
+msgstr "Servicios Exclusivos"
+
+msgid ""
+"Servicios diseñados para quienes exigen más que una simple compra. "
+"Prioridad, protección y logística inteligente en cada pedido."
+msgstr ""
+"Servicios diseñados para quienes exigen más que una simple compra. "
+"Prioridad, protección y logística inteligente en cada pedido."
+
+msgid ""
+"Si necesitas devolver algún producto, puedes hacerlo desde el detalle de "
+"cada pedido."
+msgstr ""
+"Si necesitas devolver algún producto, puedes hacerlo desde el detalle de "
+"cada pedido."
+
+msgid "Si no te encanta, lo devuelves"
+msgstr "Si no te encanta, lo devuelves"
+
+msgid "Si tu producto llega tarde, tu siguiente envío es"
+msgstr "Si tu producto llega tarde, tu siguiente envío es"
+
+msgid "Sigue comprando para desbloquear beneficios"
+msgstr "Sigue comprando para desbloquear beneficios"
+
+msgid "Sigue comprando para desbloquear beneficios exclusivos"
+msgstr "Sigue comprando para desbloquear beneficios exclusivos"
+
+msgid "Siguiente"
+msgstr "Siguiente"
+
+msgid "Siguiente: Compartir"
+msgstr "Siguiente: Compartir"
+
+msgid "Siguiente: Elegir regalos"
+msgstr "Siguiente: Elegir regalos"
+
+msgid "Siguiente: Fondo de efectivo"
+msgstr "Siguiente: Fondo de efectivo"
+
+msgid "Sin categorías"
+msgstr "Sin categorías"
+
+msgid "Sin costo"
+msgstr "Sin costo"
+
+msgid "Sin costo adicional"
+msgstr "Sin costo adicional"
+
+msgid "Sin descripción disponible."
+msgstr "Sin descripción disponible."
+
+msgid "Sin fecha de expiración"
+msgstr "Sin fecha de expiración"
+
+msgid "Sin foto"
+msgstr "Sin foto"
+
+msgid "Sin inversión"
+msgstr "Sin inversión"
+
+msgid "Sin letras chiquitas, sin excusas."
+msgstr "Sin letras chiquitas, sin excusas."
+
+msgid "Sin límite"
+msgstr "Sin límite"
+
+msgid "Sin mínimo"
+msgstr "Sin mínimo"
+
+msgid "Sin opiniones — ¡sé el primero!"
+msgstr "Sin opiniones — ¡sé el primero!"
+
+msgid "Sin spam. Cancela cuando quieras."
+msgstr "Sin spam. Cancela cuando quieras."
+
+msgid "Sin variantes configuradas"
+msgstr "Sin variantes configuradas"
+
+msgid "Slide 1"
+msgstr "Slide 1"
+
+msgid "Slide 2"
+msgstr "Slide 2"
+
+msgid "Sneakers"
+msgstr "Sneakers"
+
+msgid "Sneakers 2026"
+msgstr "Sneakers 2026"
+
+msgid "Sobre la tienda"
+msgstr "Sobre la tienda"
+
+msgid "Solicitada"
+msgstr "Solicitada"
+
+msgid "Solicitada el"
+msgstr "Solicitada el"
+
+msgid "Solicitada:"
+msgstr "Solicitada:"
+
+msgid "Solicitadas"
+msgstr "Solicitadas"
+
+msgid "Solicitar Devolución"
+msgstr "Solicitar Devolución"
+
+msgid "Solicitud en revisión"
+msgstr "Solicitud en revisión"
+
+msgid "Solicitud rechazada"
+msgstr "Solicitud rechazada"
+
+msgid "Solo disponibles"
+msgstr "Solo disponibles"
+
+msgid "Solo hay"
+msgstr "Solo hay"
+
+msgid "Solo puedes tener"
+msgstr "Solo puedes tener"
+
+msgid "Solo usados"
+msgstr "Solo usados"
+
+msgid "Son los últimos 4 dígitos impresos al reverso de tu tarjeta."
+msgstr "Son los últimos 4 dígitos impresos al reverso de tu tarjeta."
+
+msgid "Soporte"
+msgstr "Soporte"
+
+msgid "Soporte 24/7"
+msgstr "Soporte 24/7"
+
+msgid "Stock"
+msgstr "Stock"
+
+msgid "Stock:"
+msgstr "Stock:"
+
+msgid "Streetwear"
+msgstr "Streetwear"
+
+msgid "Sube productos"
+msgstr "Sube productos"
+
+msgid "Sube tu foto, elige tus prendas y"
+msgstr "Sube tu foto, elige tus prendas y"
+
+msgid "Sube tu fotografía"
+msgstr "Sube tu fotografía"
+
+msgid "Sube una fotografía y prueba esta prenda virtualmente."
+msgstr "Sube una fotografía y prueba esta prenda virtualmente."
+
+msgid "Subir fotografía"
+msgstr "Subir fotografía"
+
+msgid "Subtotal"
+msgstr "Subtotal"
+
+msgid "Subtotal: $"
+msgstr "Subtotal: $"
+
+msgid "Sugerencias para ti"
+msgstr "Sugerencias para ti"
+
+msgid "Suscribirme"
+msgstr "Suscribirme"
+
+msgid "Suscríbete"
+msgstr "Suscríbete"
+
+msgid ""
+"Sustitución inmediata por equipo completamente nuevo ante cualquier defecto "
+"de fábrica. Cero reparaciones, cero trámites."
+msgstr ""
+"Sustitución inmediata por equipo completamente nuevo ante cualquier defecto "
+"de fábrica. Cero reparaciones, cero trámites."
+
+msgid "Sí, cancelar"
+msgstr "Sí, cancelar"
+
+msgid ""
+"Sí, enviamos a todo el territorio nacional. El costo de envío se calcula al "
+"finalizar la compra según tu dirección."
+msgstr ""
+"Sí, enviamos a todo el territorio nacional. El costo de envío se calcula al "
+"finalizar la compra según tu dirección."
+
+msgid ""
+"Sí. Al elegir OXXO, recibirás una referencia de pago y un voucher "
+"descargable. Tienes 3 días para pagar en tienda."
+msgstr ""
+"Sí. Al elegir OXXO, recibirás una referencia de pago y un voucher "
+"descargable. Tienes 3 días para pagar en tienda."
+
+msgid ""
+"Sí. Usamos conexión cifrada (SSL) y no almacenamos datos de tarjeta en "
+"nuestros servidores. Todos los pagos se procesan con pasarelas certificadas."
+msgstr ""
+"Sí. Usamos conexión cifrada (SSL) y no almacenamos datos de tarjeta en "
+"nuestros servidores. Todos los pagos se procesan con pasarelas certificadas."
+
+msgid "Talla"
+msgstr "Talla"
+
+msgid "Talla calzado"
+msgstr "Talla calzado"
+
+msgid "Talla camisa"
+msgstr "Talla camisa"
+
+msgid "Talla camisa/blusa"
+msgstr "Talla camisa/blusa"
+
+msgid "Talla incorrecta"
+msgstr "Talla incorrecta"
+
+msgid "Talla pantalón"
+msgstr "Talla pantalón"
+
+msgid "Talla sujetador"
+msgstr "Talla sujetador"
+
+msgid "Talla:"
+msgstr "Talla:"
+
+msgid "Tamaño:"
+msgstr "Tamaño:"
+
+msgid "También puedes contribuir con efectivo para"
+msgstr "También puedes contribuir con efectivo para"
+
+msgid "Tarjeta"
+msgstr "Tarjeta"
+
+msgid "Tarjeta de crédito/débito"
+msgstr "Tarjeta de crédito/débito"
+
+msgid "Tarjetas"
+msgstr "Tarjetas"
+
+msgid "Te ayudamos cuando lo necesites"
+msgstr "Te ayudamos cuando lo necesites"
+
+msgid "Te faltan"
+msgstr "Te faltan"
+
+msgid "Te faltan $"
+msgstr "Te faltan $"
+
+msgid "Te faltan $0 para subir"
+msgstr "Te faltan $0 para subir"
+
+msgid "Teléfono de contacto"
+msgstr "Teléfono de contacto"
+
+msgid "Ten a la mano tu RFC, CLABE interbancaria (18 dígitos)"
+msgstr "Ten a la mano tu RFC, CLABE interbancaria (18 dígitos)"
+
+msgid "Tendencia"
+msgstr "Tendencia"
+
+msgid "Tendencias"
+msgstr "Tendencias"
+
+msgid "Tenis"
+msgstr "Tenis"
+
+msgid "Tiempo estimado al segundo"
+msgstr "Tiempo estimado al segundo"
+
+msgid "Tiempos, costos y seguimiento de tu pedido."
+msgstr "Tiempos, costos y seguimiento de tu pedido."
+
+msgid "Tienda"
+msgstr "Tienda"
+
+msgid "Tienda de recogida"
+msgstr "Tienda de recogida"
+
+msgid "Tienda suspendida"
+msgstr "Tienda suspendida"
+
+msgid "Tiendas"
+msgstr "Tiendas"
+
+msgid ""
+"Tienes 30 días naturales desde la entrega para solicitar una devolución, "
+"siempre que el producto esté en su empaque original y sin uso."
+msgstr ""
+"Tienes 30 días naturales desde la entrega para solicitar una devolución, "
+"siempre que el producto esté en su empaque original y sin uso."
+
+msgid "TikTok"
+msgstr "TikTok"
+
+msgid "Tipo"
+msgstr "Tipo"
+
+msgid "Tipo de entrega"
+msgstr "Tipo de entrega"
+
+msgid "Tipo de envío"
+msgstr "Tipo de envío"
+
+msgid "Tipo de evento"
+msgstr "Tipo de evento"
+
+msgid "Titular"
+msgstr "Titular"
+
+msgid "Titular de la cuenta"
+msgstr "Titular de la cuenta"
+
+msgid "Todas"
+msgstr "Todas"
+
+msgid "Todo en un solo lugar."
+msgstr "Todo en un solo lugar."
+
+msgid "Todo suma a su monedero electrónico ORION."
+msgstr "Todo suma a su monedero electrónico ORION."
+
+msgid "Todo suma al monedero electrónico de"
+msgstr "Todo suma al monedero electrónico de"
+
+msgid "Todos los derechos reservados"
+msgstr "Todos los derechos reservados"
+
+msgid "Todos los derechos reservados."
+msgstr "Todos los derechos reservados."
+
+msgid "Top"
+msgstr "Top"
+
+msgid "Top #"
+msgstr "Top #"
+
+msgid "Top #1"
+msgstr "Top #1"
+
+msgid "Top #2"
+msgstr "Top #2"
+
+msgid "Top #3"
+msgstr "Top #3"
+
+msgid "Total a pagar:"
+msgstr "Total a pagar:"
+
+msgid "Total de unidades"
+msgstr "Total de unidades"
+
+msgid "Total disponible:"
+msgstr "Total disponible:"
+
+msgid "Total:"
+msgstr "Total:"
+
+msgid "Transfiere saldo desde tu tarjeta al monedero ORION."
+msgstr "Transfiere saldo desde tu tarjeta al monedero ORION."
+
+msgid ""
+"Transfiere saldo desde tu tarjeta al monedero ORION. Úsalo para compras en "
+"línea y pagos en tienda."
+msgstr ""
+"Transfiere saldo desde tu tarjeta al monedero ORION. Úsalo para compras en "
+"línea y pagos en tienda."
+
+msgid ""
+"Tres pilares que convierten cada compra en una experiencia sin fricción."
+msgstr ""
+"Tres pilares que convierten cada compra en una experiencia sin fricción."
+
+msgid "Tu carrito está vacío"
+msgstr "Tu carrito está vacío"
+
+msgid "Tu carrito: $"
+msgstr "Tu carrito: $"
+
+msgid "Tu correo electrónico *"
+msgstr "Tu correo electrónico *"
+
+msgid "Tu código VIP"
+msgstr "Tu código VIP"
+
+msgid "Tu email"
+msgstr "Tu email"
+
+msgid "Tu email (opcional)"
+msgstr "Tu email (opcional)"
+
+msgid "Tu fotografía"
+msgstr "Tu fotografía"
+
+msgid "Tu mesa está lista. Comparte el link con tus invitados."
+msgstr "Tu mesa está lista. Comparte el link con tus invitados."
+
+msgid "Tu nombre *"
+msgstr "Tu nombre *"
+
+msgid "Tu pedido está en camino"
+msgstr "Tu pedido está en camino"
+
+msgid "Tu próximo favorito"
+msgstr "Tu próximo favorito"
+
+msgid "Tu segmento actual:"
+msgstr "Tu segmento actual:"
+
+msgid "Tu subtotal:"
+msgstr "Tu subtotal:"
+
+msgid ""
+"Tu tarjeta está guardada de forma segura. Se cobrará directamente sin "
+"pedirte el CVC."
+msgstr ""
+"Tu tarjeta está guardada de forma segura. Se cobrará directamente sin "
+"pedirte el CVC."
+
+msgid "Tu tienda"
+msgstr "Tu tienda"
+
+msgid "Tus beneficios"
+msgstr "Tus beneficios"
+
+msgid "Tus datos y pagos protegidos"
+msgstr "Tus datos y pagos protegidos"
+
+msgid ""
+"Tus invitados también pueden contribuir con efectivo para tu luna de miel, "
+"enganche de casa, etc."
+msgstr ""
+"Tus invitados también pueden contribuir con efectivo para tu luna de miel, "
+"enganche de casa, etc."
+
+msgid "Tus medidas son opcionales y solo se usan para recomendarte tallas."
+msgstr "Tus medidas son opcionales y solo se usan para recomendarte tallas."
+
+msgid "Tus mesas están generando bonificación"
+msgstr "Tus mesas están generando bonificación"
+
+msgid "Twitter / X"
+msgstr "Twitter / X"
+
+msgid "Términos"
+msgstr "Términos"
+
+msgid "Términos y condiciones"
+msgstr "Términos y condiciones"
+
+msgid "Título"
+msgstr "Título"
+
+msgid "Tú"
+msgstr "Tú"
+
+msgid "USADO"
+msgstr "USADO"
+
+msgid "Ubicación"
+msgstr "Ubicación"
+
+msgid ""
+"Una vez que recibimos y verificamos el producto, el reembolso se procesa en "
+"5–7 días hábiles al mismo método de pago."
+msgstr ""
+"Una vez que recibimos y verificamos el producto, el reembolso se procesa en "
+"5–7 días hábiles al mismo método de pago."
+
+msgid "Unidades"
+msgstr "Unidades"
+
+msgid "Usa el código en tu compra y aprovecha antes de que se acabe el día."
+msgstr "Usa el código en tu compra y aprovecha antes de que se acabe el día."
+
+msgid "Usar"
+msgstr "Usar"
+
+msgid "Usar cupón"
+msgstr "Usar cupón"
+
+msgid "Usar dirección guardada"
+msgstr "Usar dirección guardada"
+
+msgid "Usar otra tarjeta"
+msgstr "Usar otra tarjeta"
+
+msgid "Usos:"
+msgstr "Usos:"
+
+msgid "Usuario ORION"
+msgstr "Usuario ORION"
+
+msgid "VOLVER AL LOGIN"
+msgstr "VOLVER AL LOGIN"
+
+msgid "Validando..."
+msgstr "Validando..."
+
+msgid "Valor"
+msgstr "Valor"
+
+msgid "Valor en pesos"
+msgstr "Valor en pesos"
+
+msgid "Valor regalos"
+msgstr "Valor regalos"
+
+msgid "Ve a"
+msgstr "Ve a"
+
+msgid "Ve tus ventas, stock y comisiones en tiempo real."
+msgstr "Ve tus ventas, stock y comisiones en tiempo real."
+
+msgid "Vence"
+msgstr "Vence"
+
+msgid "Vende en ORION"
+msgstr "Vende en ORION"
+
+msgid "Vende en ORION Marketplace"
+msgstr "Vende en ORION Marketplace"
+
+msgid "Vendedor"
+msgstr "Vendedor"
+
+msgid "Vendedor verificado"
+msgstr "Vendedor verificado"
+
+msgid "Vendedores activos"
+msgstr "Vendedores activos"
+
+msgid "Vendedores destacados"
+msgstr "Vendedores destacados"
+
+msgid "Vender"
+msgstr "Vender"
+
+msgid "Vender en ORION"
+msgstr "Vender en ORION"
+
+msgid "Vendido"
+msgstr "Vendido"
+
+msgid "Vendido por"
+msgstr "Vendido por"
+
+msgid "Ventas"
+msgstr "Ventas"
+
+msgid "Ver Colección"
+msgstr "Ver Colección"
+
+msgid "Ver Detalles"
+msgstr "Ver Detalles"
+
+msgid "Ver Pedido"
+msgstr "Ver Pedido"
+
+msgid "Ver Todo el Catálogo"
+msgstr "Ver Todo el Catálogo"
+
+msgid "Ver ahora"
+msgstr "Ver ahora"
+
+msgid "Ver ahora →"
+msgstr "Ver ahora →"
+
+msgid "Ver carrito"
+msgstr "Ver carrito"
+
+msgid "Ver catálogo"
+msgstr "Ver catálogo"
+
+msgid "Ver demo"
+msgstr "Ver demo"
+
+msgid "Ver devolución ("
+msgstr "Ver devolución ("
+
+msgid "Ver menos"
+msgstr "Ver menos"
+
+msgid "Ver mesa"
+msgstr "Ver mesa"
+
+msgid "Ver mis beneficios"
+msgstr "Ver mis beneficios"
+
+msgid "Ver mis cupones"
+msgstr "Ver mis cupones"
+
+msgid "Ver mis devoluciones"
+msgstr "Ver mis devoluciones"
+
+msgid "Ver mis mesas"
+msgstr "Ver mis mesas"
+
+msgid "Ver más"
+msgstr "Ver más"
+
+msgid "Ver nuevos"
+msgstr "Ver nuevos"
+
+msgid "Ver ofertas"
+msgstr "Ver ofertas"
+
+msgid "Ver opciones"
+msgstr "Ver opciones"
+
+msgid "Ver original"
+msgstr "Ver original"
+
+msgid "Ver precio"
+msgstr "Ver precio"
+
+msgid "Ver productos"
+msgstr "Ver productos"
+
+msgid "Ver promociones"
+msgstr "Ver promociones"
+
+msgid "Ver promos"
+msgstr "Ver promos"
+
+msgid "Ver tienda"
+msgstr "Ver tienda"
+
+msgid "Ver tienda del vendedor"
+msgstr "Ver tienda del vendedor"
+
+msgid "Ver todas"
+msgstr "Ver todas"
+
+msgid "Ver todas mis devoluciones"
+msgstr "Ver todas mis devoluciones"
+
+msgid "Ver todo"
+msgstr "Ver todo"
+
+msgid "Ver todo el catálogo"
+msgstr "Ver todo el catálogo"
+
+msgid "Ver todos los productos de"
+msgstr "Ver todos los productos de"
+
+msgid "Ver todos los productos de este vendedor"
+msgstr "Ver todos los productos de este vendedor"
+
+msgid "Ver todos los resultados"
+msgstr "Ver todos los resultados"
+
+msgid "Ver todos mis pedidos"
+msgstr "Ver todos mis pedidos"
+
+msgid "Verificación"
+msgstr "Verificación"
+
+msgid "Vestido"
+msgstr "Vestido"
+
+msgid "Vestidos"
+msgstr "Vestidos"
+
+msgid "Videojuegos"
+msgstr "Videojuegos"
+
+msgid "Vistos recientemente"
+msgstr "Vistos recientemente"
+
+msgid ""
+"Visualiza a tu repartidor en tiempo real con precisión milimétrica. Sabe "
+"exactamente cuándo llega tu pedido."
+msgstr ""
+"Visualiza a tu repartidor en tiempo real con precisión milimétrica. Sabe "
+"exactamente cuándo llega tu pedido."
+
+msgid ""
+"Visualiza el estado de tus compras y realiza seguimiento de tus entregas"
+msgstr ""
+"Visualiza el estado de tus compras y realiza seguimiento de tus entregas"
+
+msgid "Vive la experiencia"
+msgstr "Vive la experiencia"
+
+msgid "Volumen"
+msgstr "Volumen"
+
+msgid "Volver"
+msgstr "Volver"
+
+msgid "Volver a Mi Cuenta"
+msgstr "Volver a Mi Cuenta"
+
+msgid "Volver a Mis Pedidos"
+msgstr "Volver a Mis Pedidos"
+
+msgid "Volver a intentar"
+msgstr "Volver a intentar"
+
+msgid "Volver a la tienda"
+msgstr "Volver a la tienda"
+
+msgid "Volver al carrito"
+msgstr "Volver al carrito"
+
+msgid "Volver arriba"
+msgstr "Volver arriba"
+
+msgid "Vuelve pronto para descubrir nuevas ofertas."
+msgstr "Vuelve pronto para descubrir nuevas ofertas."
+
+msgid "Vuelve pronto —"
+msgstr "Vuelve pronto —"
+
+msgid "Válido hasta"
+msgstr "Válido hasta"
+
+msgid "Válido hasta:"
+msgstr "Válido hasta:"
+
+msgid "WhatsApp pedidos"
+msgstr "WhatsApp pedidos"
+
+msgid "WhatsApp promo"
+msgstr "WhatsApp promo"
+
+msgid "XV Años"
+msgstr "XV Años"
+
+msgid "XXXX XXXX XXXX"
+msgstr "XXXX XXXX XXXX"
+
+msgid "Ya cargamos tus datos. Cambia lo que necesites abajo o"
+msgstr "Ya cargamos tus datos. Cambia lo que necesites abajo o"
+
+msgid "Ya lo usaste"
+msgstr "Ya lo usaste"
+
+msgid "Ya tienes el cupón "
+msgstr "Ya tienes el cupón "
+
+msgid "Ya tienes un cupón aplicado en tu carrito:"
+msgstr "Ya tienes un cupón aplicado en tu carrito:"
+
+msgid "Ya usado ("
+msgstr "Ya usado ("
+
+msgid "a tu bolsa."
+msgstr "a tu bolsa."
+
+msgid "administra tus direcciones"
+msgstr "administra tus direcciones"
+
+msgid "al instante."
+msgstr "al instante."
+
+msgid "artículo(s)"
+msgstr "artículo(s)"
+
+msgid "atención personalizada"
+msgstr "atención personalizada"
+
+msgid "bonificación del 10%"
+msgstr "bonificación del 10%"
+
+msgid "breadcrumb"
+msgstr "breadcrumb"
+
+msgid "c/u"
+msgstr "c/u"
+
+msgid "cm"
+msgstr "cm"
+
+msgid ""
+"con tu número de pedido y el motivo. Te enviaremos una guía de devolución "
+"sin costo."
+msgstr ""
+"con tu número de pedido y el motivo. Te enviaremos una guía de devolución "
+"sin costo."
+
+msgid "contacto@orion.com |"
+msgstr "contacto@orion.com |"
+
+msgid "de"
+msgstr "de"
+
+msgid "de descuento"
+msgstr "de descuento"
+
+msgid "de lo que esperas."
+msgstr "de lo que esperas."
+
+msgid "devoluciones"
+msgstr "devoluciones"
+
+msgid "devolución"
+msgstr "devolución"
+
+msgid "disponibles"
+msgstr "disponibles"
+
+msgid "efectivo"
+msgstr "efectivo"
+
+msgid ""
+"elige la ocasión, agrega productos y comparte el enlace con tus invitados."
+msgstr ""
+"elige la ocasión, agrega productos y comparte el enlace con tus invitados."
+
+msgid "en México"
+msgstr "en México"
+
+msgid "en monedero"
+msgstr "en monedero"
+
+msgid "en tu monedero electrónico ORION."
+msgstr "en tu monedero electrónico ORION."
+
+msgid "en tu monedero."
+msgstr "en tu monedero."
+
+msgid "envíos rápidos"
+msgstr "envíos rápidos"
+
+msgid "esta tienda"
+msgstr "esta tienda"
+
+msgid "está preparando novedades."
+msgstr "está preparando novedades."
+
+msgid "está temporalmente suspendida."
+msgstr "está temporalmente suspendida."
+
+msgid "inteligente"
+msgstr "inteligente"
+
+msgid "kg"
+msgstr "kg"
+
+msgid "la tienda"
+msgstr "la tienda"
+
+msgid "las"
+msgstr "las"
+
+msgid "llena el formulario con tu correo y contraseña, y confirma tu correo."
+msgstr "llena el formulario con tu correo y contraseña, y confirma tu correo."
+
+msgid "los"
+msgstr "los"
+
+msgid "me-2\">"
+msgstr "me-2\">"
+
+msgid "más"
+msgstr "más"
+
+msgid "no existe. Tus cupones:"
+msgstr "no existe. Tus cupones:"
+
+msgid "no fue aprobada."
+msgstr "no fue aprobada."
+
+msgid "o arrastra una imagen aquí"
+msgstr "o arrastra una imagen aquí"
+
+msgid "o más"
+msgstr "o más"
+
+msgid "opiniones"
+msgstr "opiniones"
+
+msgid "para aplicar"
+msgstr "para aplicar"
+
+msgid "para darte la mejor experiencia de compra en línea."
+msgstr "para darte la mejor experiencia de compra en línea."
+
+msgid "para subir"
+msgstr "para subir"
+
+msgid "para subir de nivel"
+msgstr "para subir de nivel"
+
+msgid "pedido"
+msgstr "pedido"
+
+msgid "pedidos"
+msgstr "pedidos"
+
+msgid "personalizado"
+msgstr "personalizado"
+
+msgid "por"
+msgstr "por"
+
+msgid "por mes"
+msgstr "por mes"
+
+msgid "por tiempo limitado"
+msgstr "por tiempo limitado"
+
+msgid "prioritario"
+msgstr "prioritario"
+
+msgid "producto"
+msgstr "producto"
+
+msgid "prueba tu outfit"
+msgstr "prueba tu outfit"
+
+msgid "pts"
+msgstr "pts"
+
+msgid "que Impacta"
+msgstr "que Impacta"
+
+msgid "que valen la pena"
+msgstr "que valen la pena"
+
+msgid "recaudados"
+msgstr "recaudados"
+
+msgid "recibe"
+msgstr "recibe"
+
+msgid "regalo(s) seleccionado(s)"
+msgstr "regalo(s) seleccionado(s)"
+
+msgid "regalos"
+msgstr "regalos"
+
+msgid "resultado"
+msgstr "resultado"
+
+msgid "sin interés"
+msgstr "sin interés"
+
+msgid "slideOut 0.5s ease forwards"
+msgstr "slideOut 0.5s ease forwards"
+
+msgid ""
+"sube tu documentación y una vez aprobado podrás publicar tus productos."
+msgstr ""
+"sube tu documentación y una vez aprobado podrás publicar tus productos."
+
+msgid "te está esperando."
+msgstr "te está esperando."
+
+msgid "tecnología"
+msgstr "tecnología"
+
+msgid "toast-message"
+msgstr "toast-message"
+
+msgid "todas"
+msgstr "todas"
+
+msgid "todos"
+msgstr "todos"
+
+msgid "total"
+msgstr "total"
+
+msgid "totalmente gratis"
+msgstr "totalmente gratis"
+
+msgid "tu tienda de confianza."
+msgstr "tu tienda de confianza."
+
+msgid "un cupón activo a la vez"
+msgstr "un cupón activo a la vez"
+
+msgid "unidades"
+msgstr "unidades"
+
+msgid "unidades disponibles"
+msgstr "unidades disponibles"
+
+msgid "usados"
+msgstr "usados"
+
+msgid "uso"
+msgstr "uso"
+
+msgid "usos"
+msgstr "usos"
+
+msgid "valoraciones"
+msgstr "valoraciones"
+
+msgid "volver arriba"
+msgstr "volver arriba"
+
+msgid "x"
+msgstr "x"
+
+msgid "y"
+msgstr "y"
+
+msgid "y Potencia"
+msgstr "y Potencia"
+
+msgid ""
+"y datos de contacto de tu tienda. El registro es gratuito, solo pagas "
+"comisión por venta."
+msgstr ""
+"y datos de contacto de tu tienda. El registro es gratuito, solo pagas "
+"comisión por venta."
+
+msgid "y llega a miles de clientes."
+msgstr "y llega a miles de clientes."
+
+msgid "y te enviaremos un enlace para restablecerla."
+msgstr "y te enviaremos un enlace para restablecerla."
+
+msgid "| Color:"
+msgstr "| Color:"
+
+msgid "| ORION"
+msgstr "| ORION"
+
+msgid "| Talla:"
+msgstr "| Talla:"
+
+msgid "¡Aún no tienes pedidos!"
+msgstr "¡Aún no tienes pedidos!"
+
+msgid "¡CASI LISTO!"
+msgstr "¡CASI LISTO!"
+
+msgid "¡Código copiado! 🎁"
+msgstr "¡Código copiado! 🎁"
+
+msgid ""
+"¡ENVÍOS GRATIS A TODO MÉXICO! • OFERTAS ESPECIALES POR TIEMPO LIMITADO • "
+"¡DESCUBRE LO NUEVO DE ORION! • 🎁 CREA TU MESA DE REGALOS Y RECIBE 10% DE "
+"BONIFICACIÓN • 🏪 VENDE EN ORION Y LLEGA A MILES DE CLIENTES"
+msgstr ""
+"¡ENVÍOS GRATIS A TODO MÉXICO! • OFERTAS ESPECIALES POR TIEMPO LIMITADO • "
+"¡DESCUBRE LO NUEVO DE ORION! • 🎁 CREA TU MESA DE REGALOS Y RECIBE 10% DE "
+"BONIFICACIÓN • 🏪 VENDE EN ORION Y LLEGA A MILES DE CLIENTES"
+
+msgid "¡Estás en el nivel máximo!"
+msgstr "¡Estás en el nivel máximo!"
+
+msgid "¡Gracias por tu compra!"
+msgstr "¡Gracias por tu compra!"
+
+msgid "¡Gracias por tu contribución!"
+msgstr "¡Gracias por tu contribución!"
+
+msgid "¡Gracias por tu regalo! Se ha reservado correctamente."
+msgstr "¡Gracias por tu regalo! Se ha reservado correctamente."
+
+msgid "¡Gracias!"
+msgstr "¡Gracias!"
+
+msgid "¡Hola,"
+msgstr "¡Hola,"
+
+msgid "¡Listo! Revisa tu correo para confirmar."
+msgstr "¡Listo! Revisa tu correo para confirmar."
+
+msgid "¡Mesa creada exitosamente!"
+msgstr "¡Mesa creada exitosamente!"
+
+msgid "¡No tienes cupones disponibles!"
+msgstr "¡No tienes cupones disponibles!"
+
+msgid "¡Pedido Encontrado!"
+msgstr "¡Pedido Encontrado!"
+
+msgid "¡Sé el primero en opinar!"
+msgstr "¡Sé el primero en opinar!"
+
+msgid "¡Tu pago fue confirmado!"
+msgstr "¡Tu pago fue confirmado!"
+
+msgid "© 2026 ORION SYSTEM · Todos los derechos reservados"
+msgstr "© 2026 ORION SYSTEM · Todos los derechos reservados"
+
+msgid "© 2026 ORION System - Todos los derechos reservados"
+msgstr "© 2026 ORION System - Todos los derechos reservados"
+
+msgid "ª Comunión"
+msgstr "ª Comunión"
+
+msgid "· Documento confidencial"
+msgstr "· Documento confidencial"
+
+msgid "· Generado el"
+msgstr "· Generado el"
+
+msgid "· Marketplace"
+msgstr "· Marketplace"
+
+msgid "· Vence"
+msgstr "· Vence"
+
+msgid "· te quedan"
+msgstr "· te quedan"
+
+msgid "¿Aplicar el cupón "
+msgstr "¿Aplicar el cupón "
+
+msgid "¿Cancelar devolución?"
+msgstr "¿Cancelar devolución?"
+
+msgid "¿Cancelar la devolución"
+msgstr "¿Cancelar la devolución"
+
+msgid "¿Cancelar pedido?"
+msgstr "¿Cancelar pedido?"
+
+msgid "¿Cuál es mi talla?"
+msgstr "¿Cuál es mi talla?"
+
+msgid "¿Cuándo recibo mi reembolso?"
+msgstr "¿Cuándo recibo mi reembolso?"
+
+msgid "¿Cuánto tarda mi pedido en llegar?"
+msgstr "¿Cuánto tarda mi pedido en llegar?"
+
+msgid "¿Cuánto tiempo tengo para devolver un producto?"
+msgstr "¿Cuánto tiempo tengo para devolver un producto?"
+
+msgid "¿Cómo actualizo mis datos personales?"
+msgstr "¿Cómo actualizo mis datos personales?"
+
+msgid "¿Cómo creo mi mesa?"
+msgstr "¿Cómo creo mi mesa?"
+
+msgid "¿Cómo creo una cuenta?"
+msgstr "¿Cómo creo una cuenta?"
+
+msgid "¿Cómo rastreo mi pedido?"
+msgstr "¿Cómo rastreo mi pedido?"
+
+msgid "¿Cómo solicito una devolución?"
+msgstr "¿Cómo solicito una devolución?"
+
+msgid "¿Cómo vendo en ORION?"
+msgstr "¿Cómo vendo en ORION?"
+
+msgid "¿Eliminar esta mesa de regalos? Esta acción no se puede deshacer."
+msgstr "¿Eliminar esta mesa de regalos? Esta acción no se puede deshacer."
+
+msgid "¿Eliminar esta opinión?"
+msgstr "¿Eliminar esta opinión?"
+
+msgid "¿Eliminar este producto del carrito?"
+msgstr "¿Eliminar este producto del carrito?"
+
+msgid "¿Es seguro comprar en ORION?"
+msgstr "¿Es seguro comprar en ORION?"
+
+msgid ""
+"¿Estás seguro de que deseas cancelar esta devolución? Esta acción no se "
+"puede deshacer."
+msgstr ""
+"¿Estás seguro de que deseas cancelar esta devolución? Esta acción no se "
+"puede deshacer."
+
+msgid ""
+"¿Estás seguro de que deseas cancelar este pedido? Esta acción no se puede "
+"deshacer."
+msgstr ""
+"¿Estás seguro de que deseas cancelar este pedido? Esta acción no se puede "
+"deshacer."
+
+msgid "¿Hacen envíos a todo México?"
+msgstr "¿Hacen envíos a todo México?"
+
+msgid "¿Listo para empezar?"
+msgstr "¿Listo para empezar?"
+
+msgid "¿No encontraste lo que buscabas?"
+msgstr "¿No encontraste lo que buscabas?"
+
+msgid "¿No recibiste el correo? Reenviar confirmación"
+msgstr "¿No recibiste el correo? Reenviar confirmación"
+
+msgid "¿Olvidaste tu contraseña?"
+msgstr "¿Olvidaste tu contraseña?"
+
+msgid "¿Olvidé mi contraseña, qué hago?"
+msgstr "¿Olvidé mi contraseña, qué hago?"
+
+msgid "¿Por qué somos diferentes?"
+msgstr "¿Por qué somos diferentes?"
+
+msgid "¿Precios?"
+msgstr "¿Precios?"
+
+msgid "¿Puedo pagar en OXXO?"
+msgstr "¿Puedo pagar en OXXO?"
+
+msgid "¿Quieres vender en ORION? Únete →"
+msgstr "¿Quieres vender en ORION? Únete →"
+
+msgid "¿Quieres ver cómo se te vería?"
+msgstr "¿Quieres ver cómo se te vería?"
+
+msgid "¿Quitar el cupón \""
+msgstr "¿Quitar el cupón \""
+
+msgid "¿Qué es el Marketplace de ORION?"
+msgstr "¿Qué es el Marketplace de ORION?"
+
+msgid "¿Qué es la Mesa de Regalos?"
+msgstr "¿Qué es la Mesa de Regalos?"
+
+msgid "¿Qué métodos de pago aceptan?"
+msgstr "¿Qué métodos de pago aceptan?"
+
+msgid "¿Qué vendes? ¿Cuál es tu propuesta?"
+msgstr "¿Qué vendes? ¿Cuál es tu propuesta?"
+
+msgid "¿Te fue útil?"
+msgstr "¿Te fue útil?"
+
+msgid "¿Te gustó algo?"
+msgstr "¿Te gustó algo?"
+
+msgid "¿Tienes un cupón?"
+msgstr "¿Tienes un cupón?"
+
+msgid "Últimos 4 dígitos"
+msgstr "Últimos 4 dígitos"
+
+msgid "Últimos movimientos de tu cuenta."
+msgstr "Últimos movimientos de tu cuenta."
+
+msgid ""
+"Únete a los vendedores que ya están creciendo con ORION. Registro gratuito, "
+"sin mensualidades."
+msgstr ""
+"Únete a los vendedores que ya están creciendo con ORION. Registro gratuito, "
+"sin mensualidades."
+
+msgid "Únete al Club ORION"
+msgstr "Únete al Club ORION"
+
+msgid "— Escribir una nueva dirección —"
+msgstr "— Escribir una nueva dirección —"
+
+msgid "— Selecciona un motivo —"
+msgstr "— Selecciona un motivo —"
+
+msgid "⏳ La generación está tomando más de lo esperado..."
+msgstr "⏳ La generación está tomando más de lo esperado..."
+
+msgid "★ o más"
+msgstr "★ o más"
+
+msgid "✅ Solicitud enviada. Te contactaremos pronto."
+msgstr "✅ Solicitud enviada. Te contactaremos pronto."
+
+msgid "❌ Error al aplicar el cupón"
+msgstr "❌ Error al aplicar el cupón"
+
+msgid "❌ Error al aplicar la promoción. Intenta de nuevo."
+msgstr "❌ Error al aplicar la promoción. Intenta de nuevo."
+
+msgid "🅿️ PayPal"
+msgstr "🅿️ PayPal"
+
+msgid "🎂 CUMPLEAÑOS"
+msgstr "🎂 CUMPLEAÑOS"
+
+msgid "🎨 Creando tu outfit personalizado..."
+msgstr "🎨 Creando tu outfit personalizado..."
+
+msgid "🎯 OFERTA"
+msgstr "🎯 OFERTA"
+
+msgid "🏪 OXXO"
+msgstr "🏪 OXXO"
+
+msgid "💳 Tarjeta"
+msgstr "💳 Tarjeta"
+
+msgid "📸 Foto original"
+msgstr "📸 Foto original"
+
+msgid "🔍 Buscar por código o nombre..."
+msgstr "🔍 Buscar por código o nombre..."
+
+msgid "🔥 COMBO"
+msgstr "🔥 COMBO"
+
+msgid "🚚 ENVÍO GRATIS"
+msgstr "🚚 ENVÍO GRATIS"
+
+msgid "🤖 Asistente virtual 24/7"
+msgstr "🤖 Asistente virtual 24/7"
+
+msgid "🤖 IA"
+msgstr "🤖 IA"
+
+msgid "🧠 IA generando tu outfit..."
+msgstr "🧠 IA generando tu outfit..."

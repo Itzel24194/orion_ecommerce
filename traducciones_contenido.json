@@ -1,0 +1,910 @@
+{
+  "productos": [
+    {
+      "_id": "6a27e3acd767c49467fc7394",
+      "nombre_i18n": {
+        "en": "Sneakers",
+        "pt": "Tênis",
+        "fr": "Baskets",
+        "de": "Sneaker",
+        "it": "Sneakers",
+        "ja": "スニーカー",
+        "zh": "运动鞋"
+      },
+      "descripcion_i18n": {
+        "en": "hellooooooo",
+        "pt": "olááááááá",
+        "fr": "bonjouuur",
+        "de": "hallooooo",
+        "it": "ciaooooo",
+        "ja": "こんにちはー",
+        "zh": "你好啊"
+      }
+    },
+    {
+      "_id": "6a27e4bad767c49467fc7395",
+      "nombre_i18n": {
+        "en": "Dress",
+        "pt": "Vestido",
+        "fr": "Robe",
+        "de": "Kleid",
+        "it": "Vestito",
+        "ja": "ドレス",
+        "zh": "连衣裙"
+      },
+      "descripcion_i18n": {
+        "en": "Material: Cotton",
+        "pt": "Material: Algodão",
+        "fr": "Matière : Coton",
+        "de": "Material: Baumwolle",
+        "it": "Materiale: Cotone",
+        "ja": "素材：コットン",
+        "zh": "材质：纯棉"
+      }
+    },
+    {
+      "_id": "6a27e5e2d767c49467fc7396",
+      "nombre_i18n": {
+        "en": "Casual Sneakers",
+        "pt": "Tênis casuais",
+        "fr": "Baskets décontractées",
+        "de": "Freizeit-Sneaker",
+        "it": "Sneaker casual",
+        "ja": "カジュアルスニーカー",
+        "zh": "休闲运动鞋"
+      },
+      "descripcion_i18n": {
+        "en": "Fabric Sneakers",
+        "pt": "Tênis de tecido",
+        "fr": "Baskets en toile",
+        "de": "Stoff-Sneaker",
+        "it": "Sneaker in tessuto",
+        "ja": "布製スニーカー",
+        "zh": "布面运动鞋"
+      }
+    },
+    {
+      "_id": "6a27e72ed767c49467fc7397",
+      "nombre_i18n": {
+        "en": "Timberland Sneakers",
+        "pt": "Tênis Timberland",
+        "fr": "Baskets Timberland",
+        "de": "Timberland Sneaker",
+        "it": "Sneaker Timberland",
+        "ja": "ティンバーランド スニーカー",
+        "zh": "Timberland运动鞋"
+      },
+      "descripcion_i18n": {
+        "en": "Leather and durable sole",
+        "pt": "Couro e sola resistente",
+        "fr": "Cuir et semelle résistante",
+        "de": "Leder und widerstandsfähige Sohle",
+        "it": "Pelle e suola resistente",
+        "ja": "レザーと耐久性のあるソール",
+        "zh": "皮革和耐磨鞋底"
+      }
+    },
+    {
+      "_id": "6a27e861d767c49467fc7398",
+      "nombre_i18n": {
+        "en": "Calvin Klain Sneakers",
+        "pt": "Tênis Calvin Klain",
+        "fr": "Baskets Calvin Klain",
+        "de": "Calvin Klain Sneaker",
+        "it": "Sneaker Calvin Klain",
+        "ja": "カルバン・クレイン スニーカー",
+        "zh": "Calvin Klain运动鞋"
+      },
+      "descripcion_i18n": {
+        "en": "Durable, 100% leather",
+        "pt": "Resistente, 100% couro",
+        "fr": "Résistant, 100% cuir",
+        "de": "Widerstandsfähig, 100% Leder",
+        "it": "Resistente, 100% pelle",
+        "ja": "耐久性があり、100%レザー",
+        "zh": "耐用，100%皮革"
+      }
+    },
+    {
+      "_id": "6a27e913d767c49467fc7399",
+      "nombre_i18n": {
+        "en": "Casual Dress",
+        "pt": "Vestido casual",
+        "fr": "Robe décontractée",
+        "de": "Freizeitkleid",
+        "it": "Vestito casual",
+        "ja": "カジュアルドレス",
+        "zh": "休闲连衣裙"
+      },
+      "descripcion_i18n": {
+        "en": "Short dress\n100% cotton",
+        "pt": "Vestido curto\nAlgodão 100%",
+        "fr": "Robe courte\n100% coton",
+        "de": "Kurzes Kleid\n100% Baumwolle",
+        "it": "Vestito corto\n100% cotone",
+        "ja": "ショートドレス\n綿100%",
+        "zh": "短款连衣裙\n100%纯棉"
+      }
+    },
+    {
+      "_id": "6a27e9b3d767c49467fc739a",
+      "nombre_i18n": {
+        "en": "New Balance Sneakers",
+        "pt": "Tênis New Balance",
+        "fr": "Baskets New Balance",
+        "de": "New Balance Sneaker",
+        "it": "Sneaker New Balance",
+        "ja": "ニューバランス スニーカー",
+        "zh": "New Balance运动鞋"
+      },
+      "descripcion_i18n": {
+        "en": "Fabric, soft texture",
+        "pt": "Tecido, textura macia",
+        "fr": "Tissu, texture douce",
+        "de": "Stoff, weiche Textur",
+        "it": "Tessuto, consistenza morbida",
+        "ja": "布地、柔らかい質感",
+        "zh": "布料，质地柔软"
+      }
+    },
+    {
+      "_id": "6a27ea99d767c49467fc739b",
+      "nombre_i18n": {
+        "en": "Forever 21 Sneakers",
+        "pt": "Tênis Forever 21",
+        "fr": "Baskets Forever 21",
+        "de": "Forever 21 Sneaker",
+        "it": "Sneaker Forever 21",
+        "ja": "フォーエバー21 スニーカー",
+        "zh": "Forever 21运动鞋"
+      },
+      "descripcion_i18n": {
+        "en": "Soft, comfortable texture",
+        "pt": "Macio, textura confortável",
+        "fr": "Doux, texture confortable",
+        "de": "Weich, angenehme Textur",
+        "it": "Morbido, consistenza comoda",
+        "ja": "柔らかく、快適な質感",
+        "zh": "柔软，质地舒适"
+      }
+    },
+    {
+      "_id": "6a27ee36d767c49467fc739e",
+      "nombre_i18n": {
+        "en": "Gabriela's Sneakers",
+        "pt": "Tênis Gabriela's",
+        "fr": "Baskets Gabriela's",
+        "de": "Gabriela's Sneaker",
+        "it": "Sneaker Gabriela's",
+        "ja": "ガブリエラ スニーカー",
+        "zh": "Gabriela's运动鞋"
+      }
+    },
+    {
+      "_id": "6a27f022d767c49467fc73a1",
+      "nombre_i18n": {
+        "en": "Women's Long-Sleeve Shirt Blouse",
+        "pt": "Blusa camisa de manga longa feminina",
+        "fr": "Chemisier à manches longues pour femme",
+        "de": "Langärmlige Hemdbluse für Damen",
+        "it": "Camicia a maniche lunghe da donna",
+        "ja": "レディース長袖シャツブラウス",
+        "zh": "女士长袖衬衫式上衣"
+      },
+      "descripcion_i18n": {
+        "en": "100% Cotton",
+        "pt": "100% Algodão",
+        "fr": "100% Coton",
+        "de": "100% Baumwolle",
+        "it": "100% Cotone",
+        "ja": "綿100%",
+        "zh": "100%纯棉"
+      }
+    },
+    {
+      "_id": "6aaf864264551c24ee37c072",
+      "nombre_i18n": {
+        "en": "Shirt",
+        "pt": "Camisa",
+        "fr": "Chemise",
+        "de": "Hemd",
+        "it": "Camicia",
+        "ja": "シャツ",
+        "zh": "衬衫"
+      },
+      "descripcion_i18n": {
+        "en": "Comfortable",
+        "pt": "Confortável",
+        "fr": "Confortable",
+        "de": "Bequem",
+        "it": "Comodo",
+        "ja": "快適",
+        "zh": "舒适"
+      }
+    },
+    {
+      "_id": "6ab4d8be188d18e97897b428",
+      "nombre_i18n": {
+        "en": "Men's Casual Long-Sleeve Cotton Shirt",
+        "pt": "Camisa casual de algodão de manga longa masculina",
+        "fr": "Chemise décontractée en coton à manches longues pour homme",
+        "de": "Lässiges Herren-Hemd aus Baumwolle mit langen Ärmeln",
+        "it": "Camicia casual di cotone a maniche lunghe da uomo",
+        "ja": "メンズカジュアル長袖コットンシャツ",
+        "zh": "男士休闲长袖纯棉衬衫"
+      },
+      "descripcion_i18n": {
+        "en": "Cotton, excellent quality",
+        "pt": "Algodão, excelente qualidade",
+        "fr": "Coton, excellente qualité",
+        "de": "Baumwolle, ausgezeichnete Qualität",
+        "it": "Cotone, ottima qualità",
+        "ja": "コットン、優れた品質",
+        "zh": "纯棉，品质优良"
+      }
+    },
+    {
+      "_id": "6ace0858c704fbcf99e234eb",
+      "nombre_i18n": {
+        "en": "PADDED ANORAK JACKET WITH HOOD WATER REPELLENT WINDPROOF",
+        "pt": "JAQUETA ANORAK ACOLCHOADA COM CAPUZ WATER REPELLENT WINDPROOF",
+        "fr": "VESTE ANORAK MATELASSÉE À CAPUCHE WATER REPELLENT WINDPROOF",
+        "de": "GEFÜTTERTE ANORAK-JACKE MIT KAPUZE WATER REPELLENT WINDPROOF",
+        "it": "GIACCA ANORAK IMBOTTITA CON CAPPUCCIO WATER REPELLENT WINDPROOF",
+        "ja": "フード付きキルティングアノラックジャケット WATER REPELLENT WINDPROOF",
+        "zh": "带帽加厚短款防风夹克 WATER REPELLENT WINDPROOF"
+      },
+      "descripcion_i18n": {
+        "en": "Short padded hooded anorak jacket made of technical fabric.",
+        "pt": "Jaqueta anorak curta e acolchoada com capuz, confeccionada em tecido técnico.",
+        "fr": "Veste anorak courte et matelassée à capuche en tissu technique.",
+        "de": "Kurze, gefütterte Anorakjacke mit Kapuze aus technischem Gewebe.",
+        "it": "Giacca anorak corta e imbottita con cappuccio in tessuto tecnico.",
+        "ja": "テクニカルファブリック製のショート丈キルティングフード付きアノラックジャケット。",
+        "zh": "采用科技面料制成的短款加厚连帽夹克。"
+      }
+    },
+    {
+      "_id": "6ad342c57affe445aef20b0d",
+      "nombre_i18n": {
+        "en": "Knit Sweater",
+        "pt": "Suéter de lã",
+        "fr": "Pull en laine",
+        "de": "Strickpullover",
+        "it": "Maglione di lana",
+        "ja": "ニットセーター",
+        "zh": "毛线毛衣"
+      },
+      "descripcion_i18n": {
+        "en": "Soft, good quality and texture",
+        "pt": "Macio, boa qualidade e textura",
+        "fr": "Doux, bonne qualité et texture",
+        "de": "Weich, gute Qualität und Textur",
+        "it": "Morbido, buona qualità e consistenza",
+        "ja": "柔らかく、品質と質感が良い",
+        "zh": "柔软，品质和质地俱佳"
+      }
+    },
+    {
+      "_id": "6adc8bc7bcff9a79d1655471",
+      "nombre_i18n": {
+        "en": "Leather Jacket",
+        "pt": "Jaqueta de couro",
+        "fr": "Veste en cuir",
+        "de": "Lederjacke",
+        "it": "Giacca di pelle",
+        "ja": "レザージャケット",
+        "zh": "皮夹克"
+      },
+      "descripcion_i18n": {
+        "en": "Excellent quality and texture",
+        "pt": "Excelente qualidade e textura",
+        "fr": "Excellente qualité et texture",
+        "de": "Ausgezeichnete Qualität und Textur",
+        "it": "Ottima qualità e consistenza",
+        "ja": "優れた品質と質感",
+        "zh": "优良的品质和质地"
+      }
+    }
+  ],
+  "categorias": [
+    {
+      "_id": "6a255e480313ce21243e3f85",
+      "nombre_i18n": {
+        "en": "Men",
+        "pt": "Homem",
+        "fr": "Homme",
+        "de": "Herren",
+        "it": "Uomo",
+        "ja": "メンズ",
+        "zh": "男士"
+      }
+    },
+    {
+      "_id": "6a255e540313ce21243e3f86",
+      "nombre_i18n": {
+        "en": "Footwear",
+        "pt": "Calçados",
+        "fr": "Chaussures",
+        "de": "Schuhe",
+        "it": "Calzature",
+        "ja": "フットウェア",
+        "zh": "鞋类"
+      }
+    },
+    {
+      "_id": "6a255e610313ce21243e3f87",
+      "nombre_i18n": {
+        "en": "Sneakers",
+        "pt": "Tênis",
+        "fr": "Baskets",
+        "de": "Sneaker",
+        "it": "Sneakers",
+        "ja": "スニーカー",
+        "zh": "运动鞋"
+      }
+    },
+    {
+      "_id": "6a26016c052774790d51f869",
+      "nombre_i18n": {
+        "en": "Women",
+        "pt": "Mulher",
+        "fr": "Femme",
+        "de": "Damen",
+        "it": "Donna",
+        "ja": "レディース",
+        "zh": "女士"
+      }
+    },
+    {
+      "_id": "6a2601ba052774790d51f86a",
+      "nombre_i18n": {
+        "en": "Fashion Fest",
+        "pt": "Fashion Fest",
+        "fr": "Fashion Fest",
+        "de": "Fashion Fest",
+        "it": "Fashion Fest",
+        "ja": "Fashion Fest",
+        "zh": "Fashion Fest"
+      }
+    },
+    {
+      "_id": "6a2601c3052774790d51f86b",
+      "nombre_i18n": {
+        "en": "Clothing",
+        "pt": "Roupas",
+        "fr": "Vêtements",
+        "de": "Kleidung",
+        "it": "Abbigliamento",
+        "ja": "衣類",
+        "zh": "服装"
+      }
+    },
+    {
+      "_id": "6a2722b859e0f2d4426355ae",
+      "nombre_i18n": {
+        "en": "Shoes",
+        "pt": "Sapatos",
+        "fr": "Chaussures",
+        "de": "Schuhe",
+        "it": "Scarpe",
+        "ja": "靴",
+        "zh": "鞋子"
+      }
+    },
+    {
+      "_id": "6a2722dc59e0f2d4426355af",
+      "nombre_i18n": {
+        "en": "Casual Sneakers",
+        "pt": "Tênis casuais",
+        "fr": "Baskets décontractées",
+        "de": "Freizeit-Sneaker",
+        "it": "Sneaker casual",
+        "ja": "カジュアルスニーカー",
+        "zh": "休闲运动鞋"
+      }
+    },
+    {
+      "_id": "6a2723ec59e0f2d4426355b1",
+      "nombre_i18n": {
+        "en": "Dresses",
+        "pt": "Vestidos",
+        "fr": "Robes",
+        "de": "Kleider",
+        "it": "Vestiti",
+        "ja": "ドレス",
+        "zh": "连衣裙"
+      }
+    },
+    {
+      "_id": "6a27ecbbd767c49467fc739d",
+      "nombre_i18n": {
+        "en": "Sneakers",
+        "pt": "Tênis",
+        "fr": "Baskets",
+        "de": "Sneaker",
+        "it": "Sneakers",
+        "ja": "スニーカー",
+        "zh": "运动鞋"
+      }
+    },
+    {
+      "_id": "6a27ee85d767c49467fc739f",
+      "nombre_i18n": {
+        "en": "Blouses",
+        "pt": "Blusas",
+        "fr": "Chemisiers",
+        "de": "Blusen",
+        "it": "Camicette",
+        "ja": "ブラウス",
+        "zh": "女式衬衫"
+      }
+    },
+    {
+      "_id": "6a27f11cd767c49467fc73a3",
+      "nombre_i18n": {
+        "en": "Clothing",
+        "pt": "Roupas",
+        "fr": "Vêtements",
+        "de": "Kleidung",
+        "it": "Abbigliamento",
+        "ja": "衣類",
+        "zh": "服装"
+      }
+    },
+    {
+      "_id": "6a27f132d767c49467fc73a4",
+      "nombre_i18n": {
+        "en": "Shirts",
+        "pt": "Camisas",
+        "fr": "Chemises",
+        "de": "Hemden",
+        "it": "Camicie",
+        "ja": "シャツ",
+        "zh": "衬衫"
+      }
+    },
+    {
+      "_id": "6a388bee5b8b4d92ef34b205",
+      "nombre_i18n": {
+        "en": "T-shirt",
+        "pt": "Camiseta",
+        "fr": "T-shirt",
+        "de": "T-Shirt",
+        "it": "Maglietta",
+        "ja": "Tシャツ",
+        "zh": "T恤"
+      }
+    },
+    {
+      "_id": "6a388ea27006fe5671e06ab0",
+      "nombre_i18n": {
+        "en": "Electronics",
+        "pt": "Eletrônicos",
+        "fr": "Électronique",
+        "de": "Elektronik",
+        "it": "Elettronica",
+        "ja": "エレクトロニクス",
+        "zh": "电子产品"
+      }
+    },
+    {
+      "_id": "6a388eaf7006fe5671e06ab1",
+      "nombre_i18n": {
+        "en": "Mac",
+        "pt": "Mac",
+        "fr": "Mac",
+        "de": "Mac",
+        "it": "Mac",
+        "ja": "Mac",
+        "zh": "Mac"
+      }
+    },
+    {
+      "_id": "6a388eba7006fe5671e06ab2",
+      "nombre_i18n": {
+        "en": "Phones",
+        "pt": "Telefones",
+        "fr": "Téléphones",
+        "de": "Telefone",
+        "it": "Telefoni",
+        "ja": "電話",
+        "zh": "手机"
+      }
+    },
+    {
+      "_id": "6acc306693d6514f7c09c7fb",
+      "nombre_i18n": {
+        "en": "Lenovo",
+        "pt": "Lenovo",
+        "fr": "Lenovo",
+        "de": "Lenovo",
+        "it": "Lenovo",
+        "ja": "Lenovo",
+        "zh": "Lenovo"
+      }
+    }
+  ],
+  "cupones": [
+    {
+      "_id": "6a55f774c8e0da3532ee1d4f",
+      "nombre_i18n": {
+        "en": "July 2027 Discount",
+        "pt": "Desconto Julho 2027",
+        "fr": "Remise Juillet 2027",
+        "de": "Rabatt Juli 2027",
+        "it": "Sconto Luglio 2027",
+        "ja": "2027年7月割引",
+        "zh": "2027年7月折扣"
+      },
+      "descripcion_i18n": {
+        "en": "July 2027 Discount",
+        "pt": "Desconto Julho 2027",
+        "fr": "Remise Juillet 2027",
+        "de": "Rabatt Juli 2027",
+        "it": "Sconto Luglio 2027",
+        "ja": "2027年7月割引",
+        "zh": "2027年7月折扣"
+      }
+    },
+    {
+      "_id": "6ad47c7d70a360b4da0c6f0e",
+      "nombre_i18n": {
+        "en": "Exclusive VIP Discount",
+        "pt": "Desconto VIP Exclusivo",
+        "fr": "Remise VIP Exclusive",
+        "de": "Exklusiver VIP-Rabatt",
+        "it": "Sconto VIP Esclusivo",
+        "ja": "VIP限定割引",
+        "zh": "VIP专属折扣"
+      },
+      "descripcion_i18n": {
+        "en": "Automatically generated · VIP Segment",
+        "pt": "Gerado automaticamente · Segmento VIP",
+        "fr": "Généré automatiquement · Segment VIP",
+        "de": "Automatisch generiert · VIP-Segment",
+        "it": "Generato automaticamente · Segmento VIP",
+        "ja": "自動生成 · VIPセグメント",
+        "zh": "自动生成 · VIP客群"
+      }
+    },
+    {
+      "_id": "6ad47c8770a360b4da0c6f0f",
+      "nombre_i18n": {
+        "en": "Frequent Customer Reward",
+        "pt": "Recompensa Cliente Frequente",
+        "fr": "Récompense Client Fidèle",
+        "de": "Belohnung für Stammkunden",
+        "it": "Premio Cliente Fedele",
+        "ja": "常連顧客特典",
+        "zh": "常客奖励"
+      },
+      "descripcion_i18n": {
+        "en": "Automatically generated · Frequent Segment",
+        "pt": "Gerado automaticamente · Segmento Frequente",
+        "fr": "Généré automatiquement · Segment Fidèle",
+        "de": "Automatisch generiert · Stammkunden-Segment",
+        "it": "Generato automaticamente · Segmento Fedele",
+        "ja": "自動生成 · 常連セグメント",
+        "zh": "自动生成 · 常客客群"
+      }
+    },
+    {
+      "_id": "6ad47c9070a360b4da0c6f10",
+      "nombre_i18n": {
+        "en": "Second Purchase Incentive",
+        "pt": "Incentivo Segunda Compra",
+        "fr": "Offre Deuxième Achat",
+        "de": "Anreiz für den zweiten Einkauf",
+        "it": "Incentivo Secondo Acquisto",
+        "ja": "2回目購入特典",
+        "zh": "二次购买激励"
+      },
+      "descripcion_i18n": {
+        "en": "Automatically generated · Occasional Segment",
+        "pt": "Gerado automaticamente · Segmento Ocasional",
+        "fr": "Généré automatiquement · Segment Occasionnel",
+        "de": "Automatisch generiert · Gelegenheits-Segment",
+        "it": "Generato automaticamente · Segmento Occasionale",
+        "ja": "自動生成 · 時々セグメント",
+        "zh": "自动生成 · 偶尔客群"
+      }
+    },
+    {
+      "_id": "6ad47c9970a360b4da0c6f11",
+      "nombre_i18n": {
+        "en": "We Miss You - Come Back",
+        "pt": "Sentimos Sua Falta - Volte",
+        "fr": "Vous Nous Manquez - Revenez",
+        "de": "Wir vermissen Sie - Kommen Sie zurück",
+        "it": "Ci Manchi - Torna",
+        "ja": "お待ちしています - カムバック",
+        "zh": "我们想念你 - 欢迎回来"
+      },
+      "descripcion_i18n": {
+        "en": "Automatically generated · Inactive Segment",
+        "pt": "Gerado automaticamente · Segmento Inativo",
+        "fr": "Généré automatiquement · Segment Inactif",
+        "de": "Automatisch generiert · Inaktives Segment",
+        "it": "Generato automaticamente · Segmento Inattivo",
+        "ja": "自動生成 · 休眠セグメント",
+        "zh": "自动生成 · 沉睡客群"
+      }
+    },
+    {
+      "_id": "6ad47ca370a360b4da0c6f12",
+      "nombre_i18n": {
+        "en": "New Customer Welcome",
+        "pt": "Boas-vindas Cliente Novo",
+        "fr": "Bienvenue Nouveau Client",
+        "de": "Willkommen Neukunde",
+        "it": "Benvenuto Nuovo Cliente",
+        "ja": "新規顧客歓迎",
+        "zh": "新客欢迎"
+      },
+      "descripcion_i18n": {
+        "en": "Automatically generated · New Segment",
+        "pt": "Gerado automaticamente · Segmento Novo",
+        "fr": "Généré automatiquement · Segment Nouveau",
+        "de": "Automatisch generiert · Neukunden-Segment",
+        "it": "Generato automaticamente · Segmento Nuovo",
+        "ja": "自動生成 · 新規セグメント",
+        "zh": "自动生成 · 新客客群"
+      }
+    },
+    {
+      "_id": "6ad47cac70a360b4da0c6f13",
+      "nombre_i18n": {
+        "en": "General Campaign",
+        "pt": "Campanha Geral",
+        "fr": "Campagne Générale",
+        "de": "Allgemeine Kampagne",
+        "it": "Campagna Generale",
+        "ja": "一般キャンペーン",
+        "zh": "通用活动"
+      },
+      "descripcion_i18n": {
+        "en": "Automatically generated · All customers",
+        "pt": "Gerado automaticamente · Todos os clientes",
+        "fr": "Généré automatiquement · Tous les clients",
+        "de": "Automatisch generiert · Alle Kunden",
+        "it": "Generato automaticamente · Tutti i clienti",
+        "ja": "自動生成 · 全てのお客様",
+        "zh": "自动生成 · 所有客户"
+      }
+    },
+    {
+      "_id": "6ad486d02f40ff1025f314e6",
+      "nombre_i18n": {
+        "en": "Active Customer",
+        "pt": "Cliente ativo",
+        "fr": "Client actif",
+        "de": "Aktiver Kunde",
+        "it": "Cliente attivo",
+        "ja": "アクティブ顧客",
+        "zh": "活跃客户"
+      },
+      "descripcion_i18n": {
+        "en": "Active Customer",
+        "pt": "Cliente ativo",
+        "fr": "Client actif",
+        "de": "Aktiver Kunde",
+        "it": "Cliente attivo",
+        "ja": "アクティブ顧客",
+        "zh": "活跃客户"
+      }
+    },
+    {
+      "_id": "6ad48a0e2f40ff1025f314e7",
+      "nombre_i18n": {
+        "en": "Premium Points Redemption",
+        "pt": "Resgate de Pontos Premium",
+        "fr": "Échange de Points Premium",
+        "de": "Premium-Punkte einlösen",
+        "it": "Riscatto Punti Premium",
+        "ja": "プレミアムポイント交換",
+        "zh": "高级积分兑换"
+      },
+      "descripcion_i18n": {
+        "en": "High points balance — automatically generated",
+        "pt": "Alto saldo de pontos — gerado automaticamente",
+        "fr": "Solde de points élevé — généré automatiquement",
+        "de": "Hoher Punktestand — automatisch generiert",
+        "it": "Alto saldo punti — generato automaticamente",
+        "ja": "ポイント残高が高い — 自動生成",
+        "zh": "积分余额高 — 自动生成"
+      }
+    },
+    {
+      "_id": "6ad48a8c2f40ff1025f314e8",
+      "nombre_i18n": {
+        "en": "Premium Points Redemption",
+        "pt": "Resgate de Pontos Premium",
+        "fr": "Échange de Points Premium",
+        "de": "Premium-Punkte einlösen",
+        "it": "Riscatto Punti Premium",
+        "ja": "プレミアムポイント交換",
+        "zh": "高级积分兑换"
+      },
+      "descripcion_i18n": {
+        "en": "High points balance — automatically generated",
+        "pt": "Alto saldo de pontos — gerado automaticamente",
+        "fr": "Solde de points élevé — généré automatiquement",
+        "de": "Hoher Punktestand — automatisch generiert",
+        "it": "Alto saldo punti — generato automaticamente",
+        "ja": "ポイント残高が高い — 自動生成",
+        "zh": "积分余额高 — 自动生成"
+      }
+    },
+    {
+      "_id": "6ad495d2886206bc2dea60aa",
+      "nombre_i18n": {
+        "en": "Happy Birthday!",
+        "pt": "Feliz Aniversário!",
+        "fr": "Joyeux Anniversaire !",
+        "de": "Alles Gute zum Geburtstag!",
+        "it": "Buon Compleanno!",
+        "ja": "お誕生日おめでとうございます！",
+        "zh": "生日快乐！"
+      },
+      "descripcion_i18n": {
+        "en": "Birthday of the month — automatically generated",
+        "pt": "Aniversário do mês — gerado automaticamente",
+        "fr": "Anniversaire du mois — généré automatiquement",
+        "de": "Geburtstag des Monats — automatisch generiert",
+        "it": "Compleanno del mese — generato automaticamente",
+        "ja": "今月の誕生日 — 自動生成",
+        "zh": "本月生日 — 自动生成"
+      }
+    },
+    {
+      "_id": "6ad495d2886206bc2dea60ab",
+      "nombre_i18n": {
+        "en": "Premium Points Redemption",
+        "pt": "Resgate de Pontos Premium",
+        "fr": "Échange de Points Premium",
+        "de": "Premium-Punkte einlösen",
+        "it": "Riscatto Punti Premium",
+        "ja": "プレミアムポイント交換",
+        "zh": "高级积分兑换"
+      },
+      "descripcion_i18n": {
+        "en": "High points balance — automatically generated",
+        "pt": "Alto saldo de pontos — gerado automaticamente",
+        "fr": "Solde de points élevé — généré automatiquement",
+        "de": "Hoher Punktestand — automatisch generiert",
+        "it": "Alto saldo punti — generato automaticamente",
+        "ja": "ポイント残高が高い — 自動生成",
+        "zh": "积分余额高 — 自动生成"
+      }
+    }
+  ],
+  "promociones": [
+    {
+      "_id": "6a55cd20499ed7db561ad0d6",
+      "nombre_i18n": {
+        "en": "Promotion5",
+        "pt": "Promoção5",
+        "fr": "Promotion5",
+        "de": "Aktion5",
+        "it": "Promozione5",
+        "ja": "プロモーション5",
+        "zh": "促销5"
+      },
+      "descripcion_i18n": {
+        "en": "hellooo",
+        "pt": "olááá",
+        "fr": "bonjour",
+        "de": "halloo",
+        "it": "ciaoo",
+        "ja": "こんにちは",
+        "zh": "你好"
+      }
+    },
+    {
+      "_id": "6a55d09e09e7381bf017ea55",
+      "nombre_i18n": {
+        "en": "Promotion1",
+        "pt": "Promoção1",
+        "fr": "Promotion1",
+        "de": "Aktion1",
+        "it": "Promozione1",
+        "ja": "プロモーション1",
+        "zh": "促销1"
+      },
+      "descripcion_i18n": {
+        "en": "hellooo",
+        "pt": "olááá",
+        "fr": "bonjour",
+        "de": "halloo",
+        "it": "ciaoo",
+        "ja": "こんにちは",
+        "zh": "你好"
+      }
+    },
+    {
+      "_id": "6a55e8923319ff68749e5aa5",
+      "nombre_i18n": {
+        "en": "Promotion4",
+        "pt": "Promoção4",
+        "fr": "Promotion4",
+        "de": "Aktion4",
+        "it": "Promozione4",
+        "ja": "プロモーション4",
+        "zh": "促销4"
+      },
+      "descripcion_i18n": {
+        "en": "jjjjjjjjjjjj",
+        "pt": "jjjjjjjjjjjj",
+        "fr": "jjjjjjjjjjjj",
+        "de": "jjjjjjjjjjjj",
+        "it": "jjjjjjjjjjjj",
+        "ja": "jjjjjjjjjjjj",
+        "zh": "jjjjjjjjjjjj"
+      }
+    },
+    {
+      "_id": "6ad49f7cf2cae7252e16ad42",
+      "nombre_i18n": {
+        "en": "Premium Points Redemption",
+        "pt": "Resgate de Pontos Premium",
+        "fr": "Échange de Points Premium",
+        "de": "Premium-Punkte einlösen",
+        "it": "Riscatto Punti Premium",
+        "ja": "プレミアムポイント交換",
+        "zh": "高级积分兑换"
+      },
+      "descripcion_i18n": {
+        "en": "High points balance — automatically generated",
+        "pt": "Alto saldo de pontos — gerada automaticamente",
+        "fr": "Solde de points élevé — générée automatiquement",
+        "de": "Hoher Punktestand — automatisch generiert",
+        "it": "Alto saldo punti — generata automaticamente",
+        "ja": "ポイント残高が高い — 自動生成",
+        "zh": "积分余额高 — 自动生成"
+      }
+    },
+    {
+      "_id": "6b0a4b8d072f355679d0a02f",
+      "nombre_i18n": {
+        "en": "Automatic VIP Promotion",
+        "pt": "Promoção automática VIP",
+        "fr": "Promotion automatique VIP",
+        "de": "Automatische VIP-Aktion",
+        "it": "Promozione automatica VIP",
+        "ja": "自動VIPプロモーション",
+        "zh": "自动VIP促销"
+      },
+      "descripcion_i18n": {
+        "en": "20% discount for VIP customers. Automatically generated.",
+        "pt": "20% de desconto para clientes VIP. Gerada automaticamente.",
+        "fr": "20% de remise pour les clients VIP. Générée automatiquement.",
+        "de": "20% Rabatt für VIP-Kunden. Automatisch generiert.",
+        "it": "20% di sconto per clienti VIP. Generata automaticamente.",
+        "ja": "VIP顧客向け20%割引。自動生成。",
+        "zh": "VIP客户8折优惠。自动生成。"
+      }
+    },
+    {
+      "_id": "6b0a4b8d072f355679d0a030",
+      "nombre_i18n": {
+        "en": "Automatic Frequent Promotion",
+        "pt": "Promoção automática Frequente",
+        "fr": "Promotion automatique Fidèle",
+        "de": "Automatische Stammkunden-Aktion",
+        "it": "Promozione automatica Fedele",
+        "ja": "自動常連プロモーション",
+        "zh": "自动常客促销"
+      },
+      "descripcion_i18n": {
+        "en": "15% discount for Frequent customers. Automatically generated.",
+        "pt": "15% de desconto para clientes Frequentes. Gerada automaticamente.",
+        "fr": "15% de remise pour les clients fidèles. Générée automatiquement.",
+        "de": "15% Rabatt für Stammkunden. Automatisch generiert.",
+        "it": "15% di sconto per clienti fedeli. Generata automaticamente.",
+        "ja": "常連顧客向け15%割引。自動生成。",
+        "zh": "常客85折优惠。自动生成。"
+      }
+    }
+  ]
+}

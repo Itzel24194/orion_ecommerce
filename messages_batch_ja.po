@@ -1,0 +1,3805 @@
+# ORION - Traducciones (ja) de la tanda i18n (27 plantillas)
+# Generado desde i18n_batch/done/. Solo tanda; NO reemplaza messages.po.
+# Para usarlo: ver merge_batch_idiomas.ps1 (rellena solo los msgstr vacíos de tu messages.po).
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ORION\n"
+"Language: ja\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid " Foto subida"
+msgstr " 写真をアップロードしました"
+
+msgid " Outfit generado"
+msgstr " コーディネートを生成しました"
+
+msgid " a tu carrito?"
+msgstr " をカートに追加しますか？"
+
+msgid " aplicado. Quítalo primero para usar otro."
+msgstr " が適用されました。別のものを使うには、まず削除してください。"
+
+msgid "\" de tu carrito?"
+msgstr "\" をカートから削除しますか？"
+
+msgid "\" no existe. Tus cupones: "
+msgstr "\" は存在しません。あなたのクーポン： "
+
+msgid ""
+"\". Prueba con otra palabra o usa los botones de abajo para contactarnos."
+msgstr "\"。別の言葉で試すか、下のボタンからお問い合わせください。"
+
+msgid "${mensaje}"
+msgstr "${mensaje}"
+
+msgid "${p.nombre}"
+msgstr "${p.nombre}"
+
+msgid "% OFF"
+msgstr "% OFF"
+
+msgid "% OFF extra"
+msgstr "さらに % OFF"
+
+msgid "% de bonificación"
+msgstr "%ボーナス"
+
+msgid "% de regreso"
+msgstr "%還元"
+
+msgid "&times;"
+msgstr "&times;"
+
+msgid "+10K"
+msgstr "+10K"
+
+msgid "+50K"
+msgstr "+50K"
+
+msgid ""
+".\n"
+"                Para usar otro, primero quita el cupón actual con el botón de arriba."
+msgstr ""
+".\n"
+"                別のものを使うには、まず上のボタンで現在のクーポンを削除してください。"
+
+msgid ". Tu subtotal: $"
+msgstr ". 小計：$"
+
+msgid ".mensaje-cliente, .mensaje-admin, .mensaje-ia"
+msgstr ".mensaje-cliente, .mensaje-admin, .mensaje-ia"
+
+msgid "1 a 4 unidades"
+msgstr "1〜4個"
+
+msgid "1-4 unidades"
+msgstr "1〜4個"
+
+msgid "10 o más unidades"
+msgstr "10個以上"
+
+msgid "10+ unidades"
+msgstr "10個以上"
+
+msgid "5 a 9 unidades"
+msgstr "5〜9個"
+
+msgid "5-9 unidades"
+msgstr "5〜9個"
+
+msgid "<i class=\"bi bi-"
+msgstr "<i class=\"bi bi-"
+
+msgid "? Esta acción no se puede deshacer."
+msgstr "？この操作は元に戻せません。"
+
+msgid "A diferencia de otras tiendas, en"
+msgstr "他のお店とは違い、"
+
+msgid "A todo México en compras seleccionadas"
+msgstr "対象商品はメキシコ全土へ"
+
+msgid "AGREGAR A LA BOLSA"
+msgstr "バッグに追加"
+
+msgid "AYUDA"
+msgstr "ヘルプ"
+
+msgid "Abrir menú"
+msgstr "メニューを開く"
+
+msgid "Abrir mi tienda"
+msgstr "マイストアを開く"
+
+msgid "Abrir mi tienda ahora"
+msgstr "今すぐマイストアを開く"
+
+msgid "Abrir tu tienda toma 5 minutos. El proceso es simple."
+msgstr "ストアの開設は5分で完了します。手順はシンプルです。"
+
+msgid "Accede a toda la audiencia de ORION desde el día uno."
+msgstr "初日からORIONのすべてのユーザーにリーチできます。"
+
+msgid "Acceso a caja preferente"
+msgstr "優先レジアクセス"
+
+msgid "Acceso anticipado a rebajas y nuevos productos"
+msgstr "セールと新商品への先行アクセス"
+
+msgid "Accesorios"
+msgstr "アクセサリー"
+
+msgid ""
+"Aceptamos tarjeta de crédito/débito, PayPal, OXXO y transferencia bancaria. "
+"El método se elige al finalizar la compra."
+msgstr "クレジット/デビットカード、PayPal、OXXO、銀行振込をご利用いただけます。お支払い方法は購入完了時に選択できます。"
+
+msgid "Activa"
+msgstr "アクティブ"
+
+msgid "Activa tu fondo de efectivo"
+msgstr "現金基金を有効化"
+
+msgid "Activar servicio"
+msgstr "サービスを有効化"
+
+msgid "Acumula compras y sube de nivel para desbloquear más beneficios."
+msgstr "お買い物をためてレベルアップし、さらに特典を解除しましょう。"
+
+msgid ""
+"Acumula puntos en cada compra y desbloquea beneficios reales: envíos gratis,"
+" descuentos exclusivos, acceso anticipado a lanzamientos y atención "
+"prioritaria."
+msgstr "購入ごとにポイントをためて、送料無料、限定割引、新商品への先行アクセス、優先サポートなど本物の特典を解除しましょう。"
+
+msgid "Acumulado"
+msgstr "累計"
+
+msgid ""
+"Administra tus listas, revisa los regalos reservados y comparte el link con "
+"tus invitados."
+msgstr "リストを管理し、予約済みのギフトを確認して、リンクをゲストと共有しましょう。"
+
+msgid "Agotado"
+msgstr "売り切れ"
+
+msgid "Agrega los productos de"
+msgstr "の商品を追加"
+
+msgid "Agrega más al carrito"
+msgstr "カートにさらに追加"
+
+msgid "Agrega productos desde el catálogo."
+msgstr "カタログから商品を追加してください。"
+
+msgid "Agrega productos para comenzar tu compra."
+msgstr "商品を追加して買い物を始めましょう。"
+
+msgid "Agrega tus medidas y te recomendamos la talla ideal."
+msgstr "サイズを入力すると、最適なサイズをおすすめします。"
+
+msgid "Agregado a favoritos"
+msgstr "お気に入りに追加しました"
+
+msgid "Agregado a tus favoritos"
+msgstr "お気に入りに追加しました"
+
+msgid "Agregar a favoritos"
+msgstr "お気に入りに追加"
+
+msgid "Agregar fotos"
+msgstr "写真を追加"
+
+msgid "Agregar mis medidas"
+msgstr "自分のサイズを追加"
+
+msgid "Agregar más fotos"
+msgstr "写真をさらに追加"
+
+msgid "Ahorra ya"
+msgstr "今すぐ節約"
+
+msgid "Ahí puedes actualizar tu nombre, teléfono, dirección y foto de perfil."
+msgstr "そこで名前、電話番号、住所、プロフィール写真を更新できます。"
+
+msgid ""
+"Ahí verás el estado de cada pedido y la guía de rastreo cuando esté "
+"disponible."
+msgstr "そこで各注文のステータスと、利用可能な場合は追跡ガイドを確認できます。"
+
+msgid "Algún comentario sobre tu pedido..."
+msgstr "ご注文についてのコメント..."
+
+msgid "Altura"
+msgstr "身長"
+
+msgid "Ancho"
+msgstr "幅"
+
+msgid "Anterior"
+msgstr "前へ"
+
+msgid "Antes de empezar:"
+msgstr "始める前に："
+
+msgid "Aplicada"
+msgstr "適用済み"
+
+msgid "Aplicado al carrito"
+msgstr "カートに適用しました"
+
+msgid "Aplicando..."
+msgstr "適用中..."
+
+msgid "Aplicar"
+msgstr "適用"
+
+msgid "Aplicar promoción"
+msgstr "プロモーションを適用"
+
+msgid "App Store"
+msgstr "App Store"
+
+msgid "Aprobadas"
+msgstr "承認済み"
+
+msgid ""
+"Aquí puedes ver el estado de tus devoluciones y cancelarlas si aún están "
+"pendientes."
+msgstr "ここで返品のステータスを確認し、まだ保留中の場合はキャンセルできます。"
+
+msgid "Arma tu lista, compártela con tus invitados y recibe"
+msgstr "リストを作ってゲストと共有し、受け取りましょう"
+
+msgid "Arma tu look"
+msgstr "コーディネートを作る"
+
+msgid "Arrepentimiento de compra"
+msgstr "購入の後悔"
+
+msgid "Artículos"
+msgstr "商品"
+
+msgid "Artículos relacionados"
+msgstr "関連商品"
+
+msgid "Asistente"
+msgstr "アシスタント"
+
+msgid "Atención al cliente"
+msgstr "カスタマーサービス"
+
+msgid "Automotriz"
+msgstr "自動車"
+
+msgid "Avatar"
+msgstr "アバター"
+
+msgid "Aviso de privacidad"
+msgstr "プライバシー通知"
+
+msgid "Aún no has seleccionado ningún producto."
+msgstr "まだ商品を選択していません。"
+
+msgid "Aún no hay opiniones sobre este producto."
+msgstr "この商品のレビューはまだありません。"
+
+msgid "Aún no tienes cupones disponibles"
+msgstr "まだ利用できるクーポンはありません"
+
+msgid "Aún no tienes mesas de regalos"
+msgstr "まだギフトレジストリがありません"
+
+msgid "Aún no tienes movimientos de puntos"
+msgstr "ポイントの履歴はまだありません"
+
+msgid "Baby Shower"
+msgstr "ベビーシャワー"
+
+msgid "Banco"
+msgstr "銀行"
+
+msgid "Basado en tus medidas, tu talla recomendada es:"
+msgstr "あなたのサイズから、おすすめのサイズは："
+
+msgid "Bautizo"
+msgstr "洗礼"
+
+msgid "Belleza"
+msgstr "ビューティー"
+
+msgid "Bienvenida"
+msgstr "ようこそ"
+
+msgid "Bienvenido a las promociones exclusivas de ORION."
+msgstr "ORIONの限定プロモーションへようこそ。"
+
+msgid "Boda"
+msgstr "結婚式"
+
+msgid "Bonificación 10%"
+msgstr "10%ボーナス"
+
+msgid "Bonificación Mesas:"
+msgstr "ギフトレジストリボーナス："
+
+msgid "Bonificación por Mesas de Regalo"
+msgstr "ギフトレジストリボーナス"
+
+msgid "Bonificación:"
+msgstr "ボーナス："
+
+msgid "Brazos"
+msgstr "腕"
+
+msgid "Bronce"
+msgstr "ブロンズ"
+
+msgid "Buscando..."
+msgstr "検索中..."
+
+msgid "Buscar"
+msgstr "検索"
+
+msgid "Buscar en el centro de ayuda"
+msgstr "ヘルプセンターを検索"
+
+msgid "Buscar productos"
+msgstr "商品を検索"
+
+msgid "Buscar productos... (ej: licuadora, toallas)"
+msgstr "商品を検索...（例：ミキサー、タオル）"
+
+msgid "Buscar servicios..."
+msgstr "サービスを検索..."
+
+msgid "C.P."
+msgstr "郵便番号"
+
+msgid "CLABE interbancaria (18 dígitos)"
+msgstr "銀行間CLABE（18桁）"
+
+msgid "COMPRAS"
+msgstr "購入"
+
+msgid "CON INTERÉS"
+msgstr "利息あり"
+
+msgid "CP:"
+msgstr "郵便番号："
+
+msgid "CVC inválido"
+msgstr "CVCが無効です"
+
+msgid "CVV"
+msgstr "CVV"
+
+msgid "CVV •••"
+msgstr "CVV •••"
+
+msgid "Caderas"
+msgstr "ヒップ"
+
+msgid "Calculando opciones..."
+msgstr "オプションを計算中..."
+
+msgid "Calificación"
+msgstr "評価"
+
+msgid "Calle y número"
+msgstr "番地と建物番号"
+
+msgid "Camisas"
+msgstr "シャツ"
+
+msgid "Canceladas"
+msgstr "キャンセル済み"
+
+msgid "Cancelando..."
+msgstr "キャンセル中..."
+
+msgid "Cancelar Devolución"
+msgstr "返品をキャンセル"
+
+msgid "Cancelar pedido"
+msgstr "注文をキャンセル"
+
+msgid "Cantidad:"
+msgstr "数量："
+
+msgid "Cargo único a la tarjeta"
+msgstr "カードへの一度きりの請求"
+
+msgid "Carrito"
+msgstr "カート"
+
+msgid "Categoría"
+msgstr "カテゴリー"
+
+msgid "Categorías que vas a vender"
+msgstr "販売するカテゴリー"
+
+msgid "Catálogo"
+msgstr "カタログ"
+
+msgid "Catálogo General"
+msgstr "総合カタログ"
+
+msgid "Centro de Ayuda"
+msgstr "ヘルプセンター"
+
+msgid "Centro de ayuda"
+msgstr "ヘルプセンター"
+
+msgid "Cerrada"
+msgstr "終了"
+
+msgid "Cerrar"
+msgstr "閉じる"
+
+msgid "Chaqueta"
+msgstr "ジャケット"
+
+msgid "Chaquetas"
+msgstr "ジャケット"
+
+msgid "Chat en vivo"
+msgstr "ライブチャット"
+
+msgid "Checkout"
+msgstr "チェックアウト"
+
+msgid "Cintura"
+msgstr "ウエスト"
+
+msgid "Ciudad / Estado"
+msgstr "市区町村 / 都道府県"
+
+msgid "Click"
+msgstr "クリック"
+
+msgid "Click & Collect"
+msgstr "クリック＆コレクト"
+
+msgid "Cliente Bronce"
+msgstr "ブロンズ会員"
+
+msgid "Clientes"
+msgstr "お客様"
+
+msgid "Clientes activos"
+msgstr "アクティブなお客様"
+
+msgid "Clientes felices"
+msgstr "満足したお客様"
+
+msgid "Club ORION"
+msgstr "ORIONクラブ"
+
+msgid "Cobertura nacional"
+msgstr "全国対応"
+
+msgid "Colección Primavera 2026"
+msgstr "2026年春コレクション"
+
+msgid "Collect"
+msgstr "Collect"
+
+msgid "Collect Pro"
+msgstr "Collect Pro"
+
+msgid "Colonia / CP"
+msgstr "地区 / 郵便番号"
+
+msgid "Color"
+msgstr "カラー"
+
+msgid "Color:"
+msgstr "カラー："
+
+msgid "Combinación no disponible"
+msgstr "この組み合わせは利用できません"
+
+msgid "Combo"
+msgstr "コンボ"
+
+msgid "Comentario"
+msgstr "コメント"
+
+msgid "Comentarios (opcional)"
+msgstr "コメント（任意）"
+
+msgid "Comentarios sobre tu pedido..."
+msgstr "ご注文についてのコメント..."
+
+msgid "Comisión"
+msgstr "手数料"
+
+msgid "Comisión propuesta (%)"
+msgstr "提案手数料（%）"
+
+msgid "Como aparece en el banco"
+msgstr "銀行明細に表示される通り"
+
+msgid "Comparte tu experiencia y ayuda a otros compradores."
+msgstr "あなたの体験を共有して、他の購入者の参考にしてください。"
+
+msgid "Comparte tu mesa"
+msgstr "レジストリを共有"
+
+msgid "Comparte tu opinión con otros compradores."
+msgstr "他の購入者と感想を共有しましょう。"
+
+msgid "Compartir"
+msgstr "共有"
+
+msgid "Complementa con"
+msgstr "合わせておすすめ"
+
+msgid "Completa el formulario. Revisaremos tu solicitud en menos de 24 horas."
+msgstr "フォームにご記入ください。24時間以内にご申請を確認いたします。"
+
+msgid "Completa los campos obligatorios (*)"
+msgstr "必須項目を入力してください (*)"
+
+msgid "Completa tus datos para ver tu silueta personalizada 👆"
+msgstr "データを入力してパーソナライズされたシルエットを表示 👆"
+
+msgid "Complexión y Tallas"
+msgstr "体型とサイズ"
+
+msgid "Compra"
+msgstr "購入"
+
+msgid "Compra 100% segura"
+msgstr "100%安全なお買い物"
+
+msgid "Compra desde tu móvil y obtén beneficios exclusivos."
+msgstr "スマホから購入して限定特典をゲットしましょう。"
+
+msgid "Compra en línea"
+msgstr "オンラインで購入"
+
+msgid "Compra en tiendas de emprendedores y vende en ORION."
+msgstr "起業家のショップで買い物をして、ORIONで販売しましょう。"
+
+msgid "Compra mínima:"
+msgstr "最低購入金額："
+
+msgid "Compra mínima: $"
+msgstr "最低購入金額：$"
+
+msgid "Compra por categoría"
+msgstr "カテゴリーから探す"
+
+msgid "Compra segura"
+msgstr "安全なお買い物"
+
+msgid "Compra verificada"
+msgstr "購入済み"
+
+msgid "Comprar Ahora"
+msgstr "今すぐ購入"
+
+msgid "Compras"
+msgstr "購入"
+
+msgid "Compras realizadas"
+msgstr "購入履歴"
+
+msgid "Comunicación"
+msgstr "コミュニケーション"
+
+msgid "Con Devolución"
+msgstr "返品あり"
+
+msgid "Conectando..."
+msgstr "接続中..."
+
+msgid "Confirma tu pago para que podamos preparar tu pedido."
+msgstr "ご注文の準備のため、お支払いをご確認ください。"
+
+msgid "Confirmar"
+msgstr "確認"
+
+msgid "Confirmar pago $"
+msgstr "お支払いを確認 $"
+
+msgid "Confirmar regalo"
+msgstr "ギフトを確認"
+
+msgid "Confirmar tarjeta guardada"
+msgstr "保存済みカードを確認"
+
+msgid "Conoce algunas de las tiendas que ya están vendiendo en ORION."
+msgstr "ORIONですでに販売しているストアをご紹介します。"
+
+msgid "Conocer más"
+msgstr "詳しく見る"
+
+msgid "Contacta a soporte para más información."
+msgstr "詳しくはサポートにお問い合わせください。"
+
+msgid "Contactar"
+msgstr "お問い合わせ"
+
+msgid "Contactar por"
+msgstr "連絡方法"
+
+msgid "Contacto"
+msgstr "お問い合わせ"
+
+msgid "Contribuir"
+msgstr "寄付する"
+
+msgid "Contribuir con efectivo"
+msgstr "現金で寄付する"
+
+msgid "Copiado"
+msgstr "コピーしました"
+
+msgid "Copiar código"
+msgstr "コードをコピー"
+
+msgid "Copiar link"
+msgstr "リンクをコピー"
+
+msgid "Correo"
+msgstr "メール"
+
+msgid "Crea primero la mesa para generar el link"
+msgstr "リンクを生成するには、まずレジストリを作成してください"
+
+msgid "Crea tu Mesa de Regalos"
+msgstr "ギフトレジストリを作成"
+
+msgid "Crea tu lista para bodas, baby showers, XV años y más. Recibe"
+msgstr "結婚式、ベビーシャワー、キンセアニェーラなどのリストを作成しましょう。受け取るのは"
+
+msgid "Crea tu mesa, comparte y recibe bonificación."
+msgstr "レジストリを作成して共有し、ボーナスを受け取りましょう。"
+
+msgid ""
+"Crea tu primera mesa para bodas, baby showers, XV años y más. Recibe regalos"
+" y 10% de bonificación."
+msgstr "結婚式、ベビーシャワー、キンセアニェーラなどの最初のレジストリを作成しましょう。ギフトと10%のボーナスを受け取れます。"
+
+msgid ""
+"Crea y administra tus mesas de regalos, comparte tus eventos y consulta las "
+"aportaciones recibidas."
+msgstr "ギフトレジストリを作成・管理し、イベントを共有して、受け取った寄付を確認しましょう。"
+
+msgid "Creación gratuita"
+msgstr "無料で作成"
+
+msgid "Creando..."
+msgstr "作成中..."
+
+msgid "Crear Mesa de Regalos"
+msgstr "ギフトレジストリを作成"
+
+msgid "Crear cuenta"
+msgstr "アカウントを作成"
+
+msgid "Crear mi mesa"
+msgstr "マイレジストリを作成"
+
+msgid "Crear mi primera mesa"
+msgstr "初めてのレジストリを作成"
+
+msgid "Crear nueva mesa"
+msgstr "新しいレジストリを作成"
+
+msgid "Cuenta activa"
+msgstr "アクティブなアカウント"
+
+msgid "Cumpleaños"
+msgstr "誕生日"
+
+msgid "Cupones"
+msgstr "クーポン"
+
+msgid "Cupones personalizados según tu historial de compra"
+msgstr "購入履歴に基づくパーソナライズされたクーポン"
+
+msgid "Cupones personalizados según tu nivel y comportamiento."
+msgstr "レベルと行動に基づくパーソナライズされたクーポン。"
+
+msgid "Cupón"
+msgstr "クーポン"
+
+msgid "Cupón \""
+msgstr "クーポン \""
+
+msgid "Cupón aplicado"
+msgstr "クーポンを適用しました"
+
+msgid "Cupón no válido"
+msgstr "無効なクーポン"
+
+msgid "Cuéntanos qué pasó. Revisaremos tu solicitud en 24-48 hrs."
+msgstr "何があったか教えてください。24〜48時間以内にご申請を確認いたします。"
+
+msgid "Cuéntanos qué te pareció el producto"
+msgstr "商品の感想を教えてください"
+
+msgid "Cuéntanos sobre tu celebración para personalizar tu mesa."
+msgstr "お祝いについて教えてください。レジストリをパーソナライズします。"
+
+msgid "Código"
+msgstr "コード"
+
+msgid "Código Postal"
+msgstr "郵便番号"
+
+msgid "Código de seguridad"
+msgstr "セキュリティコード"
+
+msgid "Código:"
+msgstr "コード："
+
+msgid "Cómo devolver un producto y plazos."
+msgstr "商品の返品方法と期限。"
+
+msgid "Cómo funciona"
+msgstr "仕組み"
+
+msgid "DIGITAL"
+msgstr "デジタル"
+
+msgid "Datos Fiscales"
+msgstr "税務情報"
+
+msgid "Datos bancarios (para recibir pagos)"
+msgstr "銀行情報（支払いの受け取り用）"
+
+msgid "Datos de envío"
+msgstr "配送情報"
+
+msgid "Datos de la tarjeta"
+msgstr "カード情報"
+
+msgid "Datos de la tienda"
+msgstr "ストア情報"
+
+msgid "Datos del evento"
+msgstr "イベント情報"
+
+msgid "Dañado en transporte"
+msgstr "輸送中に破損"
+
+msgid "Delgada"
+msgstr "スリム"
+
+msgid "Deportes"
+msgstr "スポーツ"
+
+msgid "Deportivo"
+msgstr "スポーツ"
+
+msgid "Descarga nuestra App"
+msgstr "アプリをダウンロード"
+
+msgid "Descargar"
+msgstr "ダウンロード"
+
+msgid "Descargar factura"
+msgstr "請求書をダウンロード"
+
+msgid "Descripción"
+msgstr "説明"
+
+msgid "Descripción de tu tienda"
+msgstr "ストアの説明"
+
+msgid "Descubre"
+msgstr "見つける"
+
+msgid "Descubre la nueva colección de ropa y calzado."
+msgstr "新しい衣料品とフットウェアのコレクションをチェック。"
+
+msgid "Descubre lo más nuevo →"
+msgstr "最新アイテムを見る →"
+
+msgid "Descubre lo último en ropa y calzado para tu día a día."
+msgstr "毎日の生活にぴったりの最新の衣料品とフットウェアをチェック。"
+
+msgid "Descubre tiendas de emprendedores. ¿Tienes un negocio?"
+msgstr "起業家のショップを発見。ビジネスをお持ちですか？"
+
+msgid "Descubrir"
+msgstr "探す"
+
+msgid "Descuento"
+msgstr "割引"
+
+msgid "Descuento ("
+msgstr "割引 ("
+
+msgid "Descuento por volumen"
+msgstr "まとめ買い割引"
+
+msgid "Descuento volumen"
+msgstr "ボリューム割引"
+
+msgid "Descuentos y beneficios exclusivos para ti"
+msgstr "あなただけの限定割引と特典"
+
+msgid "Desde"
+msgstr "から"
+
+msgid "Desde $0"
+msgstr "$0から"
+
+msgid "Destacada"
+msgstr "注目"
+
+msgid "Detalle"
+msgstr "詳細"
+
+msgid "Detalle Pedido Cliente #"
+msgstr "お客様注文詳細 #"
+
+msgid "Detalle del Pedido"
+msgstr "注文詳細"
+
+msgid "Detalles de tu pedido"
+msgstr "ご注文の詳細"
+
+msgid "Detalles del producto"
+msgstr "商品詳細"
+
+msgid "Devoluciones"
+msgstr "返品"
+
+msgid "Devolución"
+msgstr "返品"
+
+msgid "Devolución cancelada correctamente"
+msgstr "返品をキャンセルしました"
+
+msgid "Devolución en proceso"
+msgstr "返品処理中"
+
+msgid "Devolución fácil"
+msgstr "簡単返品"
+
+msgid "Devolución gratis 30 días"
+msgstr "30日間返品無料"
+
+msgid "Devolución:"
+msgstr "返品："
+
+msgid "Dirección de envío"
+msgstr "配送先住所"
+
+msgid "Dirección de la tienda"
+msgstr "ストアの住所"
+
+msgid "Diseñados para tu comodidad"
+msgstr "快適さのためにデザイン"
+
+msgid "Disfruta de tus beneficios exclusivos de Cliente Consentido"
+msgstr "Cliente Consentidoの限定特典をお楽しみください"
+
+msgid "Disp."
+msgstr "在庫あり"
+
+msgid "Disponibilidad"
+msgstr "在庫状況"
+
+msgid "Disponible"
+msgstr "在庫あり"
+
+msgid "Disponible ("
+msgstr "在庫あり ("
+
+msgid "Disponible en la página principal."
+msgstr "トップページで利用できます。"
+
+msgid "Documento generado automáticamente ·"
+msgstr "自動生成されたドキュメント ·"
+
+msgid "Domicilio"
+msgstr "住所"
+
+msgid "EN USO"
+msgstr "使用中"
+
+msgid "Editar mis medidas"
+msgstr "自分のサイズを編集"
+
+msgid "Efectivo"
+msgstr "現金"
+
+msgid "El CVV debe tener 3 dígitos"
+msgstr "CVVは3桁で入力してください"
+
+msgid "El Puerto del E-commerce"
+msgstr "Eコマースの港"
+
+msgid "El monto mínimo es $100"
+msgstr "最低金額は$100です"
+
+msgid "El monto mínimo para 3 MSI es"
+msgstr "3回無金利分割払いの最低金額は"
+
+msgid "El pedido no contiene productos"
+msgstr "この注文には商品が含まれていません"
+
+msgid ""
+"El puerto del e-commerce donde encuentras todo lo que necesitas con estilo y"
+" calidad."
+msgstr "スタイルと品質を兼ね備え、必要なものがすべて見つかるEコマースの港。"
+
+msgid "El servidor devolvió una respuesta no válida"
+msgstr "サーバーから無効な応答が返されました"
+
+msgid "Electrónica"
+msgstr "家電"
+
+msgid "Elegance"
+msgstr "Elegance"
+
+msgid ""
+"Elige el regalo que quieras obsequiar. Si ya está reservado, puedes "
+"contribuir al fondo de efectivo."
+msgstr "贈りたいギフトを選んでください。すでに予約済みの場合は、現金基金に寄付できます。"
+
+msgid "Elige tus regalos"
+msgstr "ギフトを選ぶ"
+
+msgid "Email de contacto"
+msgstr "連絡先メール"
+
+msgid "Email inválido"
+msgstr "メールアドレスが無効です"
+
+msgid "Email pedidos"
+msgstr "注文メール"
+
+msgid "Email promociones"
+msgstr "プロモーションメール"
+
+msgid "Empezar a comprar"
+msgstr "買い物を始める"
+
+msgid "Empieza a vender"
+msgstr "販売を始める"
+
+msgid "En ORION unimos"
+msgstr "ORIONでは、"
+
+msgid "En la pantalla de login, haz clic en"
+msgstr "ログイン画面で、をクリックしてください"
+
+msgid "En revisión por el equipo"
+msgstr "チームによる審査中"
+
+msgid "En stock"
+msgstr "在庫あり"
+
+msgid "En tránsito"
+msgstr "配送中"
+
+msgid "Encontramos una respuesta. Te llevamos a ella…"
+msgstr "回答が見つかりました。そちらへ移動します…"
+
+msgid ""
+"Encuentra respuestas rápidas a tus dudas. Escribe una palabra (ej. envío, "
+"devolución, pago) y te llevamos a la respuesta."
+msgstr "疑問への回答をすばやく見つけましょう。単語を入力してください（例：配送、返品、支払い）。回答へご案内します。"
+
+msgid "Enter"
+msgstr "Enter"
+
+msgid "Entrega en 1 día"
+msgstr "1日でお届け"
+
+msgid "Entrega estimada en 1 día hábil"
+msgstr "お届け予定：1営業日"
+
+msgid "Entregado"
+msgstr "配達済み"
+
+msgid "Enviando tu foto y prendas al motor de IA..."
+msgstr "写真と衣類をAIエンジンに送信中..."
+
+msgid "Enviando..."
+msgstr "送信中..."
+
+msgid "Enviar Solicitud"
+msgstr "申請を送信"
+
+msgid "Enviar correo"
+msgstr "メールを送信"
+
+msgid "Enviar opinión"
+msgstr "レビューを送信"
+
+msgid "Enviar solicitud"
+msgstr "申請を送信"
+
+msgid "Envío"
+msgstr "配送"
+
+msgid "Envío a domicilio"
+msgstr "自宅配送"
+
+msgid "Envío gratis"
+msgstr "送料無料"
+
+msgid "Envío gratis a partir del nivel Plata"
+msgstr "シルバーレベルから送料無料"
+
+msgid "Envío prioritario"
+msgstr "優先配送"
+
+msgid "Envíos"
+msgstr "配送"
+
+msgid "Envíos gratis"
+msgstr "送料無料"
+
+msgid "Envíos y entregas"
+msgstr "配送とお届け"
+
+msgid "Error al agregar al carrito"
+msgstr "カートへの追加中にエラーが発生しました"
+
+msgid "Error al aplicar promoción"
+msgstr "プロモーションの適用中にエラーが発生しました"
+
+msgid "Error al cancelar el pedido"
+msgstr "注文のキャンセル中にエラーが発生しました"
+
+msgid "Error al cargar cupones"
+msgstr "クーポンの読み込み中にエラーが発生しました"
+
+msgid "Error al cargar las opciones MSI."
+msgstr "無金利分割払いオプションの読み込み中にエラーが発生しました。"
+
+msgid "Error al conectar con el servidor"
+msgstr "サーバーへの接続中にエラーが発生しました"
+
+msgid "Error al contribuir"
+msgstr "寄付中にエラーが発生しました"
+
+msgid "Error al crear la mesa"
+msgstr "レジストリの作成中にエラーが発生しました"
+
+msgid "Error al eliminar"
+msgstr "削除中にエラーが発生しました"
+
+msgid "Error al enviar"
+msgstr "送信中にエラーが発生しました"
+
+msgid "Error al enviar mensaje."
+msgstr "メッセージの送信中にエラーが発生しました。"
+
+msgid "Error al iniciar conversación."
+msgstr "会話の開始中にエラーが発生しました。"
+
+msgid "Error al iniciar conversación:"
+msgstr "会話の開始中にエラーが発生しました："
+
+msgid "Error al quitar el cupón"
+msgstr "クーポンの削除中にエラーが発生しました"
+
+msgid "Error al reservar"
+msgstr "予約中にエラーが発生しました"
+
+msgid "Error de conexión al guardar medidas"
+msgstr "サイズの保存中に接続エラーが発生しました"
+
+msgid "Error de conexión al preparar el outfit."
+msgstr "コーディネートの準備中に接続エラーが発生しました。"
+
+msgid "Error de conexión al procesar el pago"
+msgstr "お支払いの処理中に接続エラーが発生しました"
+
+msgid "Error de conexión."
+msgstr "接続エラー。"
+
+msgid "Error en la recarga"
+msgstr "再読み込み中にエラーが発生しました"
+
+msgid "Error inesperado al procesar el pago"
+msgstr "お支払いの処理中に予期しないエラーが発生しました"
+
+msgid "Error:"
+msgstr "エラー："
+
+msgid ""
+"Es un espacio donde emprendedores y pequeñas marcas venden sus productos "
+"dentro de ORION. Todos los vendedores pasan por un proceso de verificación."
+msgstr "起業家や小規模ブランドがORION内で商品を販売する場所です。すべての販売者は認証プロセスを経ています。"
+
+msgid ""
+"Es una lista de regalos para bodas, baby showers, XV años y más. Tus "
+"invitados compran de tu lista y tú recibes una"
+msgstr "結婚式、ベビーシャワー、キンセアニェーラなどのギフトリストです。ゲストがリストから購入し、あなたは"
+
+msgid "Escape"
+msgstr "Escape"
+
+msgid "Escribe al menos una palabra (ej. \"envío\", \"devolución\", \"OXXO\")."
+msgstr "少なくとも1つの単語を入力してください（例：「配送」「返品」「OXXO」）。"
+
+msgid "Escribe tu mensaje..."
+msgstr "メッセージを入力..."
+
+msgid "Escribe tu opinión"
+msgstr "レビューを書く"
+
+msgid "Escribe un mensaje..."
+msgstr "メッセージを入力..."
+
+msgid "Escríbenos a"
+msgstr "こちらまでご連絡ください"
+
+msgid "Escríbenos y te ayudamos personalmente. Elige el canal que prefieras."
+msgstr "お問い合わせいただければ、個別に対応いたします。お好みの連絡方法をお選びください。"
+
+msgid "Especialidades"
+msgstr "専門分野"
+
+msgid "Espera aprobación"
+msgstr "承認待ち"
+
+msgid "Esta acción no se puede deshacer."
+msgstr "この操作は元に戻せません。"
+
+msgid "Esta combinación no tiene stock disponible"
+msgstr "この組み合わせには在庫がありません"
+
+msgid "Esta tienda aún no tiene productos"
+msgstr "このストアにはまだ商品がありません"
+
+msgid "Estado de mi solicitud"
+msgstr "申請状況"
+
+msgid "Estamos empacando tus productos."
+msgstr "商品を梱包しています。"
+
+msgid "Estamos preparando todo para el envío."
+msgstr "発送の準備をしています。"
+
+msgid "Estamos revisando tu solicitud para"
+msgstr "ご申請を確認中："
+
+msgid "Este cupón ya está aplicado a tu carrito."
+msgstr "このクーポンはすでにカートに適用されています。"
+
+msgid "Este cupón ya expiró."
+msgstr "このクーポンはすでに有効期限が切れています。"
+
+msgid "Este cupón ya fue utilizado."
+msgstr "このクーポンはすでに使用されています。"
+
+msgid ""
+"Este es tu espacio exclusivo. Disfruta de descuentos, recomendaciones "
+"personalizadas y beneficios únicos."
+msgstr "ここはあなただけの特別な空間です。割引、パーソナライズされたおすすめ、特別な特典をお楽しみください。"
+
+msgid "Este pedido ya no está activo."
+msgstr "この注文はもう有効ではありません。"
+
+msgid "Estilo"
+msgstr "スタイル"
+
+msgid "Estilo Urbano"
+msgstr "アーバンスタイル"
+
+msgid "Estimado"
+msgstr "推定"
+
+msgid "Esto puede tomar unos segundos."
+msgstr "数秒かかる場合があります。"
+
+msgid "Estrellas"
+msgstr "星"
+
+msgid "Evento"
+msgstr "イベント"
+
+msgid "Experience"
+msgstr "Experience"
+
+msgid "Experiencia ORION"
+msgstr "ORIONエクスペリエンス"
+
+msgid "Experiencias disponibles ahora"
+msgstr "今すぐ利用できる体験"
+
+msgid "Explora"
+msgstr "探す"
+
+msgid "Explora nuestro catálogo y encuentra los productos que necesitas."
+msgstr "カタログを見て、必要な商品を見つけましょう。"
+
+msgid "Explorar"
+msgstr "見る"
+
+msgid "Explorar catálogo"
+msgstr "カタログを見る"
+
+msgid "Explorar el catálogo"
+msgstr "カタログを見る"
+
+msgid "Explorar marca"
+msgstr "ブランドを見る"
+
+msgid "Explorar servicios"
+msgstr "サービスを見る"
+
+msgid "Faltan $"
+msgstr "あと$"
+
+msgid "Fecha"
+msgstr "日付"
+
+msgid "Fecha de entrega real"
+msgstr "実際の配送日"
+
+msgid "Fecha de expiración"
+msgstr "有効期限"
+
+msgid "Fecha de expiración inválida (MM / AA)"
+msgstr "有効期限が無効です（MM / YY）"
+
+msgid "Fecha de nacimiento"
+msgstr "生年月日"
+
+msgid "Fecha del evento *"
+msgstr "イベント日 *"
+
+msgid "Fecha del pedido"
+msgstr "注文日"
+
+msgid "Fecha entrega estimada"
+msgstr "お届け予定日"
+
+msgid "Filtros"
+msgstr "フィルター"
+
+msgid "Filtros activos:"
+msgstr "適用中のフィルター："
+
+msgid "Finalizar compra"
+msgstr "購入を完了する"
+
+msgid "Fondo de"
+msgstr "の基金"
+
+msgid "Fondo de efectivo"
+msgstr "現金基金"
+
+msgid "Fondo efectivo"
+msgstr "手元現金"
+
+msgid "Fondo:"
+msgstr "基金:"
+
+msgid "Foto de perfil"
+msgstr "プロフィール写真"
+
+msgid "Fotos (opcional)"
+msgstr "写真（任意）"
+
+msgid "Fotos actuales (marca para eliminar):"
+msgstr "現在の写真（削除するものにチェック）:"
+
+msgid "Garantía"
+msgstr "保証"
+
+msgid "Garantía Origen"
+msgstr "原産地保証"
+
+msgid "Gasto acumulado"
+msgstr "累計支出"
+
+msgid "Gasto:"
+msgstr "支出:"
+
+msgid "Generado:"
+msgstr "生成:"
+
+msgid "Generando tu simulación..."
+msgstr "シミュレーションを生成中..."
+
+msgid "Generando..."
+msgstr "生成中..."
+
+msgid "Global:"
+msgstr "全体:"
+
+msgid "Google Play"
+msgstr "Google Play"
+
+msgid "Graduación"
+msgstr "卒業"
+
+msgid "Gratis"
+msgstr "無料"
+
+msgid "Guardar como PDF"
+msgstr "PDFとして保存"
+
+msgid "Guardar esta tarjeta para futuras compras"
+msgstr "このカードを今後の購入用に保存"
+
+msgid "Guardar mis medidas"
+msgstr "マイサイズを保存"
+
+msgid "HOLA,"
+msgstr "こんにちは、"
+
+msgid "Hasta"
+msgstr "最大"
+
+msgid "Hasta 12 MSI"
+msgstr "最大12回まで金利なし"
+
+msgid "Haz clic en"
+msgstr "クリックしてください"
+
+msgid "Hecho con"
+msgstr "作成:"
+
+msgid "Hemos enviado un enlace de activación a:"
+msgstr "アクティベーションリンクを送信しました:"
+
+msgid "Herramientas"
+msgstr "ツール"
+
+msgid "Historial de cupones usados"
+msgstr "使用済みクーポンの履歴"
+
+msgid "Historial de puntos"
+msgstr "ポイント履歴"
+
+msgid "Historial de rutas"
+msgstr "ルート履歴"
+
+msgid "Hogar"
+msgstr "ホーム"
+
+msgid "Hola,"
+msgstr "こんにちは、"
+
+msgid "Hombros"
+msgstr "肩"
+
+msgid "Horario"
+msgstr "営業時間"
+
+msgid "Horas"
+msgstr "時間"
+
+msgid "ID interno"
+msgstr "内部ID"
+
+msgid "IVA (16%)"
+msgstr "VAT (16%)"
+
+msgid "Inactiva"
+msgstr "非アクティブ"
+
+msgid "Ingresa el nombre del titular"
+msgstr "名義人の名前を入力してください"
+
+msgid "Ingresa tu nombre"
+msgstr "名前を入力してください"
+
+msgid ""
+"Ingresa tu número de pedido y correo electrónico para rastrear tu compra"
+msgstr "注文番号とメールアドレスを入力して購入を追跡してください"
+
+msgid "Ingresa un código"
+msgstr "コードを入力してください"
+
+msgid "Ingresa un monto válido"
+msgstr "有効な金額を入力してください"
+
+msgid "Inicia sesión para continuar"
+msgstr "続けるにはログインしてください"
+
+msgid "Iniciar Sesión"
+msgstr "ログイン"
+
+msgid "Iniciar conversación"
+msgstr "会話を開始"
+
+msgid "Iniciar sesión"
+msgstr "ログイン"
+
+msgid "Iniciar sesión → Crear cuenta"
+msgstr "ログイン → アカウントを作成"
+
+msgid "Inicio"
+msgstr "ホーム"
+
+msgid "Inspírate"
+msgstr "インスピレーションを得る"
+
+msgid "Invitados que han regalado"
+msgstr "ギフトを贈ったゲスト"
+
+msgid "Ir a Mis Pedidos"
+msgstr "注文履歴へ"
+
+msgid "Ir al chat"
+msgstr "チャットへ"
+
+msgid "Juguetes"
+msgstr "おもちゃ"
+
+msgid "K+"
+msgstr "K+"
+
+msgid "Lamentablemente tu solicitud para"
+msgstr "残念ながら、あなたのリクエストは"
+
+msgid "Lanzamiento Exclusivo"
+msgstr "限定発売"
+
+msgid "Libros"
+msgstr "本"
+
+msgid "Limpiar"
+msgstr "クリア"
+
+msgid "Limpiar todo"
+msgstr "すべてクリア"
+
+msgid "Link"
+msgstr "リンク"
+
+msgid "Link copiado al portapapeles"
+msgstr "リンクをコピーしました"
+
+msgid "Lista de regalos"
+msgstr "ギフトリスト"
+
+msgid "Listo"
+msgstr "完了"
+
+msgid ""
+"Llega a miles de clientes, gestiona tu inventario y recibe pagos "
+"automáticos. Tú te encargas del producto, nosotros de la plataforma."
+msgstr "何千人もの顧客にリーチし、在庫を管理し、自動で支払いを受け取りましょう。商品はあなた、プラットフォームは私たちが担当します。"
+
+msgid "Llegará aproximadamente el"
+msgstr "到着予定日は"
+
+msgid "Llegará en la fecha estimada."
+msgstr "予定日に到着します。"
+
+msgid "Llena el formulario con los datos de tu tienda y datos fiscales."
+msgstr "店舗情報と税務情報をフォームに入力してください。"
+
+msgid "Lo más buscado"
+msgstr "よく検索されているもの"
+
+msgid "Lo más vendido de la semana"
+msgstr "今週の売れ筋"
+
+msgid "Lo sentimos, esta combinación no tiene stock disponible"
+msgstr "申し訳ありません、この組み合わせは在庫がありません"
+
+msgid "Login"
+msgstr "ログイン"
+
+msgid "Logística"
+msgstr "物流"
+
+msgid "Look"
+msgstr "ルック"
+
+msgid "Los 4 dígitos al reverso de tu tarjeta"
+msgstr "カード裏面の4桁の数字"
+
+msgid "Los favoritos"
+msgstr "お気に入り"
+
+msgid ""
+"Los invitados podrán aportar desde $100 MXN. Todo suma a tu monedero "
+"electrónico."
+msgstr "ゲストは$100 MXNから寄付できます。すべて電子ウォレットに入ります。"
+
+msgid "Los más vendidos"
+msgstr "売れ筋"
+
+msgid ""
+"Los pedidos se procesan en 1–2 días hábiles. El envío estándar tarda 3–5 "
+"días hábiles. Si tu pedido supera los 50 artículos, se considera envío "
+"prioritario con entrega en 1 día hábil."
+msgstr "注文は1～2営業日で処理されます。標準配送は3～5営業日かかります。50点を超える注文は優先配送となり、1営業日でお届けします。"
+
+msgid "Los sneakers más buscados de la temporada."
+msgstr "今シーズン最も検索されたスニーカー。"
+
+msgid "Los últimos 4 dígitos de la tarjeta deben ser 4 números"
+msgstr "カードの下4桁は4つの数字である必要があります"
+
+msgid "Lun a Vie"
+msgstr "月～金"
+
+msgid "MARCAS DESTACADAS"
+msgstr "注目ブランド"
+
+msgid "MONEDERO"
+msgstr "ウォレット"
+
+msgid "Mapa en vivo"
+msgstr "ライブマップ"
+
+msgid "Marca"
+msgstr "ブランド"
+
+msgid "Marca oficial"
+msgstr "公式ブランド"
+
+msgid "Marcar como inapropiado"
+msgstr "不適切として報告"
+
+msgid "Marcas"
+msgstr "ブランド"
+
+msgid "Marketplace"
+msgstr "マーケットプレイス"
+
+msgid "Marketplace ORION"
+msgstr "ORIONマーケットプレイス"
+
+msgid "Marketplace → Vender en ORION"
+msgstr "マーケットプレイス → ORIONで販売"
+
+msgid "Mascotas"
+msgstr "ペット"
+
+msgid "Material"
+msgstr "素材"
+
+msgid "Mayorista"
+msgstr "卸売"
+
+msgid "Media"
+msgstr "中"
+
+msgid "Medidas guardadas correctamente"
+msgstr "サイズを保存しました"
+
+msgid "Mejores precios"
+msgstr "最安値"
+
+msgid "Menos de $500"
+msgstr "$500未満"
+
+msgid "Mensaje para tus invitados (opcional)"
+msgstr "ゲストへのメッセージ（任意）"
+
+msgid "Mesa de Regalos"
+msgstr "ギフトレジストリ"
+
+msgid "Mesa de Regalos ORION"
+msgstr "ORIONギフトレジストリ"
+
+msgid "Mesa de Regalos → Crear mi mesa"
+msgstr "ギフトレジストリ → マイレジストリを作成"
+
+msgid "Mesa de regalos"
+msgstr "ギフトレジストリ"
+
+msgid "Mesa eliminada correctamente"
+msgstr "レジストリを削除しました"
+
+msgid "Meses Sin Intereses"
+msgstr "金利なし分割払い"
+
+msgid "Meta personalizada (opcional)"
+msgstr "カスタム目標（任意）"
+
+msgid "Meta:"
+msgstr "目標:"
+
+msgid "Meta: $"
+msgstr "目標: $"
+
+msgid "Mi Carrito"
+msgstr "マイカート"
+
+msgid "Mi Cartera"
+msgstr "マイウォレット"
+
+msgid "Mi cuenta"
+msgstr "マイアカウント"
+
+msgid "Mi cuenta → Mis pedidos"
+msgstr "マイアカウント → 注文履歴"
+
+msgid "Mi cuenta → Perfil"
+msgstr "マイアカウント → プロフィール"
+
+msgid "Mi fotografía"
+msgstr "マイフォト"
+
+msgid "Mi panel"
+msgstr "マイパネル"
+
+msgid "Mi tienda"
+msgstr "マイストア"
+
+msgid "Miembro desde"
+msgstr "登録日"
+
+msgid "Miles de clientes"
+msgstr "何千人ものお客様"
+
+msgid ""
+"Miles de productos, marcas verificadas y envío gratis a todo México. Todo en"
+" un solo lugar."
+msgstr "何千もの商品、認証済みブランド、メキシコ全土送料無料。すべてがここに。"
+
+msgid ""
+"Miles de productos, marcas verificadas y envíos a todo México. Compra fácil,"
+" rápido y seguro."
+msgstr "何千もの商品、認証済みブランド、メキシコ全土への配送。簡単・迅速・安全にお買い物。"
+
+msgid "Min"
+msgstr "分"
+
+msgid "Mis Cupones"
+msgstr "マイ クーポン"
+
+msgid "Mis Cupones | ORION"
+msgstr "マイ クーポン | ORION"
+
+msgid "Mis Datos — ORION"
+msgstr "マイ データ — ORION"
+
+msgid "Mis Devoluciones"
+msgstr "マイ返品"
+
+msgid "Mis Devoluciones | ORION"
+msgstr "マイ返品 | ORION"
+
+msgid "Mis Mesas"
+msgstr "マイレジストリ"
+
+msgid "Mis Mesas de Regalos"
+msgstr "マイギフトレジストリ"
+
+msgid "Mis Pedidos | ORION"
+msgstr "注文履歴 | ORION"
+
+msgid "Mis Promociones"
+msgstr "マイプロモーション"
+
+msgid "Mis Promociones | ORION"
+msgstr "マイプロモーション | ORION"
+
+msgid "Mis cupones"
+msgstr "マイクーポン"
+
+msgid "Mis medidas"
+msgstr "マイサイズ"
+
+msgid "Mis mesas"
+msgstr "マイレジストリ"
+
+msgid "Mis tarjetas guardadas"
+msgstr "保存済みカード"
+
+msgid "Moda"
+msgstr "ファッション"
+
+msgid "Moda Urbana"
+msgstr "アーバンファッション"
+
+msgid "Monto a contribuir *"
+msgstr "寄付金額 *"
+
+msgid "Monto a recargar"
+msgstr "チャージ金額"
+
+msgid "Monto a reembolsar"
+msgstr "返金金額"
+
+msgid "Mostrando"
+msgstr "表示中"
+
+msgid "Mostrar:"
+msgstr "表示:"
+
+msgid "Motivo"
+msgstr "理由"
+
+msgid "Motivo:"
+msgstr "理由:"
+
+msgid "Multiplicador 2x"
+msgstr "2倍マルチプライヤー"
+
+msgid "Muslo sup."
+msgstr "太もも上部"
+
+msgid "MÁS VENDIDOS"
+msgstr "売れ筋"
+
+msgid "Más de $10000"
+msgstr "$10000以上"
+
+msgid "Más productos de"
+msgstr "その他の商品"
+
+msgid "Más stock"
+msgstr "在庫を増やす"
+
+msgid "Más vendido"
+msgstr "ベストセラー"
+
+msgid "Más vendidos"
+msgstr "ベストセラー"
+
+msgid "Máx"
+msgstr "最大"
+
+msgid "Método de pago"
+msgstr "お支払い方法"
+
+msgid "Métodos aceptados, facturación y seguridad."
+msgstr "利用可能な方法、請求とセキュリティ。"
+
+msgid "Métodos pago"
+msgstr "お支払い方法"
+
+msgid "México |"
+msgstr "メキシコ |"
+
+msgid "Mín"
+msgstr "最小"
+
+msgid "Mín."
+msgstr "最小"
+
+msgid "Mín. $"
+msgstr "最小 $"
+
+msgid "N/A"
+msgstr "該当なし"
+
+msgid "NUEVA COLECCIÓN"
+msgstr "新コレクション"
+
+msgid "Necesitas una cuenta para escribir opiniones, votar o reportar."
+msgstr "レビューの投稿、投票、報告にはアカウントが必要です。"
+
+msgid "Newsletter"
+msgstr "ニュースレター"
+
+msgid "Nivel"
+msgstr "レベル"
+
+msgid "Nivel actual"
+msgstr "現在のレベル"
+
+msgid "Nivel actual:"
+msgstr "現在のレベル:"
+
+msgid "Nivel de stock"
+msgstr "在庫レベル"
+
+msgid "Nivel máximo 🏆"
+msgstr "最大レベル 🏆"
+
+msgid "Niveles de Cliente Consentido"
+msgstr "Cliente Consentidoレベル"
+
+msgid "No corresponde a lo pedido"
+msgstr "注文内容と一致しません"
+
+msgid "No disponible"
+msgstr "利用できません"
+
+msgid "No encontramos productos"
+msgstr "商品が見つかりませんでした"
+
+msgid "No encontramos resultados para \""
+msgstr "次の結果が見つかりませんでした: \""
+
+msgid "No encontramos tu registro de lealtad. Visita /mi-lealtad primero."
+msgstr "ロイヤルティ登録が見つかりませんでした。まず /mi-lealtad をご覧ください。"
+
+msgid "No especificado"
+msgstr "未指定"
+
+msgid "No fue posible iniciar la simulación."
+msgstr "シミュレーションを開始できませんでした。"
+
+msgid "No fue posible procesar la recarga"
+msgstr "チャージを処理できませんでした"
+
+msgid "No fue posible subir la fotografía."
+msgstr "写真をアップロードできませんでした。"
+
+msgid "No has registrado datos fiscales."
+msgstr "税務情報をまだ登録していません。"
+
+msgid "No hay devoluciones con ese estado"
+msgstr "そのステータスの返品はありません"
+
+msgid "No hay mensajes aún. ¡Escribe algo!"
+msgstr "まだメッセージがありません。何か書いてみましょう!"
+
+msgid "No hay planes MSI disponibles para este monto."
+msgstr "この金額で利用可能な金利なしプランはありません。"
+
+msgid "No hay productos disponibles"
+msgstr "利用可能な商品がありません"
+
+msgid "No hay productos en este pedido"
+msgstr "この注文には商品がありません"
+
+msgid "No hay promociones disponibles en este momento"
+msgstr "現在利用可能なプロモーションはありません"
+
+msgid "No se encontraron pedidos con los filtros aplicados"
+msgstr "適用されたフィルターに一致する注文が見つかりませんでした"
+
+msgid "No se pudieron cargar los productos de esta devolución."
+msgstr "この返品の商品を読み込めませんでした。"
+
+msgid "No se pudieron cargar los productos."
+msgstr "商品を読み込めませんでした。"
+
+msgid "No se pudieron guardar las medidas"
+msgstr "サイズを保存できませんでした"
+
+msgid "No se pudo actualizar"
+msgstr "更新できませんでした"
+
+msgid "No se pudo agregar"
+msgstr "追加できませんでした"
+
+msgid "No se pudo identificar la devolución"
+msgstr "返品を特定できませんでした"
+
+msgid "No se pudo procesar el pago"
+msgstr "お支払いを処理できませんでした"
+
+msgid "No te lo pierdas"
+msgstr "お見逃しなく"
+
+msgid "No tienes cupones disponibles."
+msgstr "利用可能なクーポンがありません。"
+
+msgid "No tienes cupones disponibles. Pide al admin que genere uno."
+msgstr "利用可能なクーポンがありません。管理者に作成を依頼してください。"
+
+msgid "No tienes devoluciones"
+msgstr "返品はありません"
+
+msgid "No tienes direcciones registradas."
+msgstr "登録された住所がありません。"
+
+msgid "No tienes métodos de pago guardados."
+msgstr "保存されたお支払い方法がありません。"
+
+msgid "No tienes pedidos registrados."
+msgstr "登録された注文がありません。"
+
+msgid "No, volver"
+msgstr "いいえ、戻る"
+
+msgid "Nombre completo"
+msgstr "フルネーム"
+
+msgid "Nombre de la tienda"
+msgstr "ストア名"
+
+msgid "Nombre del evento *"
+msgstr "イベント名 *"
+
+msgid "Nombre legal o empresa"
+msgstr "正式名称または会社名"
+
+msgid "Nombre(s) del festejado(a) *"
+msgstr "主役の名前 *"
+
+msgid "Nota del equipo:"
+msgstr "チームからのメモ:"
+
+msgid "Notas"
+msgstr "メモ"
+
+msgid "Notas adicionales"
+msgstr "追加メモ"
+
+msgid "Notificaciones en tiempo real"
+msgstr "リアルタイム通知"
+
+msgid "Novedades"
+msgstr "新着情報"
+
+msgid ""
+"Nuestro equipo la evaluará en menos de 24 horas. Te notificaremos por correo"
+" cuando esté lista."
+msgstr "チームが24時間以内に評価します。準備ができたらメールでお知らせします。"
+
+msgid "Nuestro equipo revisa tu solicitud en menos de 24 horas."
+msgstr "チームが24時間以内にリクエストを確認します。"
+
+msgid "Nueva Colección"
+msgstr "新コレクション"
+
+msgid "Nueva colección 2026"
+msgstr "2026年新コレクション"
+
+msgid "Nueva mesa"
+msgstr "新しいレジストリ"
+
+msgid "Nuevo"
+msgstr "新着"
+
+msgid "Núm. exterior"
+msgstr "建物番号"
+
+msgid "Número"
+msgstr "番号"
+
+msgid "Número de pedido"
+msgstr "注文番号"
+
+msgid "Número de tarjeta inválido. Escribe los 16 dígitos."
+msgstr "カード番号が無効です。16桁を入力してください。"
+
+msgid "OFF"
+msgstr "OFF"
+
+msgid "ORION Mesa de Regalos"
+msgstr "ORIONギフトレジストリ"
+
+msgid "ORION System"
+msgstr "ORION System"
+
+msgid "ORION System - Todos los derechos reservados"
+msgstr "ORION System - All rights reserved"
+
+msgid "ORION en Facebook"
+msgstr "FacebookのORION"
+
+msgid "ORION en Instagram"
+msgstr "InstagramのORION"
+
+msgid "ORION en Tiktok"
+msgstr "TiktokのORION"
+
+msgid "ORION en Youtube"
+msgstr "YoutubeのORION"
+
+msgid "ORION tú controlas la logística"
+msgstr "ORION、物流はあなたがコントロール"
+
+msgid "ORION | Probador Virtual"
+msgstr "ORION | バーチャル試着"
+
+msgid "Ocurrió un error al generar la simulación."
+msgstr "シミュレーションの生成中にエラーが発生しました。"
+
+msgid "Oferta relámpago"
+msgstr "フラッシュセール"
+
+msgid "Ofertas"
+msgstr "オファー"
+
+msgid "Ofertas irresistibles"
+msgstr "見逃せないオファー"
+
+msgid "Opciones disponibles:"
+msgstr "利用可能なオプション:"
+
+msgid "Opiniones de clientes"
+msgstr "お客様のレビュー"
+
+msgid "Oro"
+msgstr "ゴールド"
+
+msgid "Otro"
+msgstr "その他"
+
+msgid "Otro motivo"
+msgstr "その他の理由"
+
+msgid "Paga a"
+msgstr "支払先"
+
+msgid "Pagado"
+msgstr "支払い済み"
+
+msgid "Pagar"
+msgstr "支払う"
+
+msgid "Pago"
+msgstr "お支払い"
+
+msgid "Pago 100% seguro"
+msgstr "100%安全なお支払い"
+
+msgid "Pago de contado"
+msgstr "現金払い"
+
+msgid "Pago pendiente"
+msgstr "支払い待ち"
+
+msgid "Pago seguro con"
+msgstr "安全なお支払い:"
+
+msgid "Pago:"
+msgstr "お支払い:"
+
+msgid "Pagos"
+msgstr "お支払い"
+
+msgid "Pagos automáticos"
+msgstr "自動支払い"
+
+msgid "Panel en vivo"
+msgstr "ライブパネル"
+
+msgid "Pantalones"
+msgstr "パンツ"
+
+msgid "Pantorrilla"
+msgstr "ふくらはぎ"
+
+msgid "Pasos con Estilo"
+msgstr "スタイルのあるステップ"
+
+msgid "País"
+msgstr "国"
+
+msgid "Pedido #"
+msgstr "注文 #"
+
+msgid "Pedido cancelado"
+msgstr "注文キャンセル済み"
+
+msgid "Pedido entregado"
+msgstr "注文配達済み"
+
+msgid "Pedido mayorista"
+msgstr "卸売注文"
+
+msgid "Pedido original:"
+msgstr "元の注文:"
+
+msgid "Pedido pendiente de pago"
+msgstr "支払い待ちの注文"
+
+msgid "Personalización"
+msgstr "カスタマイズ"
+
+msgid "Peso"
+msgstr "体重"
+
+msgid "Plata"
+msgstr "シルバー"
+
+msgid "Por confirmar"
+msgstr "確認待ち"
+
+msgid "Por favor completa al menos altura, peso y complexión."
+msgstr "身長、体重、体型のうち少なくとも1つを入力してください。"
+
+msgid "Por favor completa los datos de envío"
+msgstr "配送情報を入力してください"
+
+msgid "Por favor ingresa tu nombre."
+msgstr "名前を入力してください。"
+
+msgid "Por favor selecciona color y talla antes de continuar."
+msgstr "続ける前に色とサイズを選択してください。"
+
+msgid "Por favor selecciona una tienda de recogida"
+msgstr "受け取り店舗を選択してください"
+
+msgid "Por favor, revisa tu bandeja de entrada para confirmar tu cuenta."
+msgstr "アカウントを確認するため、受信トレイをご確認ください。"
+
+msgid "Precio"
+msgstr "価格"
+
+msgid "Precio del producto"
+msgstr "商品価格"
+
+msgid "Precio:"
+msgstr "価格:"
+
+msgid "Precio: mayor a menor"
+msgstr "価格: 高い順"
+
+msgid "Precio: menor a mayor"
+msgstr "価格: 安い順"
+
+msgid "Precios"
+msgstr "価格"
+
+msgid "Precios bajos"
+msgstr "低価格"
+
+msgid "Predet."
+msgstr "既定"
+
+msgid "Preferencias"
+msgstr "設定"
+
+msgid "Preferentemente de cuerpo completo."
+msgstr "できれば全身で。"
+
+msgid "Preguntas frecuentes"
+msgstr "よくある質問"
+
+msgid "Prenda"
+msgstr "衣類"
+
+msgid "Preparación en menos de 30 min"
+msgstr "30分以内に準備"
+
+msgid "Preparando"
+msgstr "準備中"
+
+msgid "Preparando tu pedido"
+msgstr "注文を準備中"
+
+msgid "Primero sube tu fotografía."
+msgstr "まず写真をアップロードしてください。"
+
+msgid ""
+"Prioridad absoluta en la preparación de tu pedido. Recíbelo en tienda sin "
+"esperas, sin colas y en tiempo récord."
+msgstr "注文の準備は最優先です。待ち時間なし、行列なし、記録的な速さで店舗で受け取れます。"
+
+msgid "Probador Virtual"
+msgstr "バーチャル試着"
+
+msgid "Probar con mi foto"
+msgstr "自分の写真で試す"
+
+msgid "Probar outfit"
+msgstr "コーディネートを試す"
+
+msgid "Procesando..."
+msgstr "処理中..."
+
+msgid "Producto"
+msgstr "商品"
+
+msgid "Producto defectuoso"
+msgstr "不良品"
+
+msgid "Productos"
+msgstr "商品"
+
+msgid "Productos a devolver"
+msgstr "返品する商品"
+
+msgid "Productos de la tienda"
+msgstr "店舗の商品"
+
+msgid "Productos disponibles"
+msgstr "利用可能な商品"
+
+msgid "Productos seleccionados"
+msgstr "選択された商品"
+
+msgid "Programa de lealtad"
+msgstr "ロイヤルティプログラム"
+
+msgid "Progreso a"
+msgstr "への進捗"
+
+msgid "Progreso hacia"
+msgstr "への進捗"
+
+msgid "Promociones"
+msgstr "プロモーション"
+
+msgid "Promociones Destacadas"
+msgstr "注目のプロモーション"
+
+msgid "Promociones destacadas"
+msgstr "注目のプロモーション"
+
+msgid "Promociones disponibles para ti"
+msgstr "あなたへのプロモーション"
+
+msgid "Promoción"
+msgstr "プロモーション"
+
+msgid "Promos"
+msgstr "プロモ"
+
+msgid "Protección"
+msgstr "保護"
+
+msgid "Próximamente"
+msgstr "近日公開"
+
+msgid "Próximo nivel"
+msgstr "次のレベル"
+
+msgid "Publica tu catálogo con fotos, precios y stock desde tu panel."
+msgstr "ダッシュボードから写真・価格・在庫付きでカタログを公開しましょう。"
+
+msgid "Publicar opinión"
+msgstr "レビューを投稿"
+
+msgid "Puntos"
+msgstr "ポイント"
+
+msgid "Puntos canjeables por descuento en tu siguiente pedido"
+msgstr "次回の注文で割引に交換できるポイント"
+
+msgid "Puntos disponibles"
+msgstr "利用可能なポイント"
+
+msgid "Push pedidos"
+msgstr "注文プッシュ"
+
+msgid "Push promo"
+msgstr "プロモプッシュ"
+
+msgid "Págalo a plazos"
+msgstr "分割で支払う"
+
+msgid "Quita el cupón actual para poder usar este"
+msgstr "これを使うには現在のクーポンを削除してください"
+
+msgid "Quita el cupón actual primero"
+msgstr "まず現在のクーポンを削除してください"
+
+msgid "Quitado de favoritos"
+msgstr "お気に入りから削除しました"
+
+msgid "Quitado de tus favoritos"
+msgstr "お気に入りから削除しました"
+
+msgid "Quitar"
+msgstr "削除"
+
+msgid "Quitar cupón"
+msgstr "クーポンを削除"
+
+msgid "Quitar del carrito"
+msgstr "カートから削除"
+
+msgid "Quitar promoción"
+msgstr "プロモーションを削除"
+
+msgid "Qué es esto"
+msgstr "これは何ですか"
+
+msgid "Rastrear Pedido"
+msgstr "注文を追跡"
+
+msgid "Rastrear pedido"
+msgstr "注文を追跡"
+
+msgid "Rastreo GPS"
+msgstr "GPS追跡"
+
+msgid "Rastreo GPS Live"
+msgstr "GPSライブ追跡"
+
+msgid "Rating"
+msgstr "評価"
+
+msgid "Reactivación"
+msgstr "再アクティブ化"
+
+msgid "Realiza compras para acumular beneficios y recibir cupones exclusivos."
+msgstr "お買い物をして特典を貯め、限定クーポンを受け取りましょう。"
+
+msgid "Realizar pedido"
+msgstr "注文する"
+
+msgid "Recarga exitosa"
+msgstr "チャージ成功"
+
+msgid "Recargar"
+msgstr "チャージ"
+
+msgid "Recargar mi monedero"
+msgstr "ウォレットにチャージ"
+
+msgid "Recargar mi monedero digital"
+msgstr "デジタルウォレットにチャージ"
+
+msgid "Rechazadas"
+msgstr "却下"
+
+msgid "Recibe en tu casa"
+msgstr "自宅で受け取る"
+
+msgid ""
+"Recibe lanzamientos, descuentos exclusivos y acceso anticipado a las mejores"
+" promociones de ORION. Solo lo importante, cero spam."
+msgstr "新発売、限定割引、ORIONの最高のプロモーションへの先行アクセスをお届けします。大切なものだけ、スパムはゼロ。"
+
+msgid "Recibe ofertas exclusivas y novedades."
+msgstr "限定オファーと新着情報を受け取る。"
+
+msgid "Recibe pedidos, envíalos y cobra automáticamente cada semana."
+msgstr "注文を受け取り、発送し、毎週自動で入金を受け取りましょう。"
+
+msgid "Recibe tus ganancias por transferencia cada semana."
+msgstr "毎週、振込で収益を受け取れます。"
+
+msgid "Recibes un 10% de bonificación en tu monedero por tus mesas activas."
+msgstr "アクティブなレジストリでウォレットに10%のボーナスが付きます。"
+
+msgid "Recibidas"
+msgstr "受領済み"
+
+msgid "Recibirás un código para recoger tu pedido en la tienda seleccionada"
+msgstr "選択した店舗で注文を受け取るためのコードが届きます"
+
+msgid "Recién llegados"
+msgstr "新着商品"
+
+msgid "Recoge en tienda"
+msgstr "店舗で受け取る"
+
+msgid "Recoger en tienda"
+msgstr "店舗で受け取る"
+
+msgid ""
+"Redefiniendo la experiencia de compra con tecnología, cercanía y diseño."
+msgstr "テクノロジー、親しみやすさ、デザインでショッピング体験を再定義。"
+
+msgid "Reembolsadas"
+msgstr "返金済み"
+
+msgid "Reemplazo en 24 horas"
+msgstr "24時間以内に交換"
+
+msgid "Ref:"
+msgstr "参照:"
+
+msgid "Referencias (opcional)"
+msgstr "参考情報（任意）"
+
+msgid "Referencias:"
+msgstr "参考情報:"
+
+msgid "Regalar"
+msgstr "贈る"
+
+msgid "Regalar producto"
+msgstr "商品を贈る"
+
+msgid "Regalo"
+msgstr "ギフト"
+
+msgid "Regalos"
+msgstr "ギフト"
+
+msgid "Regalos recibidos"
+msgstr "受け取ったギフト"
+
+msgid "Registra tu tienda"
+msgstr "ストアを登録"
+
+msgid "Registrar mi tienda"
+msgstr "マイストアを登録"
+
+msgid "Registrarse"
+msgstr "登録する"
+
+msgid "Registro gratis. Solo pagas comisión por venta."
+msgstr "登録無料。販売ごとの手数料のみお支払いください。"
+
+msgid "Registro, contraseña y perfil."
+msgstr "登録、パスワード、プロフィール。"
+
+msgid "Regresar"
+msgstr "戻る"
+
+msgid "Regístrate en"
+msgstr "登録する:"
+
+msgid "Regístrate gratis"
+msgstr "無料で登録"
+
+msgid "Relevancia"
+msgstr "関連性"
+
+msgid "Reporte de Datos Personales"
+msgstr "個人データレポート"
+
+msgid "Reporte de datos personales"
+msgstr "個人データレポート"
+
+msgid "Reservado"
+msgstr "予約済み"
+
+msgid "Reset"
+msgstr "リセット"
+
+msgid "Resolución:"
+msgstr "解像度:"
+
+msgid "Respondemos en menos de 24 h."
+msgstr "24時間以内に返信します。"
+
+msgid "Respuesta en 24-48h"
+msgstr "24〜48時間以内に返信"
+
+msgid "Resume tu experiencia"
+msgstr "体験を要約してください"
+
+msgid "Resumen"
+msgstr "概要"
+
+msgid "Resumen del pedido"
+msgstr "注文概要"
+
+msgid "Robusta"
+msgstr "丈夫"
+
+msgid "SIN INTERÉS"
+msgstr "金利なし"
+
+msgid "SKU:"
+msgstr "SKU:"
+
+msgid "SUSCRÍBETE"
+msgstr "登録する"
+
+msgid "SYSTEM"
+msgstr "SYSTEM"
+
+msgid "Saldo monedero digital"
+msgstr "デジタルウォレット残高"
+
+msgid "Saldo propio:"
+msgstr "自分の残高:"
+
+msgid "Saldo, tarjeta y recargas de tu monedero digital ORION."
+msgstr "ORIONデジタルウォレットの残高、カード、チャージ。"
+
+msgid "Salir"
+msgstr "ログアウト"
+
+msgid "Saltar al contenido"
+msgstr "コンテンツへスキップ"
+
+msgid "Satisfacción"
+msgstr "満足度"
+
+msgid "Se generará al crear la mesa..."
+msgstr "レジストリの作成時に生成されます..."
+
+msgid "Se negocia con el admin"
+msgstr "管理者と交渉"
+
+msgid "Seg"
+msgstr "秒"
+
+msgid "Segmento:"
+msgstr "セグメント:"
+
+msgid "Seguimiento en tiempo real"
+msgstr "リアルタイム追跡"
+
+msgid "Seguir comprando"
+msgstr "買い物を続ける"
+
+msgid "Seguir explorando"
+msgstr "探索を続ける"
+
+msgid "Seguro"
+msgstr "保険"
+
+msgid "Selecciona al menos un regalo"
+msgstr "少なくとも1つのギフトを選択してください"
+
+msgid "Selecciona al menos una prenda."
+msgstr "少なくとも1着の衣類を選択してください。"
+
+msgid "Selecciona los productos que te gustaría recibir."
+msgstr "受け取りたい商品を選択してください。"
+
+msgid "Selecciona tu outfit"
+msgstr "コーディネートを選択"
+
+msgid "Selecciona tu tienda"
+msgstr "ストアを選択"
+
+msgid "Selecciona un motivo de devolución"
+msgstr "返品理由を選択"
+
+msgid ""
+"Selecciona una tarjeta para usarla. Se cobrará de forma segura (modo "
+"sandbox)."
+msgstr "使用するカードを選択してください。安全に請求されます（サンドボックスモード）。"
+
+msgid "Seleccionar..."
+msgstr "選択..."
+
+msgid "Servicios Exclusivos"
+msgstr "特別なサービス"
+
+msgid ""
+"Servicios diseñados para quienes exigen más que una simple compra. "
+"Prioridad, protección y logística inteligente en cada pedido."
+msgstr "ただの買い物以上のものを求める方のためのサービス。すべての注文に優先対応、保護、スマートな物流を。"
+
+msgid ""
+"Si necesitas devolver algún producto, puedes hacerlo desde el detalle de "
+"cada pedido."
+msgstr "商品を返品する必要がある場合は、各注文の詳細から行えます。"
+
+msgid "Si no te encanta, lo devuelves"
+msgstr "気に入らなければ、返品できます"
+
+msgid "Si tu producto llega tarde, tu siguiente envío es"
+msgstr "商品の到着が遅れた場合、次の送料は"
+
+msgid "Sigue comprando para desbloquear beneficios"
+msgstr "特典をアンロックするには買い物を続けましょう"
+
+msgid "Sigue comprando para desbloquear beneficios exclusivos"
+msgstr "限定特典をアンロックするには買い物を続けましょう"
+
+msgid "Siguiente"
+msgstr "次へ"
+
+msgid "Siguiente: Compartir"
+msgstr "次へ：共有"
+
+msgid "Siguiente: Elegir regalos"
+msgstr "次へ：ギフトを選ぶ"
+
+msgid "Siguiente: Fondo de efectivo"
+msgstr "次へ：現金ファンド"
+
+msgid "Sin categorías"
+msgstr "カテゴリーなし"
+
+msgid "Sin costo"
+msgstr "無料"
+
+msgid "Sin costo adicional"
+msgstr "追加料金なし"
+
+msgid "Sin descripción disponible."
+msgstr "説明はありません。"
+
+msgid "Sin fecha de expiración"
+msgstr "有効期限なし"
+
+msgid "Sin foto"
+msgstr "写真なし"
+
+msgid "Sin inversión"
+msgstr "投資なし"
+
+msgid "Sin letras chiquitas, sin excusas."
+msgstr "小さな文字も言い訳もなし。"
+
+msgid "Sin límite"
+msgstr "制限なし"
+
+msgid "Sin mínimo"
+msgstr "最低額なし"
+
+msgid "Sin opiniones — ¡sé el primero!"
+msgstr "レビューなし — 最初のレビューを書こう！"
+
+msgid "Sin spam. Cancela cuando quieras."
+msgstr "スパムなし。いつでもキャンセルできます。"
+
+msgid "Sin variantes configuradas"
+msgstr "バリエーションが設定されていません"
+
+msgid "Slide 1"
+msgstr "スライド 1"
+
+msgid "Slide 2"
+msgstr "スライド 2"
+
+msgid "Sneakers"
+msgstr "スニーカー"
+
+msgid "Sneakers 2026"
+msgstr "スニーカー 2026"
+
+msgid "Sobre la tienda"
+msgstr "ストアについて"
+
+msgid "Solicitada"
+msgstr "申請済み"
+
+msgid "Solicitada el"
+msgstr "申請日"
+
+msgid "Solicitada:"
+msgstr "申請済み："
+
+msgid "Solicitadas"
+msgstr "申請済み"
+
+msgid "Solicitar Devolución"
+msgstr "返品を申請"
+
+msgid "Solicitud en revisión"
+msgstr "申請を確認中"
+
+msgid "Solicitud rechazada"
+msgstr "申請が却下されました"
+
+msgid "Solo disponibles"
+msgstr "在庫ありのみ"
+
+msgid "Solo hay"
+msgstr "残りわずか"
+
+msgid "Solo puedes tener"
+msgstr "保有できるのは"
+
+msgid "Solo usados"
+msgstr "中古のみ"
+
+msgid "Son los últimos 4 dígitos impresos al reverso de tu tarjeta."
+msgstr "カード裏面に印刷された下4桁です。"
+
+msgid "Soporte"
+msgstr "サポート"
+
+msgid "Soporte 24/7"
+msgstr "24時間365日サポート"
+
+msgid "Stock"
+msgstr "在庫"
+
+msgid "Stock:"
+msgstr "在庫："
+
+msgid "Streetwear"
+msgstr "ストリートウェア"
+
+msgid "Sube productos"
+msgstr "商品をアップロード"
+
+msgid "Sube tu foto, elige tus prendas y"
+msgstr "写真をアップロードし、アイテムを選んで"
+
+msgid "Sube tu fotografía"
+msgstr "写真をアップロード"
+
+msgid "Sube una fotografía y prueba esta prenda virtualmente."
+msgstr "写真をアップロードして、このアイテムをバーチャルで試着しましょう。"
+
+msgid "Subir fotografía"
+msgstr "写真をアップロード"
+
+msgid "Subtotal"
+msgstr "小計"
+
+msgid "Subtotal: $"
+msgstr "小計：$"
+
+msgid "Sugerencias para ti"
+msgstr "あなたへのおすすめ"
+
+msgid "Suscribirme"
+msgstr "登録する"
+
+msgid "Suscríbete"
+msgstr "登録"
+
+msgid ""
+"Sustitución inmediata por equipo completamente nuevo ante cualquier defecto "
+"de fábrica. Cero reparaciones, cero trámites."
+msgstr "製造上の欠陥があった場合、新品と即座に交換します。修理なし、手続きなし。"
+
+msgid "Sí, cancelar"
+msgstr "はい、キャンセルします"
+
+msgid ""
+"Sí, enviamos a todo el territorio nacional. El costo de envío se calcula al "
+"finalizar la compra según tu dirección."
+msgstr "はい、全国へ発送しています。送料はご住所に基づいてチェックアウト時に計算されます。"
+
+msgid ""
+"Sí. Al elegir OXXO, recibirás una referencia de pago y un voucher "
+"descargable. Tienes 3 días para pagar en tienda."
+msgstr "はい。OXXOを選択すると、お支払い用の参照番号とダウンロード可能なバウチャーが届きます。店頭でのお支払い期限は3日間です。"
+
+msgid ""
+"Sí. Usamos conexión cifrada (SSL) y no almacenamos datos de tarjeta en "
+"nuestros servidores. Todos los pagos se procesan con pasarelas certificadas."
+msgstr "はい。暗号化接続（SSL）を使用し、カード情報をサーバーに保存しません。すべてのお支払いは認定ゲートウェイで処理されます。"
+
+msgid "Talla"
+msgstr "サイズ"
+
+msgid "Talla calzado"
+msgstr "靴のサイズ"
+
+msgid "Talla camisa"
+msgstr "シャツのサイズ"
+
+msgid "Talla camisa/blusa"
+msgstr "シャツ／ブラウスのサイズ"
+
+msgid "Talla incorrecta"
+msgstr "サイズが違う"
+
+msgid "Talla pantalón"
+msgstr "パンツのサイズ"
+
+msgid "Talla sujetador"
+msgstr "ブラのサイズ"
+
+msgid "Talla:"
+msgstr "サイズ："
+
+msgid "Tamaño:"
+msgstr "サイズ："
+
+msgid "También puedes contribuir con efectivo para"
+msgstr "現金で寄付することもできます："
+
+msgid "Tarjeta"
+msgstr "カード"
+
+msgid "Tarjeta de crédito/débito"
+msgstr "クレジット／デビットカード"
+
+msgid "Tarjetas"
+msgstr "カード"
+
+msgid "Te ayudamos cuando lo necesites"
+msgstr "必要なときはいつでもお手伝いします"
+
+msgid "Te faltan"
+msgstr "あと"
+
+msgid "Te faltan $"
+msgstr "あと $"
+
+msgid "Te faltan $0 para subir"
+msgstr "レベルアップまであと $0"
+
+msgid "Teléfono de contacto"
+msgstr "連絡先電話番号"
+
+msgid "Ten a la mano tu RFC, CLABE interbancaria (18 dígitos)"
+msgstr "RFCと銀行CLABE（18桁）をお手元にご用意ください"
+
+msgid "Tendencia"
+msgstr "トレンド"
+
+msgid "Tendencias"
+msgstr "トレンド"
+
+msgid "Tenis"
+msgstr "スニーカー"
+
+msgid "Tiempo estimado al segundo"
+msgstr "秒単位の推定時間"
+
+msgid "Tiempos, costos y seguimiento de tu pedido."
+msgstr "注文の所要時間、料金、追跡。"
+
+msgid "Tienda"
+msgstr "ストア"
+
+msgid "Tienda de recogida"
+msgstr "受け取り店舗"
+
+msgid "Tienda suspendida"
+msgstr "停止中のストア"
+
+msgid "Tiendas"
+msgstr "ストア"
+
+msgid ""
+"Tienes 30 días naturales desde la entrega para solicitar una devolución, "
+"siempre que el producto esté en su empaque original y sin uso."
+msgstr "商品到着から30日以内であれば返品を申請できます。ただし、商品が未使用で元のパッケージに入っている場合に限ります。"
+
+msgid "TikTok"
+msgstr "TikTok"
+
+msgid "Tipo"
+msgstr "種類"
+
+msgid "Tipo de entrega"
+msgstr "配送方法"
+
+msgid "Tipo de envío"
+msgstr "配送タイプ"
+
+msgid "Tipo de evento"
+msgstr "イベントの種類"
+
+msgid "Titular"
+msgstr "名義人"
+
+msgid "Titular de la cuenta"
+msgstr "口座名義人"
+
+msgid "Todas"
+msgstr "すべて"
+
+msgid "Todo en un solo lugar."
+msgstr "すべてが一か所に。"
+
+msgid "Todo suma a su monedero electrónico ORION."
+msgstr "すべてORION電子ウォレットに加算されます。"
+
+msgid "Todo suma al monedero electrónico de"
+msgstr "すべて次の方の電子ウォレットに加算されます："
+
+msgid "Todos los derechos reservados"
+msgstr "無断転載を禁じます"
+
+msgid "Todos los derechos reservados."
+msgstr "無断転載を禁じます。"
+
+msgid "Top"
+msgstr "トップ"
+
+msgid "Top #"
+msgstr "トップ #"
+
+msgid "Top #1"
+msgstr "トップ #1"
+
+msgid "Top #2"
+msgstr "トップ #2"
+
+msgid "Top #3"
+msgstr "トップ #3"
+
+msgid "Total a pagar:"
+msgstr "お支払い合計："
+
+msgid "Total de unidades"
+msgstr "合計ユニット数"
+
+msgid "Total disponible:"
+msgstr "利用可能な合計："
+
+msgid "Total:"
+msgstr "合計："
+
+msgid "Transfiere saldo desde tu tarjeta al monedero ORION."
+msgstr "カードからORIONウォレットへ残高を移行します。"
+
+msgid ""
+"Transfiere saldo desde tu tarjeta al monedero ORION. Úsalo para compras en "
+"línea y pagos en tienda."
+msgstr "カードからORIONウォレットへ残高を移行します。オンライン購入や店頭でのお支払いにご利用いただけます。"
+
+msgid ""
+"Tres pilares que convierten cada compra en una experiencia sin fricción."
+msgstr "すべての買い物をスムーズな体験に変える3つの柱。"
+
+msgid "Tu carrito está vacío"
+msgstr "カートは空です"
+
+msgid "Tu carrito: $"
+msgstr "カート：$"
+
+msgid "Tu correo electrónico *"
+msgstr "メールアドレス *"
+
+msgid "Tu código VIP"
+msgstr "VIPコード"
+
+msgid "Tu email"
+msgstr "メールアドレス"
+
+msgid "Tu email (opcional)"
+msgstr "メールアドレス（任意）"
+
+msgid "Tu fotografía"
+msgstr "あなたの写真"
+
+msgid "Tu mesa está lista. Comparte el link con tus invitados."
+msgstr "テーブルが準備できました。リンクをゲストと共有しましょう。"
+
+msgid "Tu nombre *"
+msgstr "お名前 *"
+
+msgid "Tu pedido está en camino"
+msgstr "注文は配送中です"
+
+msgid "Tu próximo favorito"
+msgstr "次のお気に入り"
+
+msgid "Tu segmento actual:"
+msgstr "現在のセグメント："
+
+msgid "Tu subtotal:"
+msgstr "小計："
+
+msgid ""
+"Tu tarjeta está guardada de forma segura. Se cobrará directamente sin "
+"pedirte el CVC."
+msgstr "カードは安全に保存されています。CVCの入力なしで直接請求されます。"
+
+msgid "Tu tienda"
+msgstr "あなたのストア"
+
+msgid "Tus beneficios"
+msgstr "特典"
+
+msgid "Tus datos y pagos protegidos"
+msgstr "データとお支払いを保護"
+
+msgid ""
+"Tus invitados también pueden contribuir con efectivo para tu luna de miel, "
+"enganche de casa, etc."
+msgstr "ゲストの方も、ハネムーンや住宅の頭金などのために現金で寄付できます。"
+
+msgid "Tus medidas son opcionales y solo se usan para recomendarte tallas."
+msgstr "サイズは任意で、サイズのおすすめにのみ使用されます。"
+
+msgid "Tus mesas están generando bonificación"
+msgstr "テーブルがボーナスを生み出しています"
+
+msgid "Twitter / X"
+msgstr "Twitter / X"
+
+msgid "Términos"
+msgstr "利用規約"
+
+msgid "Términos y condiciones"
+msgstr "利用規約"
+
+msgid "Título"
+msgstr "タイトル"
+
+msgid "Tú"
+msgstr "あなた"
+
+msgid "USADO"
+msgstr "中古"
+
+msgid "Ubicación"
+msgstr "場所"
+
+msgid ""
+"Una vez que recibimos y verificamos el producto, el reembolso se procesa en "
+"5–7 días hábiles al mismo método de pago."
+msgstr "商品の受け取りと確認が完了次第、同じお支払い方法へ5〜7営業日以内に返金されます。"
+
+msgid "Unidades"
+msgstr "点"
+
+msgid "Usa el código en tu compra y aprovecha antes de que se acabe el día."
+msgstr "購入時にコードを使って、その日のうちにお得にご利用ください。"
+
+msgid "Usar"
+msgstr "使う"
+
+msgid "Usar cupón"
+msgstr "クーポンを使う"
+
+msgid "Usar dirección guardada"
+msgstr "保存済みの住所を使う"
+
+msgid "Usar otra tarjeta"
+msgstr "別のカードを使う"
+
+msgid "Usos:"
+msgstr "使用回数："
+
+msgid "Usuario ORION"
+msgstr "ORIONユーザー"
+
+msgid "VOLVER AL LOGIN"
+msgstr "ログインに戻る"
+
+msgid "Validando..."
+msgstr "確認中..."
+
+msgid "Valor"
+msgstr "金額"
+
+msgid "Valor en pesos"
+msgstr "ペソでの金額"
+
+msgid "Valor regalos"
+msgstr "ギフトの金額"
+
+msgid "Ve a"
+msgstr "移動"
+
+msgid "Ve tus ventas, stock y comisiones en tiempo real."
+msgstr "売上、在庫、手数料をリアルタイムで確認できます。"
+
+msgid "Vence"
+msgstr "有効期限"
+
+msgid "Vende en ORION"
+msgstr "ORIONで販売する"
+
+msgid "Vende en ORION Marketplace"
+msgstr "ORIONマーケットプレイスで販売する"
+
+msgid "Vendedor"
+msgstr "販売者"
+
+msgid "Vendedor verificado"
+msgstr "認証済み販売者"
+
+msgid "Vendedores activos"
+msgstr "アクティブな販売者"
+
+msgid "Vendedores destacados"
+msgstr "注目の販売者"
+
+msgid "Vender"
+msgstr "販売する"
+
+msgid "Vender en ORION"
+msgstr "ORIONで販売する"
+
+msgid "Vendido"
+msgstr "販売済み"
+
+msgid "Vendido por"
+msgstr "販売者："
+
+msgid "Ventas"
+msgstr "売上"
+
+msgid "Ver Colección"
+msgstr "コレクションを見る"
+
+msgid "Ver Detalles"
+msgstr "詳細を見る"
+
+msgid "Ver Pedido"
+msgstr "注文を見る"
+
+msgid "Ver Todo el Catálogo"
+msgstr "カタログをすべて見る"
+
+msgid "Ver ahora"
+msgstr "今すぐ見る"
+
+msgid "Ver ahora →"
+msgstr "今すぐ見る →"
+
+msgid "Ver carrito"
+msgstr "カートを見る"
+
+msgid "Ver catálogo"
+msgstr "カタログを見る"
+
+msgid "Ver demo"
+msgstr "デモを見る"
+
+msgid "Ver devolución ("
+msgstr "返品を見る（"
+
+msgid "Ver menos"
+msgstr "少なく表示"
+
+msgid "Ver mesa"
+msgstr "テーブルを見る"
+
+msgid "Ver mis beneficios"
+msgstr "特典を見る"
+
+msgid "Ver mis cupones"
+msgstr "クーポンを見る"
+
+msgid "Ver mis devoluciones"
+msgstr "返品を見る"
+
+msgid "Ver mis mesas"
+msgstr "テーブルを見る"
+
+msgid "Ver más"
+msgstr "もっと見る"
+
+msgid "Ver nuevos"
+msgstr "新着を見る"
+
+msgid "Ver ofertas"
+msgstr "セールを見る"
+
+msgid "Ver opciones"
+msgstr "オプションを見る"
+
+msgid "Ver original"
+msgstr "原本を見る"
+
+msgid "Ver precio"
+msgstr "価格を見る"
+
+msgid "Ver productos"
+msgstr "商品を見る"
+
+msgid "Ver promociones"
+msgstr "プロモーションを見る"
+
+msgid "Ver promos"
+msgstr "セールを見る"
+
+msgid "Ver tienda"
+msgstr "ストアを見る"
+
+msgid "Ver tienda del vendedor"
+msgstr "販売者のストアを見る"
+
+msgid "Ver todas"
+msgstr "すべて見る"
+
+msgid "Ver todas mis devoluciones"
+msgstr "すべての返品を見る"
+
+msgid "Ver todo"
+msgstr "すべて見る"
+
+msgid "Ver todo el catálogo"
+msgstr "カタログをすべて見る"
+
+msgid "Ver todos los productos de"
+msgstr "次の方のすべての商品を見る："
+
+msgid "Ver todos los productos de este vendedor"
+msgstr "この販売者のすべての商品を見る"
+
+msgid "Ver todos los resultados"
+msgstr "すべての結果を見る"
+
+msgid "Ver todos mis pedidos"
+msgstr "すべての注文を見る"
+
+msgid "Verificación"
+msgstr "確認"
+
+msgid "Vestido"
+msgstr "ドレス"
+
+msgid "Vestidos"
+msgstr "ドレス"
+
+msgid "Videojuegos"
+msgstr "ビデオゲーム"
+
+msgid "Vistos recientemente"
+msgstr "最近見たもの"
+
+msgid ""
+"Visualiza a tu repartidor en tiempo real con precisión milimétrica. Sabe "
+"exactamente cuándo llega tu pedido."
+msgstr "配達員をミリ単位の精度でリアルタイムに確認できます。注文がいつ届くか正確にわかります。"
+
+msgid ""
+"Visualiza el estado de tus compras y realiza seguimiento de tus entregas"
+msgstr "購入のステータスを確認し、配送を追跡できます"
+
+msgid "Vive la experiencia"
+msgstr "体験を楽しもう"
+
+msgid "Volumen"
+msgstr "音量"
+
+msgid "Volver"
+msgstr "戻る"
+
+msgid "Volver a Mi Cuenta"
+msgstr "マイアカウントに戻る"
+
+msgid "Volver a Mis Pedidos"
+msgstr "注文履歴に戻る"
+
+msgid "Volver a intentar"
+msgstr "もう一度試す"
+
+msgid "Volver a la tienda"
+msgstr "ストアに戻る"
+
+msgid "Volver al carrito"
+msgstr "カートに戻る"
+
+msgid "Volver arriba"
+msgstr "トップに戻る"
+
+msgid "Vuelve pronto para descubrir nuevas ofertas."
+msgstr "新しいセールを発見しに、またすぐお越しください。"
+
+msgid "Vuelve pronto —"
+msgstr "またすぐお越しください —"
+
+msgid "Válido hasta"
+msgstr "有効期限"
+
+msgid "Válido hasta:"
+msgstr "有効期限："
+
+msgid "WhatsApp pedidos"
+msgstr "WhatsApp注文"
+
+msgid "WhatsApp promo"
+msgstr "WhatsAppプロモ"
+
+msgid "XV Años"
+msgstr "キンセアニェーラ"
+
+msgid "XXXX XXXX XXXX"
+msgstr "XXXX XXXX XXXX"
+
+msgid "Ya cargamos tus datos. Cambia lo que necesites abajo o"
+msgstr "データはすでに読み込まれています。下で必要な箇所を変更するか、"
+
+msgid "Ya lo usaste"
+msgstr "使用済み"
+
+msgid "Ya tienes el cupón "
+msgstr "クーポンをすでにお持ちです "
+
+msgid "Ya tienes un cupón aplicado en tu carrito:"
+msgstr "カートにクーポンがすでに適用されています："
+
+msgid "Ya usado ("
+msgstr "使用済み（"
+
+msgid "a tu bolsa."
+msgstr "バッグに入れる。"
+
+msgid "administra tus direcciones"
+msgstr "住所を管理"
+
+msgid "al instante."
+msgstr "すぐに。"
+
+msgid "artículo(s)"
+msgstr "点"
+
+msgid "atención personalizada"
+msgstr "パーソナルな対応"
+
+msgid "bonificación del 10%"
+msgstr "10%ボーナス"
+
+msgid "breadcrumb"
+msgstr "breadcrumb"
+
+msgid "c/u"
+msgstr "個"
+
+msgid "cm"
+msgstr "cm"
+
+msgid ""
+"con tu número de pedido y el motivo. Te enviaremos una guía de devolución "
+"sin costo."
+msgstr "注文番号と理由をご連絡ください。無料の返品ガイドをお送りします。"
+
+msgid "contacto@orion.com |"
+msgstr "contacto@orion.com |"
+
+msgid "de"
+msgstr "の"
+
+msgid "de descuento"
+msgstr "割引"
+
+msgid "de lo que esperas."
+msgstr "予想以上に。"
+
+msgid "devoluciones"
+msgstr "返品"
+
+msgid "devolución"
+msgstr "返品"
+
+msgid "disponibles"
+msgstr "在庫あり"
+
+msgid "efectivo"
+msgstr "現金"
+
+msgid ""
+"elige la ocasión, agrega productos y comparte el enlace con tus invitados."
+msgstr "機会を選び、商品を追加して、リンクをゲストと共有しましょう。"
+
+msgid "en México"
+msgstr "メキシコで"
+
+msgid "en monedero"
+msgstr "ウォレットで"
+
+msgid "en tu monedero electrónico ORION."
+msgstr "ORION電子ウォレットで。"
+
+msgid "en tu monedero."
+msgstr "ウォレットで。"
+
+msgid "envíos rápidos"
+msgstr "迅速な配送"
+
+msgid "esta tienda"
+msgstr "このストア"
+
+msgid "está preparando novedades."
+msgstr "新商品を準備中です。"
+
+msgid "está temporalmente suspendida."
+msgstr "一時的に停止中です。"
+
+msgid "inteligente"
+msgstr "スマート"
+
+msgid "kg"
+msgstr "kg"
+
+msgid "la tienda"
+msgstr "ストア"
+
+msgid "las"
+msgstr "その"
+
+msgid "llena el formulario con tu correo y contraseña, y confirma tu correo."
+msgstr "メールアドレスとパスワードをフォームに入力し、メールを確認してください。"
+
+msgid "los"
+msgstr "その"
+
+msgid "me-2\">"
+msgstr "me-2\">"
+
+msgid "más"
+msgstr "もっと"
+
+msgid "no existe. Tus cupones:"
+msgstr "存在しません。あなたのクーポン："
+
+msgid "no fue aprobada."
+msgstr "承認されませんでした。"
+
+msgid "o arrastra una imagen aquí"
+msgstr "または画像をここにドラッグ"
+
+msgid "o más"
+msgstr "以上"
+
+msgid "opiniones"
+msgstr "レビュー"
+
+msgid "para aplicar"
+msgstr "適用するには"
+
+msgid "para darte la mejor experiencia de compra en línea."
+msgstr "最高のオンラインショッピング体験をお届けするために。"
+
+msgid "para subir"
+msgstr "レベルアップするには"
+
+msgid "para subir de nivel"
+msgstr "レベルアップするには"
+
+msgid "pedido"
+msgstr "注文"
+
+msgid "pedidos"
+msgstr "注文"
+
+msgid "personalizado"
+msgstr "パーソナライズ"
+
+msgid "por"
+msgstr "あたり"
+
+msgid "por mes"
+msgstr "月額"
+
+msgid "por tiempo limitado"
+msgstr "期間限定"
+
+msgid "prioritario"
+msgstr "優先"
+
+msgid "producto"
+msgstr "商品"
+
+msgid "prueba tu outfit"
+msgstr "コーディネートを試す"
+
+msgid "pts"
+msgstr "pt"
+
+msgid "que Impacta"
+msgstr "インパクトのある"
+
+msgid "que valen la pena"
+msgstr "価値のある"
+
+msgid "recaudados"
+msgstr "集まった"
+
+msgid "recibe"
+msgstr "受け取る"
+
+msgid "regalo(s) seleccionado(s)"
+msgstr "選択されたギフト"
+
+msgid "regalos"
+msgstr "ギフト"
+
+msgid "resultado"
+msgstr "結果"
+
+msgid "sin interés"
+msgstr "無利息"
+
+msgid "slideOut 0.5s ease forwards"
+msgstr "slideOut 0.5s ease forwards"
+
+msgid ""
+"sube tu documentación y una vez aprobado podrás publicar tus productos."
+msgstr "書類をアップロードしてください。承認されれば商品を掲載できます。"
+
+msgid "te está esperando."
+msgstr "あなたを待っています。"
+
+msgid "tecnología"
+msgstr "テクノロジー"
+
+msgid "toast-message"
+msgstr "toast-message"
+
+msgid "todas"
+msgstr "すべて"
+
+msgid "todos"
+msgstr "すべて"
+
+msgid "total"
+msgstr "合計"
+
+msgid "totalmente gratis"
+msgstr "完全無料"
+
+msgid "tu tienda de confianza."
+msgstr "信頼できるあなたのストア。"
+
+msgid "un cupón activo a la vez"
+msgstr "一度に有効なクーポンは1枚のみ"
+
+msgid "unidades"
+msgstr "点"
+
+msgid "unidades disponibles"
+msgstr "在庫のある点数"
+
+msgid "usados"
+msgstr "中古"
+
+msgid "uso"
+msgstr "使用"
+
+msgid "usos"
+msgstr "使用回数"
+
+msgid "valoraciones"
+msgstr "評価"
+
+msgid "volver arriba"
+msgstr "トップに戻る"
+
+msgid "x"
+msgstr "x"
+
+msgid "y"
+msgstr "と"
+
+msgid "y Potencia"
+msgstr "とパワー"
+
+msgid ""
+"y datos de contacto de tu tienda. El registro es gratuito, solo pagas "
+"comisión por venta."
+msgstr "とストアの連絡先情報。登録は無料で、販売ごとの手数料のみお支払いいただきます。"
+
+msgid "y llega a miles de clientes."
+msgstr "何千人ものお客様に届きます。"
+
+msgid "y te enviaremos un enlace para restablecerla."
+msgstr "パスワードをリセットするためのリンクをお送りします。"
+
+msgid "| Color:"
+msgstr "| カラー："
+
+msgid "| ORION"
+msgstr "| ORION"
+
+msgid "| Talla:"
+msgstr "| サイズ："
+
+msgid "¡Aún no tienes pedidos!"
+msgstr "まだ注文がありません！"
+
+msgid "¡CASI LISTO!"
+msgstr "もうすぐ完了！"
+
+msgid "¡Código copiado! 🎁"
+msgstr "コードをコピーしました！🎁"
+
+msgid ""
+"¡ENVÍOS GRATIS A TODO MÉXICO! • OFERTAS ESPECIALES POR TIEMPO LIMITADO • "
+"¡DESCUBRE LO NUEVO DE ORION! • 🎁 CREA TU MESA DE REGALOS Y RECIBE 10% DE "
+"BONIFICACIÓN • 🏪 VENDE EN ORION Y LLEGA A MILES DE CLIENTES"
+msgstr ""
+"メキシコ全土送料無料！• 期間限定スペシャルオファー • ORIONの新着をチェック！• 🎁 ギフトテーブルを作成して10%ボーナスをゲット • 🏪 "
+"ORIONで販売して何千人ものお客様に届けよう"
+
+msgid "¡Estás en el nivel máximo!"
+msgstr "最高レベルに到達しました！"
+
+msgid "¡Gracias por tu compra!"
+msgstr "ご購入ありがとうございます！"
+
+msgid "¡Gracias por tu contribución!"
+msgstr "ご寄付ありがとうございます！"
+
+msgid "¡Gracias por tu regalo! Se ha reservado correctamente."
+msgstr "ギフトありがとうございます！正しく予約されました。"
+
+msgid "¡Gracias!"
+msgstr "ありがとうございます！"
+
+msgid "¡Hola,"
+msgstr "こんにちは、"
+
+msgid "¡Listo! Revisa tu correo para confirmar."
+msgstr "完了しました！確認のためメールをご確認ください。"
+
+msgid "¡Mesa creada exitosamente!"
+msgstr "テーブルが正常に作成されました！"
+
+msgid "¡No tienes cupones disponibles!"
+msgstr "利用可能なクーポンがありません！"
+
+msgid "¡Pedido Encontrado!"
+msgstr "注文が見つかりました！"
+
+msgid "¡Sé el primero en opinar!"
+msgstr "最初のレビューを書こう！"
+
+msgid "¡Tu pago fue confirmado!"
+msgstr "お支払いが確認されました！"
+
+msgid "© 2026 ORION SYSTEM · Todos los derechos reservados"
+msgstr "© 2026 ORION SYSTEM · 無断転載を禁じます"
+
+msgid "© 2026 ORION System - Todos los derechos reservados"
+msgstr "© 2026 ORION System - 無断転載を禁じます"
+
+msgid "ª Comunión"
+msgstr "初聖体"
+
+msgid "· Documento confidencial"
+msgstr "· 機密文書"
+
+msgid "· Generado el"
+msgstr "· 生成日"
+
+msgid "· Marketplace"
+msgstr "· マーケットプレイス"
+
+msgid "· Vence"
+msgstr "· 有効期限"
+
+msgid "· te quedan"
+msgstr "· 残り"
+
+msgid "¿Aplicar el cupón "
+msgstr "クーポンを適用する "
+
+msgid "¿Cancelar devolución?"
+msgstr "返品をキャンセルしますか？"
+
+msgid "¿Cancelar la devolución"
+msgstr "返品をキャンセル"
+
+msgid "¿Cancelar pedido?"
+msgstr "注文をキャンセルしますか？"
+
+msgid "¿Cuál es mi talla?"
+msgstr "私のサイズは？"
+
+msgid "¿Cuándo recibo mi reembolso?"
+msgstr "返金はいつ届きますか？"
+
+msgid "¿Cuánto tarda mi pedido en llegar?"
+msgstr "注文が届くまでどのくらいかかりますか？"
+
+msgid "¿Cuánto tiempo tengo para devolver un producto?"
+msgstr "商品を返品できる期間はどのくらいですか？"
+
+msgid "¿Cómo actualizo mis datos personales?"
+msgstr "個人データを更新するにはどうすればいいですか？"
+
+msgid "¿Cómo creo mi mesa?"
+msgstr "テーブルを作成するにはどうすればいいですか？"
+
+msgid "¿Cómo creo una cuenta?"
+msgstr "アカウントを作成するにはどうすればいいですか？"
+
+msgid "¿Cómo rastreo mi pedido?"
+msgstr "注文を追跡するにはどうすればいいですか？"
+
+msgid "¿Cómo solicito una devolución?"
+msgstr "返品を申請するにはどうすればいいですか？"
+
+msgid "¿Cómo vendo en ORION?"
+msgstr "ORIONで販売するにはどうすればいいですか？"
+
+msgid "¿Eliminar esta mesa de regalos? Esta acción no se puede deshacer."
+msgstr "このギフトテーブルを削除しますか？この操作は元に戻せません。"
+
+msgid "¿Eliminar esta opinión?"
+msgstr "このレビューを削除しますか？"
+
+msgid "¿Eliminar este producto del carrito?"
+msgstr "この商品をカートから削除しますか？"
+
+msgid "¿Es seguro comprar en ORION?"
+msgstr "ORIONでのお買い物は安全ですか？"
+
+msgid ""
+"¿Estás seguro de que deseas cancelar esta devolución? Esta acción no se "
+"puede deshacer."
+msgstr "この返品をキャンセルしてもよろしいですか？この操作は元に戻せません。"
+
+msgid ""
+"¿Estás seguro de que deseas cancelar este pedido? Esta acción no se puede "
+"deshacer."
+msgstr "この注文をキャンセルしてもよろしいですか？この操作は元に戻せません。"
+
+msgid "¿Hacen envíos a todo México?"
+msgstr "メキシコ全土に配送していますか？"
+
+msgid "¿Listo para empezar?"
+msgstr "始める準備はできましたか？"
+
+msgid "¿No encontraste lo que buscabas?"
+msgstr "お探しのものが見つかりませんでしたか？"
+
+msgid "¿No recibiste el correo? Reenviar confirmación"
+msgstr "メールが届きませんでしたか？確認メールを再送"
+
+msgid "¿Olvidaste tu contraseña?"
+msgstr "パスワードをお忘れですか？"
+
+msgid "¿Olvidé mi contraseña, qué hago?"
+msgstr "パスワードを忘れた場合、どうすればいいですか？"
+
+msgid "¿Por qué somos diferentes?"
+msgstr "なぜ私たちは違うのですか？"
+
+msgid "¿Precios?"
+msgstr "価格は？"
+
+msgid "¿Puedo pagar en OXXO?"
+msgstr "OXXOで支払えますか？"
+
+msgid "¿Quieres vender en ORION? Únete →"
+msgstr "ORIONで販売しませんか？参加する →"
+
+msgid "¿Quieres ver cómo se te vería?"
+msgstr "着てみた感じを確認しませんか？"
+
+msgid "¿Quitar el cupón \""
+msgstr "クーポンを削除する \""
+
+msgid "¿Qué es el Marketplace de ORION?"
+msgstr "ORIONマーケットプレイスとは何ですか？"
+
+msgid "¿Qué es la Mesa de Regalos?"
+msgstr "ギフトテーブルとは何ですか？"
+
+msgid "¿Qué métodos de pago aceptan?"
+msgstr "どのようなお支払い方法が使えますか？"
+
+msgid "¿Qué vendes? ¿Cuál es tu propuesta?"
+msgstr "何を売っていますか？あなたの提案は何ですか？"
+
+msgid "¿Te fue útil?"
+msgstr "役に立ちましたか？"
+
+msgid "¿Te gustó algo?"
+msgstr "気に入ったものはありましたか？"
+
+msgid "¿Tienes un cupón?"
+msgstr "クーポンをお持ちですか？"
+
+msgid "Últimos 4 dígitos"
+msgstr "下4桁"
+
+msgid "Últimos movimientos de tu cuenta."
+msgstr "アカウントの最新の動き。"
+
+msgid ""
+"Únete a los vendedores que ya están creciendo con ORION. Registro gratuito, "
+"sin mensualidades."
+msgstr "ORIONとともに成長している販売者に参加しましょう。登録は無料、月額料金なし。"
+
+msgid "Únete al Club ORION"
+msgstr "ORIONクラブに参加"
+
+msgid "— Escribir una nueva dirección —"
+msgstr "— 新しい住所を入力 —"
+
+msgid "— Selecciona un motivo —"
+msgstr "— 理由を選択 —"
+
+msgid "⏳ La generación está tomando más de lo esperado..."
+msgstr "⏳ 生成に予想より時間がかかっています..."
+
+msgid "★ o más"
+msgstr "★ 以上"
+
+msgid "✅ Solicitud enviada. Te contactaremos pronto."
+msgstr "✅ 申請を送信しました。まもなくご連絡します。"
+
+msgid "❌ Error al aplicar el cupón"
+msgstr "❌ クーポンの適用中にエラーが発生しました"
+
+msgid "❌ Error al aplicar la promoción. Intenta de nuevo."
+msgstr "❌ プロモーションの適用中にエラーが発生しました。もう一度お試しください。"
+
+msgid "🅿️ PayPal"
+msgstr "🅿️ PayPal"
+
+msgid "🎂 CUMPLEAÑOS"
+msgstr "🎂 誕生日"
+
+msgid "🎨 Creando tu outfit personalizado..."
+msgstr "🎨 パーソナライズされたコーディネートを作成中..."
+
+msgid "🎯 OFERTA"
+msgstr "🎯 オファー"
+
+msgid "🏪 OXXO"
+msgstr "🏪 OXXO"
+
+msgid "💳 Tarjeta"
+msgstr "💳 カード"
+
+msgid "📸 Foto original"
+msgstr "📸 元の写真"
+
+msgid "🔍 Buscar por código o nombre..."
+msgstr "🔍 コードまたは名前で検索..."
+
+msgid "🔥 COMBO"
+msgstr "🔥 コンボ"
+
+msgid "🚚 ENVÍO GRATIS"
+msgstr "🚚 送料無料"
+
+msgid "🤖 Asistente virtual 24/7"
+msgstr "🤖 24時間365日バーチャルアシスタント"
+
+msgid "🤖 IA"
+msgstr "🤖 AI"
+
+msgid "🧠 IA generando tu outfit..."
+msgstr "🧠 AIがコーディネートを生成中..."

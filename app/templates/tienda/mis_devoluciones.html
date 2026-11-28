@@ -1,0 +1,1012 @@
+<!-- ORION-I18N-v1-mis_devoluciones_cliente -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ _('Mis Devoluciones | ORION') }}</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --orion-primary: #e10098;
+            --orion-primary-dark: #c00080;
+            --orion-secondary: #00d4ff;
+            --orion-dark: #1a1a2e;
+            --orion-gray: #f5f6f8;
+            --orion-shadow: 0 2px 20px rgba(0,0,0,0.06);
+            --dev-blue: #e10098;
+            --dev-blue-dark: #c00080;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        html, body {
+            height: 100%;
+            margin: 0;
+            background-color: var(--orion-gray);
+            font-family: 'Inter', 'Segoe UI', sans-serif;
+            color: #1a1a2e;
+        }
+
+        .wrapper { display: flex; flex-direction: column; min-height: 100vh; }
+        .content { flex: 1; }
+
+        .top-nav {
+            font-size: 0.75rem;
+            background: #f8f9fa;
+            border-bottom: 1px solid #eee;
+            padding: 6px 0;
+        }
+        .top-nav a { color: #666; text-decoration: none; transition: color 0.3s ease; }
+        .top-nav a:hover { color: var(--orion-primary); }
+
+        .main-navbar {
+            background: #ffffff;
+            border-bottom: 2px solid #f0f0f0;
+            padding: 12px 0 !important;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+        }
+        .brand-logo {
+            font-weight: 900;
+            font-size: 2.3rem;
+            color: var(--orion-primary) !important;
+            letter-spacing: -1.5px;
+            text-decoration: none;
+        }
+        .brand-logo:hover { color: var(--orion-primary-dark) !important; }
+
+        .search-container {
+            border: 2px solid #eee !important;
+            border-radius: 50px;
+            overflow: hidden;
+            width: 100%;
+        }
+        .search-container input {
+            border: none;
+            padding: 8px 20px;
+            font-size: 0.9rem;
+            background: #f8f9fa;
+        }
+        .search-container input:focus { box-shadow: none; background: #fff; }
+        .search-container .btn-search { background: #f8f9fa; border: none; padding: 8px 15px; }
+        .search-container .btn-search:hover { background: #eee; }
+
+        .brand-border {
+            height: 4px;
+            background: linear-gradient(90deg, var(--orion-primary), #1a1a2e);
+            width: 100%;
+        }
+
+        .btn-cart { position: relative; color: #1a1a2e; font-size: 1.4rem; text-decoration: none; }
+        .btn-cart:hover { color: var(--orion-primary); }
+        .btn-cart .badge-cart {
+            position: absolute; top: -8px; right: -10px;
+            background: var(--orion-primary); color: #fff;
+            font-size: 0.55rem; padding: 2px 6px;
+            border-radius: 50%; font-weight: 700;
+        }
+
+        .user-link {
+            color: #1a1a2e; font-weight: 700; text-decoration: none;
+            display: flex; align-items: center; gap: 8px; font-size: 0.9rem;
+        }
+        .user-link:hover { color: var(--orion-primary); }
+
+        .back-bar { background: var(--orion-gray); padding: 14px 0 0; }
+        .btn-back {
+            display: inline-flex; align-items: center; gap: 10px;
+            background: #ffffff; color: #1a1a2e;
+            border: 2px solid #e8e8e8;
+            padding: 10px 20px 10px 14px;
+            border-radius: 50px; font-weight: 700; font-size: 0.82rem;
+            text-decoration: none; transition: all 0.2s;
+        }
+        .btn-back i { font-size: 1rem; color: var(--orion-primary); transition: transform 0.2s; }
+        .btn-back:hover { border-color: var(--orion-primary); color: var(--orion-primary); background: #fff0f8; }
+        .btn-back:hover i { transform: translateX(-4px); }
+
+        .hero-devoluciones {
+            background: linear-gradient(135deg, var(--orion-primary) 0%, var(--orion-primary-dark) 100%);
+            padding: 20px 0;
+            margin-bottom: 30px;
+            position: relative;
+            overflow: hidden;
+            margin-top: 20px;
+        }
+        .hero-devoluciones::before {
+            content: ''; position: absolute; top: -60%; right: -5%;
+            width: 250px; height: 250px;
+            background: rgba(255, 255, 255, 0.10); border-radius: 50%;
+        }
+        .hero-devoluciones::after {
+            content: ''; position: absolute; bottom: -50%; left: -3%;
+            width: 200px; height: 200px;
+            background: rgba(255, 255, 255, 0.06); border-radius: 50%;
+        }
+        .hero-devoluciones .container { position: relative; z-index: 1; }
+        .hero-devoluciones .hero-content {
+            display: flex; align-items: center; justify-content: space-between;
+            flex-wrap: wrap; gap: 15px;
+        }
+        .hero-devoluciones .hero-text { flex: 1; }
+        .hero-devoluciones .hero-title {
+            font-weight: 800; font-size: 1.8rem; color: #FFFFFF;
+            letter-spacing: -0.5px; margin-bottom: 4px;
+            display: flex; align-items: center; gap: 10px;
+        }
+        .hero-devoluciones .hero-title .bi { color: #FFD700; font-size: 1.6rem; }
+        .hero-devoluciones .hero-subtitle {
+            color: rgba(255, 255, 255, 0.9); font-size: 0.9rem;
+            font-weight: 400; max-width: 500px;
+        }
+        .hero-devoluciones .hero-subtitle .bi { color: #FFD700; }
+        .hero-devoluciones .hero-stats {
+            display: flex; align-items: center; gap: 16px;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(8px);
+            padding: 8px 22px; border-radius: 50px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .hero-devoluciones .hero-stats .stat-item {
+            display: flex; align-items: center; gap: 6px;
+            color: #FFFFFF; font-weight: 600; font-size: 0.85rem;
+        }
+        .hero-devoluciones .hero-stats .stat-item .bi { color: #FFD700; font-size: 1rem; }
+        .hero-devoluciones .hero-stats .stat-divider {
+            width: 1px; height: 24px;
+            background: rgba(255, 255, 255, 0.25);
+        }
+
+        .filtros-container {
+            display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 24px;
+        }
+        .filter-btn {
+            border: 2px solid #e0e0e0; background: #fff;
+            padding: 8px 20px; border-radius: 50px;
+            font-size: 0.75rem; font-weight: 600;
+            transition: all 0.3s ease; color: #666; cursor: pointer;
+            font-family: 'Inter', sans-serif;
+            text-transform: uppercase; letter-spacing: 0.3px;
+        }
+        .filter-btn:hover {
+            border-color: var(--orion-primary); color: var(--orion-primary);
+            background: rgba(225, 0, 152, 0.05);
+        }
+        .filter-btn.active {
+            background: var(--orion-primary); color: #fff;
+            border-color: var(--orion-primary);
+            box-shadow: 0 4px 15px rgba(225, 0, 152, 0.3);
+        }
+
+        .dev-card {
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: var(--orion-shadow);
+            margin-bottom: 20px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            border: 1px solid #f0f0f0;
+            position: relative;
+        }
+        .dev-card::before {
+            content: ''; position: absolute; top: 0; left: 0; right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--orion-primary), var(--orion-primary-dark));
+        }
+        .dev-card:hover {
+            box-shadow: 0 8px 40px rgba(225, 0, 152, 0.12);
+            transform: translateY(-2px);
+        }
+
+        .dev-header {
+            padding: 18px 24px;
+            background: #fafafa;
+            border-bottom: 1px solid #f0f0f0;
+            display: flex; justify-content: space-between;
+            align-items: center; flex-wrap: wrap; gap: 10px;
+        }
+        .dev-header .dev-id {
+            font-weight: 700; font-size: 0.95rem; color: #1a1a2e;
+            display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+        }
+        .dev-header .dev-id .bi { color: var(--orion-primary); }
+        .dev-header .dev-id span { color: var(--orion-primary); }
+        .dev-header .dev-meta {
+            font-size: 0.75rem; color: #888; margin-top: 4px;
+        }
+        .dev-header .dev-meta .bi { margin-right: 4px; color: #94a3b8; }
+        .dev-header .dev-meta a { color: var(--orion-primary); }
+        .dev-header .header-right {
+            display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+        }
+        .dev-header .dev-total {
+            font-weight: 800; font-size: 1.15rem;
+            color: var(--orion-primary);
+        }
+
+        .badge-dev {
+            display: inline-flex; align-items: center; gap: 5px;
+            padding: 5px 14px; border-radius: 50px;
+            font-size: 0.65rem; font-weight: 700;
+            text-transform: uppercase; letter-spacing: 0.5px;
+        }
+        .badge-dev-solicitada  { background: #fff3cd; color: #856404; }
+        .badge-dev-aprobada    { background: #cce5ff; color: #004085; }
+        .badge-dev-en_transito { background: #d1ecf1; color: #0c5460; }
+        .badge-dev-recibida    { background: #e2e3f5; color: #383d72; }
+        .badge-dev-reembolsada { background: #d4edda; color: #155724; }
+        .badge-dev-rechazada   { background: #f8d7da; color: #721c24; }
+        .badge-dev-cancelada   { background: #e9ecef; color: #6c757d; }
+
+        .dev-body { padding: 18px 24px; }
+
+        .dev-motivo {
+            background: #fff0f8;
+            border-left: 3px solid var(--orion-primary);
+            border-radius: 8px;
+            padding: 12px 16px;
+            margin-bottom: 16px;
+            font-size: 0.85rem;
+        }
+        .dev-motivo strong { color: #1a1a2e; }
+        .dev-motivo .comentarios {
+            color: #475569;
+            font-size: 0.8rem;
+            margin-top: 6px;
+            font-style: italic;
+        }
+
+        .dev-items-title {
+            font-size: 0.7rem; color: #94a3b8;
+            text-transform: uppercase; font-weight: 700;
+            letter-spacing: 0.8px; margin-bottom: 8px;
+        }
+        .dev-items-lista {
+            display: flex; flex-direction: column; gap: 8px;
+        }
+        .dev-item-mini {
+            display: flex; align-items: center; gap: 12px;
+            padding: 10px 12px;
+            background: #fafafa;
+            border-radius: 10px;
+            border: 1px solid #f0f0f0;
+        }
+        .dev-item-mini img {
+            width: 44px; height: 44px; border-radius: 8px;
+            object-fit: cover; border: 1px solid #eee;
+            background: #fff; flex-shrink: 0;
+        }
+        .dev-item-mini .info { flex: 1; min-width: 0; }
+        .dev-item-mini .nom {
+            font-weight: 600; font-size: 0.85rem;
+            color: #1a1a2e;
+            overflow: hidden; text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        .dev-item-mini .meta {
+            font-size: 0.72rem; color: #888;
+        }
+        .dev-item-mini .precio {
+            font-weight: 700; font-size: 0.85rem;
+            color: var(--orion-primary);
+        }
+
+        .dev-footer {
+            padding: 14px 24px;
+            background: #fafafa;
+            border-top: 1px solid #f0f0f0;
+            display: flex; justify-content: space-between;
+            align-items: center; flex-wrap: wrap; gap: 12px;
+        }
+        .dev-footer .fechas {
+            font-size: 0.72rem; color: #64748b;
+            display: flex; flex-direction: column; gap: 3px;
+        }
+        .dev-footer .fechas .bi { color: var(--orion-primary); margin-right: 4px; }
+
+        .btn-ver-pedido {
+            background: var(--orion-primary); color: #fff;
+            border: none; padding: 6px 18px; border-radius: 50px;
+            font-weight: 600; font-size: 0.75rem;
+            transition: all 0.3s ease; text-decoration: none;
+            display: inline-flex; align-items: center; gap: 5px;
+        }
+        .btn-ver-pedido:hover {
+            background: var(--orion-primary-dark); color: #fff;
+            transform: scale(1.05);
+        }
+
+        .btn-cancelar-dev {
+            background: transparent; border: 2px solid #dc3545;
+            color: #dc3545; padding: 5px 16px; border-radius: 50px;
+            font-weight: 600; font-size: 0.72rem;
+            transition: all 0.3s ease; font-family: 'Inter', sans-serif;
+            cursor: pointer; display: inline-flex; align-items: center; gap: 5px;
+        }
+        .btn-cancelar-dev:hover { background: #dc3545; color: #fff; }
+
+        .empty-state {
+            text-align: center; padding: 60px 20px;
+            background: #fff; border-radius: 16px;
+            box-shadow: var(--orion-shadow); border: 1px solid #f0f0f0;
+        }
+        .empty-state .icon {
+            font-size: 4.5rem; color: #ddd;
+            margin-bottom: 20px;
+        }
+        .empty-state h4 {
+            font-weight: 700; color: #1a1a2e; margin-bottom: 8px;
+        }
+        .empty-state p {
+            color: #888; max-width: 400px; margin: 10px auto 24px;
+        }
+
+        .pagination-wrapper {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 16px 20px; background: #ffffff;
+            border-radius: 16px; border: 1px solid #f0f0f0;
+            flex-wrap: wrap; gap: 12px; margin-top: 10px;
+            box-shadow: var(--orion-shadow);
+        }
+        .pagination-info { font-size: 0.82rem; color: #64748b; }
+        .pagination-info strong { color: var(--orion-primary); font-weight: 800; }
+        .pagination-controls { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+        .page-size-selector {
+            display: flex; align-items: center; gap: 8px;
+            font-size: 0.82rem; color: #64748b;
+        }
+        .page-size-selector select {
+            width: auto; padding: 5px 10px; font-size: 0.82rem;
+            border-radius: 8px; border: 2px solid #e0e0e0;
+            background: white; cursor: pointer;
+            font-family: inherit; font-weight: 600;
+        }
+        .page-size-selector select:focus { outline: none; border-color: var(--orion-primary); }
+
+        .btn-page {
+            min-width: 36px; height: 36px; padding: 0 12px;
+            border: 2px solid #e0e0e0; background: white;
+            color: #334155; border-radius: 50px;
+            font-size: 0.82rem; font-weight: 700;
+            cursor: pointer; transition: all 0.2s;
+            font-family: inherit;
+            display: inline-flex; align-items: center; justify-content: center;
+        }
+        .btn-page:hover:not(:disabled) {
+            background: var(--orion-primary); color: white;
+            border-color: var(--orion-primary);
+        }
+        .btn-page.active {
+            background: var(--orion-primary); color: white;
+            border-color: var(--orion-primary);
+            box-shadow: 0 4px 12px rgba(225, 0, 152, 0.3);
+        }
+        .btn-page:disabled { opacity: 0.4; cursor: not-allowed; }
+        .pagination-ellipsis { padding: 5px 4px; color: #94a3b8; font-weight: 700; }
+
+        .modal-confirmacion {
+            position: fixed; inset: 0;
+            background: rgba(0, 0, 0, 0.55);
+            backdrop-filter: blur(6px);
+            display: none; justify-content: center; align-items: center;
+            z-index: 9999; animation: fadeIn 0.3s ease;
+        }
+        .modal-confirmacion.show { display: flex; }
+        .modal-confirmacion .modal-content-custom {
+            background: #ffffff; border-radius: 20px;
+            max-width: 420px; width: 90%;
+            padding: 35px 30px 30px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            animation: slideUp 0.3s ease;
+        }
+        .modal-confirmacion .modal-icon {
+            width: 70px; height: 70px; border-radius: 50%;
+            background: #f8d7da; display: flex;
+            align-items: center; justify-content: center;
+            margin: 0 auto 16px; font-size: 2.2rem; color: #dc3545;
+        }
+        .modal-confirmacion .modal-title-custom {
+            font-size: 1.3rem; font-weight: 700;
+            color: #1a1a2e; margin-bottom: 8px;
+        }
+        .modal-confirmacion .modal-message {
+            font-size: 0.9rem; color: #666;
+            margin-bottom: 24px; line-height: 1.5;
+        }
+        .modal-confirmacion .modal-actions {
+            display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;
+        }
+        .modal-confirmacion .btn-modal-cancelar {
+            background: #dc3545; color: #fff; border: none;
+            padding: 10px 28px; border-radius: 50px;
+            font-weight: 600; font-size: 0.85rem;
+            transition: all 0.3s ease; cursor: pointer;
+            min-width: 120px;
+        }
+        .modal-confirmacion .btn-modal-cancelar:hover {
+            background: #c82333; transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(220, 53, 69, 0.3);
+        }
+        .modal-confirmacion .btn-modal-cerrar {
+            background: #e9ecef; color: #495057; border: none;
+            padding: 10px 28px; border-radius: 50px;
+            font-weight: 600; font-size: 0.85rem;
+            transition: all 0.3s ease; cursor: pointer;
+            min-width: 120px;
+        }
+        .modal-confirmacion .btn-modal-cerrar:hover {
+            background: #dee2e6; transform: translateY(-2px);
+        }
+
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes slideUp {
+            from { transform: translateY(30px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .toast-container-custom {
+            position: fixed; top: 20px; right: 20px; z-index: 10000;
+        }
+        .toast-custom {
+            background: #28a745; color: #fff;
+            padding: 14px 24px; border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+            font-weight: 600; display: flex;
+            align-items: center; gap: 10px;
+            animation: slideIn 0.5s ease;
+            margin-bottom: 10px; font-size: 0.9rem;
+        }
+        .toast-custom.error { background: #dc3545; }
+        .toast-custom .bi { font-size: 1.2rem; }
+
+        @keyframes slideIn {
+            from { transform: translateX(100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        @keyframes slideOut {
+            from { transform: translateX(0); opacity: 1; }
+            to { transform: translateX(100%); opacity: 0; }
+        }
+
+        footer {
+            background: #1a1a2e; color: #fff;
+            padding: 30px 0; text-align: center; margin-top: 40px;
+        }
+        footer p { margin: 0; font-size: 0.85rem; opacity: 0.6; }
+
+        @media (max-width: 768px) {
+            .brand-logo { font-size: 1.8rem; }
+            .search-container { width: 100% !important; }
+            .hero-devoluciones .hero-title { font-size: 1.4rem; }
+            .hero-devoluciones .hero-stats {
+                flex-wrap: wrap; padding: 8px 16px; gap: 10px;
+            }
+            .hero-devoluciones .hero-stats .stat-divider { display: none; }
+            .dev-header { flex-direction: column; align-items: flex-start; }
+            .dev-header .header-right { width: 100%; justify-content: flex-start; }
+            .dev-footer { flex-direction: column; align-items: flex-start; }
+            .pagination-wrapper { flex-direction: column; align-items: stretch; }
+            .pagination-controls { justify-content: center; }
+        }
+        @media (max-width: 576px) {
+            .filter-btn { font-size: 0.65rem; padding: 6px 14px; }
+            .dev-body { padding: 14px 16px; }
+            .dev-header { padding: 14px 16px; }
+            .dev-footer { padding: 12px 16px; }
+            .dev-item-mini { padding: 8px 10px; }
+            .dev-item-mini img { width: 36px; height: 36px; }
+            .modal-confirmacion .modal-actions { flex-direction: column; }
+            .modal-confirmacion .btn-modal-cancelar,
+            .modal-confirmacion .btn-modal-cerrar {
+                width: 100%; min-width: unset;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="wrapper">
+    <div class="top-nav">
+        <div class="container d-flex justify-content-end gap-4">
+            <a href="#"><i class="bi bi-geo-alt"></i> {{ _('Encuentra tu tienda') }}</a>
+            <a href="/servicios"><i class="bi bi-truck"></i> {{ _('Servicios') }}</a>
+            <a href="{{ url_for('web.ayuda') }}" class="text-secondary text-decoration-none">{{ _('Ayuda') }}</a>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-light main-navbar">
+        <div class="container">
+            <a class="navbar-brand brand-logo" href="{{ url_for('web.raiz_tienda') }}">ORION</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#orionNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="orionNavbar">
+                <form class="d-flex flex-grow-1 ms-lg-3" action="{{ url_for('web.catalogo') }}" method="GET">
+                    <div class="input-group search-container">
+                        <input class="form-control" type="search" name="q" placeholder="{{ _('Buscar productos...') }}">
+                        <button class="btn-search" type="submit"><i class="bi bi-search"></i></button>
+                    </div>
+                </form>
+                <div class="ms-3 d-flex align-items-center gap-3">
+                    {% if session.get('nombre') %}
+                        <a href="/perfil" class="text-dark text-decoration-none fw-bold small text-uppercase">
+                            {% if current_user_foto %}
+                                <img src="{{ foto_src(current_user_foto) }}" class="rounded-circle me-2 border" width="30" height="30" style="object-fit:cover;">
+                            {% else %}
+                                <i class="bi bi-person fs-5 me-1"></i>
+                            {% endif %}
+                            {{ _('Hola,') }} {{ session['nombre'] }}
+                        </a>
+                    {% else %}
+                        <a href="/login" class="user-link">
+                            <i class="bi bi-person-circle fs-3"></i>
+                            <span>{{ _('INICIAR SESIÓN') }}</span>
+                        </a>
+                    {% endif %}
+                    <a href="{{ url_for('web.ver_carrito') }}" class="btn-cart">
+                        <i class="bi bi-bag"></i>
+                        {% if carrito_items|length > 0 %}
+                            <span class="badge-cart">{{ carrito_items|length }}</span>
+                        {% endif %}
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="brand-border"></div>
+
+    <div class="back-bar">
+        <div class="container">
+            <a href="{{ url_for('web.mis_pedidos_clientes') }}" class="btn-back">
+                <i class="bi bi-arrow-left"></i> {{ _('Volver a Mis Pedidos') }}
+            </a>
+        </div>
+    </div>
+
+    <section class="hero-devoluciones">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <i class="bi bi-arrow-return-left"></i> {{ _('Mis Devoluciones') }}
+                    </h1>
+                    <p class="hero-subtitle">
+                        <i class="bi bi-info-circle me-1"></i>
+                        {{ _('Aquí puedes ver el estado de tus devoluciones y cancelarlas si aún están pendientes.') }}
+                    </p>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <i class="bi bi-arrow-return-left"></i>
+                        <span>{{ devoluciones|length if devoluciones else 0 }} {{ _('devoluciones') }}</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <i class="bi bi-clock-history"></i>
+                        <span>{{ _('Respuesta en 24-48h') }}</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container content">
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert">
+                        {{ message }}
+                        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                    </div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <div class="filtros-container">
+            <button class="filter-btn active" data-filter="todos">{{ _('Todas') }}</button>
+            <button class="filter-btn" data-filter="solicitada">{{ _('Solicitadas') }}</button>
+            <button class="filter-btn" data-filter="aprobada">{{ _('Aprobadas') }}</button>
+            <button class="filter-btn" data-filter="en_transito">{{ _('En tránsito') }}</button>
+            <button class="filter-btn" data-filter="recibida">{{ _('Recibidas') }}</button>
+            <button class="filter-btn" data-filter="reembolsada">{{ _('Reembolsadas') }}</button>
+            <button class="filter-btn" data-filter="rechazada">{{ _('Rechazadas') }}</button>
+            <button class="filter-btn" data-filter="cancelada">{{ _('Canceladas') }}</button>
+        </div>
+
+        {% if devoluciones and devoluciones|length > 0 %}
+        <div id="devolucionesList">
+            {% for dev in devoluciones %}
+            <div class="dev-card"
+                 data-estado="{{ dev.estado if dev.estado else 'solicitada' }}"
+                 data-dev-id="{{ dev._id|string }}">
+
+                <div class="dev-header">
+                    <div>
+                        <div class="dev-id">
+                            <i class="bi bi-arrow-return-left"></i>
+                            {{ _('Devolución') }} <span>#{{ dev.numero_devolucion if dev.numero_devolucion else dev._id|string|truncate(8, True, '') }}</span>
+                        </div>
+                        <div class="dev-meta">
+                            <i class="bi bi-receipt"></i>
+                            {{ _('Pedido original:') }}
+                            <a href="{{ url_for('web.ver_pedido', id=dev.pedido_id|string) }}"
+                               style="text-decoration: none; font-weight: 600;">
+                                #{{ dev.numero_pedido if dev.numero_pedido else dev.pedido_id|string|truncate(8, True, '') }}
+                            </a>
+                        </div>
+                        <div class="dev-meta">
+                            <i class="bi bi-calendar3"></i>
+                            {{ _('Solicitada:') }}
+                            {{ dev.created_at.strftime('%d/%m/%Y %H:%M') if dev.created_at else _('N/A') }}
+                        </div>
+                    </div>
+                    <div class="header-right">
+                        <span class="badge-dev badge-dev-{{ dev.estado if dev.estado else 'solicitada' }}">
+                            {{ dev.estado|replace('_',' ')|title if dev.estado else _('Solicitada') }}
+                        </span>
+                        <div class="dev-total">
+                            ${{ "%.2f"|format(dev.monto_total|default(0)) }}
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dev-body">
+
+                    <div class="dev-motivo">
+                        <strong>{{ _('Motivo:') }}</strong>
+                        {{ dev.motivo_label if dev.motivo_label else (dev.motivo|replace('_',' ')|title if dev.motivo else _('No especificado')) }}
+                        {% if dev.comentarios %}
+                            <div class="comentarios">
+                                <i class="bi bi-chat-quote"></i> "{{ dev.comentarios }}"
+                            </div>
+                        {% endif %}
+                    </div>
+
+                    <div class="dev-items-title">
+                        <i class="bi bi-box-seam"></i> {{ _('Productos a devolver') }}
+                    </div>
+                    <div class="dev-items-lista">
+                        {#
+                        ⭐ FIX: `dev.items` en Jinja devuelve el MÉTODO dict.items()
+                        (builtin), no la lista. Hay que usar `dev['items']` o
+                        `dev.get('items')` para forzar acceso por clave.
+
+                        Usamos el operador `in` + fallback para no reventar si
+                        el documento no trae la clave.
+                        #}
+                        {% set dev_items = dev['items'] if ('items' in dev and dev['items'] is iterable and dev['items'] is not string) else [] %}
+                        {% if dev_items and dev_items|length > 0 %}
+                            {% for item in dev_items %}
+                            <div class="dev-item-mini">
+                                {% set imagen = item.imagen or item.foto or 'default.jpg' %}
+                                <img src="{{ url_for('static', filename='uploads/productos/' + imagen) }}"
+                                     alt="{{ item.nombre }}"
+                                     onerror="this.src='https://via.placeholder.com/44/1a1a2e/666?text=?'">
+                                <div class="info">
+                                    <div class="nom">{{ item.nombre }}</div>
+                                    <div class="meta">
+                                        {{ _('Cantidad:') }} {{ item.cantidad|default(1) }}
+                                        {% if item.atributos %}
+                                            {% if item.atributos.color %} {{ _('| Color:') }} {{ item.atributos.color }}{% endif %}
+                                            {% if item.atributos.tamano %} {{ _('| Talla:') }} {{ item.atributos.tamano }}{% endif %}
+                                        {% endif %}
+                                    </div>
+                                </div>
+                                <div class="precio">
+                                    ${{ "%.2f"|format((item.precio|default(0)) * (item.cantidad|default(1))) }}
+                                </div>
+                            </div>
+                            {% endfor %}
+                        {% else %}
+                            <div style="color:#94a3b8; font-size:0.82rem; padding:10px;">
+                                {{ _('No se pudieron cargar los productos de esta devolución.') }}
+                            </div>
+                        {% endif %}
+                    </div>
+                </div>
+
+                <div class="dev-footer">
+                    <div class="fechas">
+                        {% if dev.fecha_resolucion %}
+                            <div>
+                                <i class="bi bi-check-circle"></i>
+                                {{ _('Resolución:') }} {{ dev.fecha_resolucion.strftime('%d/%m/%Y %H:%M') }}
+                            </div>
+                        {% else %}
+                            <div>
+                                <i class="bi bi-hourglass-split"></i>
+                                {{ _('En revisión por el equipo') }}
+                            </div>
+                        {% endif %}
+                        {% if dev.notas_admin %}
+                            <div>
+                                <i class="bi bi-chat-left-text"></i>
+                                {{ _('Nota del equipo:') }} {{ dev.notas_admin }}
+                            </div>
+                        {% endif %}
+                    </div>
+
+                    <div class="d-flex gap-2 flex-wrap">
+                        <a href="{{ url_for('web.ver_pedido', id=dev.pedido_id|string) }}" class="btn-ver-pedido">
+                            <i class="bi bi-eye"></i> {{ _('Ver Pedido') }}
+                        </a>
+                        {% if dev.estado == 'solicitada' %}
+                            <button class="btn-cancelar-dev"
+                                    data-dev-id="{{ dev._id|string }}"
+                                    data-numero-dev="{{ dev.numero_devolucion if dev.numero_devolucion else '' }}"
+                                    onclick="abrirModalCancelarDev(this)">
+                                <i class="bi bi-x-circle"></i> {{ _('Cancelar Devolución') }}
+                            </button>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+
+        <div class="pagination-wrapper" id="paginationWrapper">
+            <div class="pagination-info" id="paginationInfo">
+                {{ _('Mostrando') }} <strong>0</strong> {{ _('de') }} <strong>0</strong> {{ _('devoluciones') }}
+            </div>
+            <div style="display: flex; align-items: center; gap: 15px; flex-wrap: wrap;">
+                <div class="page-size-selector">
+                    <label for="pageSizeSelect">{{ _('Mostrar:') }}</label>
+                    <select id="pageSizeSelect" onchange="cambiarTamanoPagina()">
+                        <option value="5" selected>5</option>
+                        <option value="10">10</option>
+                        <option value="25">25</option>
+                        <option value="0">{{ _('Todas') }}</option>
+                    </select>
+                </div>
+                <div class="pagination-controls" id="paginationControls"></div>
+            </div>
+        </div>
+
+        {% else %}
+            <div class="empty-state">
+                <div class="icon">
+                    <i class="bi bi-arrow-return-left"></i>
+                </div>
+                <h4>{{ _('No tienes devoluciones') }}</h4>
+                <p>{{ _('Si necesitas devolver algún producto, puedes hacerlo desde el detalle de cada pedido.') }}</p>
+                <a href="{{ url_for('web.mis_pedidos_clientes') }}" class="btn-ver-pedido"
+                   style="padding: 12px 30px; font-size: 0.9rem;">
+                    <i class="bi bi-box-seam"></i> {{ _('Ir a Mis Pedidos') }}
+                </a>
+            </div>
+        {% endif %}
+    </div>
+
+    <div class="modal-confirmacion" id="modalCancelarDev">
+        <div class="modal-content-custom">
+            <div class="modal-icon">
+                <i class="bi bi-exclamation-triangle-fill"></i>
+            </div>
+            <h3 class="modal-title-custom">{{ _('¿Cancelar devolución?') }}</h3>
+            <p class="modal-message" id="msgCancelarDev">
+                {{ _('¿Estás seguro de que deseas cancelar esta devolución? Esta acción no se puede deshacer.') }}
+            </p>
+            <div class="modal-actions">
+                <button class="btn-modal-cerrar" onclick="cerrarModalCancelarDev()">
+                    <i class="bi bi-x-lg me-1"></i> {{ _('Volver') }}
+                </button>
+                <button class="btn-modal-cancelar" id="btnConfirmarCancelarDev">
+                    <i class="bi bi-check-lg me-1"></i> {{ _('Sí, cancelar') }}
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast-container-custom" id="toastContainer"></div>
+
+    <footer>
+        <div class="container">
+            <p>{{ _('© 2026 ORION SYSTEM. Todos los derechos reservados.') }}</p>
+        </div>
+    </footer>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    let devIdCancelar = null;
+
+    let paginaActual = 1;
+    let tamPagina = 5;
+    let filtroActual = 'todos';
+    let devFiltradas = [];
+
+    document.querySelectorAll('.filter-btn').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+            filtroActual = this.dataset.filter;
+            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+            this.classList.add('active');
+            paginaActual = 1;
+            aplicarFiltroYPaginar();
+        });
+    });
+
+    function aplicarFiltroYPaginar() {
+        const todas = Array.from(document.querySelectorAll('.dev-card'));
+        devFiltradas = todas.filter(function(card) {
+            if (filtroActual === 'todos') return true;
+            return card.dataset.estado === filtroActual;
+        });
+        renderPagina();
+    }
+
+    function renderPagina() {
+        const todas = Array.from(document.querySelectorAll('.dev-card'));
+        todas.forEach(c => { c.style.display = 'none'; });
+
+        const totalFiltradas = devFiltradas.length;
+        const tp = tamPagina === 0 ? totalFiltradas : tamPagina;
+        const totalPags = tp > 0 ? Math.ceil(totalFiltradas / tp) : 1;
+        if (paginaActual > totalPags) paginaActual = Math.max(1, totalPags);
+
+        const inicio = tp > 0 ? (paginaActual - 1) * tp : 0;
+        const fin = tp > 0 ? Math.min(inicio + tp, totalFiltradas) : totalFiltradas;
+
+        devFiltradas.slice(inicio, fin).forEach(c => { c.style.display = 'block'; });
+
+        const infoEl = document.getElementById('paginationInfo');
+        const wrapper = document.getElementById('paginationWrapper');
+        if (!infoEl || !wrapper) return;
+
+        if (totalFiltradas === 0) {
+            infoEl.innerHTML = '{{ _('No hay devoluciones con ese estado') }}';
+        } else if (tamPagina === 0) {
+            infoEl.innerHTML = '{{ _('Mostrando') }} <strong>{{ _('todas') }}</strong> {{ _('las') }} <strong>' + totalFiltradas + '</strong> {{ _('devoluciones') }}';
+        } else {
+            infoEl.innerHTML = '{{ _('Mostrando') }} <strong>' + (inicio + 1) + '</strong>–<strong>' + fin + '</strong> {{ _('de') }} <strong>' + totalFiltradas + '</strong> {{ _('devolución') }}' + (totalFiltradas !== 1 ? 'es' : '');
+        }
+
+        const ctrl = document.getElementById('paginationControls');
+        if (tamPagina === 0 || totalPags <= 1) { ctrl.innerHTML = ''; return; }
+
+        let btns = '';
+        btns += '<button class="btn-page" onclick="irPagina(' + (paginaActual-1) + ')" ' + (paginaActual === 1 ? 'disabled' : '') + '>‹</button>';
+
+        const rango = new Set();
+        rango.add(1); rango.add(totalPags);
+        for (let i = Math.max(1, paginaActual - 2); i <= Math.min(totalPags, paginaActual + 2); i++) rango.add(i);
+        const paginas = Array.from(rango).sort((a, b) => a - b);
+
+        let prev = 0;
+        paginas.forEach(p => {
+            if (p - prev > 1) btns += '<span class="pagination-ellipsis">…</span>';
+            btns += '<button class="btn-page' + (p === paginaActual ? ' active' : '') + '" onclick="irPagina(' + p + ')">' + p + '</button>';
+            prev = p;
+        });
+
+        btns += '<button class="btn-page" onclick="irPagina(' + (paginaActual+1) + ')" ' + (paginaActual === totalPags ? 'disabled' : '') + '>›</button>';
+        ctrl.innerHTML = btns;
+    }
+
+    function irPagina(p) {
+        const tp = tamPagina === 0 ? devFiltradas.length : tamPagina;
+        const totalPags = tp > 0 ? Math.ceil(devFiltradas.length / tp) : 1;
+        paginaActual = Math.max(1, Math.min(p, totalPags));
+        renderPagina();
+        const listEl = document.getElementById('devolucionesList');
+        if (listEl) listEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function cambiarTamanoPagina() {
+        tamPagina = parseInt(document.getElementById('pageSizeSelect').value);
+        paginaActual = 1;
+        renderPagina();
+    }
+
+    function abrirModalCancelarDev(btn) {
+        let devId = '';
+        let numeroDev = '';
+
+        if (btn && btn.dataset) {
+            devId = btn.dataset.devId || btn.getAttribute('data-dev-id') || '';
+            numeroDev = btn.dataset.numeroDev || btn.getAttribute('data-numero-dev') || '';
+        } else {
+            devId = String(btn || '');
+        }
+
+        if (!devId) {
+            mostrarToast('{{ _('No se pudo identificar la devolución') }}', 'error');
+            return;
+        }
+
+        devIdCancelar = devId;
+        const modal = document.getElementById('modalCancelarDev');
+        const msg = document.getElementById('msgCancelarDev');
+
+        if (numeroDev) {
+            msg.innerHTML = '{{ _('¿Cancelar la devolución') }} <strong>#' + numeroDev + '</strong>{{ _('? Esta acción no se puede deshacer.') }}';
+        } else {
+            msg.innerHTML = '{{ _('¿Estás seguro de que deseas cancelar esta devolución? Esta acción no se puede deshacer.') }}';
+        }
+
+        const btnConf = document.getElementById('btnConfirmarCancelarDev');
+        if (btnConf) {
+            btnConf.disabled = false;
+            btnConf.innerHTML = '<i class="bi bi-check-lg me-1"></i> {{ _('Sí, cancelar') }}';
+        }
+
+        modal.classList.add('show');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function cerrarModalCancelarDev() {
+        document.getElementById('modalCancelarDev').classList.remove('show');
+        document.body.style.overflow = '';
+        devIdCancelar = null;
+    }
+
+    document.getElementById('btnConfirmarCancelarDev').addEventListener('click', function() {
+        if (!devIdCancelar) return;
+
+        const btn = this;
+        btn.disabled = true;
+        btn.innerHTML = '<i class="bi bi-hourglass-split me-1"></i> {{ _('Cancelando...') }}';
+
+        fetch('/devolucion/' + devIdCancelar + '/cancelar', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' }
+        })
+        .then(r => r.json())
+        .then(data => {
+            cerrarModalCancelarDev();
+            if (data.success) {
+                mostrarToast('{{ _('Devolución cancelada correctamente') }}', 'success');
+                setTimeout(() => location.reload(), 1500);
+            } else {
+                mostrarToast(data.message || data.error || '{{ _('Error al cancelar') }}', 'error');
+                btn.disabled = false;
+                btn.innerHTML = '<i class="bi bi-check-lg me-1"></i> {{ _('Sí, cancelar') }}';
+            }
+        })
+        .catch(err => {
+            cerrarModalCancelarDev();
+            mostrarToast('{{ _('Error de conexión') }}', 'error');
+            btn.disabled = false;
+            btn.innerHTML = '<i class="bi bi-check-lg me-1"></i> {{ _('Sí, cancelar') }}';
+            console.error(err);
+        });
+    });
+
+    document.addEventListener('keydown', function (e) {
+        if (e.key === '{{ _('Escape') }}') {
+            const m = document.getElementById('modalCancelarDev');
+            if (m && m.classList.contains('show')) cerrarModalCancelarDev();
+        }
+    });
+
+    document.addEventListener('click', function(event) {
+        const m = document.getElementById('modalCancelarDev');
+        if (event.target === m) cerrarModalCancelarDev();
+    });
+
+    function mostrarToast(mensaje, tipo = 'success') {
+        const container = document.getElementById('toastContainer');
+        const toast = document.createElement('div');
+        toast.className = 'toast-custom' + (tipo === 'error' ? ' error' : '');
+        toast.innerHTML =
+            '{{ _('<i class="bi bi-') }}' + (tipo === 'success' ? 'check-circle-fill' : 'exclamation-circle-fill') + '"></i>' +
+            mensaje;
+        container.appendChild(toast);
+        setTimeout(() => {
+            toast.style.animation = '{{ _('slideOut 0.5s ease forwards') }}';
+            setTimeout(() => { toast.remove(); }, 500);
+        }, 3000);
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+        tamPagina = parseInt(document.getElementById('pageSizeSelect').value) || 5;
+        aplicarFiltroYPaginar();
+    });
+</script>
+
+</body>
+</html>

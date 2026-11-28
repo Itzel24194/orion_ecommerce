@@ -1,0 +1,2045 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Pedidos | ORION</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html, body { height: 100%; }
+        body { font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif; background: #f5f6f8; color: #1a1a2e; }
+        .layout { display: flex; min-height: 100vh; }
+
+        /* ===== SIDEBAR ===== */
+        .sidebar {
+            width: 280px; background: #ffffff; border-right: 2px solid #e8e8e8;
+            height: 100vh; position: fixed; left: 0; top: 0;
+            overflow-y: auto; z-index: 1000; transition: all 0.3s ease;
+            box-shadow: 2px 0 20px rgba(0,0,0,0.05);
+            display: flex; flex-direction: column;
+        }
+        .sidebar .vendedor-profile {
+            padding: 25px 20px 20px; text-align: center;
+            border-bottom: 1px solid #e8e8e8;
+            background: linear-gradient(135deg, #0284c7, #0369a1);
+            margin-bottom: 10px; flex-shrink: 0;
+        }
+        .sidebar .vendedor-profile .avatar {
+            width: 80px; height: 80px; border-radius: 50%; object-fit: cover;
+            border: 4px solid #fff; box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        .sidebar .vendedor-profile .name { font-weight: 700; font-size: 1.1rem; color: #fff; margin-top: 10px; }
+        .sidebar .vendedor-profile .email { font-size: 0.75rem; color: rgba(255,255,255,0.8); }
+        .sidebar .vendedor-profile .rol {
+            font-size: 0.65rem; color: #fff; text-transform: uppercase; font-weight: 700;
+            background: rgba(255,255,255,0.2); padding: 2px 12px; border-radius: 20px;
+            display: inline-block; margin-top: 5px;
+        }
+        .sidebar .logo {
+            font-size: 1.8rem; font-weight: 900; color: #e10098;
+            text-align: center; padding: 15px 0 5px; letter-spacing: -1px;
+            flex-shrink: 0;
+        }
+        .sidebar .logo span { color: #1a1a2e; }
+        .sidebar .menu-scroll { flex: 1; overflow-y: auto; padding-bottom: 10px; }
+        .sidebar .panel-title {
+            font-size: 0.65rem; text-transform: uppercase; color: #888;
+            padding: 10px 25px 5px; letter-spacing: 2px; font-weight: 700;
+        }
+        .sidebar a {
+            display: flex; align-items: center; gap: 12px; padding: 11px 25px;
+            color: #555; text-decoration: none; transition: all 0.3s ease;
+            border-left: 3px solid transparent; font-size: 0.85rem; font-weight: 500;
+        }
+        .sidebar a i { width: 20px; font-size: 1rem; color: #888; }
+        .sidebar a:hover, .sidebar a.active { background: #f0f9ff; color: #0284c7; border-left-color: #0284c7; }
+        .sidebar a:hover i, .sidebar a.active i { color: #0284c7; }
+        .sidebar .menu-badge { background: #dc3545; color: #fff; padding: 1px 8px; border-radius: 20px; font-size: 0.62rem; font-weight: 800; margin-left: auto; min-width: 20px; text-align: center; }
+        .sidebar .divider { height: 1px; background: #e8e8e8; margin: 10px 25px; }
+        .sidebar .logout-btn {
+            display: flex; align-items: center; gap: 12px; padding: 11px 25px;
+            color: #dc3545; text-decoration: none; transition: all 0.3s ease;
+            border-left: 3px solid transparent; font-size: 0.85rem; font-weight: 500;
+            cursor: pointer; background: transparent; border: none; width: 100%; text-align: left;
+        }
+        .sidebar .logout-btn i { width: 20px; font-size: 1rem; color: #dc3545; }
+        .sidebar .logout-btn:hover { background: #fdf0f0; border-left-color: #dc3545; }
+
+        /* ===== MAIN ===== */
+        .main {
+            margin-left: 280px; padding: 30px 35px 20px;
+            width: 100%; min-height: 100vh; display: flex; flex-direction: column;
+        }
+        .top-bar {
+            display: flex; justify-content: space-between; align-items: center;
+            padding-bottom: 20px; border-bottom: 2px solid #e8e8e8;
+            margin-bottom: 25px; flex-wrap: wrap; gap: 15px; flex-shrink: 0;
+        }
+        .top-bar h1 {
+            font-size: 1.6rem; font-weight: 800; color: #1a1a2e;
+            display: flex; align-items: center; gap: 10px;
+        }
+        .top-bar h1 i { color: #0284c7; }
+        .top-bar .tag {
+            background: #0284c7; color: #fff; padding: 5px 18px;
+            border-radius: 20px; font-size: 0.7rem; font-weight: 700;
+            text-transform: uppercase; display: flex; align-items: center; gap: 6px;
+        }
+        .top-actions { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+
+        .btn-refresh {
+            background: #ffffff; color: #334155; border: 2px solid #e2e8f0;
+            padding: 9px 16px; border-radius: 50px; font-weight: 700;
+            font-size: 0.82rem; cursor: pointer; display: inline-flex;
+            align-items: center; gap: 8px; transition: all 0.3s ease;
+        }
+        .btn-refresh:hover {
+            border-color: #0284c7; color: #0284c7;
+            transform: rotate(15deg);
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            background: linear-gradient(135deg, #fff, #f0f9ff);
+            padding: 25px 30px; border-radius: 16px; border: 1px solid #e8e8e8;
+            margin-bottom: 25px; box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+        }
+        .hero h2 { color: #1a1a2e; margin-bottom: 8px; font-weight: 800; font-size: 1.3rem; }
+        .hero h2 i { color: #0284c7; }
+        .hero p { color: #666; margin-bottom: 0; font-size: 0.95rem; line-height: 1.6; }
+        .hero strong { color: #0284c7; }
+
+        /* ===== STATS ===== */
+        .stats-mini {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 15px; margin-bottom: 25px; flex-shrink: 0;
+        }
+        .stats-mini .stat {
+            background: #ffffff; padding: 20px; border-radius: 16px;
+            text-align: center; border: 1px solid #e8e8e8;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            transition: all 0.3s ease; position: relative; overflow: hidden;
+        }
+        .stats-mini .stat::before {
+            content: ''; position: absolute; top: 0; left: 0; right: 0;
+            height: 3px; background: linear-gradient(90deg, #0284c7, #00d4ff);
+        }
+        .stats-mini .stat:hover { transform: translateY(-5px); box-shadow: 0 8px 30px rgba(2,132,199,0.1); }
+        .stats-mini .stat .num { font-size: 1.9rem; font-weight: 900; color: #0284c7; }
+        .stats-mini .stat .num.money { font-size: 1.5rem; color: #16a34a; }
+        .stats-mini .stat .num.devolucion { color: #0891b2; }
+        .stats-mini .stat .label {
+            font-size: 0.7rem; color: #888; text-transform: uppercase;
+            font-weight: 600; letter-spacing: 0.5px; margin-top: 3px;
+        }
+
+        /* ===== SEARCH + SORT ===== */
+        .search-sort-row {
+            display: flex; gap: 12px; margin-bottom: 20px;
+            flex-wrap: wrap; align-items: center;
+        }
+        .search-box { flex: 1; min-width: 250px; position: relative; }
+        .search-box i {
+            position: absolute; left: 16px; top: 50%; transform: translateY(-50%);
+            color: #94a3b8; font-size: 0.9rem;
+        }
+        .search-box input {
+            width: 100%; padding: 11px 40px 11px 42px;
+            border: 2px solid #e2e8f0; border-radius: 50px;
+            font-size: 0.85rem; font-family: inherit;
+            transition: all 0.3s ease; background: #fff;
+        }
+        .search-box input:focus {
+            outline: none; border-color: #0284c7;
+            box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.1);
+        }
+        .search-box .clear-btn {
+            position: absolute; right: 10px; top: 50%; transform: translateY(-50%);
+            background: transparent; border: none; color: #94a3b8;
+            cursor: pointer; padding: 6px; border-radius: 50%;
+            display: none; align-items: center; justify-content: center;
+        }
+        .search-box .clear-btn:hover { color: #0284c7; background: #f0f9ff; }
+        .search-box.has-value .clear-btn { display: flex; }
+
+        .sort-selector {
+            display: flex; align-items: center; gap: 8px;
+            background: #fff; padding: 6px 14px; border-radius: 50px;
+            border: 2px solid #e2e8f0; font-size: 0.82rem; color: #64748b;
+            font-weight: 600;
+        }
+        .sort-selector select {
+            border: none; outline: none; background: transparent;
+            font-family: inherit; font-size: 0.82rem; font-weight: 700;
+            color: #334155; cursor: pointer; padding: 4px 0;
+        }
+
+        /* ===== FILTROS ===== */
+        .filtros-container {
+            display: flex; gap: 10px; flex-wrap: wrap;
+            margin-bottom: 25px; flex-shrink: 0;
+        }
+        .filter-btn {
+            background: #ffffff; border: 2px solid #e8e8e8; color: #888;
+            padding: 8px 18px; border-radius: 50px; font-weight: 600;
+            font-size: 0.75rem; transition: all 0.3s ease; cursor: pointer;
+            display: inline-flex; align-items: center; gap: 8px;
+        }
+        .filter-btn:hover { border-color: #0284c7; color: #0284c7; }
+        .filter-btn.active {
+            background: #0284c7; border-color: #0284c7;
+            color: white; box-shadow: 0 4px 15px rgba(2, 132, 199, 0.3);
+        }
+        .filter-btn .count-badge {
+            background: rgba(0,0,0,0.08); padding: 1px 8px;
+            border-radius: 20px; font-size: 0.65rem; font-weight: 800;
+        }
+        .filter-btn.active .count-badge { background: rgba(255,255,255,0.25); }
+        .filter-btn.filter-devolucion:hover { border-color: #0891b2; color: #0891b2; }
+        .filter-btn.filter-devolucion.active {
+            background: #0891b2; border-color: #0891b2;
+            box-shadow: 0 4px 15px rgba(8, 145, 178, 0.3);
+        }
+
+        /* ===== PEDIDO CARD ===== */
+        .pedido-card {
+            background: #ffffff; border: 1px solid #e8e8e8; border-radius: 16px;
+            padding: 25px; margin-bottom: 20px; transition: all 0.3s ease;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04); position: relative;
+        }
+        .pedido-card::before {
+            content: ''; position: absolute; top: 0; left: 0; right: 0;
+            height: 3px; background: linear-gradient(90deg, #0284c7, #00d4ff);
+            opacity: 0.6;
+        }
+        .pedido-card:hover {
+            border-color: #0284c7;
+            box-shadow: 0 8px 30px rgba(2, 132, 199, 0.08);
+            transform: translateY(-2px);
+        }
+        .pedido-card.tiene-devolucion::before {
+            background: linear-gradient(90deg, #0891b2, #0369a1);
+            opacity: 1;
+        }
+
+        /* ===== STATUS PILL ===== */
+        .status-badge {
+            font-size: 0.65rem; padding: 4px 14px; border-radius: 50px;
+            font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;
+        }
+        .status-pendiente  { background: #fff3cd; color: #856404; }
+        .status-pendiente::before { content: '⏳ '; }
+        .status-confirmado { background: #cce5ff; color: #004085; }
+        .status-confirmado::before { content: '✅ '; }
+        .status-preparando { background: #fff3cd; color: #856404; }
+        .status-preparando::before { content: '📦 '; }
+        .status-enviado    { background: #d1ecf1; color: #0c5460; }
+        .status-enviado::before { content: '🚚 '; }
+        .status-entregado  { background: #d4edda; color: #155724; }
+        .status-entregado::before { content: '✅ '; }
+        .status-cancelado  { background: #f8d7da; color: #721c24; }
+        .status-cancelado::before { content: '❌ '; }
+
+        /* ===== BADGES ===== */
+        .badge-click-collect {
+            background: #ffc107; color: #000; padding: 2px 10px;
+            border-radius: 50px; font-size: 0.6rem; font-weight: 700;
+        }
+        .badge-msi {
+            background: #dbeafe; color: #1e40af;
+            padding: 3px 12px; border-radius: 50px;
+            font-size: 0.62rem; font-weight: 800;
+            display: inline-flex; align-items: center; gap: 5px;
+            text-transform: uppercase; letter-spacing: 0.3px;
+        }
+        .badge-envio-gratis {
+            background: #d1fae5; color: #065f46;
+            padding: 3px 12px; border-radius: 50px;
+            font-size: 0.62rem; font-weight: 800;
+            display: inline-flex; align-items: center; gap: 5px;
+            text-transform: uppercase; letter-spacing: 0.3px;
+        }
+        .badge-pago-pagado {
+            background: #d1fae5; color: #065f46;
+            padding: 3px 12px; border-radius: 50px;
+            font-size: 0.62rem; font-weight: 800;
+            display: inline-flex; align-items: center; gap: 5px;
+            text-transform: uppercase; letter-spacing: 0.3px;
+        }
+        .badge-pago-pendiente {
+            background: #fef3c7; color: #92400e;
+            padding: 3px 12px; border-radius: 50px;
+            font-size: 0.62rem; font-weight: 800;
+            display: inline-flex; align-items: center; gap: 5px;
+            text-transform: uppercase; letter-spacing: 0.3px;
+        }
+        .badge-devolucion {
+            display: inline-flex; align-items: center; gap: 5px;
+            padding: 3px 12px; border-radius: 50px;
+            font-size: 0.62rem; font-weight: 800;
+            text-transform: uppercase; letter-spacing: 0.4px;
+        }
+        .badge-dev-solicitada  { background: #fff3cd; color: #856404; }
+        .badge-dev-aprobada    { background: #cce5ff; color: #004085; }
+        .badge-dev-en_transito { background: #d1ecf1; color: #0c5460; }
+        .badge-dev-recibida    { background: #e2e3f5; color: #383d72; }
+        .badge-dev-reembolsada { background: #d4edda; color: #155724; }
+        .badge-dev-rechazada   { background: #f8d7da; color: #721c24; }
+        .badge-dev-cancelada   { background: #e9ecef; color: #6c757d; }
+
+        .badge-estimado {
+            background: #e0f2fe; color: #0369a1;
+            padding: 1px 8px; border-radius: 50px;
+            font-size: 0.58rem; font-weight: 800;
+            text-transform: uppercase; letter-spacing: 0.4px;
+            margin-left: 4px; display: inline-block;
+        }
+
+        /* ===== PRODUCTOS MINI ===== */
+        .producto-mini {
+            display: flex; align-items: center; gap: 12px;
+            padding: 10px 0; border-bottom: 1px solid #f0f0f0;
+        }
+        .producto-mini:last-child { border-bottom: none; }
+        .producto-mini img {
+            width: 45px; height: 45px; object-fit: cover;
+            border-radius: 8px; border: 1px solid #e8e8e8;
+            background: #f5f6f8;
+        }
+        .producto-mini .info-producto { flex: 1; }
+        .producto-mini .nombre { font-weight: 600; font-size: 0.85rem; color: #1a1a2e; }
+        .producto-mini .detalle { font-size: 0.7rem; color: #888; }
+        .producto-mini .precio { font-size: 0.8rem; font-weight: 700; color: #0284c7; }
+        .producto-mini .subtotal { font-size: 0.7rem; color: #888; }
+        .no-items { color: #888; font-size: 0.8rem; padding: 15px; text-align: center; }
+
+        /* ===== BOTONES MINI ===== */
+        .btn-orion {
+            background: #0284c7; color: white; border: none;
+            padding: 6px 18px; border-radius: 50px; font-weight: 600;
+            font-size: 0.75rem; transition: all 0.3s ease;
+            text-decoration: none; display: inline-block; cursor: pointer;
+        }
+        .btn-orion:hover {
+            background: #0369a1; color: white; transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(2, 132, 199, 0.3);
+        }
+        .btn-entregado { background: #16a34a; color: #fff; }
+        .btn-entregado:hover {
+            background: #15803d; color: #fff;
+            box-shadow: 0 4px 15px rgba(22, 163, 74, 0.35);
+        }
+        .btn-danger-custom {
+            background: transparent; border: 2px solid #dc3545; color: #dc3545;
+            padding: 4px 14px; border-radius: 50px; font-weight: 600;
+            font-size: 0.7rem; transition: all 0.3s ease; cursor: pointer;
+        }
+        .btn-danger-custom:hover { background: #dc3545; color: white; }
+        .btn-outline-custom {
+            background: transparent; border: 2px solid #cbd5e1; color: #64748b;
+            padding: 4px 14px; border-radius: 50px; font-weight: 600;
+            font-size: 0.7rem; transition: all 0.3s ease; cursor: pointer;
+            display: inline-flex; align-items: center; gap: 6px;
+        }
+        .btn-outline-custom:hover { border-color: #0284c7; color: #0284c7; }
+        .btn-outline-custom.copied { background: #16a34a; border-color: #16a34a; color: #fff; }
+        .btn-factura {
+            background: transparent; border: 2px solid #dc3545; color: #dc3545;
+            padding: 4px 14px; border-radius: 50px; font-weight: 600;
+            font-size: 0.7rem; transition: all 0.3s ease; cursor: pointer;
+            display: inline-flex; align-items: center; gap: 6px; text-decoration: none;
+        }
+        .btn-factura:hover { background: #dc3545; color: #fff; }
+        .btn-devolucion-admin {
+            background: transparent; border: 2px solid #0891b2; color: #0891b2;
+            padding: 4px 14px; border-radius: 50px; font-weight: 600;
+            font-size: 0.7rem; transition: all 0.3s ease; cursor: pointer;
+            display: inline-flex; align-items: center; gap: 6px; text-decoration: none;
+        }
+        .btn-devolucion-admin:hover {
+            background: #0891b2; color: #fff;
+            transform: translateY(-1px);
+            box-shadow: 0 4px 15px rgba(8, 145, 178, 0.3);
+        }
+
+        .select-estado {
+            background: #ffffff; color: #1a1a2e; border: 2px solid #e8e8e8;
+            border-radius: 8px; padding: 4px 12px; font-size: 0.75rem; font-weight: 600;
+            cursor: pointer;
+        }
+        .select-estado:focus { border-color: #0284c7; outline: none; }
+        .select-estado:disabled { opacity: .6; cursor: not-allowed; }
+
+        /* ===== EXTRA COLAPSABLE ===== */
+        .pedido-extra {
+            display: none; margin-top: 15px; padding: 15px;
+            background: #f8fafc; border-radius: 12px;
+            border-left: 3px solid #0284c7;
+            animation: slideDown 0.25s ease;
+        }
+        .pedido-extra.show { display: block; }
+        @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .extra-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        .extra-block {
+            background: #fff; padding: 12px 15px; border-radius: 10px;
+            border: 1px solid #e8e8e8;
+        }
+        .extra-block.dev-block {
+            border-left: 3px solid #0891b2;
+            background: #f0f9ff;
+        }
+        .extra-block .extra-title {
+            font-size: 0.68rem; color: #94a3b8;
+            text-transform: uppercase; font-weight: 700;
+            letter-spacing: 0.8px; margin-bottom: 6px;
+            display: flex; align-items: center; gap: 6px;
+        }
+        .extra-block .extra-title i { color: #0284c7; }
+        .extra-block.dev-block .extra-title i { color: #0891b2; }
+        .extra-block .extra-content {
+            font-size: 0.82rem; color: #334155; line-height: 1.5;
+        }
+        .extra-block .extra-content strong { color: #1a1a2e; }
+
+        .mini-money-row {
+            display: flex; justify-content: space-between;
+            padding: 3px 0; font-size: 0.78rem;
+        }
+        .mini-money-row.discount { color: #16a34a; }
+        .mini-money-row.total {
+            border-top: 1px dashed #cbd5e1; margin-top: 6px;
+            padding-top: 8px; font-weight: 800; color: #1a1a2e; font-size: 0.88rem;
+        }
+
+        /* ===== EMPTY STATE ===== */
+        .empty-state {
+            text-align: center; padding: 70px 20px;
+            background: #fff; border-radius: 20px;
+            border: 1px dashed #cbd5e1;
+        }
+        .empty-state i { font-size: 3.4rem; color: #cbd5e1; display: block; margin-bottom: 14px; }
+        .empty-state h4 { font-weight: 800; color: #475569; margin-bottom: 6px; }
+        .empty-state p { color: #94a3b8; font-size: .88rem; }
+
+        /* ===== ⭐ PAGINACION ===== */
+        .pagination-bar {
+            display: flex; justify-content: space-between; align-items: center;
+            gap: 15px; flex-wrap: wrap; margin-top: 5px; margin-bottom: 10px;
+            background: #fff; border: 1px solid #e8e8e8; border-radius: 16px;
+            padding: 14px 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+        }
+        .pag-info { font-size: .8rem; color: #64748b; font-weight: 600; }
+        .pag-controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+        .pag-size-label { font-size: .78rem; color: #64748b; font-weight: 600; display: flex; align-items: center; gap: 6px; }
+        .pag-size {
+            border: 1.5px solid #e2e8f0; border-radius: 9px; padding: 5px 8px;
+            font-family: inherit; font-size: .8rem; font-weight: 700;
+            color: #1a1a2e; background: #fff; cursor: pointer;
+        }
+        .pag-btn {
+            min-width: 34px; height: 34px; padding: 0 10px;
+            border: 1.5px solid #e2e8f0; background: #fff; border-radius: 9px;
+            font-family: inherit; font-size: .8rem; font-weight: 700; color: #475569;
+            cursor: pointer; transition: all .2s;
+            display: inline-flex; align-items: center; justify-content: center;
+        }
+        .pag-btn:hover:not(:disabled) { border-color: #0284c7; color: #0284c7; }
+        .pag-btn.active { background: #0284c7; border-color: #0284c7; color: #fff; }
+        .pag-btn:disabled { opacity: .4; cursor: not-allowed; }
+        .pag-numbers { display: flex; align-items: center; gap: 6px; }
+        .pag-dots { color: #94a3b8; font-weight: 700; padding: 0 2px; }
+
+        /* ===== TOAST ===== */
+        .toast-container {
+            position: fixed; top: 20px; right: 20px; z-index: 9999;
+            display: flex; flex-direction: column; gap: 10px;
+        }
+        .toast {
+            padding: 15px 25px; border-radius: 12px; color: white;
+            font-weight: 600; font-size: 0.9rem;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+            animation: slideIn 0.3s ease; min-width: 250px; max-width: 450px;
+        }
+        .toast-success { background: #28a745; }
+        .toast-error { background: #dc3545; }
+        .toast-warning { background: #ffc107; color: #000; }
+        .toast-info { background: #17a2b8; }
+        @keyframes slideIn {
+            from { transform: translateX(100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        @keyframes slideOut {
+            from { transform: translateX(0); opacity: 1; }
+            to { transform: translateX(100%); opacity: 0; }
+        }
+        .toast-hide { animation: slideOut 0.3s ease forwards; }
+
+        /* ===== LOADING ===== */
+        .loading-overlay {
+            display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0,0,0,0.55); z-index: 9998;
+            justify-content: center; align-items: center; flex-direction: column; gap: 15px;
+        }
+        .loading-overlay.active { display: flex; }
+        .spinner {
+            width: 50px; height: 50px; border: 5px solid #f3f3f3;
+            border-top: 5px solid #0284c7;
+            border-radius: 50%; animation: spin 1s linear infinite;
+        }
+        .loading-text {
+            color: white; font-weight: 700; font-size: 0.9rem;
+            background: rgba(0,0,0,0.6); padding: 8px 20px; border-radius: 50px;
+        }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+
+        /* ===== MODAL DETALLE ===== */
+        .modal-header-orion {
+            background: linear-gradient(135deg, #0284c7, #0369a1);
+            color: #fff; padding: 22px 26px;
+            display: flex; justify-content: space-between; align-items: center;
+        }
+        .modal-header-orion h4 { font-weight: 900; margin: 0; display: flex; align-items: center; gap: 10px; }
+        .modal-header-orion .close-x {
+            background: rgba(255,255,255,.2); border: none; color: #fff;
+            width: 34px; height: 34px; border-radius: 50%; cursor: pointer;
+            font-size: 1rem; transition: all .2s;
+        }
+        .modal-header-orion .close-x:hover { background: rgba(255,255,255,.35); }
+        .modal-section { padding: 20px 26px; border-bottom: 1px solid #f0f0f0; }
+        .modal-section:last-child { border-bottom: none; }
+        .modal-section-title {
+            font-size: .72rem; text-transform: uppercase; font-weight: 800;
+            color: #94a3b8; letter-spacing: 1px; margin-bottom: 12px;
+            display: flex; align-items: center; gap: 6px;
+        }
+        .item-row {
+            display: flex; align-items: center; gap: 14px;
+            padding: 12px 0; border-bottom: 1px solid #f8fafc;
+        }
+        .item-row:last-child { border-bottom: none; }
+        .item-img {
+            width: 56px; height: 56px; border-radius: 10px; object-fit: cover;
+            border: 2px solid #e2e8f0; flex-shrink: 0;
+        }
+        .item-img-ph {
+            width: 56px; height: 56px; border-radius: 10px;
+            background: #f1f5f9; display: flex; align-items: center; justify-content: center;
+            color: #cbd5e1; font-size: 1.3rem; border: 2px solid #e2e8f0; flex-shrink: 0;
+        }
+        .item-nombre { font-weight: 700; color: #1e293b; font-size: .9rem; }
+        .item-meta { color: #94a3b8; font-size: .78rem; margin-top: 2px; }
+        .item-subtotal { font-weight: 900; color: #0284c7; font-size: .95rem; }
+        .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+        .info-cell {
+            background: #f8fafc; padding: 12px 16px;
+            border-radius: 10px; border: 1px solid #e2e8f0;
+        }
+        .info-cell .lbl {
+            font-size: .68rem; text-transform: uppercase; color: #94a3b8;
+            font-weight: 800; letter-spacing: .5px; margin-bottom: 4px;
+            display: flex; align-items: center; gap: 5px;
+        }
+        .info-cell .val { font-weight: 700; color: #1e293b; font-size: .88rem; word-break: break-word; }
+        .total-box {
+            background: linear-gradient(135deg, #f0f9ff, #e0f2fe);
+            padding: 18px 22px; border-radius: 12px;
+            display: flex; justify-content: space-between; align-items: center;
+            border: 2px solid #bae6fd;
+        }
+        .total-box .total-lbl { font-weight: 800; color: #0369a1; font-size: .85rem; text-transform: uppercase; letter-spacing: .5px; }
+        .total-box .total-val { font-weight: 900; color: #0284c7; font-size: 1.6rem; }
+
+        /* ===== ⭐ MODALES PROPIOS (confirmación y envío) ===== */
+        .orion-modal .modal-content {
+            border: none; border-radius: 22px; overflow: hidden;
+            box-shadow: 0 25px 60px rgba(15, 23, 42, 0.25);
+            font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+        }
+        .orion-modal-body { padding: 32px 30px 10px; text-align: center; }
+        .orion-modal-icon {
+            width: 72px; height: 72px; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            margin: 0 auto 18px; font-size: 1.9rem;
+        }
+        .orion-modal-icon.info    { background: #e0f2fe; color: #0284c7; }
+        .orion-modal-icon.success { background: #dcfce7; color: #16a34a; }
+        .orion-modal-icon.danger  { background: #fee2e2; color: #dc2626; }
+        .orion-modal-icon.warning { background: #fef3c7; color: #d97706; }
+        .orion-modal-title { font-size: 1.25rem; font-weight: 800; color: #1a1a2e; margin-bottom: 8px; }
+        .orion-modal-text  { font-size: .92rem; color: #64748b; line-height: 1.55; margin-bottom: 4px; }
+        .orion-modal-text strong { color: #1a1a2e; }
+        .orion-modal-footer {
+            padding: 20px 30px 28px; display: flex; gap: 10px;
+            justify-content: center; flex-wrap: wrap;
+        }
+        .btn-modal {
+            border: none; padding: 11px 26px; border-radius: 50px;
+            font-weight: 700; font-size: .85rem; cursor: pointer;
+            font-family: inherit; transition: all .25s ease;
+            display: inline-flex; align-items: center; gap: 8px;
+        }
+        .btn-modal-cancel { background: #f1f5f9; color: #475569; }
+        .btn-modal-cancel:hover { background: #e2e8f0; }
+        .btn-modal-ok { color: #fff; }
+        .btn-modal-ok.info    { background: #0284c7; box-shadow: 0 6px 18px rgba(2,132,199,.3); }
+        .btn-modal-ok.success { background: #16a34a; box-shadow: 0 6px 18px rgba(22,163,74,.3); }
+        .btn-modal-ok.danger  { background: #dc2626; box-shadow: 0 6px 18px rgba(220,38,38,.3); }
+        .btn-modal-ok.warning { background: #d97706; box-shadow: 0 6px 18px rgba(217,119,6,.3); }
+        .btn-modal-ok:hover { transform: translateY(-2px); filter: brightness(.95); }
+
+        .envio-form { padding: 6px 30px 0; text-align: left; }
+        .envio-form label {
+            display: block; font-size: .72rem; font-weight: 800;
+            text-transform: uppercase; letter-spacing: .6px;
+            color: #94a3b8; margin: 14px 0 6px;
+        }
+        .envio-form input {
+            width: 100%; padding: 11px 16px; border: 2px solid #e2e8f0;
+            border-radius: 12px; font-size: .9rem; font-family: inherit;
+            transition: all .25s ease; background: #fff; color: #1a1a2e;
+        }
+        .envio-form input:focus {
+            outline: none; border-color: #0284c7;
+            box-shadow: 0 0 0 3px rgba(2,132,199,.12);
+        }
+        .envio-form .hint { font-size: .72rem; color: #94a3b8; margin-top: 5px; }
+
+        /* ===== FOOTER ===== */
+        .footer-info {
+            background: #fff; padding: 15px 25px; border-radius: 16px;
+            border: 1px solid #e8e8e8; text-align: center;
+            margin-top: auto; box-shadow: 0 -2px 10px rgba(0,0,0,.03);
+        }
+        .footer-info p {
+            color: #888; font-size: .75rem; margin: 0;
+            display: flex; align-items: center; justify-content: center;
+            gap: 15px; flex-wrap: wrap;
+        }
+        .footer-info i { color: #0284c7; }
+        .footer-info .heart { color: #e10098; animation: heartbeat 1.5s infinite; }
+        @keyframes heartbeat { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.2); } }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 992px) {
+            .sidebar { width: 70px; }
+            .sidebar .logo, .sidebar .panel-title, .sidebar a span,
+            .sidebar .vendedor-profile .name, .sidebar .vendedor-profile .email,
+            .sidebar .vendedor-profile .rol, .sidebar .logout-btn span, .sidebar .menu-badge { display: none; }
+            .sidebar a { padding: 15px; justify-content: center; }
+            .sidebar a i { font-size: 1.3rem; margin: 0; }
+            .sidebar .vendedor-profile .avatar { width: 40px; height: 40px; }
+            .sidebar .vendedor-profile { padding: 10px; }
+            .sidebar .logout-btn { padding: 15px; justify-content: center; }
+            .main { margin-left: 70px; padding: 15px; }
+        }
+        @media (max-width: 768px) {
+            .stats-mini { grid-template-columns: 1fr 1fr; }
+            .search-sort-row { flex-direction: column; align-items: stretch; }
+        }
+        @media (max-width: 480px) {
+            .stats-mini { grid-template-columns: 1fr; }
+            .top-bar h1 { font-size: 1.2rem; }
+            .top-bar { flex-direction: column; align-items: flex-start; }
+            .top-actions { width: 100%; }
+            .pedido-card { padding: 15px; }
+            .producto-mini { flex-wrap: wrap; }
+            .producto-mini img { width: 35px; height: 35px; }
+            .filtros-container { gap: 6px; }
+            .filter-btn { padding: 5px 12px; font-size: 0.65rem; }
+            .footer-info p { flex-direction: column; gap: 5px; }
+            .orion-modal-body { padding: 26px 20px 8px; }
+            .orion-modal-footer { padding: 16px 20px 22px; }
+            .btn-modal { width: 100%; justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+<!-- ORION-PEDIDOS-MENU-v1 -->
+
+<!-- ===== TOAST ===== -->
+<div class="toast-container" id="toastContainer"></div>
+
+<!-- ===== LOADING ===== -->
+<div class="loading-overlay" id="loadingOverlay">
+    <div class="spinner"></div>
+    <div class="loading-text" id="loadingText">Procesando...</div>
+</div>
+
+<div class="layout">
+
+    <!-- ===== SIDEBAR ===== -->
+    <nav class="sidebar">
+        <div class="vendedor-profile">
+            {% if session.get('foto') %}
+                <img src="{{ url_for('static', filename='uploads/' + session.get('foto')) }}" class="avatar" alt="Vendedor">
+            {% elif vendedor.logo %}
+                <img src="{{ url_for('static', filename='uploads/vendedores/' + vendedor.logo) }}" class="avatar" alt="Vendedor">
+            {% else %}
+                <img src="https://ui-avatars.com/api/?name={{ (vendedor.nombre_tienda or 'ORION')|urlencode }}&background=0284c7&color=fff&size=80&bold=true" class="avatar" alt="Vendedor">
+            {% endif %}
+            <div class="name">{{ vendedor.nombre_tienda|default('Mi Tienda') }}</div>
+            <div class="email">{{ session.get('email', '') }}</div>
+            <div class="rol"><i class="fas fa-shop"></i> Vendedor</div>
+        </div>
+
+        <div class="logo">ORION<span>.</span></div>
+
+        <div class="menu-scroll">
+            <div class="panel-title">MI TIENDA</div>
+            <a href="{{ url_for('web.marketplace_dashboard') }}" class="{% if request.endpoint == 'web.marketplace_dashboard' %}active{% endif %}">
+                <i class="fas fa-home"></i> <span>Dashboard</span>
+            </a>
+            <a href="{{ url_for('web.marketplace_mis_productos') }}" class="{% if request.endpoint == 'web.marketplace_mis_productos' %}active{% endif %}">
+                <i class="fas fa-box"></i> <span>Mis productos</span>
+            </a>
+            <a href="{{ url_for('web.marketplace_mis_pedidos') }}" class="{% if request.endpoint == 'web.marketplace_mis_pedidos' %}active{% endif %}">
+                <i class="fas fa-shopping-cart"></i> <span>Mis pedidos</span>
+            </a>
+            <a href="{{ url_for('web.marketplace_mis_ventas') }}" class="{% if request.endpoint == 'web.marketplace_mis_ventas' %}active{% endif %}">
+                <i class="fas fa-chart-line"></i> <span>Mis ventas</span>
+            </a>
+            <a href="{{ url_for('web.marketplace_mis_clientes') }}" class="{% if request.endpoint == 'web.marketplace_mis_clientes' %}active{% endif %}">
+                <i class="fas fa-users"></i> <span>Mis clientes</span>
+            </a>
+            <a href="{{ url_for('web.marketplace_resenas') }}" class="{% if request.endpoint == 'web.marketplace_resenas' %}active{% endif %}">
+                <i class="fas fa-star"></i> <span>Reseñas</span>
+            </a>
+
+            <div class="divider"></div>
+            <div class="panel-title">LOGÍSTICA</div>
+            <a href="{{ url_for('web.marketplace_envios') }}" class="{% if request.endpoint == 'web.marketplace_envios' %}active{% endif %}">
+                <i class="fas fa-truck"></i> <span>Envíos</span>
+            </a>
+            <a href="{{ url_for('web.vendedor_devoluciones') }}" class="{% if request.endpoint and request.endpoint.startswith('web.vendedor_devolucion') %}active{% endif %}">
+                <i class="fas fa-undo-alt"></i> <span>Devoluciones</span>
+                {% if devoluciones_pendientes is defined and devoluciones_pendientes > 0 %}<span class="menu-badge">{{ devoluciones_pendientes }}</span>{% endif %}
+            </a>
+
+            <div class="divider"></div>
+            <div class="panel-title">CONFIGURACIÓN</div>
+            <a href="{{ url_for('web.marketplace_mi_tienda') }}" class="{% if request.endpoint == 'web.marketplace_mi_tienda' %}active{% endif %}">
+                <i class="fas fa-cog"></i> <span>Mi tienda</span>
+            </a>
+
+            <div class="divider"></div>
+            <div class="panel-title">TIENDA PÚBLICA</div>
+            {% if vendedor.slug %}
+            <a href="{{ url_for('web.marketplace_ver_tienda', slug=vendedor.slug) }}" target="_blank">
+                <i class="fas fa-eye"></i> <span>Ver mi tienda pública</span>
+            </a>
+            {% endif %}
+
+            <div class="divider"></div>
+            <div class="panel-title">CUENTA</div>
+            <a href="{{ url_for('web.raiz_tienda') }}"><i class="fas fa-home"></i> <span>Ir a tienda ORION</span></a>
+            <a href="{{ url_for('web.marketplace_perfil') }}" class="{% if request.endpoint == 'web.marketplace_perfil' %}active{% endif %}">
+                <i class="fas fa-user"></i> <span>Mi perfil</span>
+            </a>
+
+            <div class="divider"></div>
+            <form action="{{ url_for('web.logout') }}" method="GET" style="margin: 0;">
+                <button type="submit" class="logout-btn"><i class="fas fa-sign-out-alt"></i> <span>Cerrar Sesión</span></button>
+            </form>
+        </div>
+    </nav>
+
+    <!-- ===== MAIN ===== -->
+    <main class="main">
+
+        <header class="top-bar">
+            <h1><i class="fas fa-shopping-cart"></i> Mis Pedidos</h1>
+            <div class="top-actions">
+                <button type="button" class="btn-refresh" onclick="recargarPagina()" title="Recargar">
+                    <i class="fas fa-sync-alt"></i>
+                </button>
+                <div class="tag"><i class="fas fa-shop"></i> {{ vendedor.nombre_tienda|default('Mi Tienda') }}</div>
+            </div>
+        </header>
+
+        <section class="hero">
+            <h2><i class="fas fa-box-open"></i> Gestión de Pedidos</h2>
+            <p>
+                Revisa los pedidos que incluyen tus productos, cambia el estado
+                (confirmado, preparando, enviado, <strong>entregado</strong> o cancelado)
+                y prepara los envíos a tus clientes.
+            </p>
+        </section>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for cat, msg in messages %}
+                    <div class="alert alert-{{ cat }} alert-dismissible fade show" role="alert" style="border-radius:12px;">
+                        {{ msg }}
+                        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                    </div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        {# ============================================================
+           PRE-PROCESAMIENTO DE PEDIDOS
+        #}
+        {% set ns = namespace(
+            total=0, pendientes=0, enviados=0, entregados=0,
+            cancelados=0, ingresos=0.0, con_devolucion=0
+        ) %}
+        {% set pedidos_procesados = [] %}
+
+        {% for pedido in pedidos %}
+            {% set items_pedido = pedido.get('items') or [] %}
+            {% set items_v = [] %}
+            {% set subtotal_v = namespace(v=0.0) %}
+
+            {% for item in items_pedido %}
+                {% if item.get('vendedor_id')|string == vendedor._id|string %}
+                    {% set precio = item.get('precio')|default(0)|float %}
+                    {% set cantidad = item.get('cantidad')|default(1)|int %}
+                    {% set sub = precio * cantidad %}
+                    {% set _ = items_v.append({
+                        'nombre': item.get('nombre') or 'Producto',
+                        'cantidad': cantidad,
+                        'precio': precio,
+                        'subtotal': sub,
+                        'imagen': item.get('imagen') or item.get('foto') or '',
+                        'sku': item.get('sku') or '',
+                        'atributos': item.get('atributos') or {},
+                    }) %}
+                    {% set subtotal_v.v = subtotal_v.v + sub %}
+                {% endif %}
+            {% endfor %}
+
+            {% if items_v %}
+                {% set estado = pedido.get('estado') or 'pendiente' %}
+                {% set dev = pedido.get('devolucion') or {} %}
+                {% set direccion = pedido.get('direccion') or {} %}
+
+                {% set _ = pedidos_procesados.append({
+                    '_id': pedido.get('_id')|string,
+                    'numero_pedido': pedido.get('numero_pedido') or '',
+                    'estado': estado,
+                    'created_at': pedido.get('created_at'),
+                    'usuario_nombre': pedido.get('usuario_nombre') or 'Cliente',
+                    'usuario_email': pedido.get('usuario_email') or '',
+                    'usuario_telefono': pedido.get('usuario_telefono') or '',
+                    'direccion': direccion,
+                    'items': items_v,
+                    'subtotal': subtotal_v.v,
+                    'numero_seguimiento': pedido.get('numero_seguimiento') or '',
+                    'paqueteria': pedido.get('paqueteria') or '',
+                    'metodo_pago': pedido.get('metodo_pago') or '',
+                    'pago_estado': pedido.get('pago_estado') or '',
+                    'msi_meses': pedido.get('msi_meses') or 0,
+                    'envio': pedido.get('envio'),
+                    'tipo_envio': pedido.get('tipo_envio') or '',
+                    'tienda_recogida': pedido.get('tienda_recogida') or '',
+                    'codigo_recogida': pedido.get('codigo_recogida') or '',
+                    'notas': pedido.get('notas') or '',
+                    'fecha_entrega_estimada': pedido.get('fecha_entrega_estimada'),
+                    'fecha_entrega_real': pedido.get('fecha_entrega_real'),
+                    'fecha_cancelacion': pedido.get('fecha_cancelacion'),
+                    'devolucion': dev,
+                }) %}
+
+                {% set ns.total = ns.total + 1 %}
+                {% set ns.ingresos = ns.ingresos + subtotal_v.v %}
+                {% if estado in ('pendiente', 'confirmado', 'preparando') %}
+                    {% set ns.pendientes = ns.pendientes + 1 %}
+                {% elif estado == 'enviado' %}
+                    {% set ns.enviados = ns.enviados + 1 %}
+                {% elif estado == 'entregado' %}
+                    {% set ns.entregados = ns.entregados + 1 %}
+                {% elif estado == 'cancelado' %}
+                    {% set ns.cancelados = ns.cancelados + 1 %}
+                {% endif %}
+                {% if dev and dev.get('estado') %}
+                    {% set ns.con_devolucion = ns.con_devolucion + 1 %}
+                {% endif %}
+            {% endif %}
+        {% endfor %}
+
+        <!-- ===== STATS ===== -->
+        <div class="stats-mini">
+            <div class="stat">
+                <div class="num">{{ ns.total }}</div>
+                <div class="label">Total Pedidos</div>
+            </div>
+            <div class="stat">
+                <div class="num">{{ ns.pendientes }}</div>
+                <div class="label">Pendientes</div>
+            </div>
+            <div class="stat">
+                <div class="num">{{ ns.enviados }}</div>
+                <div class="label">Enviados</div>
+            </div>
+            <div class="stat">
+                <div class="num">{{ ns.entregados }}</div>
+                <div class="label">Entregados</div>
+            </div>
+            <div class="stat">
+                <div class="num devolucion">{{ ns.con_devolucion }}</div>
+                <div class="label">Con Devolución</div>
+            </div>
+            <div class="stat">
+                <div class="num money">${{ "%.2f"|format(ns.ingresos) }}</div>
+                <div class="label">Ingresos Totales</div>
+            </div>
+        </div>
+
+        <!-- ===== SEARCH + SORT ===== -->
+        {% if pedidos_procesados %}
+        <div class="search-sort-row">
+            <div class="search-box" id="searchBox">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Buscar por # pedido, cliente, email o monto..." oninput="onSearchInput(this.value)">
+                <button type="button" class="clear-btn" onclick="limpiarBusqueda()" title="Limpiar">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="sort-selector">
+                <i class="fas fa-sort-amount-down" style="color:#0284c7;"></i>
+                <label for="sortSelect">Ordenar:</label>
+                <select id="sortSelect" onchange="aplicarFiltros()">
+                    <option value="reciente">Más recientes primero</option>
+                    <option value="antiguo">Más antiguos primero</option>
+                    <option value="mayor_monto">Mayor monto</option>
+                    <option value="menor_monto">Menor monto</option>
+                    <option value="estado">Por estado (A-Z)</option>
+                </select>
+            </div>
+        </div>
+        {% endif %}
+
+        <!-- ===== FILTROS ===== -->
+        {% if pedidos_procesados %}
+        <div class="filtros-container" id="filtrosContainer">
+            <button class="filter-btn active" data-filter="todos">
+                Todos <span class="count-badge">{{ ns.total }}</span>
+            </button>
+            <button class="filter-btn" data-filter="pendiente">
+                Pendientes <span class="count-badge">{{ pedidos_procesados|selectattr('estado', 'equalto', 'pendiente')|list|length }}</span>
+            </button>
+            <button class="filter-btn" data-filter="confirmado">
+                Confirmados <span class="count-badge">{{ pedidos_procesados|selectattr('estado', 'equalto', 'confirmado')|list|length }}</span>
+            </button>
+            <button class="filter-btn" data-filter="preparando">
+                Preparando <span class="count-badge">{{ pedidos_procesados|selectattr('estado', 'equalto', 'preparando')|list|length }}</span>
+            </button>
+            <button class="filter-btn" data-filter="enviado">
+                Enviados <span class="count-badge">{{ pedidos_procesados|selectattr('estado', 'equalto', 'enviado')|list|length }}</span>
+            </button>
+            <button class="filter-btn" data-filter="entregado">
+                Entregados <span class="count-badge">{{ pedidos_procesados|selectattr('estado', 'equalto', 'entregado')|list|length }}</span>
+            </button>
+            <button class="filter-btn" data-filter="cancelado">
+                Cancelados <span class="count-badge">{{ pedidos_procesados|selectattr('estado', 'equalto', 'cancelado')|list|length }}</span>
+            </button>
+            <button class="filter-btn filter-devolucion" data-filter="con_devolucion">
+                <i class="fas fa-undo-alt"></i> Devoluciones <span class="count-badge">{{ ns.con_devolucion }}</span>
+            </button>
+        </div>
+        {% endif %}
+
+        <!-- ===== LISTA DE PEDIDOS ===== -->
+        {% if pedidos_procesados %}
+            <div id="pedidosList">
+                {% for p in pedidos_procesados %}
+
+                {# Fecha estimada #}
+                {% set fecha_est = p['fecha_entrega_estimada'] %}
+                {% set es_estimada = False %}
+                {% if not fecha_est and p['created_at'] %}
+                    {% set fecha_est = p['created_at'] + timedelta(days=5) %}
+                    {% set es_estimada = True %}
+                {% endif %}
+
+                {% set dev = p['devolucion'] %}
+                {% set dev_id = (dev.get('_id') if dev else None)|string if dev and dev.get('_id') else None %}
+
+                <div class="pedido-card pedido-fila {% if dev and dev.get('estado') %}tiene-devolucion{% endif %}"
+                     data-id="{{ p['_id'] }}"
+                     data-numero="{{ p['numero_pedido']|lower }}"
+                     data-cliente="{{ p['usuario_nombre']|lower }}"
+                     data-email="{{ p['usuario_email']|lower }}"
+                     data-monto="{{ p['subtotal'] }}"
+                     data-estado="{{ p['estado'] }}"
+                     data-fecha="{{ p['created_at'].timestamp() if p['created_at'] else 0 }}"
+                     data-tiene-devolucion="{{ 'true' if dev and dev.get('estado') else 'false' }}">
+
+                    {# ===== HEADER ===== #}
+                    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 15px;">
+                        <div>
+                            <div style="font-weight: 700; font-size: 1rem; color: #1a1a2e; display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                                <i class="fas fa-receipt" style="color: #0284c7;"></i>
+                                #{{ p['numero_pedido'] or p['_id'][:8]|upper }}
+                                <button type="button" class="btn-outline-custom" onclick="copiarNumero(this, '{{ p['numero_pedido'] or p['_id'] }}')" title="Copiar número">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                                {% if p['msi_meses'] and p['msi_meses'] > 0 %}
+                                    <span class="badge-msi">
+                                        <i class="fas fa-credit-card"></i> {{ p['msi_meses'] }} MSI
+                                    </span>
+                                {% endif %}
+                                {% if p['envio'] is defined and p['envio'] == 0 and p['tipo_envio'] != 'click_collect' %}
+                                    <span class="badge-envio-gratis">
+                                        <i class="fas fa-truck"></i> Envío gratis
+                                    </span>
+                                {% endif %}
+                            </div>
+                            <div style="font-size: 0.75rem; color: #888;">
+                                <i class="fas fa-calendar-alt"></i>
+                                {{ p['created_at'].strftime('%d/%m/%Y %H:%M') if p['created_at'] else 'Fecha no disponible' }}
+                            </div>
+                            <div style="font-size: 0.75rem; color: #888;">
+                                <i class="fas fa-user"></i> {{ p['usuario_nombre'] }}
+                                <span style="font-size: 0.65rem; color: #aaa;">({{ p['usuario_email'] or 'Sin email' }})</span>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
+                            <div style="font-weight: 800; font-size: 1.2rem; color: #0284c7;">
+                                ${{ "%.2f"|format(p['subtotal']) }}
+                            </div>
+                            <span class="status-badge status-{{ p['estado'] }}">
+                                {{ p['estado']|title }}
+                            </span>
+                            {% if p['tipo_envio'] == 'click_collect' %}
+                                <span class="badge-click-collect">
+                                    <i class="fas fa-store"></i> Click & Collect
+                                </span>
+                            {% endif %}
+                            {% if p['pago_estado'] %}
+                                {% if p['pago_estado'] == 'pagado' %}
+                                    <span class="badge-pago-pagado">
+                                        <i class="fas fa-check-circle"></i> Pagado
+                                    </span>
+                                {% else %}
+                                    <span class="badge-pago-pendiente">
+                                        <i class="fas fa-clock"></i> {{ p['pago_estado']|title }}
+                                    </span>
+                                {% endif %}
+                            {% endif %}
+                            {% if dev and dev.get('estado') %}
+                                <span class="badge-devolucion badge-dev-{{ dev.get('estado') }}">
+                                    <i class="fas fa-undo-alt"></i>
+                                    {{ dev.get('estado')|replace('_',' ')|title }}
+                                </span>
+                            {% endif %}
+                        </div>
+                    </div>
+
+                    {# ===== ITEMS ===== #}
+                    <div style="margin-bottom: 15px;">
+                        <div style="font-size: 0.7rem; color: #888; margin-bottom: 8px; font-weight: 600;">
+                            <i class="fas fa-box" style="color: #0284c7;"></i> Mis productos en este pedido ({{ p['items']|length }})
+                        </div>
+                        <div style="max-height: 220px; overflow-y: auto;">
+                            {% for it in p['items'] %}
+                            <div class="producto-mini">
+                                {% set img_src = url_for('static', filename='uploads/productos/' + it['imagen']) if it['imagen'] else 'https://via.placeholder.com/45/1a1a2e/666?text=?' %}
+                                <img src="{{ img_src }}" alt="{{ it['nombre'] }}" onerror="this.onerror=null; this.src='https://via.placeholder.com/45/1a1a2e/666?text=?';">
+                                <div class="info-producto">
+                                    <div class="nombre">{{ it['nombre'] }}</div>
+                                    <div class="detalle">
+                                        Cantidad: {{ it['cantidad'] }}
+                                        {% if it['atributos'] %}
+                                            {% if it['atributos'].get('color') %} | Color: {{ it['atributos'].get('color') }}{% endif %}
+                                            {% if it['atributos'].get('tamano') %} | Talla: {{ it['atributos'].get('tamano') }}{% endif %}
+                                            {% if it['atributos'].get('talla') %} | Talla: {{ it['atributos'].get('talla') }}{% endif %}
+                                        {% endif %}
+                                        {% if it['sku'] %} | SKU: {{ it['sku'] }}{% endif %}
+                                    </div>
+                                </div>
+                                <div style="text-align: right;">
+                                    <div class="precio">${{ "%.2f"|format(it['precio']) }}</div>
+                                    <div class="subtotal">Subtotal: ${{ "%.2f"|format(it['subtotal']) }}</div>
+                                </div>
+                            </div>
+                            {% endfor %}
+                        </div>
+                    </div>
+
+                    {# ===== FOOTER ===== #}
+                    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; border-top: 1px solid #f0f0f0; padding-top: 15px;">
+                        <div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center;">
+
+                            {# ⭐ SELECT DE ESTADO (igual que admin) #}
+                            <div style="display: flex; align-items: center; gap: 8px;">
+                                <label style="font-size: 0.7rem; color: #888; font-weight: 600;">Estado:</label>
+                                <select class="select-estado" data-id="{{ p['_id'] }}" data-numero="{{ p['numero_pedido'] or p['_id'][:8]|upper }}"
+                                        onchange="cambiarEstado(this)">
+                                    <option value="pendiente"  {% if p['estado'] == 'pendiente' %}selected{% endif %}>Pendiente</option>
+                                    <option value="confirmado" {% if p['estado'] == 'confirmado' %}selected{% endif %}>Confirmado</option>
+                                    <option value="preparando" {% if p['estado'] == 'preparando' %}selected{% endif %}>Preparando</option>
+                                    <option value="enviado"    {% if p['estado'] == 'enviado' %}selected{% endif %}>Enviado</option>
+                                    <option value="entregado"  {% if p['estado'] == 'entregado' %}selected{% endif %}>Entregado</option>
+                                    <option value="cancelado"  {% if p['estado'] == 'cancelado' %}selected{% endif %}>Cancelado</option>
+                                </select>
+                            </div>
+
+                            <span style="font-size: 0.65rem; color: #888;">
+                                <i class="fas fa-credit-card" style="color: #0284c7;"></i>
+                                {{ p['metodo_pago']|title if p['metodo_pago'] else 'No especificado' }}
+                            </span>
+                            <span style="font-size: 0.65rem; color: #888;">
+                                <i class="fas fa-truck" style="color: #0284c7;"></i>
+                                {% if p['tipo_envio'] == 'click_collect' %}Click & Collect{% else %}Domicilio{% endif %}
+                            </span>
+                            {% if p['numero_seguimiento'] %}
+                                <span style="font-size: 0.65rem; color: #888;">
+                                    <i class="fas fa-barcode" style="color: #0284c7;"></i>
+                                    {{ p['paqueteria'] }}: {{ p['numero_seguimiento'] }}
+                                </span>
+                            {% endif %}
+                        </div>
+
+                        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                            {% if dev and dev_id %}
+                                <a href="{{ url_for('web.vendedor_devolucion_detalle', dev_id=dev_id) }}"
+                                   class="btn-devolucion-admin"
+                                   title="Gestionar devolución">
+                                    <i class="fas fa-undo-alt"></i> Gestionar
+                                </a>
+                            {% endif %}
+                            <button type="button" class="btn-outline-custom" onclick="toggleExtra('{{ p['_id'] }}', this)">
+                                <i class="fas fa-chevron-down"></i> Ver más
+                            </button>
+
+                            {# Botones rápidos según estado #}
+                            {% if p['estado'] in ('pendiente', 'confirmado', 'preparando') %}
+                                <button type="button" class="btn-orion btn-marcar-enviado"
+                                        data-id="{{ p['_id'] }}"
+                                        data-numero="{{ p['numero_pedido'] or p['_id'][:8]|upper }}"
+                                        style="background:#f9a825; color:#1a1a2e;">
+                                    <i class="fas fa-truck"></i> Marcar enviado
+                                </button>
+                            {% elif p['estado'] == 'enviado' %}
+                                <button type="button" class="btn-orion btn-entregado btn-marcar-entregado"
+                                        data-id="{{ p['_id'] }}"
+                                        data-numero="{{ p['numero_pedido'] or p['_id'][:8]|upper }}">
+                                    <i class="fas fa-check-double"></i> Marcar entregado
+                                </button>
+                            {% elif p['estado'] == 'entregado' %}
+                                <span class="btn-orion" style="background:#16a34a; pointer-events:none;">
+                                    <i class="fas fa-check-circle"></i> Entregado
+                                </span>
+                            {% endif %}
+                        </div>
+                    </div>
+
+                    {# ===== EXTRA COLAPSABLE ===== #}
+                    <div class="pedido-extra" id="extra-{{ p['_id'] }}">
+                        <div class="extra-grid">
+
+                            {# Envío + fecha #}
+                            <div class="extra-block">
+                                <div class="extra-title"><i class="fas fa-map-marker-alt"></i> Envío</div>
+                                <div class="extra-content">
+                                    {% if p['tipo_envio'] == 'click_collect' %}
+                                        <div><strong>Click &amp; Collect</strong></div>
+                                        {% if p['tienda_recogida'] %}
+                                            <div><i class="fas fa-store"></i> {{ p['tienda_recogida'] }}</div>
+                                        {% endif %}
+                                        {% if p['codigo_recogida'] %}
+                                            <div><i class="fas fa-qrcode"></i> Código: <strong>{{ p['codigo_recogida'] }}</strong></div>
+                                        {% endif %}
+                                    {% else %}
+                                        {% set d = p['direccion'] %}
+                                        {% if d %}
+                                            <div>
+                                                {{ d.get('calle', '') }} {{ d.get('numero', '') }}
+                                                {% if d.get('colonia') %}, {{ d.get('colonia') }}{% endif %}
+                                            </div>
+                                            <div>{{ d.get('ciudad', '') }} {{ d.get('estado', '') }} {{ d.get('cp', '') }}</div>
+                                            {% if d.get('referencias') %}
+                                                <div style="color:#64748b; font-size:0.75rem; margin-top:4px;">
+                                                    <i class="fas fa-info-circle"></i> {{ d.get('referencias') }}
+                                                </div>
+                                            {% endif %}
+                                        {% else %}
+                                            <span style="color:#94a3b8;">Sin dirección registrada</span>
+                                        {% endif %}
+                                    {% endif %}
+
+                                    <div style="margin-top:10px; padding-top:10px; border-top:1px dashed #e2e8f0;">
+                                        <div style="font-size:0.72rem; color:#64748b; margin-bottom:4px;">
+                                            <i class="fas fa-calendar-check" style="color:#0284c7;"></i>
+                                            <strong>Entrega estimada:</strong>
+                                            {% if fecha_est %}
+                                                {% if p['fecha_entrega_real'] %}
+                                                    <span style="color:#16a34a; font-weight:700;">
+                                                        <i class="fas fa-check-circle"></i>
+                                                        {{ p['fecha_entrega_real'].strftime('%d/%m/%Y') }}
+                                                    </span>
+                                                    <span class="badge-estimado" style="background:#d1fae5;color:#065f46;">Entregado</span>
+                                                {% else %}
+                                                    {{ fecha_est.strftime('%d/%m/%Y') }}
+                                                    {% if es_estimada %}
+                                                        <span class="badge-estimado">Estimado</span>
+                                                    {% endif %}
+                                                {% endif %}
+                                            {% else %}
+                                                <span style="color:#94a3b8;">Por confirmar</span>
+                                            {% endif %}
+                                        </div>
+                                        {% if p['fecha_entrega_real'] %}
+                                            <div style="font-size:0.72rem; color:#16a34a;">
+                                                <i class="fas fa-check-circle"></i>
+                                                <strong>Entrega real:</strong>
+                                                {{ p['fecha_entrega_real'].strftime('%d/%m/%Y %H:%M') }}
+                                            </div>
+                                        {% endif %}
+                                        {% if p['fecha_cancelacion'] %}
+                                            <div style="font-size:0.72rem; color:#dc3545;">
+                                                <i class="fas fa-times-circle"></i>
+                                                <strong>Cancelado:</strong>
+                                                {{ p['fecha_cancelacion'].strftime('%d/%m/%Y %H:%M') }}
+                                            </div>
+                                        {% endif %}
+                                    </div>
+                                </div>
+                            </div>
+
+                            {# Pago #}
+                            <div class="extra-block">
+                                <div class="extra-title"><i class="fas fa-receipt"></i> Pago del cliente</div>
+                                <div class="extra-content">
+                                    <div>Método: <strong>{{ p['metodo_pago']|title if p['metodo_pago'] else 'No especificado' }}</strong></div>
+                                    <div>Estado: <strong>{{ p['pago_estado']|title if p['pago_estado'] else 'pendiente' }}</strong></div>
+                                    {% if p['msi_meses'] and p['msi_meses'] > 0 %}
+                                        <div>MSI: <strong>{{ p['msi_meses'] }} meses</strong></div>
+                                    {% endif %}
+                                </div>
+                            </div>
+
+                            {# Mis ingresos #}
+                            <div class="extra-block">
+                                <div class="extra-title"><i class="fas fa-calculator"></i> Mis ingresos</div>
+                                <div class="extra-content">
+                                    <div class="mini-money-row">
+                                        <span>Subtotal ({{ p['items']|sum(attribute='cantidad') }} uds)</span>
+                                        <span>${{ "%.2f"|format(p['subtotal']) }}</span>
+                                    </div>
+                                    <div class="mini-money-row total">
+                                        <span>Mi parte</span>
+                                        <span>${{ "%.2f"|format(p['subtotal']) }}</span>
+                                    </div>
+                                    <div style="font-size:0.68rem; color:#94a3b8; margin-top:6px;">
+                                        <i class="fas fa-info-circle"></i>
+                                        Solo productos de tu tienda. Envío e impuestos los gestiona ORION.
+                                    </div>
+                                </div>
+                            </div>
+
+                            {# Seguimiento #}
+                            {% if p['numero_seguimiento'] %}
+                            <div class="extra-block">
+                                <div class="extra-title"><i class="fas fa-truck"></i> Seguimiento</div>
+                                <div class="extra-content">
+                                    <div>Paquetería: <strong>{{ p['paqueteria'] or '—' }}</strong></div>
+                                    <div>Guía: <strong>{{ p['numero_seguimiento'] }}</strong></div>
+                                </div>
+                            </div>
+                            {% endif %}
+
+                            {# Notas #}
+                            {% if p['notas'] %}
+                            <div class="extra-block">
+                                <div class="extra-title"><i class="fas fa-sticky-note"></i> Notas del pedido</div>
+                                <div class="extra-content" style="white-space: pre-wrap; font-size:0.78rem;">
+                                    {{ p['notas'] }}
+                                </div>
+                            </div>
+                            {% endif %}
+
+                            {# Devolución #}
+                            {% if dev and dev.get('estado') %}
+                            <div class="extra-block dev-block">
+                                <div class="extra-title"><i class="fas fa-undo-alt"></i> Devolución</div>
+                                <div class="extra-content">
+                                    <div>
+                                        Estado:
+                                        <span class="badge-devolucion badge-dev-{{ dev.get('estado') }}" style="margin-left:4px;">
+                                            {{ dev.get('estado')|replace('_',' ')|title }}
+                                        </span>
+                                    </div>
+                                    {% if dev.get('motivo') %}
+                                        <div style="margin-top:4px;">
+                                            Motivo: <strong>{{ dev.get('motivo')|replace('_',' ')|title }}</strong>
+                                        </div>
+                                    {% endif %}
+                                    {% if dev.get('comentarios') %}
+                                        <div style="font-size:0.75rem; color:#64748b; margin-top:4px;">
+                                            <i class="fas fa-comment"></i> {{ dev.get('comentarios') }}
+                                        </div>
+                                    {% endif %}
+                                    {% if dev_id %}
+                                        <div style="margin-top:8px;">
+                                            <a href="{{ url_for('web.vendedor_devolucion_detalle', dev_id=dev_id) }}" class="btn-devolucion-admin">
+                                                <i class="fas fa-cog"></i> Gestionar devolución
+                                            </a>
+                                        </div>
+                                    {% endif %}
+                                </div>
+                            </div>
+                            {% endif %}
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+
+                <div id="sin-resultados" style="display:none;" class="empty-state">
+                    <i class="fas fa-search"></i>
+                    <h4>Sin resultados</h4>
+                    <p>No hay pedidos con esos filtros.</p>
+                </div>
+            </div>
+
+            {# ⭐ PAGINACION — trabaja junto con búsqueda, filtros y orden #}
+            <div class="pagination-bar" id="paginationBarPed">
+                <div class="pag-info" id="pagInfoPed"></div>
+                <div class="pag-controls">
+                    <label class="pag-size-label">Por página
+                        <select id="pageSizePed" class="pag-size">
+                            <option value="5" selected>5</option>
+                            <option value="10">10</option>
+                            <option value="25">25</option>
+                            <option value="0">Todos</option>
+                        </select>
+                    </label>
+                    <button type="button" class="pag-btn" id="pagPrevPed" title="Anterior"><i class="fas fa-chevron-left"></i></button>
+                    <div class="pag-numbers" id="pagNumbersPed"></div>
+                    <button type="button" class="pag-btn" id="pagNextPed" title="Siguiente"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+
+        {% else %}
+            <div class="empty-state">
+                <i class="fas fa-inbox"></i>
+                <h4>Aún no tienes pedidos</h4>
+                <p>Cuando un cliente compre tus productos, verás los pedidos aquí.</p>
+            </div>
+        {% endif %}
+
+        <div class="footer-info" style="margin-top: 30px;">
+            <p>
+                <i class="fas fa-shield-alt"></i> ORION
+                <span>|</span>
+                <i class="fas fa-store"></i> {{ vendedor.nombre_tienda|default('Mi Tienda') }}
+                <span>|</span>
+                <span class="heart"><i class="fas fa-heart"></i></span>
+            </p>
+        </div>
+
+    </main>
+</div>
+
+<!-- ===== MODAL DETALLE (quick-view) ===== -->
+<div class="modal fade" id="modalPedido" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content" style="border-radius:20px;border:none;overflow:hidden;">
+            <div class="modal-header-orion">
+                <h4><i class="fas fa-receipt"></i> Pedido <span id="mNumero" style="margin-left:6px;">#</span></h4>
+                <button type="button" class="close-x" data-bs-dismiss="modal"><i class="fas fa-times"></i></button>
+            </div>
+
+            <div class="modal-body" style="padding:0;">
+                <div class="modal-section">
+                    <div class="info-grid">
+                        <div class="info-cell">
+                            <div class="lbl"><i class="fas fa-info-circle"></i> Estado</div>
+                            <div class="val" id="mEstado">—</div>
+                        </div>
+                        <div class="info-cell">
+                            <div class="lbl"><i class="far fa-calendar"></i> Fecha</div>
+                            <div class="val" id="mFecha">—</div>
+                        </div>
+                        <div class="info-cell">
+                            <div class="lbl"><i class="fas fa-truck"></i> Paquetería</div>
+                            <div class="val" id="mPaqueteria">—</div>
+                        </div>
+                        <div class="info-cell">
+                            <div class="lbl"><i class="fas fa-barcode"></i> Seguimiento</div>
+                            <div class="val" id="mSeguimiento">—</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal-section">
+                    <div class="modal-section-title"><i class="fas fa-user"></i> Cliente</div>
+                    <div class="info-grid">
+                        <div class="info-cell">
+                            <div class="lbl"><i class="fas fa-user"></i> Nombre</div>
+                            <div class="val" id="mCliente">—</div>
+                        </div>
+                        <div class="info-cell">
+                            <div class="lbl"><i class="fas fa-envelope"></i> Email</div>
+                            <div class="val" id="mEmail">—</div>
+                        </div>
+                        <div class="info-cell">
+                            <div class="lbl"><i class="fas fa-phone"></i> Teléfono</div>
+                            <div class="val" id="mTelefono">—</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal-section">
+                    <div class="modal-section-title"><i class="fas fa-map-marker-alt"></i> Dirección de envío</div>
+                    <div class="info-cell" style="background: #f0f9ff; border-color: #bae6fd;">
+                        <div class="val" id="mDireccion" style="line-height: 1.6;">—</div>
+                    </div>
+                </div>
+
+                <div class="modal-section">
+                    <div class="modal-section-title"><i class="fas fa-box"></i> Tus productos en este pedido</div>
+                    <div id="mItems"></div>
+                </div>
+
+                <div class="modal-section">
+                    <div class="total-box">
+                        <span class="total-lbl"><i class="fas fa-dollar-sign"></i> Total de tus productos</span>
+                        <span class="total-val" id="mTotal">$0.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-footer" style="padding:14px 26px; border-top:1px solid #f0f0f0;">
+                <button type="button" class="btn-outline-custom" data-bs-dismiss="modal">
+                    <i class="fas fa-times"></i> Cerrar
+                </button>
+                <button type="button" class="btn-orion" id="mBtnMarcarEnviado" style="display:none;">
+                    <i class="fas fa-truck"></i> Marcar como enviado
+                </button>
+                <button type="button" class="btn-orion btn-entregado" id="mBtnMarcarEntregado" style="display:none;">
+                    <i class="fas fa-check-double"></i> Marcar como entregado
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ===== ⭐ MODAL DE CONFIRMACIÓN (reemplaza confirm()) ===== -->
+<div class="modal fade orion-modal" id="modalConfirm" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" style="max-width: 430px;">
+        <div class="modal-content">
+            <div class="orion-modal-body">
+                <div class="orion-modal-icon info" id="confirmIcon"><i class="fas fa-question"></i></div>
+                <div class="orion-modal-title" id="confirmTitulo">¿Confirmar?</div>
+                <div class="orion-modal-text" id="confirmMensaje"></div>
+            </div>
+            <div class="orion-modal-footer">
+                <button type="button" class="btn-modal btn-modal-cancel" data-bs-dismiss="modal">
+                    <i class="fas fa-times"></i> Cancelar
+                </button>
+                <button type="button" class="btn-modal btn-modal-ok info" id="confirmOk">
+                    <i class="fas fa-check"></i> <span id="confirmOkTexto">Confirmar</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ===== ⭐ MODAL DE ENVÍO (reemplaza los prompt()) ===== -->
+<div class="modal fade orion-modal" id="modalEnvio" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" style="max-width: 460px;">
+        <div class="modal-content">
+            <div class="orion-modal-body" style="padding-bottom: 0;">
+                <div class="orion-modal-icon warning"><i class="fas fa-truck"></i></div>
+                <div class="orion-modal-title">Marcar como enviado</div>
+                <div class="orion-modal-text">
+                    Pedido <strong id="envioNumero">#</strong>. Agrega los datos de la guía
+                    para que el cliente pueda rastrear su paquete.
+                </div>
+            </div>
+
+            <div class="envio-form">
+                <label for="envioPaqueteria"><i class="fas fa-box"></i> Paquetería (opcional)</label>
+                <input type="text" id="envioPaqueteria" list="listaPaqueterias"
+                       placeholder="Ej. DHL, Estafeta, FedEx" autocomplete="off">
+                <datalist id="listaPaqueterias">
+                    <option value="DHL"></option>
+                    <option value="Estafeta"></option>
+                    <option value="FedEx"></option>
+                    <option value="Redpack"></option>
+                    <option value="Paquetexpress"></option>
+                    <option value="99 Minutos"></option>
+                    <option value="Correos de México"></option>
+                    <option value="UPS"></option>
+                </datalist>
+
+                <label for="envioGuia"><i class="fas fa-barcode"></i> Número de seguimiento (opcional)</label>
+                <input type="text" id="envioGuia" placeholder="Número de guía" autocomplete="off">
+                <div class="hint">Puedes dejarlo vacío y agregarlo después.</div>
+            </div>
+
+            <div class="orion-modal-footer">
+                <button type="button" class="btn-modal btn-modal-cancel" data-bs-dismiss="modal">
+                    <i class="fas fa-times"></i> Cancelar
+                </button>
+                <button type="button" class="btn-modal btn-modal-ok warning" id="envioOk">
+                    <i class="fas fa-truck"></i> Marcar enviado
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// ============================================================
+// DATOS PARA EL MODAL
+// ============================================================
+const PEDIDOS_DATA = {
+    {% for p in pedidos_procesados %}
+    "{{ p['_id'] }}": {
+        _id: {{ p['_id'] | tojson }},
+        numero: {{ (p['numero_pedido'] or p['_id'][:8]|upper) | tojson }},
+        estado: {{ p['estado'] | tojson }},
+        fecha: {{ (p['created_at'].strftime('%d/%m/%Y · %H:%M') if p['created_at'] else '') | tojson }},
+        cliente: {{ p['usuario_nombre'] | tojson }},
+        email: {{ p['usuario_email'] | tojson }},
+        telefono: {{ p['usuario_telefono'] | tojson }},
+        direccion: {{ p['direccion'] | tojson }},
+        paqueteria: {{ p['paqueteria'] | tojson }},
+        seguimiento: {{ p['numero_seguimiento'] | tojson }},
+        subtotal: {{ p['subtotal'] }},
+        items: {{ p['items'] | tojson }}
+    }{% if not loop.last %},{% endif %}
+    {% endfor %}
+};
+
+// URLs de las rutas del backend
+const URL_MARCAR_ENVIADO    = '{{ url_for("web.marketplace_marcar_enviado", pedido_id="PLACEHOLDER") }}';
+const URL_ACTUALIZAR_ESTADO = '{{ url_for("web.marketplace_actualizar_estado", pedido_id="PLACEHOLDER") }}';
+
+// ============================================================
+// ⭐ PAGINACIÓN (trabaja sobre el resultado de los filtros)
+// ============================================================
+const PAG = { page: 1, size: 5 };
+let _claveFiltros = '';
+
+function renderPaginacionPedidos(total, from, to, pages) {
+    const bar = document.getElementById('paginationBarPed');
+    const info = document.getElementById('pagInfoPed');
+    const numbers = document.getElementById('pagNumbersPed');
+    const prev = document.getElementById('pagPrevPed');
+    const next = document.getElementById('pagNextPed');
+    if (!bar || !info || !numbers || !prev || !next) return;
+
+    bar.style.display = total > 0 ? '' : 'none';
+    info.textContent = 'Mostrando ' + (total ? from + 1 : 0) + '\u2013' + to +
+        ' de ' + total + ' pedidos \u00b7 P\u00e1gina ' + PAG.page + ' de ' + pages;
+
+    numbers.innerHTML = '';
+    const addBtn = n => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'pag-btn' + (n === PAG.page ? ' active' : '');
+        b.textContent = n;
+        b.addEventListener('click', () => { PAG.page = n; aplicarFiltros(); });
+        numbers.appendChild(b);
+    };
+    const addDots = () => {
+        const s = document.createElement('span');
+        s.className = 'pag-dots'; s.textContent = '\u2026';
+        numbers.appendChild(s);
+    };
+    let start = Math.max(1, Math.min(PAG.page - 2, pages - 4));
+    let end = Math.min(pages, start + 4);
+    if (start > 1) { addBtn(1); if (start > 2) addDots(); }
+    for (let i = start; i <= end; i++) addBtn(i);
+    if (end < pages) { if (end < pages - 1) addDots(); addBtn(pages); }
+    prev.disabled = PAG.page <= 1;
+    next.disabled = PAG.page >= pages;
+}
+
+// ============================================================
+// FILTROS + PAGINACIÓN
+// ============================================================
+function onSearchInput(val) {
+    const box = document.getElementById('searchBox');
+    if (box) box.classList.toggle('has-value', val.length > 0);
+    aplicarFiltros();
+}
+
+function limpiarBusqueda() {
+    const input = document.getElementById('searchInput');
+    if (input) input.value = '';
+    const box = document.getElementById('searchBox');
+    if (box) box.classList.remove('has-value');
+    aplicarFiltros();
+}
+
+function aplicarFiltros() {
+    const q = (document.getElementById('searchInput')?.value || '').toLowerCase().trim();
+    const activeBtn = document.querySelector('.filter-btn.active');
+    const estado = activeBtn ? activeBtn.dataset.filter : 'todos';
+    const sort = document.getElementById('sortSelect')?.value || 'reciente';
+
+    // Si cambió búsqueda, filtro, orden o tamaño de página: volver a la página 1
+    const clave = q + '|' + estado + '|' + sort + '|' + PAG.size;
+    if (clave !== _claveFiltros) { PAG.page = 1; _claveFiltros = clave; }
+
+    const filas = Array.from(document.querySelectorAll('.pedido-fila'));
+
+    filas.sort((a, b) => {
+        if (sort === 'reciente') return Number(b.dataset.fecha) - Number(a.dataset.fecha);
+        if (sort === 'antiguo') return Number(a.dataset.fecha) - Number(b.dataset.fecha);
+        if (sort === 'mayor_monto') return Number(b.dataset.monto) - Number(a.dataset.monto);
+        if (sort === 'menor_monto') return Number(a.dataset.monto) - Number(b.dataset.monto);
+        if (sort === 'estado') return (a.dataset.estado || '').localeCompare(b.dataset.estado || '');
+        return 0;
+    });
+
+    const lista = document.getElementById('pedidosList');
+    if (!lista) return;
+
+    const matched = [];
+    filas.forEach(fila => {
+        const num = fila.dataset.numero || '';
+        const cli = fila.dataset.cliente || '';
+        const email = fila.dataset.email || '';
+        const monto = fila.dataset.monto || '';
+        const est = fila.dataset.estado || '';
+        const tieneDev = fila.dataset.tieneDevolucion === 'true';
+
+        const matchQ = !q || num.includes(q) || cli.includes(q) || email.includes(q) || monto.includes(q);
+        let matchE = true;
+        if (estado === 'con_devolucion') matchE = tieneDev;
+        else if (estado !== 'todos') matchE = est === estado;
+
+        fila.style.display = 'none';
+        if (matchQ && matchE) matched.push(fila);
+        lista.appendChild(fila);
+    });
+
+    // ⭐ Mostrar solo la página actual de los que coinciden
+    const total = matched.length;
+    const pages = Math.max(1, Math.ceil(total / PAG.size));
+    if (PAG.page > pages) PAG.page = pages;
+    const from = (PAG.page - 1) * PAG.size;
+    const to = Math.min(from + PAG.size, total);
+    matched.slice(from, to).forEach(f => { f.style.display = ''; });
+
+    const vacio = document.getElementById('sin-resultados');
+    if (vacio) {
+        vacio.style.display = total === 0 ? '' : 'none';
+        lista.appendChild(vacio);
+    }
+
+    renderPaginacionPedidos(total, from, to, pages);
+}
+
+// Botones de filtro
+document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', function () {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        this.classList.add('active');
+        aplicarFiltros();
+    });
+});
+
+// Controles de paginación
+const _pagPrev = document.getElementById('pagPrevPed');
+if (_pagPrev) _pagPrev.addEventListener('click', () => { if (PAG.page > 1) { PAG.page--; aplicarFiltros(); } });
+const _pagNext = document.getElementById('pagNextPed');
+if (_pagNext) _pagNext.addEventListener('click', () => { PAG.page++; aplicarFiltros(); });
+const _pagSize = document.getElementById('pageSizePed');
+if (_pagSize) _pagSize.addEventListener('change', () => {
+    const v = parseInt(_pagSize.value, 10);
+    PAG.size = v === 0 ? 100000 : v;
+    aplicarFiltros();
+});
+
+// ============================================================
+// EXPANDIR / COLAPSAR
+// ============================================================
+function toggleExtra(id, btn) {
+    const el = document.getElementById('extra-' + id);
+    if (!el) return;
+    const isOpen = el.classList.toggle('show');
+    if (btn) {
+        btn.innerHTML = isOpen
+            ? '<i class="fas fa-chevron-up"></i> Ver menos'
+            : '<i class="fas fa-chevron-down"></i> Ver más';
+    }
+}
+
+// ============================================================
+// COPIAR NÚMERO
+// ============================================================
+function copiarNumero(btn, texto) {
+    const done = () => {
+        const original = btn.innerHTML;
+        btn.classList.add('copied');
+        btn.innerHTML = '<i class="fas fa-check"></i>';
+        toast('Número copiado', 'success');
+        setTimeout(() => {
+            btn.classList.remove('copied');
+            btn.innerHTML = original;
+        }, 1500);
+    };
+    if (navigator.clipboard) {
+        navigator.clipboard.writeText(texto).then(done).catch(() => {});
+    } else {
+        const ta = document.createElement('textarea');
+        ta.value = texto;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+    }
+}
+
+// ============================================================
+// ⭐ MODAL DE CONFIRMACIÓN (reemplaza confirm())
+//    Uso: const ok = await confirmar({ titulo, mensaje, tipo, icono, textoOk });
+//    tipo: 'info' | 'success' | 'danger' | 'warning'
+// ============================================================
+function confirmar(opts) {
+    opts = opts || {};
+    return new Promise(resolve => {
+        const el = document.getElementById('modalConfirm');
+        const icon = document.getElementById('confirmIcon');
+        const okBtn = document.getElementById('confirmOk');
+        const tipo = opts.tipo || 'info';
+
+        document.getElementById('confirmTitulo').textContent = opts.titulo || '¿Confirmar?';
+        document.getElementById('confirmMensaje').innerHTML = opts.mensaje || '';
+        document.getElementById('confirmOkTexto').textContent = opts.textoOk || 'Confirmar';
+        icon.className = 'orion-modal-icon ' + tipo;
+        icon.innerHTML = '<i class="fas ' + (opts.icono || 'fa-question') + '"></i>';
+        okBtn.className = 'btn-modal btn-modal-ok ' + tipo;
+
+        const modal = bootstrap.Modal.getOrCreateInstance(el);
+
+        const limpiar = () => {
+            okBtn.removeEventListener('click', onOk);
+            el.removeEventListener('hidden.bs.modal', onHidden);
+        };
+        const onOk = () => { limpiar(); modal.hide(); resolve(true); };
+        const onHidden = () => { limpiar(); resolve(false); };
+
+        okBtn.addEventListener('click', onOk);
+        el.addEventListener('hidden.bs.modal', onHidden);
+        modal.show();
+    });
+}
+
+// ============================================================
+// ⭐ MODAL DE ENVÍO (reemplaza los prompt())
+//    onCancel se ejecuta si el usuario cierra sin confirmar
+// ============================================================
+function abrirModalEnvio(pedidoId, numero, onCancel) {
+    const el = document.getElementById('modalEnvio');
+    const okBtn = document.getElementById('envioOk');
+    const inPaq = document.getElementById('envioPaqueteria');
+    const inGuia = document.getElementById('envioGuia');
+
+    document.getElementById('envioNumero').textContent = '#' + numero;
+    inPaq.value = '';
+    inGuia.value = '';
+
+    const modal = bootstrap.Modal.getOrCreateInstance(el);
+    let confirmado = false;
+
+    const limpiar = () => {
+        okBtn.removeEventListener('click', onOk);
+        el.removeEventListener('hidden.bs.modal', onHidden);
+        el.removeEventListener('shown.bs.modal', onShown);
+        inGuia.removeEventListener('keydown', onEnter);
+        inPaq.removeEventListener('keydown', onEnter);
+    };
+    const onOk = () => {
+        confirmado = true;
+        const paq = inPaq.value.trim();
+        const guia = inGuia.value.trim();
+        modal.hide();
+        marcarEnviado(pedidoId, numero, paq, guia);
+    };
+    const onHidden = () => {
+        limpiar();
+        if (!confirmado && onCancel) onCancel();
+    };
+    const onShown = () => inPaq.focus();
+    const onEnter = (e) => { if (e.key === 'Enter') { e.preventDefault(); onOk(); } };
+
+    okBtn.addEventListener('click', onOk);
+    el.addEventListener('hidden.bs.modal', onHidden);
+    el.addEventListener('shown.bs.modal', onShown);
+    inPaq.addEventListener('keydown', onEnter);
+    inGuia.addEventListener('keydown', onEnter);
+    modal.show();
+}
+
+// ============================================================
+// MARCAR ENVIADO (llama al backend con paquetería y guía)
+// ============================================================
+function marcarEnviado(pedidoId, numero, paqueteria, seguimiento) {
+    showLoading('Actualizando...');
+    fetch(URL_MARCAR_ENVIADO.replace('PLACEHOLDER', pedidoId), {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ paqueteria: paqueteria || '', numero_seguimiento: seguimiento || '' })
+    })
+    .then(r => r.json())
+    .then(data => {
+        hideLoading();
+        if (data.success) {
+            toast('Pedido #' + numero + ' marcado como enviado', 'success');
+            setTimeout(() => location.reload(), 900);
+        } else {
+            toast('Error: ' + (data.message || data.error || 'No se pudo actualizar'), 'error');
+            setTimeout(() => location.reload(), 1500);
+        }
+    })
+    .catch(err => {
+        hideLoading();
+        toast('Error de red: ' + err.message, 'error');
+    });
+}
+
+// ============================================================
+// CAMBIAR ESTADO GENÉRICO (entregado, cancelado, etc.)
+// ============================================================
+function enviarCambioEstado(pedidoId, numero, nuevoEstado, onFail) {
+    showLoading('Actualizando estado...');
+    fetch(URL_ACTUALIZAR_ESTADO.replace('PLACEHOLDER', pedidoId), {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ estado: nuevoEstado })
+    })
+    .then(r => r.json())
+    .then(data => {
+        hideLoading();
+        if (data.success) {
+            toast('Pedido #' + numero + ' → ' + nuevoEstado, 'success');
+            setTimeout(() => location.reload(), 800);
+        } else {
+            toast('Error: ' + (data.message || data.error || 'No se pudo actualizar'), 'error');
+            if (onFail) onFail();
+        }
+    })
+    .catch(err => {
+        hideLoading();
+        toast('Error de red: ' + err.message, 'error');
+        if (onFail) onFail();
+    });
+}
+
+// Configuración visual del modal según el estado elegido
+function configConfirmacion(estado, numero) {
+    const n = '<strong>#' + numero + '</strong>';
+    if (estado === 'entregado') return {
+        titulo: '¿Pedido entregado?',
+        mensaje: 'Confirma que el pedido ' + n + ' ya llegó al cliente.',
+        tipo: 'success', icono: 'fa-check-double', textoOk: 'Sí, entregado'
+    };
+    if (estado === 'cancelado') return {
+        titulo: '¿Cancelar pedido?',
+        mensaje: 'Vas a cancelar el pedido ' + n + '.<br>Esta acción afecta al cliente y no se puede deshacer.',
+        tipo: 'danger', icono: 'fa-ban', textoOk: 'Sí, cancelar'
+    };
+    return {
+        titulo: 'Cambiar estado',
+        mensaje: 'El pedido ' + n + ' pasará a <strong>' + estado + '</strong>.',
+        tipo: 'info', icono: 'fa-arrows-rotate', textoOk: 'Confirmar'
+    };
+}
+
+// Select de estado de cada tarjeta
+async function cambiarEstado(select) {
+    const pedidoId = select.dataset.id;
+    const numero = select.dataset.numero;
+    const nuevo = select.value;
+    const card = select.closest('.pedido-card');
+    const anterior = card ? card.dataset.estado : '';
+    const revertir = () => { select.value = anterior; };
+
+    if (nuevo === anterior) return;
+
+    // "Enviado" abre el formulario de paquetería y guía
+    if (nuevo === 'enviado') {
+        abrirModalEnvio(pedidoId, numero, revertir);
+        return;
+    }
+
+    const ok = await confirmar(configConfirmacion(nuevo, numero));
+    if (!ok) { revertir(); return; }
+
+    select.disabled = true;
+    enviarCambioEstado(pedidoId, numero, nuevo, () => { select.disabled = false; revertir(); });
+}
+
+// Botones "Marcar enviado"
+document.querySelectorAll('.btn-marcar-enviado').forEach(btn => {
+    btn.addEventListener('click', function () {
+        abrirModalEnvio(this.dataset.id, this.dataset.numero);
+    });
+});
+
+// Botones "Marcar entregado"
+document.querySelectorAll('.btn-marcar-entregado').forEach(btn => {
+    btn.addEventListener('click', async function () {
+        const id = this.dataset.id;
+        const numero = this.dataset.numero;
+        const ok = await confirmar(configConfirmacion('entregado', numero));
+        if (ok) enviarCambioEstado(id, numero, 'entregado');
+    });
+});
+
+// ============================================================
+// MODAL (quick-view)
+// ============================================================
+function abrirModalPedido(id) {
+    const p = PEDIDOS_DATA[id];
+    if (!p) return;
+
+    document.getElementById('mNumero').textContent = '#' + p.numero;
+    document.getElementById('mFecha').textContent = p.fecha || '—';
+    document.getElementById('mCliente').textContent = p.cliente || '—';
+    document.getElementById('mEmail').textContent = p.email || '—';
+    document.getElementById('mTelefono').textContent = p.telefono || '—';
+
+    const estadoEl = document.getElementById('mEstado');
+    estadoEl.innerHTML = '<span class="status-badge status-' + p.estado + '">' + p.estado.charAt(0).toUpperCase() + p.estado.slice(1) + '</span>';
+
+    document.getElementById('mPaqueteria').textContent = p.paqueteria || 'Sin asignar';
+    document.getElementById('mSeguimiento').textContent = p.seguimiento || 'Sin asignar';
+
+    const d = p.direccion || {};
+    const partes = [];
+    if (d.calle) partes.push(d.calle + (d.numero ? ' #' + d.numero : ''));
+    if (d.colonia) partes.push('Col. ' + d.colonia);
+    if (d.ciudad) partes.push(d.ciudad);
+    if (d.estado) partes.push(d.estado);
+    if (d.cp) partes.push('CP ' + d.cp);
+    document.getElementById('mDireccion').textContent = partes.length ? partes.join(', ') : 'Sin dirección registrada';
+
+    const itemsEl = document.getElementById('mItems');
+    if (p.items && p.items.length > 0) {
+        itemsEl.innerHTML = p.items.map(it => {
+            const imgHtml = it.imagen
+                ? '<img src="/static/uploads/productos/' + it.imagen + '" class="item-img" onerror="this.style.display=\'none\'; this.nextElementSibling.style.display=\'flex\';" alt="">'
+                : '';
+            const phHtml = '<div class="item-img-ph"' + (it.imagen ? ' style="display:none;"' : '') + '><i class="fas fa-image"></i></div>';
+            return '<div class="item-row">' + imgHtml + phHtml +
+                '<div style="flex:1;">' +
+                    '<div class="item-nombre">' + (it.nombre || 'Producto') + '</div>' +
+                    '<div class="item-meta">' + it.cantidad + ' × $' + Number(it.precio).toFixed(2) + '</div>' +
+                '</div>' +
+                '<div class="item-subtotal">$' + Number(it.subtotal).toFixed(2) + '</div>' +
+            '</div>';
+        }).join('');
+    } else {
+        itemsEl.innerHTML = '<p class="text-muted">Sin items.</p>';
+    }
+
+    document.getElementById('mTotal').textContent = '$' + Number(p.subtotal).toFixed(2);
+
+    const btnEnv = document.getElementById('mBtnMarcarEnviado');
+    const btnEnt = document.getElementById('mBtnMarcarEntregado');
+
+    if (['pendiente', 'confirmado', 'preparando'].includes(p.estado)) {
+        btnEnv.style.display = '';
+        btnEnv.dataset.id = p._id;
+        btnEnv.dataset.numero = p.numero;
+    } else {
+        btnEnv.style.display = 'none';
+    }
+
+    if (p.estado === 'enviado') {
+        btnEnt.style.display = '';
+        btnEnt.dataset.id = p._id;
+        btnEnt.dataset.numero = p.numero;
+    } else {
+        btnEnt.style.display = 'none';
+    }
+
+    new bootstrap.Modal(document.getElementById('modalPedido')).show();
+}
+
+// Cierra el quick-view y espera a que termine antes de abrir otro modal
+function cerrarModalPedido() {
+    return new Promise(resolve => {
+        const el = document.getElementById('modalPedido');
+        const inst = bootstrap.Modal.getInstance(el);
+        if (!inst || !el.classList.contains('show')) { resolve(); return; }
+        el.addEventListener('hidden.bs.modal', () => resolve(), { once: true });
+        inst.hide();
+    });
+}
+
+const btnModalEnviar = document.getElementById('mBtnMarcarEnviado');
+if (btnModalEnviar) {
+    btnModalEnviar.addEventListener('click', async function () {
+        const id = this.dataset.id, numero = this.dataset.numero;
+        await cerrarModalPedido();
+        abrirModalEnvio(id, numero);
+    });
+}
+
+const btnModalEntregar = document.getElementById('mBtnMarcarEntregado');
+if (btnModalEntregar) {
+    btnModalEntregar.addEventListener('click', async function () {
+        const id = this.dataset.id, numero = this.dataset.numero;
+        await cerrarModalPedido();
+        const ok = await confirmar(configConfirmacion('entregado', numero));
+        if (ok) enviarCambioEstado(id, numero, 'entregado');
+    });
+}
+
+// ============================================================
+// UTILIDADES
+// ============================================================
+function recargarPagina() {
+    showLoading('Recargando...');
+    setTimeout(() => location.reload(), 300);
+}
+
+function showLoading(text) {
+    const t = document.getElementById('loadingText');
+    if (t) t.textContent = text || 'Procesando...';
+    const o = document.getElementById('loadingOverlay');
+    if (o) o.classList.add('active');
+}
+
+function hideLoading() {
+    const o = document.getElementById('loadingOverlay');
+    if (o) o.classList.remove('active');
+}
+
+function toast(msg, tipo) {
+    const cont = document.getElementById('toastContainer');
+    if (!cont) return;
+    const el = document.createElement('div');
+    el.className = 'toast toast-' + (tipo || 'info');
+    el.textContent = msg;
+    cont.appendChild(el);
+    setTimeout(() => {
+        el.classList.add('toast-hide');
+        setTimeout(() => el.remove(), 350);
+    }, 2600);
+}
+
+// ============================================================
+// INICIALIZAR
+// ============================================================
+document.addEventListener('DOMContentLoaded', () => {
+    aplicarFiltros();
+});
+</script>
+</body>
+</html>

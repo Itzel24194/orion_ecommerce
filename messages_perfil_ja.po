@@ -1,0 +1,1255 @@
+# ORION - Traducciones (ja) de la plantilla de Mi Cuenta (perfil.html)
+# Generado desde perfil.html (ORION-PERFIL-I18N-v1). Solo perfil; NO reemplaza messages.po.
+# Para usarlo: ver merge_perfil_idiomas.ps1 (rellena solo los msgstr vacíos de tu messages.po).
+msgid ""
+msgstr ""
+"Project-Id-Version: ORION\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ja\n"
+
+msgid "(obligatorio)"
+msgstr "(必須)"
+
+msgid "). Revisa la consola del navegador."
+msgstr ")。ブラウザのコンソールを確認してください。"
+
+msgid "2FA desactivado"
+msgstr "2FAが無効です"
+
+msgid "2FA está activo"
+msgstr "2FAが有効です"
+
+msgid "Abriendo factura en nueva pestaña..."
+msgstr "請求書を新しいタブで開いています..."
+
+msgid "Abriendo factura..."
+msgstr "請求書を開いています..."
+
+msgid "Abrir Cliente Consentido"
+msgstr "Cliente Consentidoを開く"
+
+msgid "Abrir mi cartera"
+msgstr "マイウォレットを開く"
+
+msgid "Activar 2FA"
+msgstr "2FAを有効にする"
+
+msgid "Actividades y estilo de vida"
+msgstr "アクティビティとライフスタイル"
+
+msgid "Activo"
+msgstr "有効"
+
+msgid "Actualizaciones de pedidos"
+msgstr "注文の更新"
+
+msgid "Actualizado:"
+msgstr "更新日:"
+
+msgid "Actualizar contraseña"
+msgstr "パスワードを更新"
+
+msgid "Administra qué información compartes y descarga tus datos personales."
+msgstr "共有する情報を管理し、個人データをダウンロードできます。"
+
+msgid "Administra tus tarjetas y métodos de pago guardados."
+msgstr "保存したカードとお支払い方法を管理できます。"
+
+msgid "Adquisición de mercancías"
+msgstr "商品の取得"
+
+msgid "Afecta los métodos de envío y disponibilidad de productos."
+msgstr "配送方法と商品の在庫状況に影響します。"
+
+msgid "Agregar dirección"
+msgstr "住所を追加"
+
+msgid "Agregar mi primer método"
+msgstr "最初の方法を追加"
+
+msgid "Agregar método"
+msgstr "方法を追加"
+
+msgid "Al cambiar tu contraseña se cerrarán todas tus sesiones activas excepto esta."
+msgstr "パスワードを変更すると、このセッションを除くすべてのアクティブなセッションが終了します。"
+
+msgid "Al desactivar 2FA, tu cuenta será menos segura. ¿Estás seguro?"
+msgstr "2FAを無効にすると、アカウントの安全性が低下します。よろしいですか?"
+
+msgid "Alemania"
+msgstr "ドイツ"
+
+msgid "Altura (cm)"
+msgstr "身長 (cm)"
+
+msgid "Analíticas anónimas"
+msgstr "匿名分析"
+
+msgid "Apellido Materno"
+msgstr "母方の姓"
+
+msgid "Apellido Paterno"
+msgstr "父方の姓"
+
+msgid "Aquí puedes ver y descargar las facturas de tus compras. Cada factura corresponde a uno de tus pedidos."
+msgstr "ここでは購入した商品の請求書を表示・ダウンロードできます。各請求書は1件の注文に対応しています。"
+
+msgid "Argentina"
+msgstr "アルゼンチン"
+
+msgid "Así se verán los precios reales en tu cuenta."
+msgstr "アカウントでの実際の価格はこのように表示されます。"
+
+msgid "Avisos en tiempo real dentro de la app."
+msgstr "アプリ内のリアルタイム通知。"
+
+msgid "Ayuda"
+msgstr "ヘルプ"
+
+msgid "Ayúdanos a conocer tu cuerpo para recomendarte mejor."
+msgstr "より良いおすすめのために、あなたの体について教えてください。"
+
+msgid "Ayúdanos a mejorar con datos agregados"
+msgstr "集計データで改善にご協力ください"
+
+msgid "Añade una capa extra de seguridad a tu cuenta"
+msgstr "アカウントにセキュリティをさらに追加"
+
+msgid "Año (AA)"
+msgstr "年 (YY)"
+
+msgid "Año de expiración inválido (2 dígitos)."
+msgstr "有効期限の年が無効です (2桁)。"
+
+msgid "Borrar datos"
+msgstr "データを消去"
+
+msgid "Borrar intereses"
+msgstr "興味を消去"
+
+msgid "Brasil"
+msgstr "ブラジル"
+
+msgid "Buscar productos..."
+msgstr "商品を検索..."
+
+msgid "CP"
+msgstr "郵便番号"
+
+msgid "CVC inválido (3 o 4 dígitos)."
+msgstr "CVCが無効です (3桁または4桁)。"
+
+msgid "Cada 2 meses"
+msgstr "2か月ごと"
+
+msgid "Cada pedido que hiciste abajo tiene su botón \"PDF\" para descargar su factura."
+msgstr "下記の各注文には、請求書をダウンロードするための\"PDF\"ボタンがあります。"
+
+msgid "Cadera (cm)"
+msgstr "ヒップ (cm)"
+
+msgid "Calle"
+msgstr "番地"
+
+msgid "Calzado"
+msgstr "靴"
+
+msgid "Cambiar"
+msgstr "変更"
+
+msgid "Cambiar contraseña"
+msgstr "パスワードを変更"
+
+msgid "Camisa / Blusa"
+msgstr "シャツ / ブラウス"
+
+msgid "Cancelados"
+msgstr "キャンセル済み"
+
+msgid "Cancelar"
+msgstr "キャンセル"
+
+msgid "Cargando intereses..."
+msgstr "興味を読み込んでいます..."
+
+msgid "Cargando métodos..."
+msgstr "方法を読み込んでいます..."
+
+msgid "Cargando productos..."
+msgstr "商品を読み込んでいます..."
+
+msgid "Cargando..."
+msgstr "読み込み中..."
+
+msgid "Categorías"
+msgstr "カテゴリ"
+
+msgid "Categorías que me interesan"
+msgstr "興味のあるカテゴリ"
+
+msgid "Cerrar Sesión"
+msgstr "ログアウト"
+
+msgid "Cerrar sesiones"
+msgstr "セッションを閉じる"
+
+msgid "Cerrar sesión en otros dispositivos"
+msgstr "他のデバイスでログアウト"
+
+msgid "Chile"
+msgstr "チリ"
+
+msgid "China"
+msgstr "中国"
+
+msgid "Cintura (cm)"
+msgstr "ウエスト (cm)"
+
+msgid "Ciudad"
+msgstr "市区町村"
+
+msgid "Cliente"
+msgstr "お客様"
+
+msgid "Cliente Consentido"
+msgstr "Cliente Consentido"
+
+msgid "Colombia"
+msgstr "コロンビア"
+
+msgid "Colonia"
+msgstr "地区"
+
+msgid "Colores favoritos"
+msgstr "好きな色"
+
+msgid "Colores que más sueles usar."
+msgstr "最もよく使う色。"
+
+msgid "Como aparece en la tarjeta"
+msgstr "カードに記載のとおり"
+
+msgid "Compartir con socios"
+msgstr "パートナーと共有"
+
+msgid "Completo"
+msgstr "完了"
+
+msgid "Complexión"
+msgstr "体型"
+
+msgid "Complexión guardada correctamente"
+msgstr "体型が正常に保存されました"
+
+msgid "Comunicaciones"
+msgstr "連絡設定"
+
+msgid "Configura el idioma de la interfaz y tu región para envíos."
+msgstr "インターフェースの言語と配送地域を設定してください。"
+
+msgid "Configura tu RFC y régimen fiscal para futuras facturas."
+msgstr "今後の請求書のためにRFCと税制を設定してください。"
+
+msgid "Configura tus datos fiscales (RFC, razón social, etc.) una sola vez."
+msgstr "税務データ (RFC、会社名など) を一度だけ設定してください。"
+
+msgid "Configurar Verificación en Dos Pasos"
+msgstr "2段階認証を設定"
+
+msgid "Confirma tu contraseña actual"
+msgstr "現在のパスワードを確認"
+
+msgid "Confirma tu contraseña para continuar"
+msgstr "続けるにはパスワードを確認してください"
+
+msgid "Confirmaciones y estado de pedidos"
+msgstr "確認と注文状況"
+
+msgid "Confirmados"
+msgstr "確認済み"
+
+msgid "Confirmar nueva contraseña"
+msgstr "新しいパスワードを確認"
+
+msgid "Contraseña"
+msgstr "パスワード"
+
+msgid "Contraseña aceptable"
+msgstr "許容できるパスワード"
+
+msgid "Contraseña actual"
+msgstr "現在のパスワード"
+
+msgid "Contraseña débil"
+msgstr "弱いパスワード"
+
+msgid "Contraseña fuerte"
+msgstr "強いパスワード"
+
+msgid "Contraseña muy fuerte"
+msgstr "非常に強いパスワード"
+
+msgid "Copiar"
+msgstr "コピー"
+
+msgid "Copiar todos"
+msgstr "すべてコピー"
+
+msgid "Correo electrónico"
+msgstr "メールアドレス"
+
+msgid "Cuenta eliminada. Redirigiendo..."
+msgstr "アカウントが削除されました。リダイレクトしています..."
+
+msgid "Cuéntanos cómo usas nuestros productos."
+msgstr "商品の使い方を教えてください。"
+
+msgid "Cuéntanos qué te interesa para mostrarte productos, marcas y contenido hechos para ti."
+msgstr "興味のあることを教えてください。あなたに合った商品、ブランド、コンテンツを表示します。"
+
+msgid "CÓDIGOS DE RESPALDO - ORION SYSTEM"
+msgstr "バックアップコード - ORION SYSTEM"
+
+msgid "Código QR 2FA"
+msgstr "2FA QRコード"
+
+msgid "Código copiado al portapapeles"
+msgstr "コードをクリップボードにコピーしました"
+
+msgid "Código de verificación"
+msgstr "確認コード"
+
+msgid "Código incorrecto"
+msgstr "コードが正しくありません"
+
+msgid "Códigos copiados al portapapeles"
+msgstr "コードをクリップボードにコピーしました"
+
+msgid "Códigos regenerados correctamente"
+msgstr "コードが正常に再生成されました"
+
+msgid "Datos descargados correctamente"
+msgstr "データが正常にダウンロードされました"
+
+msgid "Datos eliminados"
+msgstr "データが削除されました"
+
+msgid "Datos fiscales"
+msgstr "税務データ"
+
+msgid "Datos fiscales guardados correctamente"
+msgstr "税務データが正常に保存されました"
+
+msgid "Debes marcar la casilla de confirmación"
+msgstr "確認チェックボックスにチェックを入れてください"
+
+msgid "Desactivar 2FA"
+msgstr "2FAを無効にする"
+
+msgid "Desactivar Verificación en Dos Pasos"
+msgstr "2段階認証を無効にする"
+
+msgid "Descarga"
+msgstr "ダウンロード"
+
+msgid "Descargar .txt"
+msgstr ".txtをダウンロード"
+
+msgid "Descargar JSON"
+msgstr "JSONをダウンロード"
+
+msgid "Descargar mis datos (PDF)"
+msgstr "自分のデータをダウンロード (PDF)"
+
+msgid "Deutsch (Deutschland)"
+msgstr "Deutsch (Deutschland)"
+
+msgid "Direcciones"
+msgstr "住所"
+
+msgid "Dirección"
+msgstr "住所"
+
+msgid "Distinta a la actual"
+msgstr "現在のものと異なる"
+
+msgid "Dólar estadounidense"
+msgstr "米ドル"
+
+msgid "Editar"
+msgstr "編集"
+
+msgid "Editar Dirección"
+msgstr "住所を編集"
+
+msgid "Ej: Casa, Oficina"
+msgstr "例: 自宅、会社"
+
+msgid "El monedero digital se abrió en una vista dedicada para que puedas ver el saldo, la tarjeta y transferir sin recargar el perfil."
+msgstr "デジタルウォレットが専用ビューで開きました。プロフィールを再読み込みせずに残高、カードを確認し、送金できます。"
+
+msgid "El programa de lealtad se abrió en una vista dedicada para que puedas ver tu nivel, puntos, cupones y beneficios sin recargar el perfil."
+msgstr "ロイヤルティプログラムが専用ビューで開きました。プロフィールを再読み込みせずにレベル、ポイント、クーポン、特典を確認できます。"
+
+msgid "El servidor devolvió datos vacíos. Contacta a soporte."
+msgstr "サーバーから空のデータが返されました。サポートにお問い合わせください。"
+
+msgid "Elige cómo quieres que te contactemos. Puedes cambiarlo cuando quieras."
+msgstr "連絡方法を選択してください。いつでも変更できます。"
+
+msgid "Elige las categorías de productos que más te llaman la atención."
+msgstr "最も興味のある商品カテゴリを選択してください。"
+
+msgid "Eliminando..."
+msgstr "削除中..."
+
+msgid "Eliminar"
+msgstr "削除"
+
+msgid "Eliminar cuenta"
+msgstr "アカウントを削除"
+
+msgid "Eliminar mi cuenta"
+msgstr "自分のアカウントを削除"
+
+msgid "Email"
+msgstr "メール"
+
+msgid "Email de PayPal"
+msgstr "PayPalメール"
+
+msgid "Encuentra tu tienda"
+msgstr "ストアを探す"
+
+msgid "English (UK)"
+msgstr "English (UK)"
+
+msgid "English (US)"
+msgstr "English (US)"
+
+msgid "Entiendo que esta acción es permanente y no se puede deshacer."
+msgstr "この操作は永続的で元に戻せないことを理解しています。"
+
+msgid "Entre calles, piso, etc."
+msgstr "交差する通り、階など"
+
+msgid "Entrega estimada:"
+msgstr "お届け予定:"
+
+msgid "Entregados"
+msgstr "配達済み"
+
+msgid "Enviados"
+msgstr "発送済み"
+
+msgid "Error"
+msgstr "エラー"
+
+msgid "Error al cancelar"
+msgstr "キャンセル中にエラーが発生しました"
+
+msgid "Error al cargar"
+msgstr "読み込みエラー"
+
+msgid "Error al cargar productos"
+msgstr "商品の読み込み中にエラーが発生しました"
+
+msgid "Error al eliminar la cuenta"
+msgstr "アカウントの削除中にエラーが発生しました"
+
+msgid "Error al guardar"
+msgstr "保存中にエラーが発生しました"
+
+msgid "Error al guardar la tarjeta"
+msgstr "カードの保存中にエラーが発生しました"
+
+msgid "Error al iniciar 2FA"
+msgstr "2FAの開始中にエラーが発生しました"
+
+msgid "Error de conexión"
+msgstr "接続エラー"
+
+msgid "Error de conexión al descargar tus datos"
+msgstr "データのダウンロード中に接続エラーが発生しました"
+
+msgid "Error de conexión: "
+msgstr "接続エラー: "
+
+msgid "Error interno del servidor (500). Revisa la terminal de Flask para el traceback."
+msgstr "サーバー内部エラー (500)。トレースバックについてはFlaskターミナルを確認してください。"
+
+msgid "Escanea este código QR con la app."
+msgstr "このQRコードをアプリでスキャンしてください。"
+
+msgid "España"
+msgstr "スペイン"
+
+msgid "Español (Argentina)"
+msgstr "Español (Argentina)"
+
+msgid "Español (Colombia)"
+msgstr "Español (Colombia)"
+
+msgid "Español (España)"
+msgstr "Español (España)"
+
+msgid "Español (México)"
+msgstr "Español (México)"
+
+msgid "Esta acción es permanente e irreversible."
+msgstr "この操作は永続的で取り消しできません。"
+
+msgid "Esta acción es permanente y no se puede deshacer."
+msgstr "この操作は永続的で元に戻すことはできません。"
+
+msgid "Establecer como método predeterminado"
+msgstr "デフォルトの方法に設定"
+
+msgid "Establecer como predeterminada"
+msgstr "デフォルトに設定"
+
+msgid "Estado"
+msgstr "州"
+
+msgid "Estado de mis pedidos"
+msgstr "注文状況"
+
+msgid "Estados Unidos"
+msgstr "アメリカ合衆国"
+
+msgid "Estilos preferidos"
+msgstr "好きなスタイル"
+
+msgid "Esto invalidará todos los códigos anteriores y generará 8 nuevos."
+msgstr "これにより以前のコードはすべて無効になり、8個の新しいコードが生成されます。"
+
+msgid "Estos códigos te permitirán acceder a tu cuenta si pierdes tu teléfono."
+msgstr "電話を紛失した場合、これらのコードでアカウントにアクセスできます。"
+
+msgid "Euro"
+msgstr "ユーロ"
+
+msgid "Explorar productos"
+msgstr "商品を探す"
+
+msgid "Factura"
+msgstr "請求書"
+
+msgid "Facturación"
+msgstr "請求"
+
+msgid "Favoritos"
+msgstr "お気に入り"
+
+msgid "Fecha de Nacimiento"
+msgstr "生年月日"
+
+msgid "Fecha no disponible"
+msgstr "日付がありません"
+
+msgid "Foto actual:"
+msgstr "現在の写真:"
+
+msgid "Foto de Perfil"
+msgstr "プロフィール写真"
+
+msgid "Francia"
+msgstr "フランス"
+
+msgid "Français (France)"
+msgstr "Français (France)"
+
+msgid "Frecuencia de compra"
+msgstr "購入頻度"
+
+msgid "Gastos en general"
+msgstr "一般的な支出"
+
+msgid "Genera un reporte profesional con toda tu información personal: perfil, pedidos, direcciones, favoritos y más. Podrás guardarlo como PDF."
+msgstr "プロフィール、注文、住所、お気に入りなど、すべての個人情報を含むプロフェッショナルなレポートを作成します。PDFとして保存できます。"
+
+msgid "Generados:"
+msgstr "生成済み:"
+
+msgid "General de Ley Personas Morales"
+msgstr "一般法 - 法人"
+
+msgid "Guarda tus códigos de respaldo"
+msgstr "バックアップコードを保存"
+
+msgid "Guarda tus tallas y preferencias para que te recomendemos productos a tu medida. Esta información es privada."
+msgstr "サイズと好みを保存すると、あなたに合った商品をおすすめできます。この情報は非公開です。"
+
+msgid "Guardado"
+msgstr "保存済み"
+
+msgid "Guardando..."
+msgstr "保存中..."
+
+msgid "Guardar"
+msgstr "保存"
+
+msgid "Guardar Cambios"
+msgstr "変更を保存"
+
+msgid "Guardar cambios"
+msgstr "変更を保存"
+
+msgid "Guardar datos fiscales"
+msgstr "税務データを保存"
+
+msgid "Guardar dirección"
+msgstr "住所を保存"
+
+msgid "Guardar intereses"
+msgstr "興味を保存"
+
+msgid "Guardar preferencias"
+msgstr "設定を保存"
+
+msgid "Guárdalos en un lugar seguro. No se volverán a mostrar."
+msgstr "安全な場所に保管してください。二度と表示されません。"
+
+msgid "Guía:"
+msgstr "ガイド:"
+
+msgid "Género"
+msgstr "性別"
+
+msgid "Historial de facturas"
+msgstr "請求書履歴"
+
+msgid "Hombre"
+msgstr "男性"
+
+msgid "Honorarios médicos"
+msgstr "医療費"
+
+msgid "ID de pedido inválido"
+msgstr "注文IDが無効です"
+
+msgid "INICIAR SESIÓN"
+msgstr "ログイン"
+
+msgid "Idioma"
+msgstr "言語"
+
+msgid "Idioma de la interfaz"
+msgstr "インターフェースの言語"
+
+msgid "Idioma y Región"
+msgstr "言語と地域"
+
+msgid "Inactivo"
+msgstr "無効"
+
+msgid "Información Personal"
+msgstr "個人情報"
+
+msgid "Ingresa el código de 6 dígitos que muestra la app."
+msgstr "アプリに表示される6桁のコードを入力してください。"
+
+msgid "Ingresa el nombre del titular."
+msgstr "カード名義人の名前を入力してください。"
+
+msgid "Ingresa tu contraseña"
+msgstr "パスワードを入力してください"
+
+msgid "Ingresa un código de 6 dígitos"
+msgstr "6桁のコードを入力してください"
+
+msgid "Ingresa un email de PayPal válido."
+msgstr "有効なPayPalメールを入力してください。"
+
+msgid "Intereses"
+msgstr "興味"
+
+msgid "Intereses eliminados"
+msgstr "興味が削除されました"
+
+msgid "Intereses guardados correctamente"
+msgstr "興味が正常に保存されました"
+
+msgid "Ir a la tienda"
+msgstr "ストアへ"
+
+msgid "Italia"
+msgstr "イタリア"
+
+msgid "Italiano (Italia)"
+msgstr "Italiano (Italia)"
+
+msgid "Japón"
+msgstr "日本"
+
+msgid "La ruta /mi-cuenta/eliminar-cuenta NO existe en el backend. Revisa web.py."
+msgstr "ルート /mi-cuenta/eliminar-cuenta はバックエンドに存在しません。web.pyを確認してください。"
+
+msgid "Las contraseñas coinciden"
+msgstr "パスワードが一致します"
+
+msgid "Las contraseñas no coinciden"
+msgstr "パスワードが一致しません"
+
+msgid "Libra esterlina"
+msgstr "英ポンド"
+
+msgid "Marcas favoritas"
+msgstr "好きなブランド"
+
+msgid "Medidas básicas"
+msgstr "基本的なサイズ"
+
+msgid "Mensual"
+msgstr "毎月"
+
+msgid "Mes (MM)"
+msgstr "月 (MM)"
+
+msgid "Mes de expiración inválido (01-12)."
+msgstr "有効期限の月が無効です (01-12)。"
+
+msgid "Mi Complexión"
+msgstr "私の体型"
+
+msgid "Mi Complexión y Tallas"
+msgstr "私の体型とサイズ"
+
+msgid "Mi Cuenta"
+msgstr "マイアカウント"
+
+msgid "Mi Perfil"
+msgstr "マイプロフィール"
+
+msgid "Mi cartera"
+msgstr "マイウォレット"
+
+msgid "Mis Direcciones"
+msgstr "私の住所"
+
+msgid "Mis Favoritos"
+msgstr "お気に入り"
+
+msgid "Mis Intereses"
+msgstr "私の興味"
+
+msgid "Mis Pedidos"
+msgstr "私の注文"
+
+msgid "Mis tallas"
+msgstr "私のサイズ"
+
+msgid "Modo sandbox: la tarjeta se tokeniza localmente sin enviar datos a ninguna pasarela externa."
+msgstr "サンドボックスモード: カードは外部ゲートウェイにデータを送信せず、ローカルでトークン化されます。"
+
+msgid "Moneda"
+msgstr "通貨"
+
+msgid "Moneda en la que se muestran los precios."
+msgstr "価格が表示される通貨。"
+
+msgid "Mujer"
+msgstr "女性"
+
+msgid "Método eliminado"
+msgstr "方法が削除されました"
+
+msgid "Método predeterminado actualizado"
+msgstr "デフォルトの方法が更新されました"
+
+msgid "Métodos de Pago"
+msgstr "お支払い方法"
+
+msgid "México"
+msgstr "メキシコ"
+
+msgid "Mínimo 8 caracteres"
+msgstr "最低8文字"
+
+msgid "Newsletter mensual"
+msgstr "月刊ニュースレター"
+
+msgid "No hay categorías disponibles"
+msgstr "利用可能なカテゴリがありません"
+
+msgid "No hay productos disponibles para mostrar"
+msgstr "表示できる商品がありません"
+
+msgid "No podrás recuperar la cuenta."
+msgstr "アカウントを回復することはできません。"
+
+msgid "No puedes cambiar tu correo desde aquí"
+msgstr "ここからはメールを変更できません"
+
+msgid "No se encontró el modal de métodos de pago."
+msgstr "お支払い方法のモーダルが見つかりませんでした。"
+
+msgid "No se pudieron cargar los métodos de pago guardados. Puedes agregar uno nuevo."
+msgstr "保存したお支払い方法を読み込めませんでした。新しいものを追加できます。"
+
+msgid "No se pudieron descargar tus datos"
+msgstr "データをダウンロードできませんでした"
+
+msgid "No se pudo cargar. Intenta de nuevo."
+msgstr "読み込めませんでした。もう一度お試しください。"
+
+msgid "No se pudo eliminar"
+msgstr "削除できませんでした"
+
+msgid "No tienes direcciones registradas"
+msgstr "登録された住所がありません"
+
+msgid "No tienes facturas disponibles porque aún no has realizado compras."
+msgstr "まだ購入されていないため、利用可能な請求書はありません。"
+
+msgid "No tienes métodos de pago guardados"
+msgstr "保存したお支払い方法がありません"
+
+msgid "No tienes pedidos realizados"
+msgstr "注文がありません"
+
+msgid "No tienes productos en favoritos"
+msgstr "お気に入りに商品がありません"
+
+msgid "Nombre"
+msgstr "名前"
+
+msgid "Nombre del titular"
+msgstr "カード名義人"
+
+msgid "Nombre o empresa"
+msgstr "名前または会社名"
+
+msgid "Nombre(s)"
+msgstr "名"
+
+msgid "Nos ayuda a recomendarte productos para tus seres queridos."
+msgstr "大切な人への商品のおすすめに役立ちます。"
+
+msgid "Notificaciones push"
+msgstr "プッシュ通知"
+
+msgid "Nueva Dirección"
+msgstr "新しい住所"
+
+msgid "Nueva contraseña"
+msgstr "新しいパスワード"
+
+msgid "Nuevo método de pago"
+msgstr "新しいお支払い方法"
+
+msgid "Núm"
+msgstr "番号"
+
+msgid "Número de tarjeta"
+msgstr "カード番号"
+
+msgid "Número de tarjeta inválido. Verifica los dígitos."
+msgstr "カード番号が無効です。数字を確認してください。"
+
+msgid "O ingresa este código manualmente:"
+msgstr "または、このコードを手動で入力してください:"
+
+msgid "Ocasional"
+msgstr "時々"
+
+msgid "Ofertas de terceros seleccionados"
+msgstr "厳選された第三者のオファー"
+
+msgid "Ofertas y descuentos"
+msgstr "オファーと割引"
+
+msgid "Pago en tienda (OXXO)"
+msgstr "店舗でのお支払い (OXXO)"
+
+msgid "Pago en tienda agregado"
+msgstr "店舗でのお支払いが追加されました"
+
+msgid "Pantalón"
+msgstr "ズボン"
+
+msgid "Paso 1:"
+msgstr "ステップ1:"
+
+msgid "Paso 2:"
+msgstr "ステップ2:"
+
+msgid "Paso 3:"
+msgstr "ステップ3:"
+
+msgid "PayPal agregado correctamente"
+msgstr "PayPalが正常に追加されました"
+
+msgid "Pecho (cm)"
+msgstr "胸囲 (cm)"
+
+msgid "Pedido"
+msgstr "注文"
+
+msgid "Pedido cancelado correctamente"
+msgstr "注文が正常にキャンセルされました"
+
+msgid "Pedidos"
+msgstr "注文"
+
+msgid "Pendiente"
+msgstr "保留中"
+
+msgid "Pendientes"
+msgstr "保留中"
+
+msgid "Perderás tus puntos, cupones y saldo del monedero."
+msgstr "ポイント、クーポン、ウォレット残高が失われます。"
+
+msgid "Perfil"
+msgstr "プロフィール"
+
+msgid "Personalización de experiencia"
+msgstr "体験のパーソナライズ"
+
+msgid "Personas Físicas con Actividades Empresariales"
+msgstr "事業活動を行う個人"
+
+msgid "Perú"
+msgstr "ペルー"
+
+msgid "Peso (kg)"
+msgstr "体重 (kg)"
+
+msgid "Peso argentino"
+msgstr "アルゼンチンペソ"
+
+msgid "Peso chileno"
+msgstr "チリペソ"
+
+msgid "Peso colombiano"
+msgstr "コロンビアペソ"
+
+msgid "Peso mexicano"
+msgstr "メキシコペソ"
+
+msgid "Portugal"
+msgstr "ポルトガル"
+
+msgid "Português (Brasil)"
+msgstr "Português (Brasil)"
+
+msgid "Português (Portugal)"
+msgstr "Português (Portugal)"
+
+msgid "Predeterminada"
+msgstr "デフォルト"
+
+msgid "Predeterminar"
+msgstr "デフォルトに設定"
+
+msgid "Preferencias de Comunicación"
+msgstr "連絡設定"
+
+msgid "Preferencias de idioma guardadas correctamente"
+msgstr "言語設定が正常に保存されました"
+
+msgid "Preferencias guardadas correctamente"
+msgstr "設定が正常に保存されました"
+
+msgid "Prefiero no decirlo"
+msgstr "回答しない"
+
+msgid "Preparando..."
+msgstr "準備中..."
+
+msgid "Privacidad"
+msgstr "プライバシー"
+
+msgid "Privacidad guardada correctamente"
+msgstr "プライバシーが正常に保存されました"
+
+msgid "Privacidad y Datos"
+msgstr "プライバシーとデータ"
+
+msgid "Producto eliminado de favoritos"
+msgstr "商品がお気に入りから削除されました"
+
+msgid "Promociones exclusivas"
+msgstr "限定プロモーション"
+
+msgid "Promociones y ofertas"
+msgstr "プロモーションとオファー"
+
+msgid "Protegido con app autenticadora"
+msgstr "認証アプリで保護"
+
+msgid "Quincenal"
+msgstr "隔週"
+
+msgid "Quitar de favoritos"
+msgstr "お気に入りから削除"
+
+msgid "RFC"
+msgstr "RFC"
+
+msgid "Razón social"
+msgstr "会社名"
+
+msgid "Real brasileño"
+msgstr "ブラジルレアル"
+
+msgid "Recargar facturas"
+msgstr "請求書を再読み込み"
+
+msgid "Recibe actualizaciones rápidas sobre tus pedidos."
+msgstr "注文に関する最新情報をすばやく受け取ります。"
+
+msgid "Recibe novedades, promociones y confirmaciones de pedidos."
+msgstr "新着情報、プロモーション、注文確認を受け取ります。"
+
+msgid "Referencia generada al finalizar la compra"
+msgstr "購入完了時に生成される参照番号"
+
+msgid "Referencias"
+msgstr "参考情報"
+
+msgid "Regenerar"
+msgstr "再生成"
+
+msgid "Regenerar códigos de respaldo"
+msgstr "バックアップコードを再生成"
+
+msgid "Registrado"
+msgstr "登録済み"
+
+msgid "Región / País"
+msgstr "地域 / 国"
+
+msgid "Respuesta inesperada del servidor (HTTP "
+msgstr "サーバーからの予期しない応答 (HTTP "
+
+msgid "Respuesta no-JSON del servidor"
+msgstr "サーバーからの非JSON応答"
+
+msgid "Régimen fiscal"
+msgstr "税制"
+
+msgid "Se borrarán tus datos personales, favoritos y preferencias."
+msgstr "個人データ、お気に入り、設定が削除されます。"
+
+msgid "Se generará una referencia para pagar en efectivo al finalizar tu compra."
+msgstr "購入完了時に現金で支払うための参照番号が生成されます。"
+
+msgid "Seguridad"
+msgstr "セキュリティ"
+
+msgid "Seguridad de la Cuenta"
+msgstr "アカウントのセキュリティ"
+
+msgid "Selecciona"
+msgstr "選択"
+
+msgid "Selecciona el idioma en el que quieres ver la tienda."
+msgstr "ストアを表示する言語を選択してください。"
+
+msgid "Selecciona las marcas que más te gustan."
+msgstr "最も好きなブランドを選択してください。"
+
+msgid "Selecciona los estilos que más te gustan (puedes elegir varios)."
+msgstr "最も好きなスタイルを選択してください (複数選択可)。"
+
+msgid "Semanal"
+msgstr "毎週"
+
+msgid "Servicios"
+msgstr "サービス"
+
+msgid "Si aún no has hecho compras, no verás facturas disponibles."
+msgstr "まだ購入されていない場合、請求書は表示されません。"
+
+msgid "Si notas actividad sospechosa, cierra todas las sesiones."
+msgstr "不審なアクティビティに気づいたら、すべてのセッションを閉じてください。"
+
+msgid "Sin datos"
+msgstr "データなし"
+
+msgid "Sin obligaciones fiscales"
+msgstr "納税義務なし"
+
+msgid "Sin teléfono registrado"
+msgstr "電話番号が登録されていません"
+
+msgid "Sin verificar"
+msgstr "未確認"
+
+msgid "Sueldos y Salarios"
+msgstr "給与"
+
+msgid "Sujetador"
+msgstr "ブラジャー"
+
+msgid "Sí, desactivar"
+msgstr "はい、無効にします"
+
+msgid "Sí, eliminar mi cuenta"
+msgstr "はい、アカウントを削除します"
+
+msgid "Tarjeta agregada correctamente (sandbox)"
+msgstr "カードが正常に追加されました (サンドボックス)"
+
+msgid "Tarjeta de crédito / débito"
+msgstr "クレジット / デビットカード"
+
+msgid "Teléfono"
+msgstr "電話番号"
+
+msgid "Tipo de método"
+msgstr "方法の種類"
+
+msgid "Todos"
+msgstr "すべて"
+
+msgid "Total"
+msgstr "合計"
+
+msgid "Trimestral"
+msgstr "四半期ごと"
+
+msgid "Tu contraseña"
+msgstr "あなたのパスワード"
+
+msgid "Tu contraseña actual"
+msgstr "現在のパスワード"
+
+msgid "Tu cuenta está protegida con verificación en dos pasos. Cada vez que inicies sesión se te pedirá un código de tu app autenticadora."
+msgstr "アカウントは2段階認証で保護されています。ログインするたびに、認証アプリのコードが求められます。"
+
+msgid "Tu sesión expiró. Cierra el modal, recarga la página e inicia sesión de nuevo."
+msgstr "セッションの有効期限が切れました。モーダルを閉じ、ページを再読み込みして再度ログインしてください。"
+
+msgid "Tus pedidos se conservarán por temas fiscales, pero sin acceso desde tu cuenta."
+msgstr "注文は税務上の理由で保持されますが、アカウントからはアクセスできません。"
+
+msgid "Tus tallas habituales en cada categoría."
+msgstr "各カテゴリでの普段のサイズ。"
+
+msgid "Un número"
+msgstr "数字1つ"
+
+msgid "Un símbolo (!@#$...)"
+msgstr "記号1つ (!@#$...)"
+
+msgid "Una mayúscula"
+msgstr "大文字1つ"
+
+msgid "Una minúscula"
+msgstr "小文字1つ"
+
+msgid "Usar mi historial para recomendaciones"
+msgstr "おすすめに履歴を使用"
+
+msgid "Uso de CFDI"
+msgstr "CFDIの使用"
+
+msgid "Ver detalle"
+msgstr "詳細を見る"
+
+msgid "Ver factura PDF"
+msgstr "PDF請求書を見る"
+
+msgid "Ver producto"
+msgstr "商品を見る"
+
+msgid "Ver todos"
+msgstr "すべて見る"
+
+msgid "Ver y descargar PDF"
+msgstr "PDFを表示してダウンロード"
+
+msgid "Verificación en dos pasos"
+msgstr "2段階認証"
+
+msgid "Verificado"
+msgstr "確認済み"
+
+msgid "Vista previa"
+msgstr "プレビュー"
+
+msgid "WhatsApp / SMS"
+msgstr "WhatsApp / SMS"
+
+msgid "Ya los guardé"
+msgstr "保存しました"
+
+msgid "Yen japonés"
+msgstr "日本円"
+
+msgid "Yuan chino"
+msgstr "中国元"
+
+msgid "artículos"
+msgstr "アイテム"
+
+msgid "códigos de respaldo"
+msgstr "バックアップコード"
+
+msgid "en tu teléfono."
+msgstr "お使いの電話で。"
+
+msgid "o"
+msgstr "または"
+
+msgid "productos"
+msgstr "商品"
+
+msgid "¡2FA activado correctamente!"
+msgstr "2FAが正常に有効になりました!"
+
+msgid "© 2026 ORION SYSTEM. Todos los derechos reservados."
+msgstr "© 2026 ORION SYSTEM. All rights reserved."
+
+msgid "¿Borrar todos tus datos de complexión?"
+msgstr "体型データをすべて削除しますか?"
+
+msgid "¿Borrar todos tus intereses guardados?"
+msgstr "保存した興味をすべて削除しますか?"
+
+msgid "¿Cerrar todas las sesiones?"
+msgstr "すべてのセッションを閉じますか?"
+
+msgid "¿Con qué frecuencia compras en línea?"
+msgstr "オンラインで買い物をする頻度は?"
+
+msgid "¿Cómo funciona?"
+msgstr "どのように機能しますか?"
+
+msgid "¿Eliminar esta dirección?"
+msgstr "この住所を削除しますか?"
+
+msgid "¿Eliminar este método de pago?"
+msgstr "このお支払い方法を削除しますか?"
+
+msgid "¿Estás completamente seguro? Esta acción no se puede deshacer."
+msgstr "本当によろしいですか? この操作は元に戻せません。"
+
+msgid "¿Estás seguro de cancelar este pedido?"
+msgstr "この注文をキャンセルしてもよろしいですか?"
+
+msgid "¿Para quién compras?"
+msgstr "誰のために買い物をしますか?"
+
+msgid "¿Quitar este producto de favoritos?"
+msgstr "この商品をお気に入りから削除しますか?"
+
+msgid "Última actualización:"
+msgstr "最終更新:"
+
+msgid "Última actualización: hace más de 6 meses"
+msgstr "最終更新: 6か月以上前"
+
+msgid "⚠️ Guárdalos en un lugar seguro. Cada código solo puede usarse una vez."
+msgstr "⚠️ 安全な場所に保管してください。各コードは1回のみ使用できます。"
+
+msgid "中文 (简体)"
+msgstr "中文 (简体)"
+
+msgid "日本語 (日本)"
+msgstr "日本語 (日本)"
+

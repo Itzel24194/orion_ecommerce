@@ -1,0 +1,3804 @@
+# ORION - Traducciones (zh) de la tanda i18n (27 plantillas)
+# Generado desde i18n_batch/done/. Solo tanda; NO reemplaza messages.po.
+# Para usarlo: ver merge_batch_idiomas.ps1 (rellena solo los msgstr vacíos de tu messages.po).
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ORION\n"
+"Language: zh\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid " Foto subida"
+msgstr " 照片已上传"
+
+msgid " Outfit generado"
+msgstr " 穿搭已生成"
+
+msgid " a tu carrito?"
+msgstr " 到您的购物车？"
+
+msgid " aplicado. Quítalo primero para usar otro."
+msgstr " 已应用。请先移除它以使用另一个。"
+
+msgid "\" de tu carrito?"
+msgstr "\" 从您的购物车中移除？"
+
+msgid "\" no existe. Tus cupones: "
+msgstr "\" 不存在。您的优惠券： "
+
+msgid ""
+"\". Prueba con otra palabra o usa los botones de abajo para contactarnos."
+msgstr "\"。请换个词试试，或使用下方的按钮联系我们。"
+
+msgid "${mensaje}"
+msgstr "${mensaje}"
+
+msgid "${p.nombre}"
+msgstr "${p.nombre}"
+
+msgid "% OFF"
+msgstr "% OFF"
+
+msgid "% OFF extra"
+msgstr "额外 % OFF"
+
+msgid "% de bonificación"
+msgstr "%奖励"
+
+msgid "% de regreso"
+msgstr "%返还"
+
+msgid "&times;"
+msgstr "&times;"
+
+msgid "+10K"
+msgstr "+10K"
+
+msgid "+50K"
+msgstr "+50K"
+
+msgid ""
+".\n"
+"                Para usar otro, primero quita el cupón actual con el botón de arriba."
+msgstr ""
+".\n"
+"                要使用其他优惠券，请先点击上方按钮移除当前优惠券。"
+
+msgid ". Tu subtotal: $"
+msgstr ". 小计：$"
+
+msgid ".mensaje-cliente, .mensaje-admin, .mensaje-ia"
+msgstr ".mensaje-cliente, .mensaje-admin, .mensaje-ia"
+
+msgid "1 a 4 unidades"
+msgstr "1至4件"
+
+msgid "1-4 unidades"
+msgstr "1-4件"
+
+msgid "10 o más unidades"
+msgstr "10件或以上"
+
+msgid "10+ unidades"
+msgstr "10件以上"
+
+msgid "5 a 9 unidades"
+msgstr "5至9件"
+
+msgid "5-9 unidades"
+msgstr "5-9件"
+
+msgid "<i class=\"bi bi-"
+msgstr "<i class=\"bi bi-"
+
+msgid "? Esta acción no se puede deshacer."
+msgstr "？此操作无法撤销。"
+
+msgid "A diferencia de otras tiendas, en"
+msgstr "与其他商店不同，在"
+
+msgid "A todo México en compras seleccionadas"
+msgstr "精选商品配送至墨西哥全境"
+
+msgid "AGREGAR A LA BOLSA"
+msgstr "加入购物袋"
+
+msgid "AYUDA"
+msgstr "帮助"
+
+msgid "Abrir menú"
+msgstr "打开菜单"
+
+msgid "Abrir mi tienda"
+msgstr "开设我的店铺"
+
+msgid "Abrir mi tienda ahora"
+msgstr "立即开设我的店铺"
+
+msgid "Abrir tu tienda toma 5 minutos. El proceso es simple."
+msgstr "开设店铺只需5分钟，流程简单。"
+
+msgid "Accede a toda la audiencia de ORION desde el día uno."
+msgstr "从第一天起即可触达ORION的全部受众。"
+
+msgid "Acceso a caja preferente"
+msgstr "优先结账通道"
+
+msgid "Acceso anticipado a rebajas y nuevos productos"
+msgstr "提前参与折扣和新品"
+
+msgid "Accesorios"
+msgstr "配饰"
+
+msgid ""
+"Aceptamos tarjeta de crédito/débito, PayPal, OXXO y transferencia bancaria. "
+"El método se elige al finalizar la compra."
+msgstr "我们接受信用卡/借记卡、PayPal、OXXO和银行转账。付款方式在结账时选择。"
+
+msgid "Activa"
+msgstr "有效"
+
+msgid "Activa tu fondo de efectivo"
+msgstr "启用您的现金基金"
+
+msgid "Activar servicio"
+msgstr "启用服务"
+
+msgid "Acumula compras y sube de nivel para desbloquear más beneficios."
+msgstr "累积购物并升级以解锁更多权益。"
+
+msgid ""
+"Acumula puntos en cada compra y desbloquea beneficios reales: envíos gratis,"
+" descuentos exclusivos, acceso anticipado a lanzamientos y atención "
+"prioritaria."
+msgstr "每次购物累积积分，解锁真实权益：免运费、专属折扣、新品提前购买和优先客服。"
+
+msgid "Acumulado"
+msgstr "已累积"
+
+msgid ""
+"Administra tus listas, revisa los regalos reservados y comparte el link con "
+"tus invitados."
+msgstr "管理您的清单，查看已预订的礼物，并与宾客分享链接。"
+
+msgid "Agotado"
+msgstr "已售罄"
+
+msgid "Agrega los productos de"
+msgstr "添加以下商品"
+
+msgid "Agrega más al carrito"
+msgstr "向购物车添加更多"
+
+msgid "Agrega productos desde el catálogo."
+msgstr "从目录中添加商品。"
+
+msgid "Agrega productos para comenzar tu compra."
+msgstr "添加商品以开始购物。"
+
+msgid "Agrega tus medidas y te recomendamos la talla ideal."
+msgstr "添加您的尺寸，我们会推荐最合适的尺码。"
+
+msgid "Agregado a favoritos"
+msgstr "已加入收藏"
+
+msgid "Agregado a tus favoritos"
+msgstr "已加入您的收藏"
+
+msgid "Agregar a favoritos"
+msgstr "加入收藏"
+
+msgid "Agregar fotos"
+msgstr "添加照片"
+
+msgid "Agregar mis medidas"
+msgstr "添加我的尺寸"
+
+msgid "Agregar más fotos"
+msgstr "添加更多照片"
+
+msgid "Ahorra ya"
+msgstr "立即省钱"
+
+msgid "Ahí puedes actualizar tu nombre, teléfono, dirección y foto de perfil."
+msgstr "您可以在那里更新姓名、电话、地址和头像。"
+
+msgid ""
+"Ahí verás el estado de cada pedido y la guía de rastreo cuando esté "
+"disponible."
+msgstr "您可以在那里查看每个订单的状态以及可用的物流追踪指南。"
+
+msgid "Algún comentario sobre tu pedido..."
+msgstr "关于您订单的备注..."
+
+msgid "Altura"
+msgstr "身高"
+
+msgid "Ancho"
+msgstr "宽度"
+
+msgid "Anterior"
+msgstr "上一页"
+
+msgid "Antes de empezar:"
+msgstr "开始之前："
+
+msgid "Aplicada"
+msgstr "已应用"
+
+msgid "Aplicado al carrito"
+msgstr "已应用至购物车"
+
+msgid "Aplicando..."
+msgstr "应用中..."
+
+msgid "Aplicar"
+msgstr "应用"
+
+msgid "Aplicar promoción"
+msgstr "应用促销"
+
+msgid "App Store"
+msgstr "App Store"
+
+msgid "Aprobadas"
+msgstr "已批准"
+
+msgid ""
+"Aquí puedes ver el estado de tus devoluciones y cancelarlas si aún están "
+"pendientes."
+msgstr "您可以在此查看退货状态，并在仍待处理时取消退货。"
+
+msgid "Arma tu lista, compártela con tus invitados y recibe"
+msgstr "创建您的清单，与宾客分享并获得"
+
+msgid "Arma tu look"
+msgstr "打造你的造型"
+
+msgid "Arrepentimiento de compra"
+msgstr "购买后悔"
+
+msgid "Artículos"
+msgstr "商品"
+
+msgid "Artículos relacionados"
+msgstr "相关商品"
+
+msgid "Asistente"
+msgstr "助手"
+
+msgid "Atención al cliente"
+msgstr "客户服务"
+
+msgid "Automotriz"
+msgstr "汽车用品"
+
+msgid "Avatar"
+msgstr "头像"
+
+msgid "Aviso de privacidad"
+msgstr "隐私声明"
+
+msgid "Aún no has seleccionado ningún producto."
+msgstr "您尚未选择任何商品。"
+
+msgid "Aún no hay opiniones sobre este producto."
+msgstr "该商品暂无评价。"
+
+msgid "Aún no tienes cupones disponibles"
+msgstr "您还没有可用的优惠券"
+
+msgid "Aún no tienes mesas de regalos"
+msgstr "您还没有礼品登记"
+
+msgid "Aún no tienes movimientos de puntos"
+msgstr "您还没有积分变动"
+
+msgid "Baby Shower"
+msgstr "迎婴派对"
+
+msgid "Banco"
+msgstr "银行"
+
+msgid "Basado en tus medidas, tu talla recomendada es:"
+msgstr "根据您的尺寸，推荐尺码为："
+
+msgid "Bautizo"
+msgstr "洗礼"
+
+msgid "Belleza"
+msgstr "美妆"
+
+msgid "Bienvenida"
+msgstr "欢迎"
+
+msgid "Bienvenido a las promociones exclusivas de ORION."
+msgstr "欢迎来到ORION专属促销。"
+
+msgid "Boda"
+msgstr "婚礼"
+
+msgid "Bonificación 10%"
+msgstr "10%奖励"
+
+msgid "Bonificación Mesas:"
+msgstr "礼品登记奖励："
+
+msgid "Bonificación por Mesas de Regalo"
+msgstr "礼品登记奖励"
+
+msgid "Bonificación:"
+msgstr "奖励："
+
+msgid "Brazos"
+msgstr "手臂"
+
+msgid "Bronce"
+msgstr "青铜"
+
+msgid "Buscando..."
+msgstr "搜索中..."
+
+msgid "Buscar"
+msgstr "搜索"
+
+msgid "Buscar en el centro de ayuda"
+msgstr "在帮助中心搜索"
+
+msgid "Buscar productos"
+msgstr "搜索商品"
+
+msgid "Buscar productos... (ej: licuadora, toallas)"
+msgstr "搜索商品...（例如：搅拌机、毛巾）"
+
+msgid "Buscar servicios..."
+msgstr "搜索服务..."
+
+msgid "C.P."
+msgstr "邮编"
+
+msgid "CLABE interbancaria (18 dígitos)"
+msgstr "银行间CLABE（18位数字）"
+
+msgid "COMPRAS"
+msgstr "购物"
+
+msgid "CON INTERÉS"
+msgstr "含利息"
+
+msgid "CP:"
+msgstr "邮编："
+
+msgid "CVC inválido"
+msgstr "CVC无效"
+
+msgid "CVV"
+msgstr "CVV"
+
+msgid "CVV •••"
+msgstr "CVV •••"
+
+msgid "Caderas"
+msgstr "臀围"
+
+msgid "Calculando opciones..."
+msgstr "正在计算选项..."
+
+msgid "Calificación"
+msgstr "评分"
+
+msgid "Calle y número"
+msgstr "街道和门牌号"
+
+msgid "Camisas"
+msgstr "衬衫"
+
+msgid "Canceladas"
+msgstr "已取消"
+
+msgid "Cancelando..."
+msgstr "取消中..."
+
+msgid "Cancelar Devolución"
+msgstr "取消退货"
+
+msgid "Cancelar pedido"
+msgstr "取消订单"
+
+msgid "Cantidad:"
+msgstr "数量："
+
+msgid "Cargo único a la tarjeta"
+msgstr "信用卡一次性扣款"
+
+msgid "Carrito"
+msgstr "购物车"
+
+msgid "Categoría"
+msgstr "类别"
+
+msgid "Categorías que vas a vender"
+msgstr "您将销售的类别"
+
+msgid "Catálogo"
+msgstr "目录"
+
+msgid "Catálogo General"
+msgstr "综合目录"
+
+msgid "Centro de Ayuda"
+msgstr "帮助中心"
+
+msgid "Centro de ayuda"
+msgstr "帮助中心"
+
+msgid "Cerrada"
+msgstr "已关闭"
+
+msgid "Cerrar"
+msgstr "关闭"
+
+msgid "Chaqueta"
+msgstr "夹克"
+
+msgid "Chaquetas"
+msgstr "夹克"
+
+msgid "Chat en vivo"
+msgstr "在线客服"
+
+msgid "Checkout"
+msgstr "结账"
+
+msgid "Cintura"
+msgstr "腰围"
+
+msgid "Ciudad / Estado"
+msgstr "城市 / 州"
+
+msgid "Click"
+msgstr "点击"
+
+msgid "Click & Collect"
+msgstr "线上下单、到店自取"
+
+msgid "Cliente Bronce"
+msgstr "青铜客户"
+
+msgid "Clientes"
+msgstr "客户"
+
+msgid "Clientes activos"
+msgstr "活跃客户"
+
+msgid "Clientes felices"
+msgstr "满意客户"
+
+msgid "Club ORION"
+msgstr "ORION俱乐部"
+
+msgid "Cobertura nacional"
+msgstr "全国覆盖"
+
+msgid "Colección Primavera 2026"
+msgstr "2026春季系列"
+
+msgid "Collect"
+msgstr "Collect"
+
+msgid "Collect Pro"
+msgstr "Collect Pro"
+
+msgid "Colonia / CP"
+msgstr "街区 / 邮编"
+
+msgid "Color"
+msgstr "颜色"
+
+msgid "Color:"
+msgstr "颜色："
+
+msgid "Combinación no disponible"
+msgstr "该组合不可用"
+
+msgid "Combo"
+msgstr "组合套装"
+
+msgid "Comentario"
+msgstr "评论"
+
+msgid "Comentarios (opcional)"
+msgstr "备注（可选）"
+
+msgid "Comentarios sobre tu pedido..."
+msgstr "关于您订单的备注..."
+
+msgid "Comisión"
+msgstr "佣金"
+
+msgid "Comisión propuesta (%)"
+msgstr "建议佣金（%）"
+
+msgid "Como aparece en el banco"
+msgstr "与银行账单上显示的一致"
+
+msgid "Comparte tu experiencia y ayuda a otros compradores."
+msgstr "分享您的体验，帮助其他买家。"
+
+msgid "Comparte tu mesa"
+msgstr "分享您的登记"
+
+msgid "Comparte tu opinión con otros compradores."
+msgstr "与其他买家分享您的看法。"
+
+msgid "Compartir"
+msgstr "分享"
+
+msgid "Complementa con"
+msgstr "搭配推荐"
+
+msgid "Completa el formulario. Revisaremos tu solicitud en menos de 24 horas."
+msgstr "请填写表格。我们将在24小时内审核您的申请。"
+
+msgid "Completa los campos obligatorios (*)"
+msgstr "请填写必填项 (*)"
+
+msgid "Completa tus datos para ver tu silueta personalizada 👆"
+msgstr "完善您的资料以查看个性化身材 👆"
+
+msgid "Complexión y Tallas"
+msgstr "体型与尺码"
+
+msgid "Compra"
+msgstr "购买"
+
+msgid "Compra 100% segura"
+msgstr "100%安全购物"
+
+msgid "Compra desde tu móvil y obtén beneficios exclusivos."
+msgstr "通过手机购物，享受专属权益。"
+
+msgid "Compra en línea"
+msgstr "在线购物"
+
+msgid "Compra en tiendas de emprendedores y vende en ORION."
+msgstr "在创业者店铺购物，也可在ORION上销售。"
+
+msgid "Compra mínima:"
+msgstr "最低购买金额："
+
+msgid "Compra mínima: $"
+msgstr "最低购买金额：$"
+
+msgid "Compra por categoría"
+msgstr "按类别选购"
+
+msgid "Compra segura"
+msgstr "安全购物"
+
+msgid "Compra verificada"
+msgstr "已验证购买"
+
+msgid "Comprar Ahora"
+msgstr "立即购买"
+
+msgid "Compras"
+msgstr "购物"
+
+msgid "Compras realizadas"
+msgstr "已完成购买"
+
+msgid "Comunicación"
+msgstr "沟通"
+
+msgid "Con Devolución"
+msgstr "含退货"
+
+msgid "Conectando..."
+msgstr "连接中..."
+
+msgid "Confirma tu pago para que podamos preparar tu pedido."
+msgstr "请确认付款，以便我们准备您的订单。"
+
+msgid "Confirmar"
+msgstr "确认"
+
+msgid "Confirmar pago $"
+msgstr "确认付款 $"
+
+msgid "Confirmar regalo"
+msgstr "确认礼物"
+
+msgid "Confirmar tarjeta guardada"
+msgstr "确认已保存的卡片"
+
+msgid "Conoce algunas de las tiendas que ya están vendiendo en ORION."
+msgstr "认识一些已经在ORION上销售的店铺。"
+
+msgid "Conocer más"
+msgstr "了解更多"
+
+msgid "Contacta a soporte para más información."
+msgstr "如需更多信息，请联系客服。"
+
+msgid "Contactar"
+msgstr "联系"
+
+msgid "Contactar por"
+msgstr "通过以下方式联系"
+
+msgid "Contacto"
+msgstr "联系方式"
+
+msgid "Contribuir"
+msgstr "出资"
+
+msgid "Contribuir con efectivo"
+msgstr "以现金出资"
+
+msgid "Copiado"
+msgstr "已复制"
+
+msgid "Copiar código"
+msgstr "复制代码"
+
+msgid "Copiar link"
+msgstr "复制链接"
+
+msgid "Correo"
+msgstr "邮箱"
+
+msgid "Crea primero la mesa para generar el link"
+msgstr "请先创建登记以生成链接"
+
+msgid "Crea tu Mesa de Regalos"
+msgstr "创建您的礼品登记"
+
+msgid "Crea tu lista para bodas, baby showers, XV años y más. Recibe"
+msgstr "为婚礼、迎婴派对、十五岁生日等创建您的清单。获得"
+
+msgid "Crea tu mesa, comparte y recibe bonificación."
+msgstr "创建您的登记，分享并获得奖励。"
+
+msgid ""
+"Crea tu primera mesa para bodas, baby showers, XV años y más. Recibe regalos"
+" y 10% de bonificación."
+msgstr "为婚礼、迎婴派对、十五岁生日等创建您的首个登记。获得礼物和10%奖励。"
+
+msgid ""
+"Crea y administra tus mesas de regalos, comparte tus eventos y consulta las "
+"aportaciones recibidas."
+msgstr "创建并管理您的礼品登记，分享您的活动并查看收到的出资。"
+
+msgid "Creación gratuita"
+msgstr "免费创建"
+
+msgid "Creando..."
+msgstr "创建中..."
+
+msgid "Crear Mesa de Regalos"
+msgstr "创建礼品登记"
+
+msgid "Crear cuenta"
+msgstr "创建账户"
+
+msgid "Crear mi mesa"
+msgstr "创建我的登记"
+
+msgid "Crear mi primera mesa"
+msgstr "创建我的首个登记"
+
+msgid "Crear nueva mesa"
+msgstr "创建新登记"
+
+msgid "Cuenta activa"
+msgstr "账户已激活"
+
+msgid "Cumpleaños"
+msgstr "生日"
+
+msgid "Cupones"
+msgstr "优惠券"
+
+msgid "Cupones personalizados según tu historial de compra"
+msgstr "根据您的购买记录定制的优惠券"
+
+msgid "Cupones personalizados según tu nivel y comportamiento."
+msgstr "根据您的等级和行为定制的优惠券。"
+
+msgid "Cupón"
+msgstr "优惠券"
+
+msgid "Cupón \""
+msgstr "优惠券\""
+
+msgid "Cupón aplicado"
+msgstr "优惠券已应用"
+
+msgid "Cupón no válido"
+msgstr "优惠券无效"
+
+msgid "Cuéntanos qué pasó. Revisaremos tu solicitud en 24-48 hrs."
+msgstr "请告诉我们发生了什么。我们将在24-48小时内审核您的申请。"
+
+msgid "Cuéntanos qué te pareció el producto"
+msgstr "请告诉我们您对该产品的看法"
+
+msgid "Cuéntanos sobre tu celebración para personalizar tu mesa."
+msgstr "请告诉我们您的庆祝活动，以便个性化您的登记。"
+
+msgid "Código"
+msgstr "代码"
+
+msgid "Código Postal"
+msgstr "邮政编码"
+
+msgid "Código de seguridad"
+msgstr "安全码"
+
+msgid "Código:"
+msgstr "代码："
+
+msgid "Cómo devolver un producto y plazos."
+msgstr "如何退货及期限。"
+
+msgid "Cómo funciona"
+msgstr "如何运作"
+
+msgid "DIGITAL"
+msgstr "数字"
+
+msgid "Datos Fiscales"
+msgstr "税务信息"
+
+msgid "Datos bancarios (para recibir pagos)"
+msgstr "银行信息（用于收款）"
+
+msgid "Datos de envío"
+msgstr "配送信息"
+
+msgid "Datos de la tarjeta"
+msgstr "卡片信息"
+
+msgid "Datos de la tienda"
+msgstr "店铺信息"
+
+msgid "Datos del evento"
+msgstr "活动信息"
+
+msgid "Dañado en transporte"
+msgstr "运输途中损坏"
+
+msgid "Delgada"
+msgstr "苗条"
+
+msgid "Deportes"
+msgstr "运动"
+
+msgid "Deportivo"
+msgstr "运动"
+
+msgid "Descarga nuestra App"
+msgstr "下载我们的App"
+
+msgid "Descargar"
+msgstr "下载"
+
+msgid "Descargar factura"
+msgstr "下载发票"
+
+msgid "Descripción"
+msgstr "描述"
+
+msgid "Descripción de tu tienda"
+msgstr "店铺描述"
+
+msgid "Descubre"
+msgstr "发现"
+
+msgid "Descubre la nueva colección de ropa y calzado."
+msgstr "发现全新服装鞋履系列。"
+
+msgid "Descubre lo más nuevo →"
+msgstr "发现最新 →"
+
+msgid "Descubre lo último en ropa y calzado para tu día a día."
+msgstr "发现适合日常生活的最新服装鞋履。"
+
+msgid "Descubre tiendas de emprendedores. ¿Tienes un negocio?"
+msgstr "发现创业者店铺。您有生意吗？"
+
+msgid "Descubrir"
+msgstr "探索"
+
+msgid "Descuento"
+msgstr "折扣"
+
+msgid "Descuento ("
+msgstr "折扣 ("
+
+msgid "Descuento por volumen"
+msgstr "批量折扣"
+
+msgid "Descuento volumen"
+msgstr "批量折扣"
+
+msgid "Descuentos y beneficios exclusivos para ti"
+msgstr "为您提供的专属折扣与权益"
+
+msgid "Desde"
+msgstr "自"
+
+msgid "Desde $0"
+msgstr "从$0起"
+
+msgid "Destacada"
+msgstr "精选"
+
+msgid "Detalle"
+msgstr "详情"
+
+msgid "Detalle Pedido Cliente #"
+msgstr "客户订单详情 #"
+
+msgid "Detalle del Pedido"
+msgstr "订单详情"
+
+msgid "Detalles de tu pedido"
+msgstr "您的订单详情"
+
+msgid "Detalles del producto"
+msgstr "商品详情"
+
+msgid "Devoluciones"
+msgstr "退货"
+
+msgid "Devolución"
+msgstr "退货"
+
+msgid "Devolución cancelada correctamente"
+msgstr "退货已成功取消"
+
+msgid "Devolución en proceso"
+msgstr "退货处理中"
+
+msgid "Devolución fácil"
+msgstr "轻松退货"
+
+msgid "Devolución gratis 30 días"
+msgstr "30天免费退货"
+
+msgid "Devolución:"
+msgstr "退货："
+
+msgid "Dirección de envío"
+msgstr "收货地址"
+
+msgid "Dirección de la tienda"
+msgstr "店铺地址"
+
+msgid "Diseñados para tu comodidad"
+msgstr "为您的舒适而设计"
+
+msgid "Disfruta de tus beneficios exclusivos de Cliente Consentido"
+msgstr "尊享您的Cliente Consentido专属权益"
+
+msgid "Disp."
+msgstr "有货"
+
+msgid "Disponibilidad"
+msgstr "库存情况"
+
+msgid "Disponible"
+msgstr "有货"
+
+msgid "Disponible ("
+msgstr "有货 ("
+
+msgid "Disponible en la página principal."
+msgstr "可在首页查看。"
+
+msgid "Documento generado automáticamente ·"
+msgstr "自动生成的文档 ·"
+
+msgid "Domicilio"
+msgstr "地址"
+
+msgid "EN USO"
+msgstr "使用中"
+
+msgid "Editar mis medidas"
+msgstr "编辑我的尺寸"
+
+msgid "Efectivo"
+msgstr "现金"
+
+msgid "El CVV debe tener 3 dígitos"
+msgstr "CVV必须为3位数字"
+
+msgid "El Puerto del E-commerce"
+msgstr "电商之港"
+
+msgid "El monto mínimo es $100"
+msgstr "最低金额为$100"
+
+msgid "El monto mínimo para 3 MSI es"
+msgstr "3期免息分期的最低金额为"
+
+msgid "El pedido no contiene productos"
+msgstr "该订单不含商品"
+
+msgid ""
+"El puerto del e-commerce donde encuentras todo lo que necesitas con estilo y"
+" calidad."
+msgstr "电商之港，在这里您可以找到所需的一切，兼具风格与品质。"
+
+msgid "El servidor devolvió una respuesta no válida"
+msgstr "服务器返回了无效响应"
+
+msgid "Electrónica"
+msgstr "电子产品"
+
+msgid "Elegance"
+msgstr "Elegance"
+
+msgid ""
+"Elige el regalo que quieras obsequiar. Si ya está reservado, puedes "
+"contribuir al fondo de efectivo."
+msgstr "选择您想赠送的礼物。如果已被预订，您可以向现金基金出资。"
+
+msgid "Elige tus regalos"
+msgstr "选择您的礼物"
+
+msgid "Email de contacto"
+msgstr "联系邮箱"
+
+msgid "Email inválido"
+msgstr "邮箱无效"
+
+msgid "Email pedidos"
+msgstr "订单邮件"
+
+msgid "Email promociones"
+msgstr "促销邮件"
+
+msgid "Empezar a comprar"
+msgstr "开始购物"
+
+msgid "Empieza a vender"
+msgstr "开始销售"
+
+msgid "En ORION unimos"
+msgstr "在ORION，我们汇聚"
+
+msgid "En la pantalla de login, haz clic en"
+msgstr "在登录界面，点击"
+
+msgid "En revisión por el equipo"
+msgstr "团队审核中"
+
+msgid "En stock"
+msgstr "有货"
+
+msgid "En tránsito"
+msgstr "运输中"
+
+msgid "Encontramos una respuesta. Te llevamos a ella…"
+msgstr "我们找到了答案。正在带您前往…"
+
+msgid ""
+"Encuentra respuestas rápidas a tus dudas. Escribe una palabra (ej. envío, "
+"devolución, pago) y te llevamos a la respuesta."
+msgstr "快速找到您疑问的答案。输入一个词（例如：配送、退货、付款），我们会带您找到答案。"
+
+msgid "Enter"
+msgstr "Enter"
+
+msgid "Entrega en 1 día"
+msgstr "1天送达"
+
+msgid "Entrega estimada en 1 día hábil"
+msgstr "预计1个工作日送达"
+
+msgid "Entregado"
+msgstr "已送达"
+
+msgid "Enviando tu foto y prendas al motor de IA..."
+msgstr "正在将您的照片和服装发送至AI引擎..."
+
+msgid "Enviando..."
+msgstr "发送中..."
+
+msgid "Enviar Solicitud"
+msgstr "提交申请"
+
+msgid "Enviar correo"
+msgstr "发送邮件"
+
+msgid "Enviar opinión"
+msgstr "提交评价"
+
+msgid "Enviar solicitud"
+msgstr "提交申请"
+
+msgid "Envío"
+msgstr "配送"
+
+msgid "Envío a domicilio"
+msgstr "送货上门"
+
+msgid "Envío gratis"
+msgstr "免运费"
+
+msgid "Envío gratis a partir del nivel Plata"
+msgstr "白银等级起免运费"
+
+msgid "Envío prioritario"
+msgstr "优先配送"
+
+msgid "Envíos"
+msgstr "配送"
+
+msgid "Envíos gratis"
+msgstr "免运费"
+
+msgid "Envíos y entregas"
+msgstr "配送与交付"
+
+msgid "Error al agregar al carrito"
+msgstr "加入购物车时出错"
+
+msgid "Error al aplicar promoción"
+msgstr "应用促销时出错"
+
+msgid "Error al cancelar el pedido"
+msgstr "取消订单时出错"
+
+msgid "Error al cargar cupones"
+msgstr "加载优惠券时出错"
+
+msgid "Error al cargar las opciones MSI."
+msgstr "加载免息分期选项时出错。"
+
+msgid "Error al conectar con el servidor"
+msgstr "连接服务器时出错"
+
+msgid "Error al contribuir"
+msgstr "出资时出错"
+
+msgid "Error al crear la mesa"
+msgstr "创建登记时出错"
+
+msgid "Error al eliminar"
+msgstr "删除时出错"
+
+msgid "Error al enviar"
+msgstr "发送时出错"
+
+msgid "Error al enviar mensaje."
+msgstr "发送消息时出错。"
+
+msgid "Error al iniciar conversación."
+msgstr "开始对话时出错。"
+
+msgid "Error al iniciar conversación:"
+msgstr "开始对话时出错："
+
+msgid "Error al quitar el cupón"
+msgstr "移除优惠券时出错"
+
+msgid "Error al reservar"
+msgstr "预订时出错"
+
+msgid "Error de conexión al guardar medidas"
+msgstr "保存尺寸时连接出错"
+
+msgid "Error de conexión al preparar el outfit."
+msgstr "准备穿搭时连接出错。"
+
+msgid "Error de conexión al procesar el pago"
+msgstr "处理付款时连接出错"
+
+msgid "Error de conexión."
+msgstr "连接错误。"
+
+msgid "Error en la recarga"
+msgstr "重新加载时出错"
+
+msgid "Error inesperado al procesar el pago"
+msgstr "处理付款时出现意外错误"
+
+msgid "Error:"
+msgstr "错误："
+
+msgid ""
+"Es un espacio donde emprendedores y pequeñas marcas venden sus productos "
+"dentro de ORION. Todos los vendedores pasan por un proceso de verificación."
+msgstr "这是一个创业者和小品牌在ORION内销售产品的空间。所有卖家都经过验证流程。"
+
+msgid ""
+"Es una lista de regalos para bodas, baby showers, XV años y más. Tus "
+"invitados compran de tu lista y tú recibes una"
+msgstr "这是为婚礼、迎婴派对、十五岁生日等准备的礼物清单。宾客从您的清单中购买，您将获得"
+
+msgid "Escape"
+msgstr "Escape"
+
+msgid "Escribe al menos una palabra (ej. \"envío\", \"devolución\", \"OXXO\")."
+msgstr "请至少输入一个词（例如：\"配送\"、\"退货\"、\"OXXO\"）。"
+
+msgid "Escribe tu mensaje..."
+msgstr "写下您的消息..."
+
+msgid "Escribe tu opinión"
+msgstr "写下您的评价"
+
+msgid "Escribe un mensaje..."
+msgstr "写下消息..."
+
+msgid "Escríbenos a"
+msgstr "请写信至"
+
+msgid "Escríbenos y te ayudamos personalmente. Elige el canal que prefieras."
+msgstr "请写信给我们，我们将亲自为您提供帮助。请选择您喜欢的渠道。"
+
+msgid "Especialidades"
+msgstr "专长"
+
+msgid "Espera aprobación"
+msgstr "等待批准"
+
+msgid "Esta acción no se puede deshacer."
+msgstr "此操作无法撤销。"
+
+msgid "Esta combinación no tiene stock disponible"
+msgstr "该组合暂无库存"
+
+msgid "Esta tienda aún no tiene productos"
+msgstr "该店铺暂无商品"
+
+msgid "Estado de mi solicitud"
+msgstr "我的申请状态"
+
+msgid "Estamos empacando tus productos."
+msgstr "我们正在打包您的商品。"
+
+msgid "Estamos preparando todo para el envío."
+msgstr "我们正在为发货做准备。"
+
+msgid "Estamos revisando tu solicitud para"
+msgstr "我们正在审核您的申请："
+
+msgid "Este cupón ya está aplicado a tu carrito."
+msgstr "此优惠券已应用于您的购物车。"
+
+msgid "Este cupón ya expiró."
+msgstr "此优惠券已过期。"
+
+msgid "Este cupón ya fue utilizado."
+msgstr "此优惠券已被使用。"
+
+msgid ""
+"Este es tu espacio exclusivo. Disfruta de descuentos, recomendaciones "
+"personalizadas y beneficios únicos."
+msgstr "这是您的专属空间。享受折扣、个性化推荐和独特权益。"
+
+msgid "Este pedido ya no está activo."
+msgstr "此订单已不再有效。"
+
+msgid "Estilo"
+msgstr "风格"
+
+msgid "Estilo Urbano"
+msgstr "都市风格"
+
+msgid "Estimado"
+msgstr "预计"
+
+msgid "Esto puede tomar unos segundos."
+msgstr "这可能需要几秒钟。"
+
+msgid "Estrellas"
+msgstr "星级"
+
+msgid "Evento"
+msgstr "活动"
+
+msgid "Experience"
+msgstr "Experience"
+
+msgid "Experiencia ORION"
+msgstr "ORION体验"
+
+msgid "Experiencias disponibles ahora"
+msgstr "现可体验"
+
+msgid "Explora"
+msgstr "探索"
+
+msgid "Explora nuestro catálogo y encuentra los productos que necesitas."
+msgstr "浏览我们的目录，找到您需要的商品。"
+
+msgid "Explorar"
+msgstr "浏览"
+
+msgid "Explorar catálogo"
+msgstr "浏览目录"
+
+msgid "Explorar el catálogo"
+msgstr "浏览目录"
+
+msgid "Explorar marca"
+msgstr "浏览品牌"
+
+msgid "Explorar servicios"
+msgstr "浏览服务"
+
+msgid "Faltan $"
+msgstr "还差$"
+
+msgid "Fecha"
+msgstr "日期"
+
+msgid "Fecha de entrega real"
+msgstr "实际送达日期"
+
+msgid "Fecha de expiración"
+msgstr "有效期"
+
+msgid "Fecha de expiración inválida (MM / AA)"
+msgstr "有效期无效（MM / YY）"
+
+msgid "Fecha de nacimiento"
+msgstr "出生日期"
+
+msgid "Fecha del evento *"
+msgstr "活动日期 *"
+
+msgid "Fecha del pedido"
+msgstr "订单日期"
+
+msgid "Fecha entrega estimada"
+msgstr "预计送达日期"
+
+msgid "Filtros"
+msgstr "筛选"
+
+msgid "Filtros activos:"
+msgstr "已选筛选："
+
+msgid "Finalizar compra"
+msgstr "完成购买"
+
+msgid "Fondo de"
+msgstr "基金"
+
+msgid "Fondo de efectivo"
+msgstr "现金基金"
+
+msgid "Fondo efectivo"
+msgstr "现金余额"
+
+msgid "Fondo:"
+msgstr "基金:"
+
+msgid "Foto de perfil"
+msgstr "头像"
+
+msgid "Fotos (opcional)"
+msgstr "照片（可选）"
+
+msgid "Fotos actuales (marca para eliminar):"
+msgstr "当前照片（勾选删除）:"
+
+msgid "Garantía"
+msgstr "保修"
+
+msgid "Garantía Origen"
+msgstr "原产地保修"
+
+msgid "Gasto acumulado"
+msgstr "累计消费"
+
+msgid "Gasto:"
+msgstr "消费:"
+
+msgid "Generado:"
+msgstr "生成于:"
+
+msgid "Generando tu simulación..."
+msgstr "正在生成您的模拟..."
+
+msgid "Generando..."
+msgstr "正在生成..."
+
+msgid "Global:"
+msgstr "全局:"
+
+msgid "Google Play"
+msgstr "Google Play"
+
+msgid "Graduación"
+msgstr "毕业"
+
+msgid "Gratis"
+msgstr "免费"
+
+msgid "Guardar como PDF"
+msgstr "另存为 PDF"
+
+msgid "Guardar esta tarjeta para futuras compras"
+msgstr "保存此卡以备将来购买"
+
+msgid "Guardar mis medidas"
+msgstr "保存我的尺寸"
+
+msgid "HOLA,"
+msgstr "你好，"
+
+msgid "Hasta"
+msgstr "最高"
+
+msgid "Hasta 12 MSI"
+msgstr "最长 12 期免息"
+
+msgid "Haz clic en"
+msgstr "点击"
+
+msgid "Hecho con"
+msgstr "用...制作"
+
+msgid "Hemos enviado un enlace de activación a:"
+msgstr "我们已将激活链接发送至:"
+
+msgid "Herramientas"
+msgstr "工具"
+
+msgid "Historial de cupones usados"
+msgstr "已使用优惠券记录"
+
+msgid "Historial de puntos"
+msgstr "积分记录"
+
+msgid "Historial de rutas"
+msgstr "路线记录"
+
+msgid "Hogar"
+msgstr "家居"
+
+msgid "Hola,"
+msgstr "你好，"
+
+msgid "Hombros"
+msgstr "肩宽"
+
+msgid "Horario"
+msgstr "营业时间"
+
+msgid "Horas"
+msgstr "小时"
+
+msgid "ID interno"
+msgstr "内部 ID"
+
+msgid "IVA (16%)"
+msgstr "增值税 (16%)"
+
+msgid "Inactiva"
+msgstr "未激活"
+
+msgid "Ingresa el nombre del titular"
+msgstr "请输入持卡人姓名"
+
+msgid "Ingresa tu nombre"
+msgstr "请输入您的姓名"
+
+msgid ""
+"Ingresa tu número de pedido y correo electrónico para rastrear tu compra"
+msgstr "输入订单号和电子邮件以跟踪您的购买"
+
+msgid "Ingresa un código"
+msgstr "请输入代码"
+
+msgid "Ingresa un monto válido"
+msgstr "请输入有效金额"
+
+msgid "Inicia sesión para continuar"
+msgstr "请登录以继续"
+
+msgid "Iniciar Sesión"
+msgstr "登录"
+
+msgid "Iniciar conversación"
+msgstr "开始对话"
+
+msgid "Iniciar sesión"
+msgstr "登录"
+
+msgid "Iniciar sesión → Crear cuenta"
+msgstr "登录 → 创建账户"
+
+msgid "Inicio"
+msgstr "首页"
+
+msgid "Inspírate"
+msgstr "获取灵感"
+
+msgid "Invitados que han regalado"
+msgstr "已送礼的宾客"
+
+msgid "Ir a Mis Pedidos"
+msgstr "前往我的订单"
+
+msgid "Ir al chat"
+msgstr "前往聊天"
+
+msgid "Juguetes"
+msgstr "玩具"
+
+msgid "K+"
+msgstr "K+"
+
+msgid "Lamentablemente tu solicitud para"
+msgstr "很遗憾，您的申请"
+
+msgid "Lanzamiento Exclusivo"
+msgstr "独家发售"
+
+msgid "Libros"
+msgstr "图书"
+
+msgid "Limpiar"
+msgstr "清除"
+
+msgid "Limpiar todo"
+msgstr "全部清除"
+
+msgid "Link"
+msgstr "链接"
+
+msgid "Link copiado al portapapeles"
+msgstr "链接已复制到剪贴板"
+
+msgid "Lista de regalos"
+msgstr "礼物清单"
+
+msgid "Listo"
+msgstr "完成"
+
+msgid ""
+"Llega a miles de clientes, gestiona tu inventario y recibe pagos "
+"automáticos. Tú te encargas del producto, nosotros de la plataforma."
+msgstr "触达数千客户，管理库存并自动收款。您负责产品，我们负责平台。"
+
+msgid "Llegará aproximadamente el"
+msgstr "预计将于"
+
+msgid "Llegará en la fecha estimada."
+msgstr "将于预计日期送达。"
+
+msgid "Llena el formulario con los datos de tu tienda y datos fiscales."
+msgstr "请填写表格，输入您的店铺和税务信息。"
+
+msgid "Lo más buscado"
+msgstr "热门搜索"
+
+msgid "Lo más vendido de la semana"
+msgstr "本周畅销"
+
+msgid "Lo sentimos, esta combinación no tiene stock disponible"
+msgstr "抱歉，该组合暂无库存"
+
+msgid "Login"
+msgstr "登录"
+
+msgid "Logística"
+msgstr "物流"
+
+msgid "Look"
+msgstr "穿搭"
+
+msgid "Los 4 dígitos al reverso de tu tarjeta"
+msgstr "您卡片背面的 4 位数字"
+
+msgid "Los favoritos"
+msgstr "收藏"
+
+msgid ""
+"Los invitados podrán aportar desde $100 MXN. Todo suma a tu monedero "
+"electrónico."
+msgstr "宾客可从 $100 MXN 起捐赠。全部进入您的电子钱包。"
+
+msgid "Los más vendidos"
+msgstr "畅销商品"
+
+msgid ""
+"Los pedidos se procesan en 1–2 días hábiles. El envío estándar tarda 3–5 "
+"días hábiles. Si tu pedido supera los 50 artículos, se considera envío "
+"prioritario con entrega en 1 día hábil."
+msgstr "订单将在 1–2 个工作日内处理。标准配送需要 3–5 个工作日。如果您的订单超过 50 件商品，将视为优先配送，1 个工作日内送达。"
+
+msgid "Los sneakers más buscados de la temporada."
+msgstr "本季最受搜索的运动鞋。"
+
+msgid "Los últimos 4 dígitos de la tarjeta deben ser 4 números"
+msgstr "卡号后 4 位必须是 4 个数字"
+
+msgid "Lun a Vie"
+msgstr "周一至周五"
+
+msgid "MARCAS DESTACADAS"
+msgstr "精选品牌"
+
+msgid "MONEDERO"
+msgstr "钱包"
+
+msgid "Mapa en vivo"
+msgstr "实时地图"
+
+msgid "Marca"
+msgstr "品牌"
+
+msgid "Marca oficial"
+msgstr "官方品牌"
+
+msgid "Marcar como inapropiado"
+msgstr "标记为不当内容"
+
+msgid "Marcas"
+msgstr "品牌"
+
+msgid "Marketplace"
+msgstr "集市"
+
+msgid "Marketplace ORION"
+msgstr "ORION 集市"
+
+msgid "Marketplace → Vender en ORION"
+msgstr "集市 → 在 ORION 上销售"
+
+msgid "Mascotas"
+msgstr "宠物"
+
+msgid "Material"
+msgstr "材质"
+
+msgid "Mayorista"
+msgstr "批发"
+
+msgid "Media"
+msgstr "中等"
+
+msgid "Medidas guardadas correctamente"
+msgstr "尺寸已保存"
+
+msgid "Mejores precios"
+msgstr "最优惠价格"
+
+msgid "Menos de $500"
+msgstr "低于 $500"
+
+msgid "Mensaje para tus invitados (opcional)"
+msgstr "给宾客的留言（可选）"
+
+msgid "Mesa de Regalos"
+msgstr "礼品登记"
+
+msgid "Mesa de Regalos ORION"
+msgstr "ORION 礼品登记"
+
+msgid "Mesa de Regalos → Crear mi mesa"
+msgstr "礼品登记 → 创建我的登记"
+
+msgid "Mesa de regalos"
+msgstr "礼品登记"
+
+msgid "Mesa eliminada correctamente"
+msgstr "登记已成功删除"
+
+msgid "Meses Sin Intereses"
+msgstr "免息分期"
+
+msgid "Meta personalizada (opcional)"
+msgstr "自定义目标（可选）"
+
+msgid "Meta:"
+msgstr "目标:"
+
+msgid "Meta: $"
+msgstr "目标: $"
+
+msgid "Mi Carrito"
+msgstr "我的购物车"
+
+msgid "Mi Cartera"
+msgstr "我的钱包"
+
+msgid "Mi cuenta"
+msgstr "我的账户"
+
+msgid "Mi cuenta → Mis pedidos"
+msgstr "我的账户 → 我的订单"
+
+msgid "Mi cuenta → Perfil"
+msgstr "我的账户 → 个人资料"
+
+msgid "Mi fotografía"
+msgstr "我的照片"
+
+msgid "Mi panel"
+msgstr "我的面板"
+
+msgid "Mi tienda"
+msgstr "我的店铺"
+
+msgid "Miembro desde"
+msgstr "会员自"
+
+msgid "Miles de clientes"
+msgstr "数千客户"
+
+msgid ""
+"Miles de productos, marcas verificadas y envío gratis a todo México. Todo en"
+" un solo lugar."
+msgstr "数千种商品、认证品牌，全墨西哥免费配送。尽在一处。"
+
+msgid ""
+"Miles de productos, marcas verificadas y envíos a todo México. Compra fácil,"
+" rápido y seguro."
+msgstr "数千种商品、认证品牌，全墨西哥配送。购物轻松、快速、安全。"
+
+msgid "Min"
+msgstr "分钟"
+
+msgid "Mis Cupones"
+msgstr "我的优惠券"
+
+msgid "Mis Cupones | ORION"
+msgstr "我的优惠券 | ORION"
+
+msgid "Mis Datos — ORION"
+msgstr "我的资料 — ORION"
+
+msgid "Mis Devoluciones"
+msgstr "我的退货"
+
+msgid "Mis Devoluciones | ORION"
+msgstr "我的退货 | ORION"
+
+msgid "Mis Mesas"
+msgstr "我的登记"
+
+msgid "Mis Mesas de Regalos"
+msgstr "我的礼品登记"
+
+msgid "Mis Pedidos | ORION"
+msgstr "我的订单 | ORION"
+
+msgid "Mis Promociones"
+msgstr "我的促销"
+
+msgid "Mis Promociones | ORION"
+msgstr "我的促销 | ORION"
+
+msgid "Mis cupones"
+msgstr "我的优惠券"
+
+msgid "Mis medidas"
+msgstr "我的尺寸"
+
+msgid "Mis mesas"
+msgstr "我的登记"
+
+msgid "Mis tarjetas guardadas"
+msgstr "我保存的卡片"
+
+msgid "Moda"
+msgstr "时尚"
+
+msgid "Moda Urbana"
+msgstr "都市时尚"
+
+msgid "Monto a contribuir *"
+msgstr "捐赠金额 *"
+
+msgid "Monto a recargar"
+msgstr "充值金额"
+
+msgid "Monto a reembolsar"
+msgstr "退款金额"
+
+msgid "Mostrando"
+msgstr "正在显示"
+
+msgid "Mostrar:"
+msgstr "显示:"
+
+msgid "Motivo"
+msgstr "原因"
+
+msgid "Motivo:"
+msgstr "原因:"
+
+msgid "Multiplicador 2x"
+msgstr "2 倍乘数"
+
+msgid "Muslo sup."
+msgstr "大腿上部"
+
+msgid "MÁS VENDIDOS"
+msgstr "畅销商品"
+
+msgid "Más de $10000"
+msgstr "超过 $10000"
+
+msgid "Más productos de"
+msgstr "更多来自...的商品"
+
+msgid "Más stock"
+msgstr "更多库存"
+
+msgid "Más vendido"
+msgstr "最畅销"
+
+msgid "Más vendidos"
+msgstr "畅销商品"
+
+msgid "Máx"
+msgstr "最大"
+
+msgid "Método de pago"
+msgstr "支付方式"
+
+msgid "Métodos aceptados, facturación y seguridad."
+msgstr "接受的方式、开票和安全。"
+
+msgid "Métodos pago"
+msgstr "支付方式"
+
+msgid "México |"
+msgstr "墨西哥 |"
+
+msgid "Mín"
+msgstr "最小"
+
+msgid "Mín."
+msgstr "最小"
+
+msgid "Mín. $"
+msgstr "最小 $"
+
+msgid "N/A"
+msgstr "不适用"
+
+msgid "NUEVA COLECCIÓN"
+msgstr "新品系列"
+
+msgid "Necesitas una cuenta para escribir opiniones, votar o reportar."
+msgstr "您需要一个账户才能撰写评价、投票或举报。"
+
+msgid "Newsletter"
+msgstr "新闻通讯"
+
+msgid "Nivel"
+msgstr "等级"
+
+msgid "Nivel actual"
+msgstr "当前等级"
+
+msgid "Nivel actual:"
+msgstr "当前等级:"
+
+msgid "Nivel de stock"
+msgstr "库存水平"
+
+msgid "Nivel máximo 🏆"
+msgstr "最高等级 🏆"
+
+msgid "Niveles de Cliente Consentido"
+msgstr "Cliente Consentido 等级"
+
+msgid "No corresponde a lo pedido"
+msgstr "与所订商品不符"
+
+msgid "No disponible"
+msgstr "不可用"
+
+msgid "No encontramos productos"
+msgstr "未找到商品"
+
+msgid "No encontramos resultados para \""
+msgstr "未找到以下内容的结果: \""
+
+msgid "No encontramos tu registro de lealtad. Visita /mi-lealtad primero."
+msgstr "未找到您的忠诚度记录。请先访问 /mi-lealtad。"
+
+msgid "No especificado"
+msgstr "未指定"
+
+msgid "No fue posible iniciar la simulación."
+msgstr "无法启动模拟。"
+
+msgid "No fue posible procesar la recarga"
+msgstr "无法处理充值"
+
+msgid "No fue posible subir la fotografía."
+msgstr "无法上传照片。"
+
+msgid "No has registrado datos fiscales."
+msgstr "您尚未登记税务信息。"
+
+msgid "No hay devoluciones con ese estado"
+msgstr "该状态下没有退货"
+
+msgid "No hay mensajes aún. ¡Escribe algo!"
+msgstr "还没有消息。写点什么吧!"
+
+msgid "No hay planes MSI disponibles para este monto."
+msgstr "该金额没有可用的免息方案。"
+
+msgid "No hay productos disponibles"
+msgstr "暂无可用商品"
+
+msgid "No hay productos en este pedido"
+msgstr "此订单中没有商品"
+
+msgid "No hay promociones disponibles en este momento"
+msgstr "目前没有可用的促销"
+
+msgid "No se encontraron pedidos con los filtros aplicados"
+msgstr "未找到符合所应用筛选条件的订单"
+
+msgid "No se pudieron cargar los productos de esta devolución."
+msgstr "无法加载此退货的商品。"
+
+msgid "No se pudieron cargar los productos."
+msgstr "无法加载商品。"
+
+msgid "No se pudieron guardar las medidas"
+msgstr "无法保存尺寸"
+
+msgid "No se pudo actualizar"
+msgstr "无法更新"
+
+msgid "No se pudo agregar"
+msgstr "无法添加"
+
+msgid "No se pudo identificar la devolución"
+msgstr "无法识别该退货"
+
+msgid "No se pudo procesar el pago"
+msgstr "无法处理付款"
+
+msgid "No te lo pierdas"
+msgstr "不要错过"
+
+msgid "No tienes cupones disponibles."
+msgstr "您没有可用的优惠券。"
+
+msgid "No tienes cupones disponibles. Pide al admin que genere uno."
+msgstr "您没有可用的优惠券。请让管理员生成一张。"
+
+msgid "No tienes devoluciones"
+msgstr "您没有退货"
+
+msgid "No tienes direcciones registradas."
+msgstr "您没有登记的地址。"
+
+msgid "No tienes métodos de pago guardados."
+msgstr "您没有保存的支付方式。"
+
+msgid "No tienes pedidos registrados."
+msgstr "您没有登记的订单。"
+
+msgid "No, volver"
+msgstr "不，返回"
+
+msgid "Nombre completo"
+msgstr "全名"
+
+msgid "Nombre de la tienda"
+msgstr "店铺名称"
+
+msgid "Nombre del evento *"
+msgstr "活动名称 *"
+
+msgid "Nombre legal o empresa"
+msgstr "法定名称或公司"
+
+msgid "Nombre(s) del festejado(a) *"
+msgstr "庆祝者姓名 *"
+
+msgid "Nota del equipo:"
+msgstr "团队备注:"
+
+msgid "Notas"
+msgstr "备注"
+
+msgid "Notas adicionales"
+msgstr "附加备注"
+
+msgid "Notificaciones en tiempo real"
+msgstr "实时通知"
+
+msgid "Novedades"
+msgstr "最新动态"
+
+msgid ""
+"Nuestro equipo la evaluará en menos de 24 horas. Te notificaremos por correo"
+" cuando esté lista."
+msgstr "我们的团队将在 24 小时内进行评估。准备就绪后我们将通过电子邮件通知您。"
+
+msgid "Nuestro equipo revisa tu solicitud en menos de 24 horas."
+msgstr "我们的团队将在 24 小时内审核您的申请。"
+
+msgid "Nueva Colección"
+msgstr "新品系列"
+
+msgid "Nueva colección 2026"
+msgstr "2026 新品系列"
+
+msgid "Nueva mesa"
+msgstr "新建登记"
+
+msgid "Nuevo"
+msgstr "新品"
+
+msgid "Núm. exterior"
+msgstr "门牌号"
+
+msgid "Número"
+msgstr "编号"
+
+msgid "Número de pedido"
+msgstr "订单号"
+
+msgid "Número de tarjeta inválido. Escribe los 16 dígitos."
+msgstr "卡号无效。请输入 16 位数字。"
+
+msgid "OFF"
+msgstr "OFF"
+
+msgid "ORION Mesa de Regalos"
+msgstr "ORION 礼品登记"
+
+msgid "ORION System"
+msgstr "ORION System"
+
+msgid "ORION System - Todos los derechos reservados"
+msgstr "ORION System - 版权所有"
+
+msgid "ORION en Facebook"
+msgstr "Facebook 上的 ORION"
+
+msgid "ORION en Instagram"
+msgstr "Instagram 上的 ORION"
+
+msgid "ORION en Tiktok"
+msgstr "Tiktok 上的 ORION"
+
+msgid "ORION en Youtube"
+msgstr "Youtube 上的 ORION"
+
+msgid "ORION tú controlas la logística"
+msgstr "ORION，由您掌控物流"
+
+msgid "ORION | Probador Virtual"
+msgstr "ORION | 虚拟试衣间"
+
+msgid "Ocurrió un error al generar la simulación."
+msgstr "生成模拟时出错。"
+
+msgid "Oferta relámpago"
+msgstr "限时抢购"
+
+msgid "Ofertas"
+msgstr "优惠"
+
+msgid "Ofertas irresistibles"
+msgstr "不容错过的优惠"
+
+msgid "Opciones disponibles:"
+msgstr "可用选项:"
+
+msgid "Opiniones de clientes"
+msgstr "客户评价"
+
+msgid "Oro"
+msgstr "金色"
+
+msgid "Otro"
+msgstr "其他"
+
+msgid "Otro motivo"
+msgstr "其他原因"
+
+msgid "Paga a"
+msgstr "支付给"
+
+msgid "Pagado"
+msgstr "已付款"
+
+msgid "Pagar"
+msgstr "支付"
+
+msgid "Pago"
+msgstr "付款"
+
+msgid "Pago 100% seguro"
+msgstr "100% 安全支付"
+
+msgid "Pago de contado"
+msgstr "现金支付"
+
+msgid "Pago pendiente"
+msgstr "待付款"
+
+msgid "Pago seguro con"
+msgstr "安全支付方式"
+
+msgid "Pago:"
+msgstr "付款:"
+
+msgid "Pagos"
+msgstr "付款"
+
+msgid "Pagos automáticos"
+msgstr "自动付款"
+
+msgid "Panel en vivo"
+msgstr "实时面板"
+
+msgid "Pantalones"
+msgstr "裤子"
+
+msgid "Pantorrilla"
+msgstr "小腿"
+
+msgid "Pasos con Estilo"
+msgstr "时尚步伐"
+
+msgid "País"
+msgstr "国家"
+
+msgid "Pedido #"
+msgstr "订单 #"
+
+msgid "Pedido cancelado"
+msgstr "订单已取消"
+
+msgid "Pedido entregado"
+msgstr "订单已送达"
+
+msgid "Pedido mayorista"
+msgstr "批发订单"
+
+msgid "Pedido original:"
+msgstr "原始订单:"
+
+msgid "Pedido pendiente de pago"
+msgstr "待付款订单"
+
+msgid "Personalización"
+msgstr "个性化定制"
+
+msgid "Peso"
+msgstr "体重"
+
+msgid "Plata"
+msgstr "银色"
+
+msgid "Por confirmar"
+msgstr "待确认"
+
+msgid "Por favor completa al menos altura, peso y complexión."
+msgstr "请至少填写身高、体重和体型。"
+
+msgid "Por favor completa los datos de envío"
+msgstr "请填写配送信息"
+
+msgid "Por favor ingresa tu nombre."
+msgstr "请输入您的姓名。"
+
+msgid "Por favor selecciona color y talla antes de continuar."
+msgstr "请先选择颜色和尺码再继续。"
+
+msgid "Por favor selecciona una tienda de recogida"
+msgstr "请选择一家取货门店"
+
+msgid "Por favor, revisa tu bandeja de entrada para confirmar tu cuenta."
+msgstr "请查看您的收件箱以确认您的账户。"
+
+msgid "Precio"
+msgstr "价格"
+
+msgid "Precio del producto"
+msgstr "商品价格"
+
+msgid "Precio:"
+msgstr "价格:"
+
+msgid "Precio: mayor a menor"
+msgstr "价格: 从高到低"
+
+msgid "Precio: menor a mayor"
+msgstr "价格: 从低到高"
+
+msgid "Precios"
+msgstr "价格"
+
+msgid "Precios bajos"
+msgstr "低价"
+
+msgid "Predet."
+msgstr "默认"
+
+msgid "Preferencias"
+msgstr "偏好设置"
+
+msgid "Preferentemente de cuerpo completo."
+msgstr "最好是全身照。"
+
+msgid "Preguntas frecuentes"
+msgstr "常见问题"
+
+msgid "Prenda"
+msgstr "服装"
+
+msgid "Preparación en menos de 30 min"
+msgstr "30 分钟内备好"
+
+msgid "Preparando"
+msgstr "准备中"
+
+msgid "Preparando tu pedido"
+msgstr "正在准备您的订单"
+
+msgid "Primero sube tu fotografía."
+msgstr "请先上传您的照片。"
+
+msgid ""
+"Prioridad absoluta en la preparación de tu pedido. Recíbelo en tienda sin "
+"esperas, sin colas y en tiempo récord."
+msgstr "您的订单享有绝对优先准备权。到店取货无需等待、无需排队，创纪录的速度。"
+
+msgid "Probador Virtual"
+msgstr "虚拟试衣间"
+
+msgid "Probar con mi foto"
+msgstr "用我的照片试穿"
+
+msgid "Probar outfit"
+msgstr "试穿搭配"
+
+msgid "Procesando..."
+msgstr "处理中..."
+
+msgid "Producto"
+msgstr "商品"
+
+msgid "Producto defectuoso"
+msgstr "瑕疵商品"
+
+msgid "Productos"
+msgstr "商品"
+
+msgid "Productos a devolver"
+msgstr "要退回的商品"
+
+msgid "Productos de la tienda"
+msgstr "店铺商品"
+
+msgid "Productos disponibles"
+msgstr "可用商品"
+
+msgid "Productos seleccionados"
+msgstr "已选商品"
+
+msgid "Programa de lealtad"
+msgstr "忠诚度计划"
+
+msgid "Progreso a"
+msgstr "进度到"
+
+msgid "Progreso hacia"
+msgstr "迈向...的进度"
+
+msgid "Promociones"
+msgstr "促销"
+
+msgid "Promociones Destacadas"
+msgstr "精选促销"
+
+msgid "Promociones destacadas"
+msgstr "精选促销"
+
+msgid "Promociones disponibles para ti"
+msgstr "为您提供的促销"
+
+msgid "Promoción"
+msgstr "促销"
+
+msgid "Promos"
+msgstr "促销"
+
+msgid "Protección"
+msgstr "保障"
+
+msgid "Próximamente"
+msgstr "即将推出"
+
+msgid "Próximo nivel"
+msgstr "下一等级"
+
+msgid "Publica tu catálogo con fotos, precios y stock desde tu panel."
+msgstr "通过您的面板发布包含照片、价格和库存的目录。"
+
+msgid "Publicar opinión"
+msgstr "发布评价"
+
+msgid "Puntos"
+msgstr "积分"
+
+msgid "Puntos canjeables por descuento en tu siguiente pedido"
+msgstr "可在下次订单中兑换折扣的积分"
+
+msgid "Puntos disponibles"
+msgstr "可用积分"
+
+msgid "Push pedidos"
+msgstr "订单推送"
+
+msgid "Push promo"
+msgstr "促销推送"
+
+msgid "Págalo a plazos"
+msgstr "分期付款"
+
+msgid "Quita el cupón actual para poder usar este"
+msgstr "请先移除当前优惠券才能使用这张"
+
+msgid "Quita el cupón actual primero"
+msgstr "请先移除当前优惠券"
+
+msgid "Quitado de favoritos"
+msgstr "已从收藏中移除"
+
+msgid "Quitado de tus favoritos"
+msgstr "已从您的收藏中移除"
+
+msgid "Quitar"
+msgstr "移除"
+
+msgid "Quitar cupón"
+msgstr "移除优惠券"
+
+msgid "Quitar del carrito"
+msgstr "从购物车中移除"
+
+msgid "Quitar promoción"
+msgstr "移除促销"
+
+msgid "Qué es esto"
+msgstr "这是什么"
+
+msgid "Rastrear Pedido"
+msgstr "跟踪订单"
+
+msgid "Rastrear pedido"
+msgstr "跟踪订单"
+
+msgid "Rastreo GPS"
+msgstr "GPS 跟踪"
+
+msgid "Rastreo GPS Live"
+msgstr "GPS 实时跟踪"
+
+msgid "Rating"
+msgstr "评分"
+
+msgid "Reactivación"
+msgstr "重新激活"
+
+msgid "Realiza compras para acumular beneficios y recibir cupones exclusivos."
+msgstr "购物累积福利，领取专属优惠券。"
+
+msgid "Realizar pedido"
+msgstr "下单"
+
+msgid "Recarga exitosa"
+msgstr "充值成功"
+
+msgid "Recargar"
+msgstr "充值"
+
+msgid "Recargar mi monedero"
+msgstr "为我的钱包充值"
+
+msgid "Recargar mi monedero digital"
+msgstr "为我的数字钱包充值"
+
+msgid "Rechazadas"
+msgstr "已拒绝"
+
+msgid "Recibe en tu casa"
+msgstr "送货上门"
+
+msgid ""
+"Recibe lanzamientos, descuentos exclusivos y acceso anticipado a las mejores"
+" promociones de ORION. Solo lo importante, cero spam."
+msgstr "抢先了解新品、专属折扣和 ORION 最佳促销。只推送重要内容，零垃圾邮件。"
+
+msgid "Recibe ofertas exclusivas y novedades."
+msgstr "接收专属优惠和最新动态。"
+
+msgid "Recibe pedidos, envíalos y cobra automáticamente cada semana."
+msgstr "接收订单、发货，每周自动收款。"
+
+msgid "Recibe tus ganancias por transferencia cada semana."
+msgstr "每周通过转账收取您的收益。"
+
+msgid "Recibes un 10% de bonificación en tu monedero por tus mesas activas."
+msgstr "您的活跃登记可为钱包带来 10% 奖励。"
+
+msgid "Recibidas"
+msgstr "已收到"
+
+msgid "Recibirás un código para recoger tu pedido en la tienda seleccionada"
+msgstr "您将收到一个代码，用于在所选门店取货"
+
+msgid "Recién llegados"
+msgstr "新品到货"
+
+msgid "Recoge en tienda"
+msgstr "到店取货"
+
+msgid "Recoger en tienda"
+msgstr "到店取货"
+
+msgid ""
+"Redefiniendo la experiencia de compra con tecnología, cercanía y diseño."
+msgstr "以技术、贴心和设计重新定义购物体验。"
+
+msgid "Reembolsadas"
+msgstr "已退款"
+
+msgid "Reemplazo en 24 horas"
+msgstr "24 小时内换货"
+
+msgid "Ref:"
+msgstr "参考:"
+
+msgid "Referencias (opcional)"
+msgstr "参考信息（可选）"
+
+msgid "Referencias:"
+msgstr "参考信息:"
+
+msgid "Regalar"
+msgstr "赠送"
+
+msgid "Regalar producto"
+msgstr "赠送商品"
+
+msgid "Regalo"
+msgstr "礼物"
+
+msgid "Regalos"
+msgstr "礼物"
+
+msgid "Regalos recibidos"
+msgstr "收到的礼物"
+
+msgid "Registra tu tienda"
+msgstr "注册您的店铺"
+
+msgid "Registrar mi tienda"
+msgstr "注册我的店铺"
+
+msgid "Registrarse"
+msgstr "注册"
+
+msgid "Registro gratis. Solo pagas comisión por venta."
+msgstr "免费注册。仅按每笔销售支付佣金。"
+
+msgid "Registro, contraseña y perfil."
+msgstr "注册、密码和个人资料。"
+
+msgid "Regresar"
+msgstr "返回"
+
+msgid "Regístrate en"
+msgstr "注册于"
+
+msgid "Regístrate gratis"
+msgstr "免费注册"
+
+msgid "Relevancia"
+msgstr "相关性"
+
+msgid "Reporte de Datos Personales"
+msgstr "个人数据报告"
+
+msgid "Reporte de datos personales"
+msgstr "个人数据报告"
+
+msgid "Reservado"
+msgstr "已预订"
+
+msgid "Reset"
+msgstr "重置"
+
+msgid "Resolución:"
+msgstr "分辨率:"
+
+msgid "Respondemos en menos de 24 h."
+msgstr "我们将在 24 小时内回复。"
+
+msgid "Respuesta en 24-48h"
+msgstr "24-48 小时内回复"
+
+msgid "Resume tu experiencia"
+msgstr "总结您的体验"
+
+msgid "Resumen"
+msgstr "摘要"
+
+msgid "Resumen del pedido"
+msgstr "订单摘要"
+
+msgid "Robusta"
+msgstr "坚固"
+
+msgid "SIN INTERÉS"
+msgstr "免息"
+
+msgid "SKU:"
+msgstr "SKU:"
+
+msgid "SUSCRÍBETE"
+msgstr "订阅"
+
+msgid "SYSTEM"
+msgstr "SYSTEM"
+
+msgid "Saldo monedero digital"
+msgstr "数字钱包余额"
+
+msgid "Saldo propio:"
+msgstr "自有余额:"
+
+msgid "Saldo, tarjeta y recargas de tu monedero digital ORION."
+msgstr "您的 ORION 数字钱包的余额、卡片和充值。"
+
+msgid "Salir"
+msgstr "退出"
+
+msgid "Saltar al contenido"
+msgstr "跳到内容"
+
+msgid "Satisfacción"
+msgstr "满意度"
+
+msgid "Se generará al crear la mesa..."
+msgstr "将在创建登记时生成..."
+
+msgid "Se negocia con el admin"
+msgstr "与管理员协商"
+
+msgid "Seg"
+msgstr "秒"
+
+msgid "Segmento:"
+msgstr "细分:"
+
+msgid "Seguimiento en tiempo real"
+msgstr "实时跟踪"
+
+msgid "Seguir comprando"
+msgstr "继续购物"
+
+msgid "Seguir explorando"
+msgstr "继续探索"
+
+msgid "Seguro"
+msgstr "保险"
+
+msgid "Selecciona al menos un regalo"
+msgstr "请至少选择一份礼物"
+
+msgid "Selecciona al menos una prenda."
+msgstr "请至少选择一件服装。"
+
+msgid "Selecciona los productos que te gustaría recibir."
+msgstr "请选择您想收到的商品。"
+
+msgid "Selecciona tu outfit"
+msgstr "选择您的搭配"
+
+msgid "Selecciona tu tienda"
+msgstr "选择您的店铺"
+
+msgid "Selecciona un motivo de devolución"
+msgstr "选择退货原因"
+
+msgid ""
+"Selecciona una tarjeta para usarla. Se cobrará de forma segura (modo "
+"sandbox)."
+msgstr "请选择一张要使用的卡。将安全扣款（沙盒模式）。"
+
+msgid "Seleccionar..."
+msgstr "选择..."
+
+msgid "Servicios Exclusivos"
+msgstr "专属服务"
+
+msgid ""
+"Servicios diseñados para quienes exigen más que una simple compra. "
+"Prioridad, protección y logística inteligente en cada pedido."
+msgstr "为追求超越简单购物体验的用户而设计的服务。每笔订单都享有优先权、保障和智能物流。"
+
+msgid ""
+"Si necesitas devolver algún producto, puedes hacerlo desde el detalle de "
+"cada pedido."
+msgstr "如果需要退货，您可以在每笔订单的详情中办理。"
+
+msgid "Si no te encanta, lo devuelves"
+msgstr "如果不喜欢，就退掉"
+
+msgid "Si tu producto llega tarde, tu siguiente envío es"
+msgstr "如果您的商品迟到了，您的下一单运费为"
+
+msgid "Sigue comprando para desbloquear beneficios"
+msgstr "继续购物以解锁权益"
+
+msgid "Sigue comprando para desbloquear beneficios exclusivos"
+msgstr "继续购物以解锁专属权益"
+
+msgid "Siguiente"
+msgstr "下一步"
+
+msgid "Siguiente: Compartir"
+msgstr "下一步：分享"
+
+msgid "Siguiente: Elegir regalos"
+msgstr "下一步：选择礼物"
+
+msgid "Siguiente: Fondo de efectivo"
+msgstr "下一步：现金基金"
+
+msgid "Sin categorías"
+msgstr "暂无分类"
+
+msgid "Sin costo"
+msgstr "免费"
+
+msgid "Sin costo adicional"
+msgstr "无额外费用"
+
+msgid "Sin descripción disponible."
+msgstr "暂无描述。"
+
+msgid "Sin fecha de expiración"
+msgstr "无有效期"
+
+msgid "Sin foto"
+msgstr "无照片"
+
+msgid "Sin inversión"
+msgstr "无需投资"
+
+msgid "Sin letras chiquitas, sin excusas."
+msgstr "没有小字条款，没有借口。"
+
+msgid "Sin límite"
+msgstr "无限制"
+
+msgid "Sin mínimo"
+msgstr "无最低消费"
+
+msgid "Sin opiniones — ¡sé el primero!"
+msgstr "暂无评价 — 成为第一个评价的人！"
+
+msgid "Sin spam. Cancela cuando quieras."
+msgstr "无垃圾邮件。随时取消。"
+
+msgid "Sin variantes configuradas"
+msgstr "未配置变体"
+
+msgid "Slide 1"
+msgstr "幻灯片 1"
+
+msgid "Slide 2"
+msgstr "幻灯片 2"
+
+msgid "Sneakers"
+msgstr "运动鞋"
+
+msgid "Sneakers 2026"
+msgstr "运动鞋 2026"
+
+msgid "Sobre la tienda"
+msgstr "关于本店"
+
+msgid "Solicitada"
+msgstr "已申请"
+
+msgid "Solicitada el"
+msgstr "申请于"
+
+msgid "Solicitada:"
+msgstr "已申请："
+
+msgid "Solicitadas"
+msgstr "已申请"
+
+msgid "Solicitar Devolución"
+msgstr "申请退货"
+
+msgid "Solicitud en revisión"
+msgstr "申请审核中"
+
+msgid "Solicitud rechazada"
+msgstr "申请被拒绝"
+
+msgid "Solo disponibles"
+msgstr "仅有货"
+
+msgid "Solo hay"
+msgstr "仅剩"
+
+msgid "Solo puedes tener"
+msgstr "您最多只能拥有"
+
+msgid "Solo usados"
+msgstr "仅二手"
+
+msgid "Son los últimos 4 dígitos impresos al reverso de tu tarjeta."
+msgstr "这是印在您卡片背面的最后4位数字。"
+
+msgid "Soporte"
+msgstr "客服支持"
+
+msgid "Soporte 24/7"
+msgstr "24/7 客服支持"
+
+msgid "Stock"
+msgstr "库存"
+
+msgid "Stock:"
+msgstr "库存："
+
+msgid "Streetwear"
+msgstr "街头服饰"
+
+msgid "Sube productos"
+msgstr "上传商品"
+
+msgid "Sube tu foto, elige tus prendas y"
+msgstr "上传您的照片，选择您的单品并"
+
+msgid "Sube tu fotografía"
+msgstr "上传您的照片"
+
+msgid "Sube una fotografía y prueba esta prenda virtualmente."
+msgstr "上传一张照片，虚拟试穿这件单品。"
+
+msgid "Subir fotografía"
+msgstr "上传照片"
+
+msgid "Subtotal"
+msgstr "小计"
+
+msgid "Subtotal: $"
+msgstr "小计：$"
+
+msgid "Sugerencias para ti"
+msgstr "为您推荐"
+
+msgid "Suscribirme"
+msgstr "订阅"
+
+msgid "Suscríbete"
+msgstr "订阅"
+
+msgid ""
+"Sustitución inmediata por equipo completamente nuevo ante cualquier defecto "
+"de fábrica. Cero reparaciones, cero trámites."
+msgstr "如有任何出厂缺陷，立即更换为全新设备。无需维修，无需手续。"
+
+msgid "Sí, cancelar"
+msgstr "是，取消"
+
+msgid ""
+"Sí, enviamos a todo el territorio nacional. El costo de envío se calcula al "
+"finalizar la compra según tu dirección."
+msgstr "是的，我们配送至全国各地。运费在结账时根据您的地址计算。"
+
+msgid ""
+"Sí. Al elegir OXXO, recibirás una referencia de pago y un voucher "
+"descargable. Tienes 3 días para pagar en tienda."
+msgstr "是的。选择 OXXO 后，您将收到付款参考号和可下载的凭证。您有3天时间到店付款。"
+
+msgid ""
+"Sí. Usamos conexión cifrada (SSL) y no almacenamos datos de tarjeta en "
+"nuestros servidores. Todos los pagos se procesan con pasarelas certificadas."
+msgstr "是的。我们使用加密连接（SSL），不在服务器上存储卡片数据。所有付款均通过认证网关处理。"
+
+msgid "Talla"
+msgstr "尺码"
+
+msgid "Talla calzado"
+msgstr "鞋码"
+
+msgid "Talla camisa"
+msgstr "衬衫尺码"
+
+msgid "Talla camisa/blusa"
+msgstr "衬衫/女式衬衫尺码"
+
+msgid "Talla incorrecta"
+msgstr "尺码错误"
+
+msgid "Talla pantalón"
+msgstr "裤子尺码"
+
+msgid "Talla sujetador"
+msgstr "文胸尺码"
+
+msgid "Talla:"
+msgstr "尺码："
+
+msgid "Tamaño:"
+msgstr "尺码："
+
+msgid "También puedes contribuir con efectivo para"
+msgstr "您也可以用现金为以下事项捐助"
+
+msgid "Tarjeta"
+msgstr "卡"
+
+msgid "Tarjeta de crédito/débito"
+msgstr "信用卡/借记卡"
+
+msgid "Tarjetas"
+msgstr "卡片"
+
+msgid "Te ayudamos cuando lo necesites"
+msgstr "在您需要时我们随时为您提供帮助"
+
+msgid "Te faltan"
+msgstr "还差"
+
+msgid "Te faltan $"
+msgstr "还差 $"
+
+msgid "Te faltan $0 para subir"
+msgstr "升级还差 $0"
+
+msgid "Teléfono de contacto"
+msgstr "联系电话"
+
+msgid "Ten a la mano tu RFC, CLABE interbancaria (18 dígitos)"
+msgstr "请准备好您的 RFC 和银行 CLABE（18位数字）"
+
+msgid "Tendencia"
+msgstr "趋势"
+
+msgid "Tendencias"
+msgstr "热门趋势"
+
+msgid "Tenis"
+msgstr "运动鞋"
+
+msgid "Tiempo estimado al segundo"
+msgstr "精确到秒的预计时间"
+
+msgid "Tiempos, costos y seguimiento de tu pedido."
+msgstr "订单的时间、费用和跟踪。"
+
+msgid "Tienda"
+msgstr "商店"
+
+msgid "Tienda de recogida"
+msgstr "自提商店"
+
+msgid "Tienda suspendida"
+msgstr "已暂停的商店"
+
+msgid "Tiendas"
+msgstr "商店"
+
+msgid ""
+"Tienes 30 días naturales desde la entrega para solicitar una devolución, "
+"siempre que el producto esté en su empaque original y sin uso."
+msgstr "自送达之日起，您有30个自然日可以申请退货，前提是商品未使用且包装完好。"
+
+msgid "TikTok"
+msgstr "TikTok"
+
+msgid "Tipo"
+msgstr "类型"
+
+msgid "Tipo de entrega"
+msgstr "配送方式"
+
+msgid "Tipo de envío"
+msgstr "配送类型"
+
+msgid "Tipo de evento"
+msgstr "活动类型"
+
+msgid "Titular"
+msgstr "持卡人"
+
+msgid "Titular de la cuenta"
+msgstr "账户持有人"
+
+msgid "Todas"
+msgstr "全部"
+
+msgid "Todo en un solo lugar."
+msgstr "一切尽在一处。"
+
+msgid "Todo suma a su monedero electrónico ORION."
+msgstr "全部计入您的 ORION 电子钱包。"
+
+msgid "Todo suma al monedero electrónico de"
+msgstr "全部计入以下用户的电子钱包："
+
+msgid "Todos los derechos reservados"
+msgstr "版权所有"
+
+msgid "Todos los derechos reservados."
+msgstr "版权所有。"
+
+msgid "Top"
+msgstr "热门"
+
+msgid "Top #"
+msgstr "热门 #"
+
+msgid "Top #1"
+msgstr "热门 #1"
+
+msgid "Top #2"
+msgstr "热门 #2"
+
+msgid "Top #3"
+msgstr "热门 #3"
+
+msgid "Total a pagar:"
+msgstr "应付总额："
+
+msgid "Total de unidades"
+msgstr "商品总数"
+
+msgid "Total disponible:"
+msgstr "可用总额："
+
+msgid "Total:"
+msgstr "总计："
+
+msgid "Transfiere saldo desde tu tarjeta al monedero ORION."
+msgstr "将余额从您的卡转入 ORION 钱包。"
+
+msgid ""
+"Transfiere saldo desde tu tarjeta al monedero ORION. Úsalo para compras en "
+"línea y pagos en tienda."
+msgstr "将余额从您的卡转入 ORION 钱包。可用于在线购物和店内付款。"
+
+msgid ""
+"Tres pilares que convierten cada compra en una experiencia sin fricción."
+msgstr "三大支柱，让每次购物都成为无摩擦的体验。"
+
+msgid "Tu carrito está vacío"
+msgstr "您的购物车是空的"
+
+msgid "Tu carrito: $"
+msgstr "您的购物车：$"
+
+msgid "Tu correo electrónico *"
+msgstr "您的电子邮箱 *"
+
+msgid "Tu código VIP"
+msgstr "您的 VIP 代码"
+
+msgid "Tu email"
+msgstr "您的邮箱"
+
+msgid "Tu email (opcional)"
+msgstr "您的邮箱（可选）"
+
+msgid "Tu fotografía"
+msgstr "您的照片"
+
+msgid "Tu mesa está lista. Comparte el link con tus invitados."
+msgstr "您的礼物桌已准备就绪。请与宾客分享链接。"
+
+msgid "Tu nombre *"
+msgstr "您的姓名 *"
+
+msgid "Tu pedido está en camino"
+msgstr "您的订单正在路上"
+
+msgid "Tu próximo favorito"
+msgstr "您的下一个最爱"
+
+msgid "Tu segmento actual:"
+msgstr "您当前的等级："
+
+msgid "Tu subtotal:"
+msgstr "您的小计："
+
+msgid ""
+"Tu tarjeta está guardada de forma segura. Se cobrará directamente sin "
+"pedirte el CVC."
+msgstr "您的卡已安全保存。将直接扣款，无需输入 CVC。"
+
+msgid "Tu tienda"
+msgstr "您的商店"
+
+msgid "Tus beneficios"
+msgstr "您的权益"
+
+msgid "Tus datos y pagos protegidos"
+msgstr "您的数据和付款受到保护"
+
+msgid ""
+"Tus invitados también pueden contribuir con efectivo para tu luna de miel, "
+"enganche de casa, etc."
+msgstr "您的宾客也可以用现金为您的蜜月、购房首付等捐助。"
+
+msgid "Tus medidas son opcionales y solo se usan para recomendarte tallas."
+msgstr "您的尺寸为可选项，仅用于为您推荐尺码。"
+
+msgid "Tus mesas están generando bonificación"
+msgstr "您的礼物桌正在产生奖励"
+
+msgid "Twitter / X"
+msgstr "Twitter / X"
+
+msgid "Términos"
+msgstr "条款"
+
+msgid "Términos y condiciones"
+msgstr "条款和条件"
+
+msgid "Título"
+msgstr "标题"
+
+msgid "Tú"
+msgstr "您"
+
+msgid "USADO"
+msgstr "二手"
+
+msgid "Ubicación"
+msgstr "位置"
+
+msgid ""
+"Una vez que recibimos y verificamos el producto, el reembolso se procesa en "
+"5–7 días hábiles al mismo método de pago."
+msgstr "收到并核实商品后，退款将在5–7个工作日内退回至同一付款方式。"
+
+msgid "Unidades"
+msgstr "件"
+
+msgid "Usa el código en tu compra y aprovecha antes de que se acabe el día."
+msgstr "在购物时使用该代码，赶在今天结束前享受优惠。"
+
+msgid "Usar"
+msgstr "使用"
+
+msgid "Usar cupón"
+msgstr "使用优惠券"
+
+msgid "Usar dirección guardada"
+msgstr "使用已保存的地址"
+
+msgid "Usar otra tarjeta"
+msgstr "使用另一张卡"
+
+msgid "Usos:"
+msgstr "使用次数："
+
+msgid "Usuario ORION"
+msgstr "ORION 用户"
+
+msgid "VOLVER AL LOGIN"
+msgstr "返回登录"
+
+msgid "Validando..."
+msgstr "验证中..."
+
+msgid "Valor"
+msgstr "金额"
+
+msgid "Valor en pesos"
+msgstr "以比索计的金额"
+
+msgid "Valor regalos"
+msgstr "礼物金额"
+
+msgid "Ve a"
+msgstr "前往"
+
+msgid "Ve tus ventas, stock y comisiones en tiempo real."
+msgstr "实时查看您的销售额、库存和佣金。"
+
+msgid "Vence"
+msgstr "到期"
+
+msgid "Vende en ORION"
+msgstr "在 ORION 上销售"
+
+msgid "Vende en ORION Marketplace"
+msgstr "在 ORION 商城上销售"
+
+msgid "Vendedor"
+msgstr "卖家"
+
+msgid "Vendedor verificado"
+msgstr "已验证卖家"
+
+msgid "Vendedores activos"
+msgstr "活跃卖家"
+
+msgid "Vendedores destacados"
+msgstr "精选卖家"
+
+msgid "Vender"
+msgstr "出售"
+
+msgid "Vender en ORION"
+msgstr "在 ORION 上出售"
+
+msgid "Vendido"
+msgstr "已售出"
+
+msgid "Vendido por"
+msgstr "由以下卖家出售"
+
+msgid "Ventas"
+msgstr "销售额"
+
+msgid "Ver Colección"
+msgstr "查看系列"
+
+msgid "Ver Detalles"
+msgstr "查看详情"
+
+msgid "Ver Pedido"
+msgstr "查看订单"
+
+msgid "Ver Todo el Catálogo"
+msgstr "查看全部商品目录"
+
+msgid "Ver ahora"
+msgstr "立即查看"
+
+msgid "Ver ahora →"
+msgstr "立即查看 →"
+
+msgid "Ver carrito"
+msgstr "查看购物车"
+
+msgid "Ver catálogo"
+msgstr "查看目录"
+
+msgid "Ver demo"
+msgstr "查看演示"
+
+msgid "Ver devolución ("
+msgstr "查看退货（"
+
+msgid "Ver menos"
+msgstr "收起"
+
+msgid "Ver mesa"
+msgstr "查看礼物桌"
+
+msgid "Ver mis beneficios"
+msgstr "查看我的权益"
+
+msgid "Ver mis cupones"
+msgstr "查看我的优惠券"
+
+msgid "Ver mis devoluciones"
+msgstr "查看我的退货"
+
+msgid "Ver mis mesas"
+msgstr "查看我的礼物桌"
+
+msgid "Ver más"
+msgstr "查看更多"
+
+msgid "Ver nuevos"
+msgstr "查看新品"
+
+msgid "Ver ofertas"
+msgstr "查看优惠"
+
+msgid "Ver opciones"
+msgstr "查看选项"
+
+msgid "Ver original"
+msgstr "查看原图"
+
+msgid "Ver precio"
+msgstr "查看价格"
+
+msgid "Ver productos"
+msgstr "查看商品"
+
+msgid "Ver promociones"
+msgstr "查看促销"
+
+msgid "Ver promos"
+msgstr "查看优惠"
+
+msgid "Ver tienda"
+msgstr "查看商店"
+
+msgid "Ver tienda del vendedor"
+msgstr "查看卖家商店"
+
+msgid "Ver todas"
+msgstr "查看全部"
+
+msgid "Ver todas mis devoluciones"
+msgstr "查看我的全部退货"
+
+msgid "Ver todo"
+msgstr "查看全部"
+
+msgid "Ver todo el catálogo"
+msgstr "查看全部商品目录"
+
+msgid "Ver todos los productos de"
+msgstr "查看以下卖家的全部商品："
+
+msgid "Ver todos los productos de este vendedor"
+msgstr "查看该卖家的全部商品"
+
+msgid "Ver todos los resultados"
+msgstr "查看全部结果"
+
+msgid "Ver todos mis pedidos"
+msgstr "查看我的全部订单"
+
+msgid "Verificación"
+msgstr "验证"
+
+msgid "Vestido"
+msgstr "连衣裙"
+
+msgid "Vestidos"
+msgstr "连衣裙"
+
+msgid "Videojuegos"
+msgstr "电子游戏"
+
+msgid "Vistos recientemente"
+msgstr "最近浏览"
+
+msgid ""
+"Visualiza a tu repartidor en tiempo real con precisión milimétrica. Sabe "
+"exactamente cuándo llega tu pedido."
+msgstr "以毫米级精度实时查看您的配送员。准确了解订单何时送达。"
+
+msgid ""
+"Visualiza el estado de tus compras y realiza seguimiento de tus entregas"
+msgstr "查看您的购买状态并跟踪您的配送"
+
+msgid "Vive la experiencia"
+msgstr "体验生活"
+
+msgid "Volumen"
+msgstr "音量"
+
+msgid "Volver"
+msgstr "返回"
+
+msgid "Volver a Mi Cuenta"
+msgstr "返回我的账户"
+
+msgid "Volver a Mis Pedidos"
+msgstr "返回我的订单"
+
+msgid "Volver a intentar"
+msgstr "重试"
+
+msgid "Volver a la tienda"
+msgstr "返回商店"
+
+msgid "Volver al carrito"
+msgstr "返回购物车"
+
+msgid "Volver arriba"
+msgstr "回到顶部"
+
+msgid "Vuelve pronto para descubrir nuevas ofertas."
+msgstr "欢迎再来，发现新的优惠。"
+
+msgid "Vuelve pronto —"
+msgstr "欢迎再来 —"
+
+msgid "Válido hasta"
+msgstr "有效期至"
+
+msgid "Válido hasta:"
+msgstr "有效期至："
+
+msgid "WhatsApp pedidos"
+msgstr "WhatsApp 订单"
+
+msgid "WhatsApp promo"
+msgstr "WhatsApp 促销"
+
+msgid "XV Años"
+msgstr "十五岁生日"
+
+msgid "XXXX XXXX XXXX"
+msgstr "XXXX XXXX XXXX"
+
+msgid "Ya cargamos tus datos. Cambia lo que necesites abajo o"
+msgstr "我们已加载您的数据。请在下方修改所需内容，或"
+
+msgid "Ya lo usaste"
+msgstr "已使用"
+
+msgid "Ya tienes el cupón "
+msgstr "您已有该优惠券 "
+
+msgid "Ya tienes un cupón aplicado en tu carrito:"
+msgstr "您的购物车中已使用一张优惠券："
+
+msgid "Ya usado ("
+msgstr "已使用（"
+
+msgid "a tu bolsa."
+msgstr "放入您的购物袋。"
+
+msgid "administra tus direcciones"
+msgstr "管理您的地址"
+
+msgid "al instante."
+msgstr "即时到账。"
+
+msgid "artículo(s)"
+msgstr "件"
+
+msgid "atención personalizada"
+msgstr "个性化服务"
+
+msgid "bonificación del 10%"
+msgstr "10% 奖励"
+
+msgid "breadcrumb"
+msgstr "breadcrumb"
+
+msgid "c/u"
+msgstr "每件"
+
+msgid "cm"
+msgstr "cm"
+
+msgid ""
+"con tu número de pedido y el motivo. Te enviaremos una guía de devolución "
+"sin costo."
+msgstr "请提供您的订单号和原因。我们将免费向您发送退货指南。"
+
+msgid "contacto@orion.com |"
+msgstr "contacto@orion.com |"
+
+msgid "de"
+msgstr "的"
+
+msgid "de descuento"
+msgstr "折扣"
+
+msgid "de lo que esperas."
+msgstr "超出您的预期。"
+
+msgid "devoluciones"
+msgstr "退货"
+
+msgid "devolución"
+msgstr "退货"
+
+msgid "disponibles"
+msgstr "有货"
+
+msgid "efectivo"
+msgstr "现金"
+
+msgid ""
+"elige la ocasión, agrega productos y comparte el enlace con tus invitados."
+msgstr "选择场合，添加商品并与宾客分享链接。"
+
+msgid "en México"
+msgstr "在墨西哥"
+
+msgid "en monedero"
+msgstr "钱包中"
+
+msgid "en tu monedero electrónico ORION."
+msgstr "在您的 ORION 电子钱包中。"
+
+msgid "en tu monedero."
+msgstr "在您的钱包中。"
+
+msgid "envíos rápidos"
+msgstr "快速配送"
+
+msgid "esta tienda"
+msgstr "本店"
+
+msgid "está preparando novedades."
+msgstr "正在准备新品。"
+
+msgid "está temporalmente suspendida."
+msgstr "暂时暂停营业。"
+
+msgid "inteligente"
+msgstr "智能"
+
+msgid "kg"
+msgstr "kg"
+
+msgid "la tienda"
+msgstr "该商店"
+
+msgid "las"
+msgstr "这些"
+
+msgid "llena el formulario con tu correo y contraseña, y confirma tu correo."
+msgstr "请填写表单，输入邮箱和密码，并确认您的邮箱。"
+
+msgid "los"
+msgstr "这些"
+
+msgid "me-2\">"
+msgstr "me-2\">"
+
+msgid "más"
+msgstr "更多"
+
+msgid "no existe. Tus cupones:"
+msgstr "不存在。您的优惠券："
+
+msgid "no fue aprobada."
+msgstr "未获批准。"
+
+msgid "o arrastra una imagen aquí"
+msgstr "或将图片拖到此处"
+
+msgid "o más"
+msgstr "或以上"
+
+msgid "opiniones"
+msgstr "评价"
+
+msgid "para aplicar"
+msgstr "以便使用"
+
+msgid "para darte la mejor experiencia de compra en línea."
+msgstr "为您提供最佳的在线购物体验。"
+
+msgid "para subir"
+msgstr "升级"
+
+msgid "para subir de nivel"
+msgstr "升级"
+
+msgid "pedido"
+msgstr "订单"
+
+msgid "pedidos"
+msgstr "订单"
+
+msgid "personalizado"
+msgstr "个性化"
+
+msgid "por"
+msgstr "每"
+
+msgid "por mes"
+msgstr "每月"
+
+msgid "por tiempo limitado"
+msgstr "限时"
+
+msgid "prioritario"
+msgstr "优先"
+
+msgid "producto"
+msgstr "商品"
+
+msgid "prueba tu outfit"
+msgstr "试穿您的穿搭"
+
+msgid "pts"
+msgstr "积分"
+
+msgid "que Impacta"
+msgstr "有影响力的"
+
+msgid "que valen la pena"
+msgstr "值得的"
+
+msgid "recaudados"
+msgstr "已筹集"
+
+msgid "recibe"
+msgstr "领取"
+
+msgid "regalo(s) seleccionado(s)"
+msgstr "已选礼物"
+
+msgid "regalos"
+msgstr "礼物"
+
+msgid "resultado"
+msgstr "结果"
+
+msgid "sin interés"
+msgstr "免息"
+
+msgid "slideOut 0.5s ease forwards"
+msgstr "slideOut 0.5s ease forwards"
+
+msgid ""
+"sube tu documentación y una vez aprobado podrás publicar tus productos."
+msgstr "请上传您的文件，审核通过后即可发布您的商品。"
+
+msgid "te está esperando."
+msgstr "正在等您。"
+
+msgid "tecnología"
+msgstr "科技"
+
+msgid "toast-message"
+msgstr "toast-message"
+
+msgid "todas"
+msgstr "全部"
+
+msgid "todos"
+msgstr "全部"
+
+msgid "total"
+msgstr "总计"
+
+msgid "totalmente gratis"
+msgstr "完全免费"
+
+msgid "tu tienda de confianza."
+msgstr "您值得信赖的商店。"
+
+msgid "un cupón activo a la vez"
+msgstr "一次只能使用一张有效优惠券"
+
+msgid "unidades"
+msgstr "件"
+
+msgid "unidades disponibles"
+msgstr "可用件数"
+
+msgid "usados"
+msgstr "二手"
+
+msgid "uso"
+msgstr "使用"
+
+msgid "usos"
+msgstr "使用次数"
+
+msgid "valoraciones"
+msgstr "评分"
+
+msgid "volver arriba"
+msgstr "回到顶部"
+
+msgid "x"
+msgstr "x"
+
+msgid "y"
+msgstr "和"
+
+msgid "y Potencia"
+msgstr "与力量"
+
+msgid ""
+"y datos de contacto de tu tienda. El registro es gratuito, solo pagas "
+"comisión por venta."
+msgstr "以及您商店的联系方式。注册免费，仅按每笔销售支付佣金。"
+
+msgid "y llega a miles de clientes."
+msgstr "触达数千名客户。"
+
+msgid "y te enviaremos un enlace para restablecerla."
+msgstr "我们将向您发送重置密码的链接。"
+
+msgid "| Color:"
+msgstr "| 颜色："
+
+msgid "| ORION"
+msgstr "| ORION"
+
+msgid "| Talla:"
+msgstr "| 尺码："
+
+msgid "¡Aún no tienes pedidos!"
+msgstr "您还没有订单！"
+
+msgid "¡CASI LISTO!"
+msgstr "快完成了！"
+
+msgid "¡Código copiado! 🎁"
+msgstr "代码已复制！🎁"
+
+msgid ""
+"¡ENVÍOS GRATIS A TODO MÉXICO! • OFERTAS ESPECIALES POR TIEMPO LIMITADO • "
+"¡DESCUBRE LO NUEVO DE ORION! • 🎁 CREA TU MESA DE REGALOS Y RECIBE 10% DE "
+"BONIFICACIÓN • 🏪 VENDE EN ORION Y LLEGA A MILES DE CLIENTES"
+msgstr ""
+"全墨西哥免运费！• 限时特别优惠 • 探索 ORION 新品！• 🎁 创建您的礼物桌并获得10%奖励 • 🏪 在 ORION 上销售，触达数千名客户"
+
+msgid "¡Estás en el nivel máximo!"
+msgstr "您已达到最高等级！"
+
+msgid "¡Gracias por tu compra!"
+msgstr "感谢您的购买！"
+
+msgid "¡Gracias por tu contribución!"
+msgstr "感谢您的捐助！"
+
+msgid "¡Gracias por tu regalo! Se ha reservado correctamente."
+msgstr "感谢您的礼物！已成功预订。"
+
+msgid "¡Gracias!"
+msgstr "谢谢！"
+
+msgid "¡Hola,"
+msgstr "您好，"
+
+msgid "¡Listo! Revisa tu correo para confirmar."
+msgstr "完成！请查看您的邮箱进行确认。"
+
+msgid "¡Mesa creada exitosamente!"
+msgstr "礼物桌创建成功！"
+
+msgid "¡No tienes cupones disponibles!"
+msgstr "您没有可用的优惠券！"
+
+msgid "¡Pedido Encontrado!"
+msgstr "已找到订单！"
+
+msgid "¡Sé el primero en opinar!"
+msgstr "成为第一个评价的人！"
+
+msgid "¡Tu pago fue confirmado!"
+msgstr "您的付款已确认！"
+
+msgid "© 2026 ORION SYSTEM · Todos los derechos reservados"
+msgstr "© 2026 ORION SYSTEM · 版权所有"
+
+msgid "© 2026 ORION System - Todos los derechos reservados"
+msgstr "© 2026 ORION System - 版权所有"
+
+msgid "ª Comunión"
+msgstr "初领圣体"
+
+msgid "· Documento confidencial"
+msgstr "· 机密文件"
+
+msgid "· Generado el"
+msgstr "· 生成于"
+
+msgid "· Marketplace"
+msgstr "· 商城"
+
+msgid "· Vence"
+msgstr "· 到期"
+
+msgid "· te quedan"
+msgstr "· 您还剩"
+
+msgid "¿Aplicar el cupón "
+msgstr "使用优惠券 "
+
+msgid "¿Cancelar devolución?"
+msgstr "取消退货？"
+
+msgid "¿Cancelar la devolución"
+msgstr "取消退货"
+
+msgid "¿Cancelar pedido?"
+msgstr "取消订单？"
+
+msgid "¿Cuál es mi talla?"
+msgstr "我的尺码是多少？"
+
+msgid "¿Cuándo recibo mi reembolso?"
+msgstr "我什么时候收到退款？"
+
+msgid "¿Cuánto tarda mi pedido en llegar?"
+msgstr "我的订单多久能送达？"
+
+msgid "¿Cuánto tiempo tengo para devolver un producto?"
+msgstr "我有多长时间可以退货？"
+
+msgid "¿Cómo actualizo mis datos personales?"
+msgstr "如何更新我的个人资料？"
+
+msgid "¿Cómo creo mi mesa?"
+msgstr "如何创建我的礼物桌？"
+
+msgid "¿Cómo creo una cuenta?"
+msgstr "如何创建账户？"
+
+msgid "¿Cómo rastreo mi pedido?"
+msgstr "如何跟踪我的订单？"
+
+msgid "¿Cómo solicito una devolución?"
+msgstr "如何申请退货？"
+
+msgid "¿Cómo vendo en ORION?"
+msgstr "如何在 ORION 上销售？"
+
+msgid "¿Eliminar esta mesa de regalos? Esta acción no se puede deshacer."
+msgstr "删除此礼物桌？此操作无法撤销。"
+
+msgid "¿Eliminar esta opinión?"
+msgstr "删除此评价？"
+
+msgid "¿Eliminar este producto del carrito?"
+msgstr "从购物车中删除此商品？"
+
+msgid "¿Es seguro comprar en ORION?"
+msgstr "在 ORION 上购物安全吗？"
+
+msgid ""
+"¿Estás seguro de que deseas cancelar esta devolución? Esta acción no se "
+"puede deshacer."
+msgstr "您确定要取消此次退货吗？此操作无法撤销。"
+
+msgid ""
+"¿Estás seguro de que deseas cancelar este pedido? Esta acción no se puede "
+"deshacer."
+msgstr "您确定要取消此订单吗？此操作无法撤销。"
+
+msgid "¿Hacen envíos a todo México?"
+msgstr "你们配送至全墨西哥吗？"
+
+msgid "¿Listo para empezar?"
+msgstr "准备开始了吗？"
+
+msgid "¿No encontraste lo que buscabas?"
+msgstr "没找到您要找的东西？"
+
+msgid "¿No recibiste el correo? Reenviar confirmación"
+msgstr "没收到邮件？重新发送确认邮件"
+
+msgid "¿Olvidaste tu contraseña?"
+msgstr "忘记密码？"
+
+msgid "¿Olvidé mi contraseña, qué hago?"
+msgstr "我忘记了密码，该怎么办？"
+
+msgid "¿Por qué somos diferentes?"
+msgstr "为什么我们与众不同？"
+
+msgid "¿Precios?"
+msgstr "价格？"
+
+msgid "¿Puedo pagar en OXXO?"
+msgstr "我可以在 OXXO 付款吗？"
+
+msgid "¿Quieres vender en ORION? Únete →"
+msgstr "想在 ORION 上销售吗？加入我们 →"
+
+msgid "¿Quieres ver cómo se te vería?"
+msgstr "想看看穿在您身上的效果吗？"
+
+msgid "¿Quitar el cupón \""
+msgstr "移除优惠券 \""
+
+msgid "¿Qué es el Marketplace de ORION?"
+msgstr "什么是 ORION 商城？"
+
+msgid "¿Qué es la Mesa de Regalos?"
+msgstr "什么是礼物桌？"
+
+msgid "¿Qué métodos de pago aceptan?"
+msgstr "你们接受哪些付款方式？"
+
+msgid "¿Qué vendes? ¿Cuál es tu propuesta?"
+msgstr "您卖什么？您的卖点是什么？"
+
+msgid "¿Te fue útil?"
+msgstr "这对您有帮助吗？"
+
+msgid "¿Te gustó algo?"
+msgstr "您喜欢什么吗？"
+
+msgid "¿Tienes un cupón?"
+msgstr "您有优惠券吗？"
+
+msgid "Últimos 4 dígitos"
+msgstr "最后4位数字"
+
+msgid "Últimos movimientos de tu cuenta."
+msgstr "您账户的最新动态。"
+
+msgid ""
+"Únete a los vendedores que ya están creciendo con ORION. Registro gratuito, "
+"sin mensualidades."
+msgstr "加入已经在 ORION 上不断成长的卖家行列。免费注册，无月费。"
+
+msgid "Únete al Club ORION"
+msgstr "加入 ORION 俱乐部"
+
+msgid "— Escribir una nueva dirección —"
+msgstr "— 填写新地址 —"
+
+msgid "— Selecciona un motivo —"
+msgstr "— 选择原因 —"
+
+msgid "⏳ La generación está tomando más de lo esperado..."
+msgstr "⏳ 生成时间超出预期..."
+
+msgid "★ o más"
+msgstr "★ 或以上"
+
+msgid "✅ Solicitud enviada. Te contactaremos pronto."
+msgstr "✅ 申请已发送。我们会尽快与您联系。"
+
+msgid "❌ Error al aplicar el cupón"
+msgstr "❌ 应用优惠券时出错"
+
+msgid "❌ Error al aplicar la promoción. Intenta de nuevo."
+msgstr "❌ 应用促销时出错。请重试。"
+
+msgid "🅿️ PayPal"
+msgstr "🅿️ PayPal"
+
+msgid "🎂 CUMPLEAÑOS"
+msgstr "🎂 生日"
+
+msgid "🎨 Creando tu outfit personalizado..."
+msgstr "🎨 正在为您打造个性化穿搭..."
+
+msgid "🎯 OFERTA"
+msgstr "🎯 优惠"
+
+msgid "🏪 OXXO"
+msgstr "🏪 OXXO"
+
+msgid "💳 Tarjeta"
+msgstr "💳 卡"
+
+msgid "📸 Foto original"
+msgstr "📸 原始照片"
+
+msgid "🔍 Buscar por código o nombre..."
+msgstr "🔍 按代码或名称搜索..."
+
+msgid "🔥 COMBO"
+msgstr "🔥 套餐"
+
+msgid "🚚 ENVÍO GRATIS"
+msgstr "🚚 免运费"
+
+msgid "🤖 Asistente virtual 24/7"
+msgstr "🤖 24/7 虚拟助手"
+
+msgid "🤖 IA"
+msgstr "🤖 AI"
+
+msgid "🧠 IA generando tu outfit..."
+msgstr "🧠 AI 正在生成您的穿搭..."

@@ -1,0 +1,1255 @@
+# ORION - Traducciones (de) de la plantilla de Mi Cuenta (perfil.html)
+# Generado desde perfil.html (ORION-PERFIL-I18N-v1). Solo perfil; NO reemplaza messages.po.
+# Para usarlo: ver merge_perfil_idiomas.ps1 (rellena solo los msgstr vacíos de tu messages.po).
+msgid ""
+msgstr ""
+"Project-Id-Version: ORION\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de\n"
+
+msgid "(obligatorio)"
+msgstr "(Pflichtfeld)"
+
+msgid "). Revisa la consola del navegador."
+msgstr "). Überprüfen Sie die Browser-Konsole."
+
+msgid "2FA desactivado"
+msgstr "2FA deaktiviert"
+
+msgid "2FA está activo"
+msgstr "2FA ist aktiv"
+
+msgid "Abriendo factura en nueva pestaña..."
+msgstr "Rechnung wird in neuem Tab geöffnet..."
+
+msgid "Abriendo factura..."
+msgstr "Rechnung wird geöffnet..."
+
+msgid "Abrir Cliente Consentido"
+msgstr "Cliente Consentido öffnen"
+
+msgid "Abrir mi cartera"
+msgstr "Mein Wallet öffnen"
+
+msgid "Activar 2FA"
+msgstr "2FA aktivieren"
+
+msgid "Actividades y estilo de vida"
+msgstr "Aktivitäten und Lebensstil"
+
+msgid "Activo"
+msgstr "Aktiv"
+
+msgid "Actualizaciones de pedidos"
+msgstr "Bestellaktualisierungen"
+
+msgid "Actualizado:"
+msgstr "Aktualisiert:"
+
+msgid "Actualizar contraseña"
+msgstr "Passwort aktualisieren"
+
+msgid "Administra qué información compartes y descarga tus datos personales."
+msgstr "Verwalten Sie, welche Informationen Sie teilen, und laden Sie Ihre persönlichen Daten herunter."
+
+msgid "Administra tus tarjetas y métodos de pago guardados."
+msgstr "Verwalten Sie Ihre gespeicherten Karten und Zahlungsmethoden."
+
+msgid "Adquisición de mercancías"
+msgstr "Warenerwerb"
+
+msgid "Afecta los métodos de envío y disponibilidad de productos."
+msgstr "Beeinflusst die Versandmethoden und die Produktverfügbarkeit."
+
+msgid "Agregar dirección"
+msgstr "Adresse hinzufügen"
+
+msgid "Agregar mi primer método"
+msgstr "Meine erste Methode hinzufügen"
+
+msgid "Agregar método"
+msgstr "Methode hinzufügen"
+
+msgid "Al cambiar tu contraseña se cerrarán todas tus sesiones activas excepto esta."
+msgstr "Wenn Sie Ihr Passwort ändern, werden alle Ihre aktiven Sitzungen außer dieser geschlossen."
+
+msgid "Al desactivar 2FA, tu cuenta será menos segura. ¿Estás seguro?"
+msgstr "Wenn Sie 2FA deaktivieren, wird Ihr Konto weniger sicher. Sind Sie sicher?"
+
+msgid "Alemania"
+msgstr "Deutschland"
+
+msgid "Altura (cm)"
+msgstr "Größe (cm)"
+
+msgid "Analíticas anónimas"
+msgstr "Anonyme Analysen"
+
+msgid "Apellido Materno"
+msgstr "Nachname (mütterlicherseits)"
+
+msgid "Apellido Paterno"
+msgstr "Nachname (väterlicherseits)"
+
+msgid "Aquí puedes ver y descargar las facturas de tus compras. Cada factura corresponde a uno de tus pedidos."
+msgstr "Hier können Sie die Rechnungen Ihrer Einkäufe ansehen und herunterladen. Jede Rechnung gehört zu einer Ihrer Bestellungen."
+
+msgid "Argentina"
+msgstr "Argentinien"
+
+msgid "Así se verán los precios reales en tu cuenta."
+msgstr "So sehen die echten Preise in Ihrem Konto aus."
+
+msgid "Avisos en tiempo real dentro de la app."
+msgstr "Echtzeit-Benachrichtigungen in der App."
+
+msgid "Ayuda"
+msgstr "Hilfe"
+
+msgid "Ayúdanos a conocer tu cuerpo para recomendarte mejor."
+msgstr "Helfen Sie uns, Ihren Körper kennenzulernen, um Ihnen besser empfehlen zu können."
+
+msgid "Ayúdanos a mejorar con datos agregados"
+msgstr "Helfen Sie uns, uns mit aggregierten Daten zu verbessern"
+
+msgid "Añade una capa extra de seguridad a tu cuenta"
+msgstr "Fügen Sie Ihrem Konto eine zusätzliche Sicherheitsebene hinzu"
+
+msgid "Año (AA)"
+msgstr "Jahr (JJ)"
+
+msgid "Año de expiración inválido (2 dígitos)."
+msgstr "Ungültiges Ablaufjahr (2 Ziffern)."
+
+msgid "Borrar datos"
+msgstr "Daten löschen"
+
+msgid "Borrar intereses"
+msgstr "Interessen löschen"
+
+msgid "Brasil"
+msgstr "Brasilien"
+
+msgid "Buscar productos..."
+msgstr "Produkte suchen..."
+
+msgid "CP"
+msgstr "PLZ"
+
+msgid "CVC inválido (3 o 4 dígitos)."
+msgstr "Ungültige CVC (3 oder 4 Ziffern)."
+
+msgid "Cada 2 meses"
+msgstr "Alle 2 Monate"
+
+msgid "Cada pedido que hiciste abajo tiene su botón \"PDF\" para descargar su factura."
+msgstr "Jede Bestellung, die Sie unten getätigt haben, hat ihren \"PDF\"-Button zum Herunterladen der Rechnung."
+
+msgid "Cadera (cm)"
+msgstr "Hüfte (cm)"
+
+msgid "Calle"
+msgstr "Straße"
+
+msgid "Calzado"
+msgstr "Schuhe"
+
+msgid "Cambiar"
+msgstr "Ändern"
+
+msgid "Cambiar contraseña"
+msgstr "Passwort ändern"
+
+msgid "Camisa / Blusa"
+msgstr "Hemd / Bluse"
+
+msgid "Cancelados"
+msgstr "Storniert"
+
+msgid "Cancelar"
+msgstr "Abbrechen"
+
+msgid "Cargando intereses..."
+msgstr "Interessen werden geladen..."
+
+msgid "Cargando métodos..."
+msgstr "Methoden werden geladen..."
+
+msgid "Cargando productos..."
+msgstr "Produkte werden geladen..."
+
+msgid "Cargando..."
+msgstr "Wird geladen..."
+
+msgid "Categorías"
+msgstr "Kategorien"
+
+msgid "Categorías que me interesan"
+msgstr "Kategorien, die mich interessieren"
+
+msgid "Cerrar Sesión"
+msgstr "Abmelden"
+
+msgid "Cerrar sesiones"
+msgstr "Sitzungen schließen"
+
+msgid "Cerrar sesión en otros dispositivos"
+msgstr "Auf anderen Geräten abmelden"
+
+msgid "Chile"
+msgstr "Chile"
+
+msgid "China"
+msgstr "China"
+
+msgid "Cintura (cm)"
+msgstr "Taille (cm)"
+
+msgid "Ciudad"
+msgstr "Stadt"
+
+msgid "Cliente"
+msgstr "Kunde"
+
+msgid "Cliente Consentido"
+msgstr "Cliente Consentido"
+
+msgid "Colombia"
+msgstr "Kolumbien"
+
+msgid "Colonia"
+msgstr "Stadtteil"
+
+msgid "Colores favoritos"
+msgstr "Lieblingsfarben"
+
+msgid "Colores que más sueles usar."
+msgstr "Farben, die Sie am häufigsten verwenden."
+
+msgid "Como aparece en la tarjeta"
+msgstr "Wie auf der Karte angegeben"
+
+msgid "Compartir con socios"
+msgstr "Mit Partnern teilen"
+
+msgid "Completo"
+msgstr "Vollständig"
+
+msgid "Complexión"
+msgstr "Körperbau"
+
+msgid "Complexión guardada correctamente"
+msgstr "Körperbau erfolgreich gespeichert"
+
+msgid "Comunicaciones"
+msgstr "Mitteilungen"
+
+msgid "Configura el idioma de la interfaz y tu región para envíos."
+msgstr "Stellen Sie die Sprache der Oberfläche und Ihre Region für den Versand ein."
+
+msgid "Configura tu RFC y régimen fiscal para futuras facturas."
+msgstr "Richten Sie Ihre RFC und Ihr Steuerregime für zukünftige Rechnungen ein."
+
+msgid "Configura tus datos fiscales (RFC, razón social, etc.) una sola vez."
+msgstr "Richten Sie Ihre Steuerdaten (RFC, Firmenname usw.) einmalig ein."
+
+msgid "Configurar Verificación en Dos Pasos"
+msgstr "Zwei-Schritte-Verifizierung einrichten"
+
+msgid "Confirma tu contraseña actual"
+msgstr "Bestätigen Sie Ihr aktuelles Passwort"
+
+msgid "Confirma tu contraseña para continuar"
+msgstr "Bestätigen Sie Ihr Passwort, um fortzufahren"
+
+msgid "Confirmaciones y estado de pedidos"
+msgstr "Bestätigungen und Bestellstatus"
+
+msgid "Confirmados"
+msgstr "Bestätigt"
+
+msgid "Confirmar nueva contraseña"
+msgstr "Neues Passwort bestätigen"
+
+msgid "Contraseña"
+msgstr "Passwort"
+
+msgid "Contraseña aceptable"
+msgstr "Akzeptables Passwort"
+
+msgid "Contraseña actual"
+msgstr "Aktuelles Passwort"
+
+msgid "Contraseña débil"
+msgstr "Schwaches Passwort"
+
+msgid "Contraseña fuerte"
+msgstr "Starkes Passwort"
+
+msgid "Contraseña muy fuerte"
+msgstr "Sehr starkes Passwort"
+
+msgid "Copiar"
+msgstr "Kopieren"
+
+msgid "Copiar todos"
+msgstr "Alle kopieren"
+
+msgid "Correo electrónico"
+msgstr "E-Mail"
+
+msgid "Cuenta eliminada. Redirigiendo..."
+msgstr "Konto gelöscht. Weiterleitung..."
+
+msgid "Cuéntanos cómo usas nuestros productos."
+msgstr "Erzählen Sie uns, wie Sie unsere Produkte verwenden."
+
+msgid "Cuéntanos qué te interesa para mostrarte productos, marcas y contenido hechos para ti."
+msgstr "Erzählen Sie uns, was Sie interessiert, damit wir Ihnen Produkte, Marken und Inhalte zeigen können, die für Sie gemacht sind."
+
+msgid "CÓDIGOS DE RESPALDO - ORION SYSTEM"
+msgstr "ERSATZ-CODES - ORION SYSTEM"
+
+msgid "Código QR 2FA"
+msgstr "2FA-QR-Code"
+
+msgid "Código copiado al portapapeles"
+msgstr "Code in die Zwischenablage kopiert"
+
+msgid "Código de verificación"
+msgstr "Bestätigungscode"
+
+msgid "Código incorrecto"
+msgstr "Falscher Code"
+
+msgid "Códigos copiados al portapapeles"
+msgstr "Codes in die Zwischenablage kopiert"
+
+msgid "Códigos regenerados correctamente"
+msgstr "Codes erfolgreich neu generiert"
+
+msgid "Datos descargados correctamente"
+msgstr "Daten erfolgreich heruntergeladen"
+
+msgid "Datos eliminados"
+msgstr "Daten gelöscht"
+
+msgid "Datos fiscales"
+msgstr "Steuerdaten"
+
+msgid "Datos fiscales guardados correctamente"
+msgstr "Steuerdaten erfolgreich gespeichert"
+
+msgid "Debes marcar la casilla de confirmación"
+msgstr "Sie müssen das Bestätigungskästchen ankreuzen"
+
+msgid "Desactivar 2FA"
+msgstr "2FA deaktivieren"
+
+msgid "Desactivar Verificación en Dos Pasos"
+msgstr "Zwei-Schritte-Verifizierung deaktivieren"
+
+msgid "Descarga"
+msgstr "Herunterladen"
+
+msgid "Descargar .txt"
+msgstr ".txt herunterladen"
+
+msgid "Descargar JSON"
+msgstr "JSON herunterladen"
+
+msgid "Descargar mis datos (PDF)"
+msgstr "Meine Daten herunterladen (PDF)"
+
+msgid "Deutsch (Deutschland)"
+msgstr "Deutsch (Deutschland)"
+
+msgid "Direcciones"
+msgstr "Adressen"
+
+msgid "Dirección"
+msgstr "Adresse"
+
+msgid "Distinta a la actual"
+msgstr "Anders als die aktuelle"
+
+msgid "Dólar estadounidense"
+msgstr "US-Dollar"
+
+msgid "Editar"
+msgstr "Bearbeiten"
+
+msgid "Editar Dirección"
+msgstr "Adresse bearbeiten"
+
+msgid "Ej: Casa, Oficina"
+msgstr "Z. B.: Zuhause, Büro"
+
+msgid "El monedero digital se abrió en una vista dedicada para que puedas ver el saldo, la tarjeta y transferir sin recargar el perfil."
+msgstr "Das digitale Wallet wurde in einer eigenen Ansicht geöffnet, damit Sie Guthaben, Karte sehen und überweisen können, ohne das Profil neu zu laden."
+
+msgid "El programa de lealtad se abrió en una vista dedicada para que puedas ver tu nivel, puntos, cupones y beneficios sin recargar el perfil."
+msgstr "Das Treueprogramm wurde in einer eigenen Ansicht geöffnet, damit Sie Ihr Level, Ihre Punkte, Gutscheine und Vorteile sehen können, ohne das Profil neu zu laden."
+
+msgid "El servidor devolvió datos vacíos. Contacta a soporte."
+msgstr "Der Server hat leere Daten zurückgegeben. Wenden Sie sich an den Support."
+
+msgid "Elige cómo quieres que te contactemos. Puedes cambiarlo cuando quieras."
+msgstr "Wählen Sie, wie wir Sie kontaktieren sollen. Sie können dies jederzeit ändern."
+
+msgid "Elige las categorías de productos que más te llaman la atención."
+msgstr "Wählen Sie die Produktkategorien, die Sie am meisten interessieren."
+
+msgid "Eliminando..."
+msgstr "Wird gelöscht..."
+
+msgid "Eliminar"
+msgstr "Löschen"
+
+msgid "Eliminar cuenta"
+msgstr "Konto löschen"
+
+msgid "Eliminar mi cuenta"
+msgstr "Mein Konto löschen"
+
+msgid "Email"
+msgstr "E-Mail"
+
+msgid "Email de PayPal"
+msgstr "PayPal-E-Mail"
+
+msgid "Encuentra tu tienda"
+msgstr "Finden Sie Ihren Shop"
+
+msgid "English (UK)"
+msgstr "English (UK)"
+
+msgid "English (US)"
+msgstr "English (US)"
+
+msgid "Entiendo que esta acción es permanente y no se puede deshacer."
+msgstr "Ich verstehe, dass diese Aktion dauerhaft ist und nicht rückgängig gemacht werden kann."
+
+msgid "Entre calles, piso, etc."
+msgstr "Zwischen Straßen, Etage usw."
+
+msgid "Entrega estimada:"
+msgstr "Voraussichtliche Lieferung:"
+
+msgid "Entregados"
+msgstr "Geliefert"
+
+msgid "Enviados"
+msgstr "Versandt"
+
+msgid "Error"
+msgstr "Fehler"
+
+msgid "Error al cancelar"
+msgstr "Fehler beim Stornieren"
+
+msgid "Error al cargar"
+msgstr "Fehler beim Laden"
+
+msgid "Error al cargar productos"
+msgstr "Fehler beim Laden der Produkte"
+
+msgid "Error al eliminar la cuenta"
+msgstr "Fehler beim Löschen des Kontos"
+
+msgid "Error al guardar"
+msgstr "Fehler beim Speichern"
+
+msgid "Error al guardar la tarjeta"
+msgstr "Fehler beim Speichern der Karte"
+
+msgid "Error al iniciar 2FA"
+msgstr "Fehler beim Starten von 2FA"
+
+msgid "Error de conexión"
+msgstr "Verbindungsfehler"
+
+msgid "Error de conexión al descargar tus datos"
+msgstr "Verbindungsfehler beim Herunterladen Ihrer Daten"
+
+msgid "Error de conexión: "
+msgstr "Verbindungsfehler: "
+
+msgid "Error interno del servidor (500). Revisa la terminal de Flask para el traceback."
+msgstr "Interner Serverfehler (500). Überprüfen Sie das Flask-Terminal für den Traceback."
+
+msgid "Escanea este código QR con la app."
+msgstr "Scannen Sie diesen QR-Code mit der App."
+
+msgid "España"
+msgstr "Spanien"
+
+msgid "Español (Argentina)"
+msgstr "Español (Argentina)"
+
+msgid "Español (Colombia)"
+msgstr "Español (Colombia)"
+
+msgid "Español (España)"
+msgstr "Español (España)"
+
+msgid "Español (México)"
+msgstr "Español (México)"
+
+msgid "Esta acción es permanente e irreversible."
+msgstr "Diese Aktion ist dauerhaft und unumkehrbar."
+
+msgid "Esta acción es permanente y no se puede deshacer."
+msgstr "Diese Aktion ist dauerhaft und kann nicht rückgängig gemacht werden."
+
+msgid "Establecer como método predeterminado"
+msgstr "Als Standardmethode festlegen"
+
+msgid "Establecer como predeterminada"
+msgstr "Als Standard festlegen"
+
+msgid "Estado"
+msgstr "Bundesland"
+
+msgid "Estado de mis pedidos"
+msgstr "Status meiner Bestellungen"
+
+msgid "Estados Unidos"
+msgstr "Vereinigte Staaten"
+
+msgid "Estilos preferidos"
+msgstr "Bevorzugte Stile"
+
+msgid "Esto invalidará todos los códigos anteriores y generará 8 nuevos."
+msgstr "Dadurch werden alle vorherigen Codes ungültig und 8 neue generiert."
+
+msgid "Estos códigos te permitirán acceder a tu cuenta si pierdes tu teléfono."
+msgstr "Mit diesen Codes können Sie auf Ihr Konto zugreifen, wenn Sie Ihr Telefon verlieren."
+
+msgid "Euro"
+msgstr "Euro"
+
+msgid "Explorar productos"
+msgstr "Produkte entdecken"
+
+msgid "Factura"
+msgstr "Rechnung"
+
+msgid "Facturación"
+msgstr "Rechnungsstellung"
+
+msgid "Favoritos"
+msgstr "Favoriten"
+
+msgid "Fecha de Nacimiento"
+msgstr "Geburtsdatum"
+
+msgid "Fecha no disponible"
+msgstr "Datum nicht verfügbar"
+
+msgid "Foto actual:"
+msgstr "Aktuelles Foto:"
+
+msgid "Foto de Perfil"
+msgstr "Profilfoto"
+
+msgid "Francia"
+msgstr "Frankreich"
+
+msgid "Français (France)"
+msgstr "Français (France)"
+
+msgid "Frecuencia de compra"
+msgstr "Kauffrequenz"
+
+msgid "Gastos en general"
+msgstr "Allgemeine Ausgaben"
+
+msgid "Genera un reporte profesional con toda tu información personal: perfil, pedidos, direcciones, favoritos y más. Podrás guardarlo como PDF."
+msgstr "Erstellen Sie einen professionellen Bericht mit allen Ihren persönlichen Daten: Profil, Bestellungen, Adressen, Favoriten und mehr. Sie können ihn als PDF speichern."
+
+msgid "Generados:"
+msgstr "Generiert:"
+
+msgid "General de Ley Personas Morales"
+msgstr "Allgemeines Gesetz - Juristische Personen"
+
+msgid "Guarda tus códigos de respaldo"
+msgstr "Speichern Sie Ihre Ersatz-Codes"
+
+msgid "Guarda tus tallas y preferencias para que te recomendemos productos a tu medida. Esta información es privada."
+msgstr "Speichern Sie Ihre Größen und Vorlieben, damit wir Ihnen passende Produkte empfehlen können. Diese Informationen sind privat."
+
+msgid "Guardado"
+msgstr "Gespeichert"
+
+msgid "Guardando..."
+msgstr "Wird gespeichert..."
+
+msgid "Guardar"
+msgstr "Speichern"
+
+msgid "Guardar Cambios"
+msgstr "Änderungen speichern"
+
+msgid "Guardar cambios"
+msgstr "Änderungen speichern"
+
+msgid "Guardar datos fiscales"
+msgstr "Steuerdaten speichern"
+
+msgid "Guardar dirección"
+msgstr "Adresse speichern"
+
+msgid "Guardar intereses"
+msgstr "Interessen speichern"
+
+msgid "Guardar preferencias"
+msgstr "Einstellungen speichern"
+
+msgid "Guárdalos en un lugar seguro. No se volverán a mostrar."
+msgstr "Bewahren Sie sie an einem sicheren Ort auf. Sie werden nicht erneut angezeigt."
+
+msgid "Guía:"
+msgstr "Anleitung:"
+
+msgid "Género"
+msgstr "Geschlecht"
+
+msgid "Historial de facturas"
+msgstr "Rechnungsverlauf"
+
+msgid "Hombre"
+msgstr "Mann"
+
+msgid "Honorarios médicos"
+msgstr "Arzthonorare"
+
+msgid "ID de pedido inválido"
+msgstr "Ungültige Bestell-ID"
+
+msgid "INICIAR SESIÓN"
+msgstr "ANMELDEN"
+
+msgid "Idioma"
+msgstr "Sprache"
+
+msgid "Idioma de la interfaz"
+msgstr "Sprache der Oberfläche"
+
+msgid "Idioma y Región"
+msgstr "Sprache und Region"
+
+msgid "Inactivo"
+msgstr "Inaktiv"
+
+msgid "Información Personal"
+msgstr "Persönliche Daten"
+
+msgid "Ingresa el código de 6 dígitos que muestra la app."
+msgstr "Geben Sie den 6-stelligen Code ein, den die App anzeigt."
+
+msgid "Ingresa el nombre del titular."
+msgstr "Geben Sie den Namen des Karteninhabers ein."
+
+msgid "Ingresa tu contraseña"
+msgstr "Geben Sie Ihr Passwort ein"
+
+msgid "Ingresa un código de 6 dígitos"
+msgstr "Geben Sie einen 6-stelligen Code ein"
+
+msgid "Ingresa un email de PayPal válido."
+msgstr "Geben Sie eine gültige PayPal-E-Mail ein."
+
+msgid "Intereses"
+msgstr "Interessen"
+
+msgid "Intereses eliminados"
+msgstr "Interessen gelöscht"
+
+msgid "Intereses guardados correctamente"
+msgstr "Interessen erfolgreich gespeichert"
+
+msgid "Ir a la tienda"
+msgstr "Zum Shop"
+
+msgid "Italia"
+msgstr "Italien"
+
+msgid "Italiano (Italia)"
+msgstr "Italiano (Italia)"
+
+msgid "Japón"
+msgstr "Japan"
+
+msgid "La ruta /mi-cuenta/eliminar-cuenta NO existe en el backend. Revisa web.py."
+msgstr "Die Route /mi-cuenta/eliminar-cuenta existiert NICHT im Backend. Überprüfen Sie web.py."
+
+msgid "Las contraseñas coinciden"
+msgstr "Die Passwörter stimmen überein"
+
+msgid "Las contraseñas no coinciden"
+msgstr "Die Passwörter stimmen nicht überein"
+
+msgid "Libra esterlina"
+msgstr "Britisches Pfund"
+
+msgid "Marcas favoritas"
+msgstr "Lieblingsmarken"
+
+msgid "Medidas básicas"
+msgstr "Grundmaße"
+
+msgid "Mensual"
+msgstr "Monatlich"
+
+msgid "Mes (MM)"
+msgstr "Monat (MM)"
+
+msgid "Mes de expiración inválido (01-12)."
+msgstr "Ungültiger Ablaufmonat (01-12)."
+
+msgid "Mi Complexión"
+msgstr "Mein Körperbau"
+
+msgid "Mi Complexión y Tallas"
+msgstr "Mein Körperbau und meine Größen"
+
+msgid "Mi Cuenta"
+msgstr "Mein Konto"
+
+msgid "Mi Perfil"
+msgstr "Mein Profil"
+
+msgid "Mi cartera"
+msgstr "Mein Wallet"
+
+msgid "Mis Direcciones"
+msgstr "Meine Adressen"
+
+msgid "Mis Favoritos"
+msgstr "Meine Favoriten"
+
+msgid "Mis Intereses"
+msgstr "Meine Interessen"
+
+msgid "Mis Pedidos"
+msgstr "Meine Bestellungen"
+
+msgid "Mis tallas"
+msgstr "Meine Größen"
+
+msgid "Modo sandbox: la tarjeta se tokeniza localmente sin enviar datos a ninguna pasarela externa."
+msgstr "Sandbox-Modus: Die Karte wird lokal tokenisiert, ohne Daten an ein externes Gateway zu senden."
+
+msgid "Moneda"
+msgstr "Währung"
+
+msgid "Moneda en la que se muestran los precios."
+msgstr "Währung, in der die Preise angezeigt werden."
+
+msgid "Mujer"
+msgstr "Frau"
+
+msgid "Método eliminado"
+msgstr "Methode gelöscht"
+
+msgid "Método predeterminado actualizado"
+msgstr "Standardmethode aktualisiert"
+
+msgid "Métodos de Pago"
+msgstr "Zahlungsmethoden"
+
+msgid "México"
+msgstr "Mexiko"
+
+msgid "Mínimo 8 caracteres"
+msgstr "Mindestens 8 Zeichen"
+
+msgid "Newsletter mensual"
+msgstr "Monatlicher Newsletter"
+
+msgid "No hay categorías disponibles"
+msgstr "Keine Kategorien verfügbar"
+
+msgid "No hay productos disponibles para mostrar"
+msgstr "Keine Produkte zum Anzeigen verfügbar"
+
+msgid "No podrás recuperar la cuenta."
+msgstr "Sie können das Konto nicht wiederherstellen."
+
+msgid "No puedes cambiar tu correo desde aquí"
+msgstr "Sie können Ihre E-Mail von hier aus nicht ändern"
+
+msgid "No se encontró el modal de métodos de pago."
+msgstr "Das Zahlungsmethoden-Fenster wurde nicht gefunden."
+
+msgid "No se pudieron cargar los métodos de pago guardados. Puedes agregar uno nuevo."
+msgstr "Gespeicherte Zahlungsmethoden konnten nicht geladen werden. Sie können eine neue hinzufügen."
+
+msgid "No se pudieron descargar tus datos"
+msgstr "Ihre Daten konnten nicht heruntergeladen werden"
+
+msgid "No se pudo cargar. Intenta de nuevo."
+msgstr "Konnte nicht geladen werden. Versuchen Sie es erneut."
+
+msgid "No se pudo eliminar"
+msgstr "Konnte nicht gelöscht werden"
+
+msgid "No tienes direcciones registradas"
+msgstr "Sie haben keine Adressen registriert"
+
+msgid "No tienes facturas disponibles porque aún no has realizado compras."
+msgstr "Sie haben keine Rechnungen, da Sie noch keine Einkäufe getätigt haben."
+
+msgid "No tienes métodos de pago guardados"
+msgstr "Sie haben keine Zahlungsmethoden gespeichert"
+
+msgid "No tienes pedidos realizados"
+msgstr "Sie haben keine Bestellungen aufgegeben"
+
+msgid "No tienes productos en favoritos"
+msgstr "Sie haben keine Produkte in den Favoriten"
+
+msgid "Nombre"
+msgstr "Name"
+
+msgid "Nombre del titular"
+msgstr "Name des Karteninhabers"
+
+msgid "Nombre o empresa"
+msgstr "Name oder Firma"
+
+msgid "Nombre(s)"
+msgstr "Vorname(n)"
+
+msgid "Nos ayuda a recomendarte productos para tus seres queridos."
+msgstr "Es hilft uns, Ihnen Produkte für Ihre Lieben zu empfehlen."
+
+msgid "Notificaciones push"
+msgstr "Push-Benachrichtigungen"
+
+msgid "Nueva Dirección"
+msgstr "Neue Adresse"
+
+msgid "Nueva contraseña"
+msgstr "Neues Passwort"
+
+msgid "Nuevo método de pago"
+msgstr "Neue Zahlungsmethode"
+
+msgid "Núm"
+msgstr "Nr."
+
+msgid "Número de tarjeta"
+msgstr "Kartennummer"
+
+msgid "Número de tarjeta inválido. Verifica los dígitos."
+msgstr "Ungültige Kartennummer. Überprüfen Sie die Ziffern."
+
+msgid "O ingresa este código manualmente:"
+msgstr "Oder geben Sie diesen Code manuell ein:"
+
+msgid "Ocasional"
+msgstr "Gelegentlich"
+
+msgid "Ofertas de terceros seleccionados"
+msgstr "Angebote ausgewählter Drittanbieter"
+
+msgid "Ofertas y descuentos"
+msgstr "Angebote und Rabatte"
+
+msgid "Pago en tienda (OXXO)"
+msgstr "Zahlung im Geschäft (OXXO)"
+
+msgid "Pago en tienda agregado"
+msgstr "Zahlung im Geschäft hinzugefügt"
+
+msgid "Pantalón"
+msgstr "Hose"
+
+msgid "Paso 1:"
+msgstr "Schritt 1:"
+
+msgid "Paso 2:"
+msgstr "Schritt 2:"
+
+msgid "Paso 3:"
+msgstr "Schritt 3:"
+
+msgid "PayPal agregado correctamente"
+msgstr "PayPal erfolgreich hinzugefügt"
+
+msgid "Pecho (cm)"
+msgstr "Brust (cm)"
+
+msgid "Pedido"
+msgstr "Bestellung"
+
+msgid "Pedido cancelado correctamente"
+msgstr "Bestellung erfolgreich storniert"
+
+msgid "Pedidos"
+msgstr "Bestellungen"
+
+msgid "Pendiente"
+msgstr "Ausstehend"
+
+msgid "Pendientes"
+msgstr "Ausstehend"
+
+msgid "Perderás tus puntos, cupones y saldo del monedero."
+msgstr "Sie verlieren Ihre Punkte, Gutscheine und Ihr Wallet-Guthaben."
+
+msgid "Perfil"
+msgstr "Profil"
+
+msgid "Personalización de experiencia"
+msgstr "Erlebnispersonalisierung"
+
+msgid "Personas Físicas con Actividades Empresariales"
+msgstr "Natürliche Personen mit Geschäftstätigkeit"
+
+msgid "Perú"
+msgstr "Peru"
+
+msgid "Peso (kg)"
+msgstr "Gewicht (kg)"
+
+msgid "Peso argentino"
+msgstr "Argentinischer Peso"
+
+msgid "Peso chileno"
+msgstr "Chilenischer Peso"
+
+msgid "Peso colombiano"
+msgstr "Kolumbianischer Peso"
+
+msgid "Peso mexicano"
+msgstr "Mexikanischer Peso"
+
+msgid "Portugal"
+msgstr "Portugal"
+
+msgid "Português (Brasil)"
+msgstr "Português (Brasil)"
+
+msgid "Português (Portugal)"
+msgstr "Português (Portugal)"
+
+msgid "Predeterminada"
+msgstr "Standard"
+
+msgid "Predeterminar"
+msgstr "Als Standard festlegen"
+
+msgid "Preferencias de Comunicación"
+msgstr "Kommunikationseinstellungen"
+
+msgid "Preferencias de idioma guardadas correctamente"
+msgstr "Spracheinstellungen erfolgreich gespeichert"
+
+msgid "Preferencias guardadas correctamente"
+msgstr "Einstellungen erfolgreich gespeichert"
+
+msgid "Prefiero no decirlo"
+msgstr "Ich möchte es lieber nicht sagen"
+
+msgid "Preparando..."
+msgstr "Wird vorbereitet..."
+
+msgid "Privacidad"
+msgstr "Datenschutz"
+
+msgid "Privacidad guardada correctamente"
+msgstr "Datenschutz erfolgreich gespeichert"
+
+msgid "Privacidad y Datos"
+msgstr "Datenschutz und Daten"
+
+msgid "Producto eliminado de favoritos"
+msgstr "Produkt aus Favoriten entfernt"
+
+msgid "Promociones exclusivas"
+msgstr "Exklusive Aktionen"
+
+msgid "Promociones y ofertas"
+msgstr "Aktionen und Angebote"
+
+msgid "Protegido con app autenticadora"
+msgstr "Geschützt mit Authenticator-App"
+
+msgid "Quincenal"
+msgstr "Alle zwei Wochen"
+
+msgid "Quitar de favoritos"
+msgstr "Aus Favoriten entfernen"
+
+msgid "RFC"
+msgstr "RFC"
+
+msgid "Razón social"
+msgstr "Firmenname"
+
+msgid "Real brasileño"
+msgstr "Brasilianischer Real"
+
+msgid "Recargar facturas"
+msgstr "Rechnungen neu laden"
+
+msgid "Recibe actualizaciones rápidas sobre tus pedidos."
+msgstr "Erhalten Sie schnelle Updates zu Ihren Bestellungen."
+
+msgid "Recibe novedades, promociones y confirmaciones de pedidos."
+msgstr "Erhalten Sie Neuigkeiten, Aktionen und Bestellbestätigungen."
+
+msgid "Referencia generada al finalizar la compra"
+msgstr "Referenz wird beim Abschluss des Kaufs generiert"
+
+msgid "Referencias"
+msgstr "Referenzen"
+
+msgid "Regenerar"
+msgstr "Neu generieren"
+
+msgid "Regenerar códigos de respaldo"
+msgstr "Ersatz-Codes neu generieren"
+
+msgid "Registrado"
+msgstr "Registriert"
+
+msgid "Región / País"
+msgstr "Region / Land"
+
+msgid "Respuesta inesperada del servidor (HTTP "
+msgstr "Unerwartete Serverantwort (HTTP "
+
+msgid "Respuesta no-JSON del servidor"
+msgstr "Keine JSON-Antwort vom Server"
+
+msgid "Régimen fiscal"
+msgstr "Steuerregime"
+
+msgid "Se borrarán tus datos personales, favoritos y preferencias."
+msgstr "Ihre persönlichen Daten, Favoriten und Einstellungen werden gelöscht."
+
+msgid "Se generará una referencia para pagar en efectivo al finalizar tu compra."
+msgstr "Beim Abschluss Ihres Kaufs wird eine Referenz für Barzahlung generiert."
+
+msgid "Seguridad"
+msgstr "Sicherheit"
+
+msgid "Seguridad de la Cuenta"
+msgstr "Kontosicherheit"
+
+msgid "Selecciona"
+msgstr "Auswählen"
+
+msgid "Selecciona el idioma en el que quieres ver la tienda."
+msgstr "Wählen Sie die Sprache, in der Sie den Shop sehen möchten."
+
+msgid "Selecciona las marcas que más te gustan."
+msgstr "Wählen Sie die Marken, die Ihnen am besten gefallen."
+
+msgid "Selecciona los estilos que más te gustan (puedes elegir varios)."
+msgstr "Wählen Sie die Stile, die Ihnen am besten gefallen (Sie können mehrere wählen)."
+
+msgid "Semanal"
+msgstr "Wöchentlich"
+
+msgid "Servicios"
+msgstr "Dienste"
+
+msgid "Si aún no has hecho compras, no verás facturas disponibles."
+msgstr "Wenn Sie noch keine Einkäufe getätigt haben, sehen Sie keine Rechnungen."
+
+msgid "Si notas actividad sospechosa, cierra todas las sesiones."
+msgstr "Wenn Sie verdächtige Aktivitäten bemerken, schließen Sie alle Sitzungen."
+
+msgid "Sin datos"
+msgstr "Keine Daten"
+
+msgid "Sin obligaciones fiscales"
+msgstr "Keine Steuerpflichten"
+
+msgid "Sin teléfono registrado"
+msgstr "Kein Telefon registriert"
+
+msgid "Sin verificar"
+msgstr "Nicht verifiziert"
+
+msgid "Sueldos y Salarios"
+msgstr "Gehälter und Löhne"
+
+msgid "Sujetador"
+msgstr "BH"
+
+msgid "Sí, desactivar"
+msgstr "Ja, deaktivieren"
+
+msgid "Sí, eliminar mi cuenta"
+msgstr "Ja, mein Konto löschen"
+
+msgid "Tarjeta agregada correctamente (sandbox)"
+msgstr "Karte erfolgreich hinzugefügt (Sandbox)"
+
+msgid "Tarjeta de crédito / débito"
+msgstr "Kredit- / Debitkarte"
+
+msgid "Teléfono"
+msgstr "Telefon"
+
+msgid "Tipo de método"
+msgstr "Methodentyp"
+
+msgid "Todos"
+msgstr "Alle"
+
+msgid "Total"
+msgstr "Gesamt"
+
+msgid "Trimestral"
+msgstr "Vierteljährlich"
+
+msgid "Tu contraseña"
+msgstr "Ihr Passwort"
+
+msgid "Tu contraseña actual"
+msgstr "Ihr aktuelles Passwort"
+
+msgid "Tu cuenta está protegida con verificación en dos pasos. Cada vez que inicies sesión se te pedirá un código de tu app autenticadora."
+msgstr "Ihr Konto ist durch die Zwei-Schritte-Verifizierung geschützt. Bei jeder Anmeldung werden Sie nach einem Code aus Ihrer Authenticator-App gefragt."
+
+msgid "Tu sesión expiró. Cierra el modal, recarga la página e inicia sesión de nuevo."
+msgstr "Ihre Sitzung ist abgelaufen. Schließen Sie das Fenster, laden Sie die Seite neu und melden Sie sich erneut an."
+
+msgid "Tus pedidos se conservarán por temas fiscales, pero sin acceso desde tu cuenta."
+msgstr "Ihre Bestellungen werden aus steuerlichen Gründen aufbewahrt, aber ohne Zugriff von Ihrem Konto aus."
+
+msgid "Tus tallas habituales en cada categoría."
+msgstr "Ihre üblichen Größen in jeder Kategorie."
+
+msgid "Un número"
+msgstr "Eine Zahl"
+
+msgid "Un símbolo (!@#$...)"
+msgstr "Ein Symbol (!@#$...)"
+
+msgid "Una mayúscula"
+msgstr "Ein Großbuchstabe"
+
+msgid "Una minúscula"
+msgstr "Ein Kleinbuchstabe"
+
+msgid "Usar mi historial para recomendaciones"
+msgstr "Meinen Verlauf für Empfehlungen verwenden"
+
+msgid "Uso de CFDI"
+msgstr "CFDI-Verwendung"
+
+msgid "Ver detalle"
+msgstr "Details ansehen"
+
+msgid "Ver factura PDF"
+msgstr "PDF-Rechnung ansehen"
+
+msgid "Ver producto"
+msgstr "Produkt ansehen"
+
+msgid "Ver todos"
+msgstr "Alle ansehen"
+
+msgid "Ver y descargar PDF"
+msgstr "PDF ansehen und herunterladen"
+
+msgid "Verificación en dos pasos"
+msgstr "Zwei-Schritte-Verifizierung"
+
+msgid "Verificado"
+msgstr "Verifiziert"
+
+msgid "Vista previa"
+msgstr "Vorschau"
+
+msgid "WhatsApp / SMS"
+msgstr "WhatsApp / SMS"
+
+msgid "Ya los guardé"
+msgstr "Ich habe sie bereits gespeichert"
+
+msgid "Yen japonés"
+msgstr "Japanischer Yen"
+
+msgid "Yuan chino"
+msgstr "Chinesischer Yuan"
+
+msgid "artículos"
+msgstr "Artikel"
+
+msgid "códigos de respaldo"
+msgstr "Ersatz-Codes"
+
+msgid "en tu teléfono."
+msgstr "auf Ihrem Telefon."
+
+msgid "o"
+msgstr "oder"
+
+msgid "productos"
+msgstr "Produkte"
+
+msgid "¡2FA activado correctamente!"
+msgstr "2FA erfolgreich aktiviert!"
+
+msgid "© 2026 ORION SYSTEM. Todos los derechos reservados."
+msgstr "© 2026 ORION SYSTEM. Alle Rechte vorbehalten."
+
+msgid "¿Borrar todos tus datos de complexión?"
+msgstr "Alle Ihre Körperbau-Daten löschen?"
+
+msgid "¿Borrar todos tus intereses guardados?"
+msgstr "Alle Ihre gespeicherten Interessen löschen?"
+
+msgid "¿Cerrar todas las sesiones?"
+msgstr "Alle Sitzungen schließen?"
+
+msgid "¿Con qué frecuencia compras en línea?"
+msgstr "Wie oft kaufen Sie online ein?"
+
+msgid "¿Cómo funciona?"
+msgstr "Wie funktioniert das?"
+
+msgid "¿Eliminar esta dirección?"
+msgstr "Diese Adresse löschen?"
+
+msgid "¿Eliminar este método de pago?"
+msgstr "Diese Zahlungsmethode löschen?"
+
+msgid "¿Estás completamente seguro? Esta acción no se puede deshacer."
+msgstr "Sind Sie ganz sicher? Diese Aktion kann nicht rückgängig gemacht werden."
+
+msgid "¿Estás seguro de cancelar este pedido?"
+msgstr "Sind Sie sicher, dass Sie diese Bestellung stornieren möchten?"
+
+msgid "¿Para quién compras?"
+msgstr "Für wen kaufen Sie ein?"
+
+msgid "¿Quitar este producto de favoritos?"
+msgstr "Dieses Produkt aus den Favoriten entfernen?"
+
+msgid "Última actualización:"
+msgstr "Letzte Aktualisierung:"
+
+msgid "Última actualización: hace más de 6 meses"
+msgstr "Letzte Aktualisierung: vor mehr als 6 Monaten"
+
+msgid "⚠️ Guárdalos en un lugar seguro. Cada código solo puede usarse una vez."
+msgstr "⚠️ Bewahren Sie sie an einem sicheren Ort auf. Jeder Code kann nur einmal verwendet werden."
+
+msgid "中文 (简体)"
+msgstr "中文 (简体)"
+
+msgid "日本語 (日本)"
+msgstr "日本語 (日本)"
+

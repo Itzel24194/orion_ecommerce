@@ -1,0 +1,76 @@
+[
+  {
+    "_id": "6a27e3acd767c49467fc7394",
+    "nombre": "Tenis",
+    "descripcion": "holaaaaaaaaa"
+  },
+  {
+    "_id": "6a27e4bad767c49467fc7395",
+    "nombre": "Vestido",
+    "descripcion": "Material:algodon"
+  },
+  {
+    "_id": "6a27e5e2d767c49467fc7396",
+    "nombre": "Tenis casuales",
+    "descripcion": "Tenis de tela"
+  },
+  {
+    "_id": "6a27e72ed767c49467fc7397",
+    "nombre": "Tenis Timberland",
+    "descripcion": "Piel y suela resistente"
+  },
+  {
+    "_id": "6a27e861d767c49467fc7398",
+    "nombre": "Tenis Calvin Klain",
+    "descripcion": "Resistente,  100% piel"
+  },
+  {
+    "_id": "6a27e913d767c49467fc7399",
+    "nombre": "Vestido casual",
+    "descripcion": "Vestido corto\r\nAlgodon 100%"
+  },
+  {
+    "_id": "6a27e9b3d767c49467fc739a",
+    "nombre": "Tenis New Balance",
+    "descripcion": "Tela, textura suave"
+  },
+  {
+    "_id": "6a27ea99d767c49467fc739b",
+    "nombre": "Tenis Forever 21",
+    "descripcion": "Suave, textura comoda"
+  },
+  {
+    "_id": "6a27ee36d767c49467fc739e",
+    "nombre": "Zapatilla Gabriela's"
+  },
+  {
+    "_id": "6a27f022d767c49467fc73a1",
+    "nombre": "Blusa camisera manga larga para mujer",
+    "descripcion": "100% Algodon"
+  },
+  {
+    "_id": "6aaf864264551c24ee37c072",
+    "nombre": "camisa",
+    "descripcion": "comodo"
+  },
+  {
+    "_id": "6ab4d8be188d18e97897b428",
+    "nombre": "Camisa casual de algodón manga larga para hombre",
+    "descripcion": "algodón, excelente calidad"
+  },
+  {
+    "_id": "6ace0858c704fbcf99e234eb",
+    "nombre": "CHAMARRA ANORAK ACOLCHADA CAPUCHA WATER REPELLENT WINDPROOF",
+    "descripcion": "Chamarra anorak corta y acolchada con capucha confeccionada en tejido técnico."
+  },
+  {
+    "_id": "6ad342c57affe445aef20b0d",
+    "nombre": "Suéter de estambre",
+    "descripcion": "Suave, buena calidad y textura"
+  },
+  {
+    "_id": "6adc8bc7bcff9a79d1655471",
+    "nombre": "Chamarra de piel",
+    "descripcion": "Excelente calidad y textura"
+  }
+]

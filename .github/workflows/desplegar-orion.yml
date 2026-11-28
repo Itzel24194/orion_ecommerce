@@ -1,0 +1,68 @@
+# ORION - Probar y desplegar al VPS
+# Repo: https://github.com/Itzel24194/orion_ecommerce
+# Cada vez que subes código a main:
+#   1. Prueba: instala dependencias y revisa la sintaxis de todo el Python.
+#   2. Despliega: si la prueba pasa, copia el código al VPS y reinicia el servicio.
+# El despliegue usa 4 secretos del repo (Settings > Secrets and variables > Actions):
+#   VPS_HOST = 69.6.203.72
+#   VPS_PORT = 22022
+#   VPS_USER = root
+#   VPS_SSH_KEY = contenido completo de tu llave privada (la de laptop-famno)
+# El .env del VPS NO se toca: ya está en /opt/orion/.env y no se copia nada encima.
+
+name: ORION - Probar y desplegar al VPS
+
+on:
+  push:
+    branches: [backend]
+  pull_request:
+    branches: [backend]
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Instalar Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Revisar sintaxis de todo el código
+        run: python -m compileall app run.py
+
+  desplegar:
+    needs: probar
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Copiar código al VPS
+        uses: appleboy/scp-action@v0.1.7
+        with:
+          host: ${{ secrets.VPS_HOST }}
+          port: ${{ secrets.VPS_PORT }}
+          username: ${{ secrets.VPS_USER }}
+          key: ${{ secrets.VPS_SSH_KEY }}
+          source: "app,run.py,requirements.txt,babel.cfg"
+          target: "/opt/orion"
+          overwrite: true
+
+      - name: Instalar dependencias y reiniciar ORION
+        uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: ${{ secrets.VPS_HOST }}
+          port: ${{ secrets.VPS_PORT }}
+          username: ${{ secrets.VPS_USER }}
+          key: ${{ secrets.VPS_SSH_KEY }}
+          script: |
+            cd /opt/orion
+            ./venv/bin/pip install -r requirements.txt
+            systemctl restart orion
+            sleep 3
+            systemctl is-active orion
